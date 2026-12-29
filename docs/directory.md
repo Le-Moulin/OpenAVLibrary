@@ -15,3 +15,7 @@ For review, check the exact product name, upstream ownership, licence and releas
 No paid placement, referral tracking, ranking by sponsorship or implied partnership. Review after an incompatible change or a broken link. Mark unverified claims as pending outside the public directory. Downgrade or remove entries that can no longer be reproduced. A maintainer can request corrections through the same form.
 
 The first two handoffs are [Blend Calc](blend-calc.md) and [LED Wall Configurator](resources.md#projection-and-led-walls). They are file exchanges. No upstream endorsement is implied.
+
+## Display order
+
+List verified direct integrations first, then file exchanges. Within each group, show open-source software before other licences and alphabetize by name within each tier. Omit empty groups. Classify by licence, independently of pricing. Add reviewed entries in [directory.mjs](../site/directory.mjs) and test with `node --test tools/directory.test.mjs`.
