@@ -1,3 +1,5 @@
+import {t} from './i18n.js'
+
 const ink = '#23374c'
 const soft = '#5d7287'
 const hairline = '#d6e0ea'
@@ -15,9 +17,9 @@ function canvasContext(canvas) {
   canvas.height = Math.round(height * ratio)
   const c = canvas.getContext('2d')
   c.scale(ratio, ratio)
-  const fr = document.documentElement.lang === 'fr'
-  const format = new Intl.NumberFormat(fr ? 'fr' : 'en', { maximumFractionDigits: 2 })
-  return { c, width, height, fr, number: (value) => format.format(value) }
+  const lang = document.documentElement.lang
+  const format = new Intl.NumberFormat(lang,{maximumFractionDigits:2})
+  return { c, width, height, lang, number: (value) => format.format(value) }
 }
 
 function line(c, x1, y1, x2, y2, color = hairline, weight = 1) {
@@ -71,7 +73,7 @@ function grid(c, x, y, w, h) {
 export function paintCalc(canvas, calc, status, result) {
   const box = canvasContext(canvas)
   if (!box) return
-  const { c, width, height, fr, number } = box
+  const { c, width, height, lang, number } = box
   grid(c, 0, 0, width, height)
   const fmt = (m) => number(m) + ' m'
   if (!result?.height || !(calc.distance > 0)) {
@@ -99,7 +101,7 @@ export function paintCalc(canvas, calc, status, result) {
     const y = base + (half - 18) / 2 + (high + low) * scale / 2
     const end = x + scale * calc.distance
     const top = y - right * scale, bottom = y - left * scale
-    label(c, i ? (fr ? 'Élévation' : 'Elevation') : (fr ? 'Vue en plan' : 'Plan view'), 13, base + 17, { bold: true })
+    label(c, t(i?'elevation':'planView',lang), 13, base + 17, { bold: true })
     polygon(c, [[x, y], [end, top], [end, bottom]], color, fill)
     c.setLineDash([5, 4])
     line(c, x, y, end + 4, y, soft)
@@ -120,7 +122,7 @@ export function paintCalc(canvas, calc, status, result) {
     const f = Math.min((face - 52) / calc.width, (height - 110) / result.height)
     const w = f * calc.width, h = f * result.height
     line(c, diagramWidth, 0, diagramWidth, height)
-    label(c, 'Raster', cx, 20, { align: 'center', bold: true })
+    label(c, t('rasterView',lang), cx, 20, { align: 'center', bold: true })
     c.fillStyle = okFill
     c.fillRect(cx - w / 2, cy - h / 2, w, h)
     c.strokeStyle = blue
@@ -131,7 +133,7 @@ export function paintCalc(canvas, calc, status, result) {
     c.setLineDash([])
     label(c, 'H', cx + w / 2 + 7, cy + 4, { color: soft, mono: true })
     label(c, 'V', cx - 3, cy - h / 2 - 7, { color: soft, mono: true })
-    label(c, portrait ? 'Portrait · 90°' : (fr ? 'Paysage' : 'Landscape'), cx, height - 19, { align: 'center', color: soft })
+    label(c, t(portrait?'calcPortrait':'calcLandscape',lang)+(portrait?' · 90°':''), cx, height - 19, { align: 'center', color: soft })
   }
 }
 

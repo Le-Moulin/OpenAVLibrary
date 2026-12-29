@@ -1,6 +1,6 @@
 # Related projects and recommended resources
 
-These independent projects complement [Open AV Library](../README.md). The examples below use manual handoffs. A listing does not imply a tested integration or endorsement.
+These independent projects complement [Open AV Library](../README.md). The [Blend Calc exporter](blend-calc.md) produces an import file. The LED catalogue exports individual panels for LED Wall Configurator. Other examples use manual handoffs. A listing does not imply a tested integration or endorsement.
 
 ## Projection and LED walls
 
@@ -9,6 +9,10 @@ These independent projects complement [Open AV Library](../README.md). The examp
 | [Blend Calc](https://github.com/stoatworks-labs/blend-calc) | Estimate overlap, effective canvas resolution and lens requirements across a flat or curved projector array. The author flags the bundled equipment data as unverified. Check the exact projector and lens against manufacturer charts. | MIT |
 | [MapMap](https://github.com/mapmapteam/mapmap) | Warp video onto physical surfaces. Start with a grid at the chosen output resolution to check alignment before loading content. | GPL v3 |
 | [LED Wall Configurator](https://github.com/ItzMorphineTime/LED_Configurator) · [Browser demo](https://itzmorphinetime.github.io/LED_Configurator/) | Lay out flat or curved wall sections and generate panel IDs. Enter each cabinet’s dimensions and pixel count from its record. | Apache-2.0 |
+
+For physical alignment, [Splash and Calimiro](https://sat-mtl.gitlab.io/documentation/splash/en/tutorials/calimiro_calibration.html) describe calibrating cameras and projectors against a scene.
+
+**Try an LED cabinet.** Open [ROE Visual BP2V2](https://le-moulin.github.io/OpenAVLibrary/#detail/roe-visual-bp2v2), choose **LED Wall Configurator ↓** and save your current design in the other application before importing. A flat 1 × 1 section replaces the current layout. Set the rows and columns after import. Developers can call `ledWall(item,10,6)` from [led-wall.mjs](../site/led-wall.mjs) for a pre-sized section. [Upstream format tested](https://github.com/ItzMorphineTime/LED_Configurator/blob/cd3fd3f45b55597297dc8d235d2cb70b4442cd8c/index.html#L4941-L5009).
 
 **How many unique pixels are left after blending?** Two 1920 × 1200 outputs sharing 192 horizontal pixels provide a nominal 3648 × 1200 canvas at 1:1 scale before geometric correction. Count the shared strip once. Check the [output mode](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=en#calculator/pixels) before sizing the media.
 

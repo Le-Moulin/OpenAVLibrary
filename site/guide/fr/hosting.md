@@ -1,10 +1,12 @@
 # Hébergement et modération
 
-Choisissez un hébergement statique pour le catalogue et le calculateur, Python avec SQLite pour le service de contribution intégré, ou un Worker Cloudflare avec D1 pour l’API publique et une file de modération privée. Exécutez les commandes ci-dessous depuis la racine du dépôt.
+Le catalogue et le calculateur fonctionnent sur un simple serveur HTTP. Pour les contributions, ajoutez Python et SQLite. Pour les requêtes REST et MCP, Node.js suffit. Vous pouvez aussi utiliser un service hébergé. Exécutez les commandes depuis la racine du dépôt.
 
 ## Catalogue statique {#static}
 
 Servez le contenu de `site/` à la même adresse, y compris `data/` et `guide/`. En local, utilisez un serveur HTTP pour que le navigateur charge les modules et les données. Sur une copie statique autonome, l’export JSON du formulaire prépare les contributions.
+
+GitHub Pages, Codeberg Pages, Netlify, Caddy ou nginx peuvent servir les fichiers. [Choisir son hébergement et son proxy HTTPS](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/hosting.md)
 
 ```sh
 python3 -m http.server 8080 --bind 127.0.0.1 --directory site
@@ -29,7 +31,7 @@ docker run --name openavlibrary -p 127.0.0.1:8080:8080 \
   -v oal-market:/var/lib/oal openavlibrary
 ```
 
-Pour un accès public, placez un proxy inverse HTTPS devant le service, préservez `Host` et désactivez ou expurgez les journaux des URL de suivi privées. Réglez `serve --trusted-proxy ADRESSE_IP_DU_PROXY` uniquement pour un proxy de confiance qui remplace `X-Real-IP` par l’adresse vérifiée du client. Le serveur Python fournit les contributions et les indices de prix sous `/api/`. Pour les requêtes JSON du catalogue et le MCP distant, déployez le Worker ou utilisez le MCP local. [Référence du service SQLite](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/server/README.md)
+Pour un accès public, placez un proxy inverse HTTPS devant le service, préservez `Host` et désactivez ou expurgez les journaux des URL de suivi privées. Réglez `serve --trusted-proxy ADRESSE_IP_DU_PROXY` uniquement pour un proxy de confiance qui remplace `X-Real-IP` par l’adresse vérifiée du client. Le serveur Python fournit les contributions et les indices de prix sous `/api/`. Pour les requêtes JSON du catalogue et le MCP distant, lancez `node server/catalog-http.mjs` avec Node.js 22 ou supérieur. Le service écoute sur `127.0.0.1:8090` et expose `/v1` et `/mcp`. [Référence du service SQLite](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/server/README.md)
 
 ## Modération SQLite {#sqlite-review}
 

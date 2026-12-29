@@ -26,7 +26,7 @@ def build(verify):
                 or ("weight" in item and not positive(item["weight"]))):
             raise SystemExit("Invalid accessory: "+item["id"])
         known[item["id"]]=item["kind"]
-    errors=check(rows) or references(rows,read(source/"archives.json"),read(source/"optics.json"))
+    errors=check(rows) or references(rows,read(source/"archives.json"),read(source/"optics.json"),accessories)
     if errors: raise SystemExit("\n".join(errors))
     def audit(obj):
         if isinstance(obj,dict):
@@ -41,7 +41,7 @@ def build(verify):
     files["hardware.json"]=encode(rows)
     frames=encode(accessories)
     manifest={"extensions":{"accessories.json":{"records":len(accessories),"sha256":hashlib.sha256(frames).hexdigest()}},
-        "format":"oavl-1","version":"0.2.2","license":"CC0-1.0","records":len(rows),
+        "format":"oavl-1","version":"0.3.0","license":"CC0-1.0","records":len(rows),
         "sha256":{k:hashlib.sha256(v).hexdigest() for k,v in files.items()}}
     files["manifest.json"]=encode(manifest)
     files["accessories.json"]=frames

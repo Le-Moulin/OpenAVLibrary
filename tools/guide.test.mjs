@@ -45,6 +45,8 @@ for(const [lang,book] of Object.entries(books)){
 test('search and Markdown safeguards',()=>{
   assert.ok(search(books.fr,'decentrement').some(s=>s.key==='calculator'))
   assert.ok(search(books.en,'lens shift').length)
+  assert.ok(search(books.es,'proyeccion').some(s=>s.key==='calculator'))
+  assert.ok(search(books.de,'objektiv').some(s=>s.key==='calculator'))
   assert.throws(()=>tokens('[a](javascript:alert)'))
   assert.throws(()=>parse('# Title\n## One {#id}\n## Two {#id}'))
   assert.throws(()=>parse('# Title\n~~~sh\ncommand'))

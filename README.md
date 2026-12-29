@@ -1,14 +1,16 @@
 # Open AV Library
 
-[Handbook](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=en) · [French handbook](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=fr) · [HTTP API](docs/api.md) · [MCP, remote and offline](docs/mcp.md) · [Projector frames and enclosures](docs/accessories.md) · [Moderation](edge/review.md) · [Edit the handbook](docs/handbook.md)
+[Handbook](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=en) · [French](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=fr) · [Spanish](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=es) · [German](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=de) · [HTTP API](docs/api.md) · [MCP, remote and offline](docs/mcp.md) · [Projector frames and enclosures](docs/accessories.md) · [Moderation](edge/review.md) · [Edit the handbook](docs/handbook.md)
 
-[Catalog in English](https://le-moulin.github.io/OpenAVLibrary/?lang=en) · [Catalog in French](https://le-moulin.github.io/OpenAVLibrary/?lang=fr) · [Data contract](docs/data.md) · [Contribution guide](CONTRIBUTING.md) · [Contribution and price service](server/README.md)
+[Catalog in English](https://le-moulin.github.io/OpenAVLibrary/?lang=en) · [French](https://le-moulin.github.io/OpenAVLibrary/?lang=fr) · [Spanish](https://le-moulin.github.io/OpenAVLibrary/?lang=es) · [German](https://le-moulin.github.io/OpenAVLibrary/?lang=de) · [Data contract](docs/data.md) · [Contribution guide](CONTRIBUTING.md) · [Contribution and price service](server/README.md)
 
 An open equipment catalog for projection and live events. Look up projectors, lenses, LED panels, truss, bases, frames and enclosures. Compare documented matches and explore projection geometry. The technical catalog and calculator run from a local checkout without an account or a vendor API.
 
 The site remembers the language and market you select in your browser. A language or market specified in the URL takes precedence. The site uses browser language and region settings as defaults and does not use IP lookup or geolocation to choose either setting. A language alone does not determine the market.
 
 Browse [related open-source projects and technical references](docs/resources.md) for multi-projector blending, LED layouts, fixture definitions, scene exchange and 3D validation.
+
+[Export a projector and lens library for Blend Calc](docs/blend-calc.md) · [Compare hosting options](docs/hosting.md) · [Source checks and price updates](docs/maintenance.md)
 
 ## Download the data
 

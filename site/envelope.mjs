@@ -8,7 +8,9 @@ const languageText = {
     volumeReferences: 'Coordonnées des repères',
     volumeOrigin: 'Coordonnées X / Y / Z. X et Y sont centrés sur le châssis. Z part de la face avant et augmente vers l’arrière.',
     volumeLens: 'Centre de l’optique en face avant',
-    volumeReset: 'Vue initiale', volumeDownload: 'Télécharger le gabarit GLB (m)'
+    volumeReset: 'Vue initiale', volumeDownload: 'Télécharger le gabarit GLB (m)',
+    model: 'Modèle 3D', body: 'Gabarit du boîtier', modelDownload: 'Modèle GLB',
+    modelInfo: 'Objectif inclus. Formes et grilles indicatives.'
   },
   en: {
     volume: '3D clearance envelope',
@@ -18,7 +20,33 @@ const languageText = {
     volumeReferences: 'Reference point coordinates',
     volumeOrigin: 'X / Y / Z coordinates. X and Y are centred on the housing. Z starts at the front face and increases towards the back.',
     volumeLens: 'Lens centre at the front face',
-    volumeReset: 'Reset view', volumeDownload: 'Download envelope GLB (m)'
+    volumeReset: 'Reset view', volumeDownload: 'Download envelope GLB (m)',
+    model: '3D model', body: 'Body envelope', modelDownload: 'Model GLB',
+    modelInfo: 'Lens included. Housing details and vents are approximate.'
+  },
+  es: {
+    volume: 'Volumen exterior 3D',
+    volumeInfo: 'Volumen simplificado según las cotas del catálogo.',
+    volumeHelp: 'Arrastra o usa las flechas para girar. Pulsa Inicio para volver a la vista inicial.',
+    volumeLength: 'Longitud', volumeWidth: 'Anchura', volumeHeight: 'Altura', volumeDepth: 'Profundidad',
+    volumeReferences: 'Coordenadas de los puntos de referencia',
+    volumeOrigin: 'Coordenadas X / Y / Z. X e Y se centran en el chasis. Z parte de la cara frontal y aumenta hacia atrás.',
+    volumeLens: 'Centro de la óptica en la cara frontal',
+    volumeReset: 'Restablecer vista', volumeDownload: 'Descargar volumen GLB (m)',
+    model: 'Modelo 3D', body: 'Volumen del chasis', modelDownload: 'Modelo GLB',
+    modelInfo: 'Incluye la óptica. Las formas y rejillas son aproximadas.'
+  },
+  de: {
+    volume: '3D-Hüllkörper',
+    volumeInfo: 'Vereinfachter Hüllkörper nach Katalogmaßen.',
+    volumeHelp: 'Zum Drehen ziehen oder die Pfeiltasten verwenden. Pos1 setzt die Ansicht zurück.',
+    volumeLength: 'Länge', volumeWidth: 'Breite', volumeHeight: 'Höhe', volumeDepth: 'Tiefe',
+    volumeReferences: 'Koordinaten der Referenzpunkte',
+    volumeOrigin: 'X- / Y- / Z-Koordinaten. X und Y sind auf die Gehäusemitte bezogen. Z beginnt an der Vorderseite und nimmt nach hinten zu.',
+    volumeLens: 'Objektivmitte an der Vorderseite',
+    volumeReset: 'Ansicht zurücksetzen', volumeDownload: 'Hüllkörper als GLB herunterladen (m)',
+    model: '3D-Modell', body: 'Gehäusehüllkörper', modelDownload: 'Modell als GLB',
+    modelInfo: 'Mit Objektiv. Gehäusedetails und Lüftungsgitter sind angenähert.'
   }
 }
 
@@ -270,20 +298,19 @@ export function mountEnvelope(root, envelope, language) {
   let detailed=!!model
   const draw = () => drawEnvelope(canvas, envelope, angles, labels, detailed?model:null)
   if(model){
-    const fr=language==='fr'
     const note=panel.querySelector('p'), title=panel.querySelector('h2')
     const toggle=document.createElement('button')
     toggle.className='button small outline'
     toggle.type='button'
     panel.querySelector('.volume-controls').append(toggle)
     const update=()=>{
-      const mode=fr?'Modèle 3D':'3D model'
+      const mode=translate('model')
       title.textContent=detailed?mode:translate('volume')
       canvas.setAttribute('aria-label',title.textContent)
-      toggle.textContent=detailed?(fr?'Gabarit du boîtier':'Body envelope'):mode
-      note.textContent=detailed?(fr?'Objectif inclus. Formes et grilles indicatives.':'Lens included. Housing details and vents are approximate.'):translate('volumeInfo')
-      panel.querySelector('[data-download-volume]').textContent=detailed?(fr?'Modèle GLB':'Model GLB'):translate('volumeDownload')
-      dims.querySelectorAll('dd')[2].textContent=(detailed?model.dimensions[2]:mm(envelope.size[2]))+' mm'
+      toggle.textContent=detailed?translate('body'):mode
+      note.textContent=translate(detailed?'modelInfo':'volumeInfo')
+      panel.querySelector('[data-download-volume]').textContent=translate(detailed?'modelDownload':'volumeDownload')
+      dims.querySelectorAll('dd')[2].textContent=(detailed?mm(model.dimensions[2]/1000):mm(envelope.size[2]))+' mm'
       draw()
     }
     toggle.onclick=()=>{detailed=!detailed;update()}

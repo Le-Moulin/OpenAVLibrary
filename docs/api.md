@@ -26,7 +26,9 @@ No registration for reads. The pilot allows up to 60 GET requests, 30 MCP messag
 
 ## Operations
 
-Deploy the ESM entry point edge/worker.mjs with the modules emitted by `node tools/worker-bundle.mjs`, after applying edge/schema.sql to a private D1 database bound as DB. Use unique rate-limit namespace IDs for READ, RPC, WRITE and BURST with a 60-second period. Install a daily Cron Trigger for retention. Disable invocation and trace logs for paths containing private tracking links. Never expose the database, raw submissions, logs or credentials through static hosting. Rebuild and deploy the snapshot and the site together.
+For a portable read-only service use [the Node.js adapter](hosting.md) on any loopback host.
+
+For the managed deployment, deploy the ESM entry point edge/worker.mjs with the modules emitted by `node tools/worker-bundle.mjs`, after applying edge/schema.sql to a private D1 database bound as DB. Use unique rate-limit namespace IDs for READ, RPC, WRITE and BURST with a 60-second period. Install a daily Cron Trigger for retention. Disable invocation and trace logs for paths containing private tracking links. Never expose the database, raw submissions, logs or credentials through static hosting. Rebuild and deploy the snapshot and the site together.
 
 [OpenAPI 3.1 description](https://le-moulin.github.io/OpenAVLibrary/openapi.json) · [Offline bundles](https://github.com/Le-Moulin/OpenAVLibrary/releases)
 

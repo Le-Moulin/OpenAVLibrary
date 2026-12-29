@@ -52,6 +52,17 @@ class MarketFixture(unittest.TestCase):
 
 
 class MarketTests(MarketFixture):
+    def test_sparse_aggregate_does_not_publish_thin_or_expired_series(self):
+        self.assertEqual(self.market.export_country("FR"), [dict(id="test-item", country="FR", indices=[])])
+        for org, amount in [("alpha",400),("bravo",510)]:
+            self.approve(org,amount)
+        self.assertEqual(self.market.export_country("FR",True), [])
+        self.approve("charlie",550)
+        self.assertEqual(self.market.export_country("FR",True)[0]["indices"][0]["median"],510)
+        self.assertEqual(self.market.export_country("US",True), [])
+        self.today += timedelta(days=15)
+        self.assertEqual(self.market.export_country("FR",True), [])
+
     def test_requires_moderation_and_matching_commercial_source(self):
         token = self.market.submit(self.payload(sourceUrl="https://shop.example/item?uid=private#tracking"))
         self.assertEqual(self.market.show(1)["payload"]["sourceUrl"], "https://shop.example/item")

@@ -68,3 +68,7 @@ Place an HTTPS reverse proxy in front of the service and use a backend address t
 ```sh
 python3 -m unittest discover -s server -v
 ```
+
+## Incremental price publication
+
+Run `python3 server/oal.py export-prices --country FR --sparse` to skip empty records. The exporter looks up observed IDs first. Rejected, unreviewed and expired samples cannot become a price index. See the [maintenance guide](../docs/maintenance.md) for private publication, expiry and withdrawal.

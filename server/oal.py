@@ -304,6 +304,7 @@ def parser():
     actions.add_parser("prune", help="Purge expired records")
     export = actions.add_parser("export-prices", help="Write published indices to stdout as JSON")
     export.add_argument("--country", required=True)
+    export.add_argument("--sparse", action="store_true", help="Only products with a publishable series")
     return cli
 
 
@@ -352,7 +353,7 @@ def main(argv=None):
             dump({
                 "country": country,
                 "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                "items": [market.prices(product, country) for product in sorted(catalog.ids())],
+                "items": market.export_country(country, args.sparse),
             })
         return 0
     except KeyboardInterrupt:

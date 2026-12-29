@@ -1,6 +1,6 @@
 # Editing the handbook
 
-Start with the [English chapters](../site/guide/en) and [French translations](../site/guide/fr). Each page on the website links to its source and to the GitHub editor. Submit edits through a pull request. Keep the same filename and section identifiers in both languages so existing links continue to work.
+Start with the [English chapters](../site/guide/en) and the [French](../site/guide/fr), [Spanish](../site/guide/es) and [German](../site/guide/de) translations. Each page on the website links to its source and to the GitHub editor. Submit edits through a pull request. Keep the same filename and section identifiers in all languages so existing links continue to work.
 
 ## Preview a change
 
@@ -33,4 +33,4 @@ Measure the available throw from the manufacturer's reference point.
 
 Links beginning with `./` resolve from the published site root. Use `#chapter/section` for handbook links and HTTPS for external sources. Check units, product identifiers and example outputs against the published data. Keep API keys, real tracking links and personal information out of examples.
 
-Register new chapters in [guide.mjs](../site/guide.mjs) and add both navigation labels and the group in [docs.js](../site/docs.js). The tests check translation coverage, stable headings, internal links and the first projection example.
+Register new chapters in [guide.mjs](../site/guide.mjs) and add all navigation labels and the group in [docs.js](../site/docs.js). The tests check translation coverage, stable headings, internal links and the first projection example.

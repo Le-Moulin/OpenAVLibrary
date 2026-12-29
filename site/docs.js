@@ -1,20 +1,24 @@
-import {localPreferences} from './locale.mjs'
+import {localPreferences,localString,mountLanguage,withLanguage} from './locale.mjs'
+import {t as shared} from './i18n.js'
 import {chapters,parse,search,tokens} from './guide.mjs'
 import {evaluate} from './optics.mjs'
 
 const $=id=>document.getElementById(id)
 const repo='https://github.com/Le-Moulin/OpenAVLibrary'
 const lang=localPreferences().lang
-const t=(en,fr)=>lang==='fr'?fr:en
+const t=(en,fr,es,de)=>localString([fr,en,es,de],lang)
+const local=key=>shared(key,lang)
 const titles={
-  start:t('Quick start','Premiers pas'), catalog:'Catalogue',
-  calculator:t('Projection calculator','Calculateur de projection'),
-  models:t('3D models & mounting','Modèles 3D et accroches'),
-  market:t('Price indices','Indices de prix'), contribute:t('Contributions','Contributions'),
-  data:t('Data & units','Données et unités'), api:'API HTTP', mcp:t('MCP connections','Connexions MCP'),
-  hosting:t('Self-hosting','Auto-hébergement')
+  start:t('Quick start','Premiers pas','Primeros pasos','Schnelleinstieg'), catalog:local('catalog'),
+  calculator:local('calcTitle'),
+  models:t('3D models & mounting','Modèles 3D et accroches','Modelos 3D y montaje','3D-Modelle und Montage'),
+  market:t('Price indices','Indices de prix','Índices de precios','Preisindizes'),
+  contribute:t('Contributions','Contributions','Contribuciones','Beiträge'),
+  data:t('Data & units','Données et unités','Datos y unidades','Daten und Einheiten'),
+  api:'API HTTP', mcp:t('MCP connections','Connexions MCP','Conexiones MCP','MCP-Verbindungen'),
+  hosting:t('Self-hosting','Auto-hébergement','Alojamiento propio','Selbsthosting')
 }
-const sections={start:t('Using OAVL','Utiliser OAVL'),market:t('Community','Communauté'),data:t('Integration','Intégration')}
+const sections={start:t('Using OAVL','Utiliser OAVL','Usar OAVL','OAVL nutzen'),market:t('Community','Communauté','Comunidad','Community'),data:t('Integration','Intégration','Integración','Integration')}
 const groups={}
 const node=(tag,value,cls)=>{
   const e=document.createElement(tag)
@@ -24,11 +28,7 @@ const node=(tag,value,cls)=>{
 }
 function link(text,href){
   const a=node('a',text)
-  if(href.startsWith('./')&&href.includes('.html')){
-    const u=new URL(href,location.href)
-    u.searchParams.set('lang',lang)
-    a.href=u.href
-  }else a.href=href
+  a.href=href.startsWith('./')&&href.includes('.html')?withLanguage(href,lang,location.href):href
   return a
 }
 function action(text,click){
@@ -42,9 +42,9 @@ function copyButton(value,label){
     const b=e.currentTarget
     try{
       await navigator.clipboard.writeText(value())
-      b.textContent=t('Copied','Copié')
+      b.textContent=t('Copied','Copié','Copiado','Kopiert')
       setTimeout(()=>b.textContent=label,1700)
-    }catch{window.prompt(t('Copy this text','Copiez ce texte'),value())}
+    }catch{window.prompt(t('Copy this text','Copiez ce texte','Copia este texto','Diesen Text kopieren'),value())}
   })
 }
 function inline(e,text){
@@ -59,7 +59,7 @@ function block({type,value,language}){
   if(type==='p')return inline(node('p'),value)
   if(type==='code'){
     const outer=node('div',undefined,'snippet'),head=node('header'),pre=node('pre')
-    head.append(node('span',language||'Text'),copyButton(()=>value,t('Copy','Copier')))
+    head.append(node('span',language||t('Text','Texte','Texto','Text')),copyButton(()=>value,t('Copy','Copier','Copiar','Kopieren')))
     pre.tabIndex=0
     pre.append(node('code',value))
     outer.append(head,pre)
@@ -88,28 +88,31 @@ function block({type,value,language}){
 }
 function shell(){
   document.documentElement.lang=lang
-  $('language').textContent=t('FR','EN')
-  $('language').setAttribute('aria-label',t('Lire en français','Read in English'))
-  $('language').onclick=()=>{
-    const u=new URL(location.href), next=t('fr','en')
-    u.searchParams.set('lang',next)
-    try{localStorage.setItem('openAVLanguage',next)}catch{}
-    location.assign(u.href)
-  }
-  $('skip').textContent=t('Skip to content','Aller au contenu')
+  document.title=local('docs')+' · Open AV Library'
+  document.querySelector('meta[name=description]').content=t(
+    'Open AV Library handbook. Projection geometry, lens shift, equipment sources, price indices, 3D models, APIs and contributions.',
+    'Guide Open AV Library. Géométrie de projection, décentrement, sources, indices de prix, modèles 3D, API et contributions.',
+    'Guía de Open AV Library. Geometría de proyección, desplazamiento de lente, fuentes, índices de precios, modelos 3D, API y contribuciones.',
+    'Open AV Library-Handbuch. Projektionsgeometrie, Objektivverschiebung, Gerätequellen, Preisindizes, 3D-Modelle, APIs und Beiträge.')
+  mountLanguage($('language'),lang,(_,url)=>location.assign(url))
+  $('skip').textContent=local('skip')
   $('skip').onclick=e=>{e.preventDefault();$('article').focus()}
-  $('market').textContent=t('Prices','Prix')
-  $('calc').textContent=t('Calculator','Calculateur')
-  $('contribute').textContent=t('+ Contribute','+ Contribuer')
-  $('navigation').setAttribute('aria-label',t('Main navigation','Navigation principale'))
+  $('market').textContent=local('market')
+  $('catalog').textContent=local('catalog')
+  $('calc').textContent=local('calculator')
+  $('docs').textContent=local('docs')
+  $('contribute').textContent='+ '+local('contribute')
+  $('navigation').setAttribute('aria-label',local('navigation'))
   for(const a of document.querySelectorAll('.top a[href^="./"]')){
-    const u=new URL(a.href);u.searchParams.set('lang',lang);a.href=u.href
+    a.href=withLanguage(a.href,lang)
   }
-  $('filter').placeholder=t('Search the guide','Rechercher')
-  $('filter').setAttribute('aria-label',t('Search documentation','Rechercher dans la documentation'))
-  $('menu').textContent=t('Chapters','Chapitres')
+  $('filter').placeholder=t('Search the guide','Rechercher','Buscar en la guía','Handbuch durchsuchen')
+  $('filter').setAttribute('aria-label',t('Search documentation','Rechercher dans la documentation','Buscar en la documentación','Dokumentation durchsuchen'))
+  const chapterLabel=t('Chapters','Chapitres','Capítulos','Kapitel')
+  $('menu').textContent=chapterLabel
   $('menu').onclick=()=>{clearSearch();toggle($('menu').getAttribute('aria-expanded')!=='true')}
-  $('chapters').setAttribute('aria-label',t('Chapters','Chapitres'))
+  $('chapters').setAttribute('aria-label',chapterLabel)
+  $('toc').setAttribute('aria-label',t('On this page','Sur cette page','En esta página','Auf dieser Seite'))
   let group
   for(const key of chapters){
     if(sections[key]){
@@ -120,7 +123,7 @@ function shell(){
     $('chapters').append(link(titles[key],'#'+key))
   }
   const extra=node('div',undefined,'repo')
-  extra.append(link('GitHub ↗',repo),link('OpenAPI 3.1 ↗','./openapi.json'),link(t('Offline downloads ↗','Téléchargements ↗'),repo+'/releases'))
+  extra.append(link('GitHub ↗',repo),link('OpenAPI 3.1 ↗','./openapi.json'),link(t('Offline downloads ↗','Téléchargements ↗','Descargas ↗','Downloads ↗'),repo+'/releases'))
   $('chapters').append(extra)
 }
 function toggle(open){$('menu').setAttribute('aria-expanded',String(open))}
@@ -141,8 +144,9 @@ function results(){
   hits.hidden=false
   $('chapters').hidden=true
   const matches=search(book,q)
-  $('feedback').textContent=matches.length+t(' results',' résultats')
-  if(!matches.length)hits.append(node('p',t('No results. Try a model or a shorter term.','Aucun résultat. Essayez un modèle ou un terme plus court.')))
+  const count=new Intl.NumberFormat(lang).format(matches.length)
+  $('feedback').textContent=count+' '+(matches.length===1?t('result','résultat','resultado','Ergebnis'):t('results','résultats','resultados','Ergebnisse'))
+  if(!matches.length)hits.append(node('p',t('No results. Try a model or a shorter term.','Aucun résultat. Essayez un modèle ou un terme plus court.','No hay resultados. Prueba con un modelo o un término más corto.','Keine Ergebnisse. Ein Modell oder einen kürzeren Begriff eingeben.')))
   for(const {key,id,title} of matches){
     const a=link(title,'#'+key+(id?'/'+id:''))
     a.prepend(node('small',titles[key]))
@@ -168,9 +172,9 @@ function render(focus=false){
   const main=$('article'),toc=$('toc')
   if(current!==key){
     observer?.disconnect()
-    main.replaceChildren();toc.replaceChildren(node('h2',t('On this page','Sur cette page')))
+    main.replaceChildren();toc.replaceChildren(node('h2',t('On this page','Sur cette page','En esta página','Auf dieser Seite')))
     const trail=node('div',undefined,'trail')
-    trail.append(node('span','Documentation / '+groups[key]),copyButton(()=>location.href,t('Copy link','Copier le lien')))
+    trail.append(node('span',local('docs')+' / '+groups[key]),copyButton(()=>withLanguage(location.href,lang),local('copyCalc')))
     main.append(trail,node('h1',page.title))
     document.title=page.title+' · Open AV Library'
     for(const s of page.sections){
@@ -190,7 +194,7 @@ function render(focus=false){
     if(i<chapters.length-1)nav.append(link(titles[chapters[i+1]]+' →','#'+chapters[i+1]))
     const source=node('div',undefined,'source')
     const path='/main/site/guide/'+lang+'/'+key+'.md'
-    source.append(link(t('View source on GitHub','Source sur GitHub')+' ↗',repo+'/blob'+path),' · ', link(t('Suggest an edit','Proposer une modification')+' ↗',repo+'/edit'+path))
+    source.append(link(t('View source on GitHub','Source sur GitHub','Ver la fuente en GitHub','Quelle auf GitHub ansehen')+' ↗',repo+'/blob'+path),' · ', link(t('Suggest an edit','Proposer une modification','Proponer un cambio','Änderung vorschlagen')+' ↗',repo+'/edit'+path))
     main.append(nav,source)
     for(const a of $('chapters').querySelectorAll('a')){
       if(a.hash==='#'+key)a.setAttribute('aria-current','page')
@@ -216,15 +220,15 @@ function example(main){
       <g id="device" fill="#243340"><rect x="-45" y="-13" width="38" height="26" rx="3"/><rect x="-7" y="-6" width="7" height="12" rx="1"/><path d="M-39-5h10m-10 5h10m-10 5h10" stroke="white"/></g>
       <path stroke="#203441" stroke-width="4" d="M148 24v88"/>
       <g fill="#33485c" font-size="16"><text x="158" y="73">8 m</text><text x="368" y="98" text-anchor="middle" id="interval"/></g>
-      <g fill="#425b76" font-size="15" text-anchor="middle"><text x="368" y="39">${t('Throw range','Plage de recul')}</text></g>
+      <g fill="#425b76" font-size="15" text-anchor="middle"><text x="368" y="39">${t('Throw range','Plage de recul','Rango de distancias','Distanzbereich')}</text></g>
       <path d="M225 64H510" stroke="#d7dee6" stroke-width="4"/><path id="allowed" stroke="#13754d" stroke-width="5"/><circle id="pin" r="5" cy="64" fill="#182739"/>
     </svg>
     <input type="range" id="distance" min="3" max="5.5" step=".05" value="4.2" disabled>
     <div class="estimate"><b role="status" id="verdict"></b><a id="open-example"></a></div>`
   const distance=outer.querySelector('input')
-  distance.setAttribute('aria-label',t('Throw distance in metres','Recul en mètres'))
+  distance.setAttribute('aria-label',t('Throw distance in metres','Recul en mètres','Distancia de proyección en metros','Projektionsdistanz in Metern'))
   const a=outer.querySelector('a')
-  a.textContent=t('Open in calculator →','Ouvrir dans le calculateur →')
+  a.textContent=t('Open in calculator →','Ouvrir dans le calculateur →','Abrir en la calculadora →','Im Rechner öffnen →')
   const launch=()=>{a.href='./index.html?lang='+lang+'#calculator/epson-eb-pu2213b?lens=epson-elplu03s&width=8&distance='+distance.value+'&x=0&y=0&efficiency=100'}
   launch()
   const at=v=>225+(v-3)*114
@@ -242,11 +246,11 @@ function example(main){
       $('ray').setAttribute('d','M'+x+' 68L148 '+(68-dy)+'V'+(68+dy)+'Z')
       $('allowed').setAttribute('d','M'+at(min)+' 64H'+at(max))
       $('pin').setAttribute('cx',at(d))
-      $('reading').textContent=t('Throw ','Recul ')+m(d)
+      $('reading').textContent=local('calcThrowShort')+' '+m(d)
       $('interval').textContent=m(min)+' – '+m(max)
       const valid=result.zoom==='fit'
       $('verdict').dataset.invalid=String(!valid)
-      $('verdict').textContent=valid?t('Within range','Dans la plage'):d<min?t('Too close','Recul trop court'):t('Too far','Recul trop long')
+      $('verdict').textContent=local(valid?'fit':d<min?'near':'far')
       distance.setAttribute('aria-valuetext',m(d)+', '+$('verdict').textContent)
       launch()
     }
@@ -256,6 +260,7 @@ function example(main){
 shell()
 $('filter').oninput=results
 document.addEventListener('keydown',e=>{
+  if(e.target===$('language'))return
   if((e.key==='/'&&!e.target.matches('input,textarea')&&!e.ctrlKey&&!e.metaKey)||(e.key.toLowerCase()==='k'&&(e.ctrlKey||e.metaKey))){
     e.preventDefault();window.scrollTo(0,0);$('filter').focus();$('filter').select()
   }
@@ -281,5 +286,5 @@ try{
   render()
 }catch(e){
   console.error(e)
-  $('article').replaceChildren(link(t('Read the source on GitHub','Lire la source sur GitHub'),repo+'/tree/main/site/guide/'+lang))
+  $('article').replaceChildren(link(t('Read the source on GitHub','Lire la source sur GitHub','Leer la fuente en GitHub','Quelle auf GitHub lesen'),repo+'/tree/main/site/guide/'+lang))
 }

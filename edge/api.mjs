@@ -2,8 +2,7 @@
 import {createCatalogTools, equipmentKinds, accessoryTypes, ToolError} from '../mcp/catalog.mjs'
 import {createMcpHandler, parseError, protocolVersions} from '../mcp/server.mjs'
 
-const portal = 'https://le-moulin.github.io'
-const bulk = portal + '/OpenAVLibrary/data/'
+const defaultSite = 'https://le-moulin.github.io/OpenAVLibrary/'
 const limits = {READ:60, RPC:30, WRITE:5}
 const reply=(body,status=200,headers={})=>Response.json(body,{status,headers})
 const fail=(error,status=400,headers)=>reply({error},status,headers)
@@ -23,12 +22,12 @@ function params(url,allowed){
   if(values.accessoryType&&!accessoryTypes.includes(values.accessoryType))bad()
   return values
 }
-function rest(tools,url,version){
+function rest(tools,url,version,site){
   const path=url.pathname
   if(path==='/v1'||path==='/v1/'||path==='/')return reply({
     name:'Open AV Library',version,...tools.resources.index,
     endpoints:['/v1/equipment','/v1/equipment/{id}','/v1/equipment/{id}/compatibility','/v1/projection','/mcp'],
-    bulk,docs:portal+'/OpenAVLibrary/api.html',limitsPerMinute:limits
+    bulk:site+'data/',docs:site+'api.html',limitsPerMinute:limits
   })
   if(path==='/v1/equipment'){
     const {q,...rest}=params(url,['q','kind','brand','accessoryType','limit','offset'])
@@ -66,7 +65,7 @@ async function bounded(request,max){
     buffer.set(value,n);n+=value.byteLength
   }
 }
-function rpc(handle,request,bytes){
+function rpc(handle,request,bytes,bulk){
   const v=request.headers.get('mcp-protocol-version')
   if(v&&!protocolVersions.includes(v))return fail('Unsupported MCP version')
   const accept=request.headers.get('accept')||'*/*'
@@ -86,7 +85,9 @@ function rpc(handle,request,bytes){
   return reply(result)
 }
 
-export function endpoint(data,review){
+export function endpoint(data,review,site=defaultSite){
+  const portal=new URL(site).origin
+  const bulk=site+'data/'
   const tools=createCatalogTools(data)
   const handle=createMcpHandler({...data,catalogue:tools,requireInitialization:false})
   return async function fetch(request,env){
@@ -121,10 +122,10 @@ export function endpoint(data,review){
           return fail('Expected application/json',415,headers)
         const bytes=await bounded(request,write?4096:16384)
         if(!bytes)return fail('Body size limit exceeded',413,headers)
-        if(mcp)response=rpc(handle,request,bytes)
+        if(mcp)response=rpc(handle,request,bytes,bulk)
         else response=await review(new Request(request.url,{method:'POST',headers:{'Content-Type':'application/json'},body:bytes}),env,tools)
       }else if(priv)response=await review(request,env,tools)
-      else response=rest(tools,url,data.version)
+      else response=rest(tools,url,data.version,site)
       const out=new Headers(response.headers)
       for(const [name,value] of Object.entries(headers))out.set(name,value)
       if(!guarded&&response.ok){

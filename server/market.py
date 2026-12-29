@@ -421,6 +421,24 @@ class Market:
             conn.execute("DELETE FROM limits WHERE bucket < ?", (int(self.now()) // 3600 - 1,))
         return removed
 
+    def export_country(self, country, sparse=False):
+        """One indexed inventory query. Unobserved equipment needs no price lookup."""
+        country_code(country)
+        with self.connect() as conn:
+            active = {r[0] for r in conn.execute(
+                "SELECT DISTINCT product FROM contributions WHERE type='price' "
+                "AND status='approved' AND country=? AND observed>=?",
+                (country, (self.today()-timedelta(days=max(v[0] for v in PRICE_KINDS.values()))).isoformat()))}
+        result = []
+        for product in sorted(self.catalog.ids()):
+            if product in active:
+                row = self.prices(product, country)
+                if not sparse or row["indices"]:
+                    result.append(row)
+            elif not sparse:
+                result.append(dict(id=product, country=country, indices=[]))
+        return result
+
     def prices(self, product, country):
         product_id(product)
         country_code(country)

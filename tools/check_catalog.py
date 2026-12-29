@@ -196,13 +196,21 @@ def check(rows):
     return errors
 
 
-def references(rows, archives, optics):
+def references(rows, archives, optics, accessories=()):
     """Verify provenance links and throw tables without contacting a publisher."""
     if not isinstance(archives, dict) or not isinstance(optics, dict):
         return ["Expected archive and optics maps"]
     parts = {r["id"]: r for r in rows if isinstance(r, dict) and text(r.get("id"))}
-    published = {r[k].split("#")[0] for r in parts.values()
-                 for k in ("url", "source", "geometrySource") if source_url(r.get(k))}
+    def source_links(value):
+        if isinstance(value, dict):
+            for entry in value.values():
+                yield from source_links(entry)
+        elif isinstance(value, (list, tuple)):
+            for entry in value:
+                yield from source_links(entry)
+        elif source_url(value):
+            yield value.split("#")[0]
+    published = set(source_links([rows, optics, accessories]))
     errors = []
     for source, record in archives.items():
         try:
@@ -253,9 +261,14 @@ if __name__ == "__main__":
     records = json.loads(path.read_text(encoding="utf-8"))
     archives = json.loads(path.with_name("archives.json").read_text(encoding="utf-8"))
     optics = json.loads(path.with_name("optics.json").read_text(encoding="utf-8"))
+    additions = path.parents[1]/"additions"
+    for extra in sorted(additions.glob("*.json")):
+        if extra.name != "accessories.json":
+            records.extend(json.loads(extra.read_text(encoding="utf-8")))
+    supplemental = json.loads((additions/"accessories.json").read_text(encoding="utf-8"))
     problems = check(records)
     if not problems:
-        problems += references(records, archives, optics)
+        problems += references(records, archives, optics, supplemental)
     if problems:
         sys.exit("\n".join(problems))
     print(len(records), "entries", dict(Counter(r["kind"] for r in records)))

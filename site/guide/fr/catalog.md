@@ -13,6 +13,8 @@ Dans la famille Vidéoprojecteurs, choisissez **Flux décroissant** pour trier l
 
 ## Lire une fiche {#record}
 
+Si le document d’origine est indisponible, ouvrez le lien d’archive daté lorsqu’il existe. Sur les fiches LED, **LED Wall Configurator ↓** exporte une dalle. Sauvegardez votre implantation avant d’importer le fichier.
+
 | Champ | À vérifier |
 | --- | --- |
 | Modèle, notes et puissance | Confirmez le suffixe, l’alimentation et le mode de fonctionnement documentés. Des noms proches peuvent désigner des variantes distinctes. |
