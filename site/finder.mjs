@@ -40,7 +40,7 @@ function setup(body, lens, optics, input) {
     status:outside ? 'outside' : unknowns.length ? 'unknown' : 'fit', unknowns,
     zoom, shift, distanceRange, zoomPosition, fixedZoom, fixedShift,
     shiftHorizontal:r.shift.horizontal, shiftVertical:r.shift.vertical, interpolated:r.shift.interpolated,
-    resolution, height, publishedFlux, referenceFlux, lux, power, lumensBasis:body.lumensBasis
+    resolution, height, publishedFlux, referenceFlux, lux, power, lumensBasis:r.lumensBasis
   }
 }
 function linked(items, input) {

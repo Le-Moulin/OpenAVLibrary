@@ -128,13 +128,14 @@ export function evaluate(body, lens, charts, { distance, width, x = 0, y = 0, ef
   const height = width > 0 && aspect ? width * (orientation === 'portrait' ? 1 / aspect : aspect) : undefined
   const resolution = validPair(body.resolution) && orientation === 'portrait' ? body.resolution.slice().reverse() : body.resolution
   const area = height ? width * height : undefined
-  // LED lumen ratings describe perceived brightness and cannot yield illuminance.
-  const lux = body.lumensBasis !== 'LED' && area && Number.isFinite(publishedFlux) && Number.isFinite(efficiency)
+  // A centre reading or perceived LED brightness does not establish average light output.
+  const lumensBasis = pair?.lumensBasis ?? body.lumensBasis
+  const lux = !['LED','center'].includes(lumensBasis) && area && Number.isFinite(publishedFlux) && Number.isFinite(efficiency)
     ? publishedFlux * efficiency / area : undefined
   return {
     chart, mechanical: !!distanceLimits, ratio, distanceRange, widthRange, distanceLimits, diagonalLimits,
     ...(noThrow ? { noThrow: true } : {}),
-    zoom, zoomPosition, fixedZoom, shift, fixedShift, height, area, diagonal, resolution, publishedFlux, referenceFlux, lux,
+    zoom, zoomPosition, fixedZoom, shift, fixedShift, height, area, diagonal, resolution, publishedFlux, lumensBasis, referenceFlux, lux,
     effectiveRatio: dimOK && nativeScale ? distance / (width / nativeScale) : undefined,
     power: pair?.power ?? body.power,
     specification: pair?.source ?? optic.source ?? optic.url,

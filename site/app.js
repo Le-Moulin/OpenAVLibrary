@@ -1,5 +1,5 @@
 import {photoToggle} from './public-photos.mjs'
-import {matchesProjector,technicalLine,technologyControls} from './projector-filters.mjs'
+import {matchesProjector,fluxUnit,technicalLine,technologyControls} from './projector-filters.mjs'
 import {photoTools,hasPreview,savedPhotos,showPhotos,localPhoto} from './product-photos.mjs'
 import {controlReference} from './control-reference.mjs'
 import {assistantButton,ask} from './assistant.mjs'
@@ -243,7 +243,7 @@ function equipmentTable(items){
     if(k==='resolutionShort'&&!row.resolution)return '—'
     if(k==='resolutionShort')return outputs(row).map(r=>'<span class="raster">'+r.join(' × ')+(row.kind==='projector'&&raster(r).name?'<small>'+clean(raster(r).name)+'</small>':'')+'</span>').join('')
     const metrics={
-      typeShort:row.accessoryType?l(row.accessoryType):labelFor(row.kind),specifics:cardSummary(row)[0],fluxShort:unit(row.lumens,row.lumensBasis==='LED'?'lm LED':'lm'),
+      typeShort:row.accessoryType?l(row.accessoryType):labelFor(row.kind),specifics:cardSummary(row)[0],fluxShort:unit(row.lumens,fluxUnit(row.lumensBasis,lang)),
       resolutionShort:vec(row.resolution),mass:unit(row.weight,'kg'),
       ratios:row.lenses?.length?n(row.lenses.length)+' '+(lang==='de'?l('lens'):l('lens').toLocaleLowerCase(lang)):range(row.throwRange),
       fitting:row.compatibleProjectors?.length||lensBodies.get(row.id)?.length,shiftH:range(row.shiftRange?.slice(0,2),'%',100),
@@ -735,7 +735,7 @@ function renderCalculatorOutput(refreshZoom = false) {
     ['throwRange', range(result.ratio, '')],
     ['calcActualRatio', unit(result.effectiveRatio)],
     ...(result.fixedShift === undefined ? [] : [['fixedShift', formatFixed(result.fixedShift)]]),
-    [lens ? 'fluxPair' : 'flux', nominalFlux(result.publishedFlux, body.lumensBasis)],
+    [lens ? 'fluxPair' : 'flux', nominalFlux(result.publishedFlux, result.lumensBasis)],
     ...(body.fluxReference?.lensId===lens?.id && lens && body.fluxReference ?
       [['pairSource',lens.model+' · '+body.fluxReference.mode+' · '+range(body.fluxReference.voltage,'V')]]:[]),
     ...(finite(result.referenceFlux) ? [['fluxBody', nominalFlux(result.referenceFlux, body.lumensBasis)]] : [])

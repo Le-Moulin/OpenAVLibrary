@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-import {matchesTech,technicalLine,technologyControls} from './projector-filters.mjs'
+import {matchesTech,fluxUnit,technicalLine,technologyControls} from './projector-filters.mjs'
 import {outputs,raster} from './pixels.mjs'
 import {localString} from './locale.mjs'
 
@@ -124,7 +124,7 @@ export function openEquipment({key,items,partner,lensBodies,calc,lang,l,n,clean,
       if(modes.length)details.push(modes.map(modeName).join(' / '))
       if(ratio)details.push(ranges.length>1&&!filters.ratio?t('more'):ratioText(ratio))
       if(status!=='unknown')details.push(t(status))
-      const stat=key==='body'?(item.lumens?n(item.lumens)+(item.lumensBasis==='LED'?' lm LED':' lm'):'—'):
+      const stat=key==='body'?(item.lumens?n(item.lumens)+' '+fluxUnit(item.lumensBasis,lang):'—'):
         partner?'':pairs.length+' × '+t('pickBody')
       return `<div id="equipment-${offset+i}" role="option" aria-selected="${selected}" aria-posinset="${offset+i+1}" aria-setsize="${rows.length}" data-row="${offset+i}">
         <div><strong>${clean(item.brand)} ${clean(item.model)}</strong><small>${clean(details.join(' · ')||t('unlisted'))}</small></div>

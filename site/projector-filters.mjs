@@ -16,6 +16,9 @@ export function matrixType(item){
   if(tech==='DMD')return 'DLP'
   return tech||'unknown'
 }
+export function fluxUnit(basis,lang){
+  return basis==='LED'?'lm LED':basis==='center'?'lm '+equipmentTerm('center',lang):'lm'
+}
 export function technicalLine(item,lang){
   if(item?.kind!=='projector')return ''
   const source={'Laser Phosphor':'Laser phosphor','RGB Laser':'RGB laser'}[item.lightSource]||item.lightSource
