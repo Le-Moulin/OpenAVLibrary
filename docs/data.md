@@ -23,3 +23,7 @@ Use the entries in catalog/ as the baseline, and arrays in additions/ for new eq
 ## Derived geometry
 
 The geometry helper exports `envelopeFor(item)` and `envelopeGLB(envelope)`. An entry with no complete size or dated source returns null. A generated GLB contains a rectangular clearance volume, not a manufacturer's mesh. The X/Y origin is centred on the front face. Z increases towards the back. A lens marker is a front-face centre and is not the optical nodal point. Dimensions do not establish rigging capacity. Some cited CAD links refer to entire series, so check the exact revision.
+
+## Compact projector drawings
+
+Nine EB-L projectors have a second, more detailed planning mesh. For the [standard lens family](https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=7), the 304 mm body and 36 mm lens projection span 340 mm. The [short-throw family](https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=9) spans 368 mm with a 64 mm lens projection. Both use a 440 mm width and a lens centre 78 mm above the foot plane. The front datum stays at zero. The clearance envelope remains independently available. Feet, finishes, radii, controls, glass, grille details and connector positions are illustrative. Do not use these meshes for machining, mounting or clearance certification.

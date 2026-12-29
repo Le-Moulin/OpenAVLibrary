@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Open AV Library",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Public read-only catalogue. Metric distances, full-frame fractional shift, no keys. Use static snapshots for bulk reads."
   },
   "servers": [

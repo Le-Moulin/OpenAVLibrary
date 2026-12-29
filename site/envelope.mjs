@@ -1,3 +1,4 @@
+import {compactModel,compactGLB,drawCompact} from './compact.mjs'
 const languageText = {
   fr: {
     volume: 'Gabarit d’encombrement 3D',
@@ -142,7 +143,7 @@ function drawLine(ctx, a, b) {
   ctx.stroke()
 }
 
-function drawEnvelope(canvas, envelope, angles, labels) {
+function drawEnvelope(canvas, envelope, angles, labels, mesh) {
   const { width, height } = canvas.getBoundingClientRect()
   if (!(width > 0 && height > 0)) return
   const density = Math.min(2, window.devicePixelRatio || 1)
@@ -163,6 +164,7 @@ function drawEnvelope(canvas, envelope, angles, labels) {
     const [u, v, depth] = rotate([x, y, z - d / 2])
     return [width / 2 + u * scale, height / 2 - v * scale, depth]
   }
+  if(mesh)return drawCompact(ctx,mesh,rotate,width,height,density)
   const outline = envelope.corners.map(project)
   ctx.strokeStyle = '#637a9960'
   ctx.setLineDash([3, 4])
@@ -264,7 +266,29 @@ export function mountEnvelope(root, envelope, language) {
   const home = { yaw: .65, pitch: .47 }
   let angles = { ...home }
   let pointer
-  const draw = () => drawEnvelope(canvas, envelope, angles, labels)
+  const model=compactModel({...envelope,geometrySource:envelope.source})
+  let detailed=!!model
+  const draw = () => drawEnvelope(canvas, envelope, angles, labels, detailed?model:null)
+  if(model){
+    const fr=language==='fr'
+    const note=panel.querySelector('p'), title=panel.querySelector('h2')
+    const toggle=document.createElement('button')
+    toggle.className='button small outline'
+    toggle.type='button'
+    panel.querySelector('.volume-controls').append(toggle)
+    const update=()=>{
+      const mode=fr?'Modèle 3D':'3D model'
+      title.textContent=detailed?mode:translate('volume')
+      canvas.setAttribute('aria-label',title.textContent)
+      toggle.textContent=detailed?(fr?'Gabarit du boîtier':'Body envelope'):mode
+      note.textContent=detailed?(fr?'Objectif inclus. Formes et grilles indicatives.':'Lens included. Housing details and vents are approximate.'):translate('volumeInfo')
+      panel.querySelector('[data-download-volume]').textContent=detailed?(fr?'Modèle GLB':'Model GLB'):translate('volumeDownload')
+      dims.querySelectorAll('dd')[2].textContent=(detailed?model.dimensions[2]:mm(envelope.size[2]))+' mm'
+      draw()
+    }
+    toggle.onclick=()=>{detailed=!detailed;update()}
+    update()
+  }
   const redraw = () => {
     angles.pitch = Math.max(-1.5, Math.min(1.5, angles.pitch))
     draw()
@@ -304,10 +328,10 @@ export function mountEnvelope(root, envelope, language) {
   })
   panel.querySelector('[data-reset-volume]').addEventListener('click', reset)
   panel.querySelector('[data-download-volume]').addEventListener('click', () => {
-    const url = URL.createObjectURL(new Blob([envelopeGLB(envelope)], { type: 'model/gltf-binary' }))
+    const url = URL.createObjectURL(new Blob([detailed?compactGLB(model):envelopeGLB(envelope)], { type: 'model/gltf-binary' }))
     const link = document.createElement('a')
     link.href = url
-    link.download = envelope.id + '-envelope.glb'
+    link.download = envelope.id + (detailed?'-model.glb':'-envelope.glb')
     document.body.append(link)
     link.click()
     link.remove()

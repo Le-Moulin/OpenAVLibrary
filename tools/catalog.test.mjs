@@ -49,3 +49,22 @@ test('all generated GLBs are metre-scale envelopes with traceable extents',()=>{
   console.log(count,'envelopes')
   assert(count>300)
 })
+import {compactModel,compactGLB} from '../site/compact.mjs'
+test('compact drawings preserve lens projection beyond the body and valid GLB geometry',()=>{
+  let count=0
+  for(const item of data){
+    const mesh=compactModel(item)
+    if(!mesh)continue
+    count++
+    const raw=compactGLB(mesh)
+    const view=new DataView(raw.buffer)
+    assert.equal(view.getUint32(8,true),raw.byteLength)
+    const doc=JSON.parse(new TextDecoder().decode(raw.slice(20,20+view.getUint32(12,true))))
+    const {min,max}=doc.accessors[0]
+    assert(mesh.normals.every(Number.isFinite))
+    assert.deepEqual(max.map((x,i)=>Math.round((x-min[i])*1000)),mesh.dimensions)
+    assert.equal(Math.round(-min[2]*1000),Math.round(item.geometryProfile.lensLength*1000))
+    assert.equal(mesh.dimensions[2],Math.round(item.size[2]*1000)+mesh.front)
+  }
+  assert.equal(count,9)
+})
