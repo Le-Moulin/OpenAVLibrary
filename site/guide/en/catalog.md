@@ -40,3 +40,7 @@ Open a record and choose **PDF sheet**. The A4 file includes the catalogue versi
 **More exports** provides an SVG diagram for layouts, a UTF-8 CSV with field paths and values for spreadsheets, and JSON with equipment, related IDs, sources and available optical data. These files are generated locally. [Release downloads](https://github.com/Le-Moulin/OpenAVLibrary/releases) include PDF collections by language, with interchangeable projectors shown as bare bodies.
 
 Dimensions are in millimetres. Views use independent scales. If depth is unknown, the sheet shows only the front. When detached dimensions are unavailable, the graphic compares [documented assemblies](#models/external) or illustrates nominal throw for a 4 m image. Check the actual setup in the [calculator](#calculator) and verify dimensions and mounting against manufacturer drawings.
+
+## From identifiers to wiring {#workshops}
+
+Search by manufacturer part number (MPN), GTIN or seller SKU. Verify market and variant. In the [rack](./rack.html?lang=en), connect two sockets and check the signal format. JSON reopens the project. CSV lists connections. The [photo studio](./media.html?lang=en) rectifies a flat panel locally from its four corners. Keep the PNG and zone JSON.

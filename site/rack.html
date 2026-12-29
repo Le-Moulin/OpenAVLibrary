@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Rack · Open AV Library</title>
+<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./rack.css">
+<script type="module" src="./rack.js"></script></head>
+<body>
+<header class="top"><div class="wrap top-inner">
+<a class="wordmark" href="./"><span class="mark" aria-hidden="true"></span>Open AV Library</a>
+<nav><a href="./" id="catalog"></a><a href="./rack.html" aria-current="page" id="rackLink"></a><a href="./media.html" id="photo"></a></nav>
+<div class="top-actions"><select class="lang" id="language"></select></div>
+</div></header>
+<main class="wrap workshop">
+<div class="bar"><h1 id="title"></h1><div class="actions">
+<button type="button" class="button outline" id="open"></button><input type="file" id="load" accept=".json" hidden>
+<button type="button" class="button outline" id="csv">CSV ↓</button><button type="button" class="button" id="save">JSON ↓</button>
+</div></div>
+<p id="lead"></p>
+<div class="work">
+<section><h2 id="equipment"></h2>
+<div class="pick"><select id="device"></select><button class="button" id="add"></button></div>
+<div id="rack"></div><p id="units"></p><div id="actions"></div>
+</section>
+<section><div class="bar"><h2 id="selected"></h2><a id="rectify" target="_blank" rel="noopener"></a></div>
+<p id="dims"></p><div id="faces"></div><div id="sockets"></div>
+<p id="selectedPort" aria-live="polite"></p>
+<details><summary id="evidence"></summary><div id="sources"></div></details>
+</section></div>
+<section class="routes"><h2 id="patch"></h2>
+<div class="builder"><select id="from"></select><span aria-hidden="true">→</span><select id="to"></select><button id="wire" class="button"></button></div>
+<p role="status" id="message"></p><div id="links"></div></section>
+<p id="notice" role="alert"></p>
+</main></body></html>

@@ -40,3 +40,7 @@ Der Download **JSON** in der Seitenleiste enthält die Haupttabelle der Geräte.
 **Weitere Formate** bietet eine SVG-Zeichnung, eine UTF-8-CSV mit Feldern und Werten für Tabellen sowie JSON mit Gerätedaten, zugehörigen IDs, Quellen und verfügbaren optischen Daten. Der Browser erzeugt die Dateien lokal. Die [PDF-Pakete je Sprache](https://github.com/Le-Moulin/OpenAVLibrary/releases) zeigen Wechselobjektivprojektoren ohne Objektiv.
 
 Alle Maße sind in Millimetern angegeben. Die Ansichten haben unterschiedliche Maßstäbe. Fehlt die Tiefe, erscheint nur die Vorderansicht. Bei fehlenden Objektivmaßen zeigt die Skizze verfügbare [Einbaumaße](#models/external) oder den nominalen Projektionsabstand für 4 m Bildbreite. Prüfen Sie die tatsächliche Aufstellung im [Rechner](#calculator) und den Einbau anhand der Herstellerzeichnungen.
+
+## Von der Kennung zur Verkabelung {#workshops}
+
+Suche nach Herstellerteilenummer (MPN), GTIN oder Händler-SKU. Prüfe Markt und Variante. Verbinde zwei Buchsen im [Rack](./rack.html?lang=de) und prüfe das Signalformat. JSON öffnet das Projekt erneut. CSV listet Verbindungen auf. Die [Fotowerkstatt](./media.html?lang=de) entzerrt eine ebene Fläche lokal anhand ihrer vier Ecken. Speichere PNG und Zonen-JSON.

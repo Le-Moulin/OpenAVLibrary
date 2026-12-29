@@ -1,0 +1,16 @@
+{
+  "repository": "netbox-community/devicetype-library",
+  "revision": "3e93a32886b8cdad9e0aa6d04fe75fc8db25a7f5",
+  "license": "CC0-1.0",
+  "paths": {
+    "LICENSE.txt": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "device-types/Netgear/m4250-26g4xf-poep-gsm4230p.yaml": "e66e70aae63d4ffc4785ab0955c7838e115e2f96",
+    "device-types/Blackmagicdesign/atem-constellation-1-m-e-4k.yaml": "bfb6e6487453fd75e8dadb21c57ff00e44f1520c",
+    "device-types/Blackmagicdesign/atem-constellation-1-m-e-hd.yaml": "b96c03986e0fd0d0b2a460df94c48c58ca4066dd",
+    "device-types/Blackmagicdesign/atem-constellation-2-m-e-4k.yaml": "862e660aa4c8b4035974bc1a8da1d7891fecc1b0",
+    "device-types/Blackmagicdesign/atem-constellation-2-m-e-hd.yaml": "68b6a76acde6b1e57f36044722f775630c3281a8",
+    "device-types/Blackmagicdesign/atem-constellation-4-m-e-4k.yaml": "582002f62f0553bc16c0250634b99011286791b6",
+    "device-types/Blackmagicdesign/atem-constellation-4-m-e-hd.yaml": "680ccac985f78df3753016f401ebd1395ff182d2",
+    "device-types/Blackmagicdesign/atem-constellation-8k.yaml": "4bff10ca38a5979196e0c0ae6b379d9f33b1a578"
+  }
+}

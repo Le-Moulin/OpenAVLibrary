@@ -9,6 +9,7 @@ Usa los archivos JSON en UTF-8 publicados para un catálogo sin conexión, una i
 | [manifest.json](./data/manifest.json) | Formato `oavl-1`, versión, licencia, cantidad de registros principales y sumas SHA-256. |
 | [hardware.json](./data/hardware.json) | Lista de proyectores, objetivos, paneles LED, trusses y bases. |
 | [accessories.json](./data/accessories.json) | Lista de extensión para bastidores y carcasas. `compatibleProjectors` hace referencia a identificadores de equipos. |
+| [systems.json](./data/systems.json) | Dimensiones, espacio en rack, tomas y fuentes. |
 | [optics.json](./data/optics.json) | Gráficos de distancia de los fabricantes por identificador de objetivo o de proyector con óptica fija, con fuentes y cuerpos aplicables. |
 | [archives.json](./data/archives.json) | URL archivadas de las fuentes y fechas separadas de captura y verificación. |
 | [wording.json](./data/wording.json) | Traducciones de las notas y etiquetas del catálogo. |

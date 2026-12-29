@@ -40,3 +40,7 @@ Ouvrez une référence et choisissez **Fiche PDF**. Le document A4 indique la ve
 **Autres exports** propose le schéma SVG pour une mise en page, le CSV UTF-8 avec les champs et valeurs pour un tableur, et le JSON avec la fiche, les identifiants associés, les sources et les données optiques disponibles. Le navigateur génère ces fichiers localement. Les [lots PDF par langue](https://github.com/Le-Moulin/OpenAVLibrary/releases) présentent les projecteurs à optique interchangeable en boîtier nu.
 
 Les cotes sont en millimètres et les vues ont des échelles indépendantes. Si la profondeur manque, seule la face avant est représentée. Si les dimensions de l’objectif seul manquent, le schéma compare les [montages documentés](#models/external) ou illustre le recul nominal pour une image de 4 m de large. Vérifiez le cas réel dans le [calculateur](#calculator) et consultez les plans constructeur pour le montage.
+
+## Des références au câblage {#workshops}
+
+Recherchez une référence constructeur (MPN), un GTIN ou un SKU propre au vendeur. Vérifiez le marché et la variante. Dans le [rack](./rack.html?lang=fr), reliez deux prises et vérifiez le format du signal. Le JSON rouvre le projet, le CSV liste les liaisons. L’[atelier photo](./media.html?lang=fr) redresse localement une face plane à partir de ses quatre coins. Conservez le PNG et le JSON des zones.

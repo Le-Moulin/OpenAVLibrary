@@ -20,5 +20,5 @@ export function catalog(rows) {
       nominalLumens: body.lumens, pairLumens: profile?.lumens}
   }
   return {get, pair, find:(query='',kind)=>rows.filter(r=>(!kind||r.kind===kind)&&
-    (r.brand+' '+r.model+' '+r.id+' '+outputTerms(r)).toLowerCase().includes(query.trim().toLowerCase()))}
+    (r.brand+' '+r.model+' '+r.id+' '+outputTerms(r)+' '+(r.identifiers||[]).map(c=>c.value).join(' ')).toLowerCase().includes(query.trim().toLowerCase()))}
 }

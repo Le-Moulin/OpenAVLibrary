@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "novastar-vx1000",
+    "brand": "NovaStar",
+    "model": "VX1000",
+    "kind": "controller",
+    "partNumber": null,
+    "rackU": null,
+    "rackWidth": 1,
+    "size": [
+      0.4836,
+      0.0501,
+      0.3512
+    ],
+    "sizeNote": "19-inch rack. Overall dimensions include ears and feet. Body width 440 mm, depth 321.2 mm. No U rating assumed.",
+    "checked": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://oss.novastar.tech/uploads/2023/11/VX1000-All-in-One-Controller-Specifications-V1.5.0.pdf#page=4",
+        "title": "VX1000 Specifications V1.5.0",
+        "section": "Printed pp. 3–5 rear panel, 7 device drawing, 8 power"
+      },
+      {
+        "url": "https://oss.novastar.tech/uploads/2025/06/VX1000-All-in-One-Controller-User-Manual-V1.5.0.pdf#page=7",
+        "title": "VX1000 User Manual V1.5.0",
+        "section": "Appearance, rack mounting and rear panel"
+      }
+    ],
+    "ports": [
+      {
+        "id": "ethernet",
+        "label": "Ethernet",
+        "count": 1,
+        "connector": "RJ45",
+        "face": "rear",
+        "direction": "io",
+        "role": "control",
+        "protocol": "Ethernet",
+        "note": "PC or router. Independent of LED outputs.",
+        "position": null
+      },
+      {
+        "id": "usb-in",
+        "label": "USB IN",
+        "count": 1,
+        "connector": "USB-B",
+        "face": "rear",
+        "direction": "in",
+        "role": "control",
+        "protocol": "USB 2.0",
+        "note": "Computer or upstream controller.",
+        "position": null
+      },
+      {
+        "id": "usb-out",
+        "label": "USB OUT",
+        "count": 1,
+        "connector": "USB-A",
+        "face": "rear",
+        "direction": "out",
+        "role": "control",
+        "protocol": "USB 2.0",
+        "note": "Controller cascade.",
+        "position": null
+      },
+      {
+        "id": "genlock-in",
+        "label": "Genlock IN",
+        "count": 1,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "in",
+        "role": "sync",
+        "protocol": "Bi-level / tri-level",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "genlock-loop",
+        "label": "Genlock LOOP",
+        "count": 1,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "out",
+        "role": "sync",
+        "protocol": "Bi-level / tri-level",
+        "note": "Loop of Genlock IN.",
+        "position": null
+      },
+      {
+        "id": "sdi-in",
+        "label": "SDI IN",
+        "count": 1,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "in",
+        "role": "video",
+        "protocol": "SD/HD/3G-SDI",
+        "note": "Up to 1080p60.",
+        "position": null
+      },
+      {
+        "id": "sdi-loop",
+        "label": "SDI LOOP",
+        "count": 1,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "out",
+        "role": "video",
+        "protocol": "SD/HD/3G-SDI",
+        "note": "Loop of SDI IN.",
+        "position": null
+      },
+      {
+        "id": "sensor",
+        "label": "Light sensor",
+        "count": 1,
+        "connector": "Circular sensor socket",
+        "face": "rear",
+        "direction": "in",
+        "role": "control",
+        "protocol": "Ambient light sensor",
+        "note": "Pinout unverified.",
+        "position": null
+      },
+      {
+        "id": "hdmi-in",
+        "label": "HDMI IN",
+        "count": 2,
+        "connector": "HDMI",
+        "face": "rear",
+        "direction": "in",
+        "role": "video",
+        "protocol": "HDMI 1.4",
+        "note": "Progressive only, up to 3840 × 2160 at 30 Hz. Mosaic uses the main layer and disables both PIPs.",
+        "position": null
+      },
+      {
+        "id": "hdmi-loop",
+        "label": "HDMI LOOP",
+        "count": 1,
+        "connector": "HDMI",
+        "face": "rear",
+        "direction": "out",
+        "role": "video",
+        "protocol": "HDMI 1.4",
+        "note": "Input 1 only.",
+        "position": null
+      },
+      {
+        "id": "dvi-in",
+        "label": "DVI IN",
+        "count": 2,
+        "connector": "DVI",
+        "face": "rear",
+        "direction": "in",
+        "role": "video",
+        "protocol": "DVI / HDMI 1.4",
+        "note": "Progressive only, up to 3840 × 2160 at 30 Hz.",
+        "position": null
+      },
+      {
+        "id": "dvi-loop",
+        "label": "DVI LOOP",
+        "count": 1,
+        "connector": "DVI",
+        "face": "rear",
+        "direction": "out",
+        "role": "video",
+        "protocol": "DVI / HDMI 1.4",
+        "note": "Input 1 only.",
+        "position": null
+      },
+      {
+        "id": "led",
+        "label": "LED output",
+        "count": 10,
+        "connector": "RJ45",
+        "face": "rear",
+        "direction": "out",
+        "role": "transport",
+        "protocol": "NovaStar LED over Gigabit Ethernet",
+        "note": "6.5 million pixels total across ten ports. Ports 1 and 2 can feed audio to a multifunction card.",
+        "position": null
+      },
+      {
+        "id": "opt-1",
+        "label": "OPT 1",
+        "count": 1,
+        "connector": "LC duplex via module",
+        "face": "rear",
+        "direction": "io",
+        "role": "transport",
+        "protocol": "NovaStar 10G optical",
+        "note": "Video input from processor or LED output to fibre converter, selected automatically. Match OS1/OS2 or OM3/OM4 to module.",
+        "position": null
+      },
+      {
+        "id": "opt-2",
+        "label": "OPT 2",
+        "count": 1,
+        "connector": "LC duplex via module",
+        "face": "rear",
+        "direction": "out",
+        "role": "transport",
+        "protocol": "NovaStar 10G optical",
+        "note": "Copy or backup of ten LED ports. No additional pixel capacity.",
+        "position": null
+      },
+      {
+        "id": "hdmi-out",
+        "label": "HDMI OUT",
+        "count": 1,
+        "connector": "HDMI",
+        "face": "rear",
+        "direction": "out",
+        "role": "video",
+        "protocol": "HDMI 1.3",
+        "note": "Monitor or video mode.",
+        "position": null
+      },
+      {
+        "id": "ac",
+        "label": "AC",
+        "count": 1,
+        "connector": "IEC C14",
+        "face": "rear",
+        "direction": "in",
+        "role": "power",
+        "protocol": "100–240 V AC",
+        "note": null,
+        "position": null
+      }
+    ]
+  },
+  {
+    "id": "blackmagic-atem-1-me-constellation-hd",
+    "brand": "Blackmagic Design",
+    "model": "ATEM 1 M/E Constellation HD",
+    "kind": "switcher",
+    "partNumber": "SWATEMSCN2/1ME1/HD",
+    "rackU": 1,
+    "rackWidth": 0.6666666666666666,
+    "size": [
+      0.2805,
+      0.0442,
+      0.1763
+    ],
+    "sizeNote": "Overall drawing including rear connectors. Two-thirds width, optional Universal Rack Shelf.",
+    "checked": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://www.blackmagicdesign.com/uk/products/atemconstellation/techspecs/W-APS-25",
+        "title": "ATEM 1 M/E Constellation HD · Technical Specifications",
+        "section": "Connections, Physical Specifications (metric drawing), Physical Installation, Power Requirements"
+      },
+      {
+        "url": "https://www.blackmagicdesign.com/uk/store/atem-live-production/live-production-switchers/W-APS-25",
+        "title": "Blackmagic Design Store · ATEM 1 M/E Constellation HD",
+        "section": "Product SKU for W-APS-25"
+      }
+    ],
+    "ports": [
+      {
+        "id": "headset",
+        "label": "Talkback",
+        "count": 1,
+        "connector": "XLR 5-pin",
+        "face": "front",
+        "direction": "io",
+        "role": "audio",
+        "protocol": "Headset talkback",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "ac",
+        "label": "AC",
+        "count": 1,
+        "connector": "IEC C14",
+        "face": "rear",
+        "direction": "in",
+        "role": "power",
+        "protocol": "100–240 V AC",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "control",
+        "label": "Control",
+        "count": 1,
+        "connector": "RJ45",
+        "face": "rear",
+        "direction": "io",
+        "role": "control",
+        "protocol": "Ethernet 10/100/1000",
+        "note": "Direct panel or network. External tally needs an additional interface.",
+        "position": null
+      },
+      {
+        "id": "usb",
+        "label": "USB",
+        "count": 1,
+        "connector": "USB-C",
+        "face": "rear",
+        "direction": "io",
+        "role": "video",
+        "protocol": "USB 2.0",
+        "note": "One computer connection doubles as 720p or 1080p webcam output at program frame rate.",
+        "position": null
+      },
+      {
+        "id": "talkback",
+        "label": "Talkback",
+        "count": 1,
+        "connector": "RJ45",
+        "face": "rear",
+        "direction": "io",
+        "role": "audio",
+        "protocol": "Third-party intercom",
+        "note": "Separate from Ethernet control.",
+        "position": null
+      },
+      {
+        "id": "ref-in",
+        "label": "REF IN",
+        "count": 1,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "in",
+        "role": "sync",
+        "protocol": "Tri-sync / black burst",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "sdi-in",
+        "label": "SDI input",
+        "count": 10,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "in",
+        "role": "video",
+        "protocol": "HD/3G-SDI",
+        "note": "Each input has frame synchronisation, format conversion and eight embedded audio channels.",
+        "position": null
+      },
+      {
+        "id": "sdi-out",
+        "label": "SDI output",
+        "count": 6,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "out",
+        "role": "video",
+        "protocol": "HD/3G-SDI",
+        "note": "Assign each to aux, preview or program. These functions share six sockets.",
+        "position": null
+      },
+      {
+        "id": "multiview",
+        "label": "Multiview",
+        "count": 1,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "out",
+        "role": "video",
+        "protocol": "3G-SDI",
+        "note": "Dedicated output in addition to the six assignable outputs.",
+        "position": null
+      },
+      {
+        "id": "audio",
+        "label": "Analog audio",
+        "count": 2,
+        "connector": "6.35 mm jack",
+        "face": "rear",
+        "direction": "in",
+        "role": "audio",
+        "protocol": "Balanced analog",
+        "note": null,
+        "position": null
+      }
+    ]
+  },
+  {
+    "id": "blackmagic-videohub-10x10-12g",
+    "brand": "Blackmagic Design",
+    "model": "Videohub 10x10 12G",
+    "kind": "router",
+    "partNumber": "VHUBSMAS12G010010",
+    "rackU": 1,
+    "rackWidth": 1,
+    "size": [
+      0.482,
+      0.0442,
+      0.23614
+    ],
+    "sizeNote": "Overall drawing including ears, front dial and rear BNCs.",
+    "checked": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://www.blackmagicdesign.com/uk/products/blackmagicvideohub/techspecs/W-VHS-06",
+        "title": "Videohub 10x10 12G · Technical Specifications",
+        "section": "Connections, Physical Specifications (metric drawing), Physical Installation, Power Requirements"
+      },
+      {
+        "url": "https://www.blackmagicdesign.com/uk/store/routing-and-distribution/blackmagicvideohub/W-VHS-06",
+        "title": "Blackmagic Design Store · Videohub 10x10 12G",
+        "section": "Product SKU for W-VHS-06"
+      }
+    ],
+    "ports": [
+      {
+        "id": "ac",
+        "label": "AC",
+        "count": 1,
+        "connector": "IEC C14",
+        "face": "rear",
+        "direction": "in",
+        "role": "power",
+        "protocol": "100–240 V AC",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "ref-in",
+        "label": "REF IN",
+        "count": 1,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "in",
+        "role": "sync",
+        "protocol": "Tri-sync / black burst",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "ref-loop",
+        "label": "REF OUT",
+        "count": 1,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "out",
+        "role": "sync",
+        "protocol": "Tri-sync / black burst",
+        "note": "Terminating reference loop.",
+        "position": null
+      },
+      {
+        "id": "control",
+        "label": "Ethernet",
+        "count": 1,
+        "connector": "RJ45",
+        "face": "rear",
+        "direction": "io",
+        "role": "control",
+        "protocol": "Videohub Ethernet 10/100/1000",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "usb",
+        "label": "USB",
+        "count": 1,
+        "connector": "USB-C",
+        "face": "rear",
+        "direction": "io",
+        "role": "service",
+        "protocol": "USB",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "sdi-in",
+        "label": "SDI input",
+        "count": 10,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "in",
+        "role": "video",
+        "protocol": "SD/HD/3G/6G/12G-SDI",
+        "note": "Rates detected per input.",
+        "position": null
+      },
+      {
+        "id": "sdi-out",
+        "label": "SDI output",
+        "count": 10,
+        "connector": "BNC",
+        "face": "rear",
+        "direction": "out",
+        "role": "video",
+        "protocol": "SD/HD/3G/6G/12G-SDI",
+        "note": "Reclocked routing up to 2160p60.",
+        "position": null
+      }
+    ]
+  },
+  {
+    "id": "panasonic-pt-rq25k",
+    "brand": "Panasonic",
+    "model": "PT-RQ25K",
+    "kind": "projector",
+    "partNumber": null,
+    "rackU": null,
+    "rackWidth": null,
+    "size": [
+      0.55,
+      0.22,
+      0.57
+    ],
+    "sizeNote": "Approximate cabinet only, excluding protrusions. See hardware for the installation envelope. Regional power cord suffix varies.",
+    "checked": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+        "title": "PT-RQ25K series · Specifications",
+        "section": "PT-RQ25K column, Terminals, Dimensions, Power supply"
+      },
+      {
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/208536#page=36",
+        "title": "PT-RQ25K series · Functional Manual DPQP1406ZF/X1",
+        "section": "pp. 36, 38, side panel and terminal functions"
+      }
+    ],
+    "ports": [
+      {
+        "id": "sync-in",
+        "label": "Multi Sync IN",
+        "count": 1,
+        "connector": "BNC",
+        "face": "side",
+        "direction": "in",
+        "role": "sync",
+        "protocol": "Multi Sync",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "sync-out",
+        "label": "Multi Sync OUT",
+        "count": 1,
+        "connector": "BNC",
+        "face": "side",
+        "direction": "out",
+        "role": "sync",
+        "protocol": "Multi Sync",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "serial-in",
+        "label": "Serial IN",
+        "count": 1,
+        "connector": "DE-9 female",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "RS-232C",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "serial-out",
+        "label": "Serial OUT",
+        "count": 1,
+        "connector": "DE-9 male",
+        "face": "side",
+        "direction": "out",
+        "role": "control",
+        "protocol": "RS-232C",
+        "note": "Link to next projector.",
+        "position": null
+      },
+      {
+        "id": "remote-in",
+        "label": "Remote 1 IN",
+        "count": 1,
+        "connector": "3.5 mm stereo jack",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "Wired remote",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "remote-out",
+        "label": "Remote 1 OUT",
+        "count": 1,
+        "connector": "3.5 mm stereo jack",
+        "face": "side",
+        "direction": "out",
+        "role": "control",
+        "protocol": "Wired remote link",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "parallel",
+        "label": "Remote 2 IN",
+        "count": 1,
+        "connector": "DE-9 female",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "Parallel remote",
+        "note": "Different interface from Serial IN.",
+        "position": null
+      },
+      {
+        "id": "usb",
+        "label": "USB",
+        "count": 1,
+        "connector": "USB-A",
+        "face": "side",
+        "direction": "io",
+        "role": "service",
+        "protocol": "USB",
+        "note": "Storage or optional AJ-WM50 wireless module.",
+        "position": null
+      },
+      {
+        "id": "dc",
+        "label": "DC OUT",
+        "count": 1,
+        "connector": "USB-A",
+        "face": "side",
+        "direction": "out",
+        "role": "power",
+        "protocol": "5 V DC, 2 A",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "lan",
+        "label": "LAN",
+        "count": 1,
+        "connector": "RJ45",
+        "face": "side",
+        "direction": "io",
+        "role": "control",
+        "protocol": "10/100 Ethernet, PJLink Class 2, Art-Net",
+        "note": "Optional SDM boards excluded from port totals.",
+        "position": null
+      },
+      {
+        "id": "hdmi",
+        "label": "HDMI IN",
+        "count": 2,
+        "connector": "HDMI",
+        "face": "side",
+        "direction": "in",
+        "role": "video",
+        "protocol": "HDMI / HDCP 2.3",
+        "note": "Accepts 4K60 input.",
+        "position": null
+      },
+      {
+        "id": "dp",
+        "label": "DisplayPort IN",
+        "count": 1,
+        "connector": "DisplayPort",
+        "face": "side",
+        "direction": "in",
+        "role": "video",
+        "protocol": "DisplayPort / HDCP 2.3",
+        "note": "Accepts 4K60 input.",
+        "position": null
+      },
+      {
+        "id": "ac",
+        "label": "AC IN",
+        "count": 1,
+        "connector": "AC inlet",
+        "face": "side",
+        "direction": "in",
+        "role": "power",
+        "protocol": "100–120 or 200–240 V AC",
+        "note": "Light output limited on 100–120 V.",
+        "position": null
+      }
+    ]
+  },
+  {
+    "id": "panasonic-pt-rq18k",
+    "brand": "Panasonic",
+    "model": "PT-RQ18K",
+    "kind": "projector",
+    "partNumber": null,
+    "rackU": null,
+    "rackWidth": null,
+    "size": [
+      0.55,
+      0.22,
+      0.57
+    ],
+    "sizeNote": "Approximate cabinet only, excluding protrusions. See hardware for the installation envelope. Regional power cord suffix varies.",
+    "checked": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+        "title": "PT-RQ25K series · Specifications",
+        "section": "PT-RQ18K column, Terminals, Dimensions, Power supply"
+      },
+      {
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/208536#page=36",
+        "title": "PT-RQ25K series · Functional Manual DPQP1406ZF/X1",
+        "section": "pp. 36, 38, side panel and terminal functions"
+      }
+    ],
+    "ports": [
+      {
+        "id": "sync-in",
+        "label": "Multi Sync IN",
+        "count": 1,
+        "connector": "BNC",
+        "face": "side",
+        "direction": "in",
+        "role": "sync",
+        "protocol": "Multi Sync",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "sync-out",
+        "label": "Multi Sync OUT",
+        "count": 1,
+        "connector": "BNC",
+        "face": "side",
+        "direction": "out",
+        "role": "sync",
+        "protocol": "Multi Sync",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "serial-in",
+        "label": "Serial IN",
+        "count": 1,
+        "connector": "DE-9 female",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "RS-232C",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "serial-out",
+        "label": "Serial OUT",
+        "count": 1,
+        "connector": "DE-9 male",
+        "face": "side",
+        "direction": "out",
+        "role": "control",
+        "protocol": "RS-232C",
+        "note": "Link to next projector.",
+        "position": null
+      },
+      {
+        "id": "remote-in",
+        "label": "Remote 1 IN",
+        "count": 1,
+        "connector": "3.5 mm stereo jack",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "Wired remote",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "remote-out",
+        "label": "Remote 1 OUT",
+        "count": 1,
+        "connector": "3.5 mm stereo jack",
+        "face": "side",
+        "direction": "out",
+        "role": "control",
+        "protocol": "Wired remote link",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "parallel",
+        "label": "Remote 2 IN",
+        "count": 1,
+        "connector": "DE-9 female",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "Parallel remote",
+        "note": "Different interface from Serial IN.",
+        "position": null
+      },
+      {
+        "id": "usb",
+        "label": "USB",
+        "count": 1,
+        "connector": "USB-A",
+        "face": "side",
+        "direction": "io",
+        "role": "service",
+        "protocol": "USB",
+        "note": "Storage or optional AJ-WM50 wireless module.",
+        "position": null
+      },
+      {
+        "id": "dc",
+        "label": "DC OUT",
+        "count": 1,
+        "connector": "USB-A",
+        "face": "side",
+        "direction": "out",
+        "role": "power",
+        "protocol": "5 V DC, 2 A",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "lan",
+        "label": "LAN",
+        "count": 1,
+        "connector": "RJ45",
+        "face": "side",
+        "direction": "io",
+        "role": "control",
+        "protocol": "10/100 Ethernet, PJLink Class 2, Art-Net",
+        "note": "Optional SDM boards excluded from port totals.",
+        "position": null
+      },
+      {
+        "id": "hdmi",
+        "label": "HDMI IN",
+        "count": 2,
+        "connector": "HDMI",
+        "face": "side",
+        "direction": "in",
+        "role": "video",
+        "protocol": "HDMI / HDCP 2.3",
+        "note": "Accepts 4K60 input.",
+        "position": null
+      },
+      {
+        "id": "dp",
+        "label": "DisplayPort IN",
+        "count": 1,
+        "connector": "DisplayPort",
+        "face": "side",
+        "direction": "in",
+        "role": "video",
+        "protocol": "DisplayPort / HDCP 2.3",
+        "note": "Accepts 4K60 input.",
+        "position": null
+      },
+      {
+        "id": "ac",
+        "label": "AC IN",
+        "count": 1,
+        "connector": "AC inlet",
+        "face": "side",
+        "direction": "in",
+        "role": "power",
+        "protocol": "100–120 or 200–240 V AC",
+        "note": "Light output limited on 100–120 V.",
+        "position": null
+      }
+    ]
+  },
+  {
+    "id": "panasonic-pt-rz24k",
+    "brand": "Panasonic",
+    "model": "PT-RZ24K",
+    "kind": "projector",
+    "partNumber": null,
+    "rackU": null,
+    "rackWidth": null,
+    "size": [
+      0.55,
+      0.22,
+      0.57
+    ],
+    "sizeNote": "Approximate cabinet only, excluding protrusions. See hardware for the installation envelope. Regional power cord suffix varies.",
+    "checked": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+        "title": "PT-RQ25K series · Specifications",
+        "section": "PT-RZ24K column, Terminals, Dimensions, Power supply"
+      },
+      {
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/208536#page=36",
+        "title": "PT-RQ25K series · Functional Manual DPQP1406ZF/X1",
+        "section": "pp. 36, 38, side panel and terminal functions"
+      }
+    ],
+    "ports": [
+      {
+        "id": "sync-in",
+        "label": "Multi Sync IN / 3D Sync 1",
+        "count": 1,
+        "connector": "BNC",
+        "face": "side",
+        "direction": "io",
+        "role": "sync",
+        "protocol": "Multi Sync / 3D Sync",
+        "note": "Input for projector sync or input/output for 3D.",
+        "position": null
+      },
+      {
+        "id": "sync-out",
+        "label": "Multi Sync OUT / 3D Sync 2",
+        "count": 1,
+        "connector": "BNC",
+        "face": "side",
+        "direction": "out",
+        "role": "sync",
+        "protocol": "Multi Sync / 3D Sync",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "serial-in",
+        "label": "Serial IN",
+        "count": 1,
+        "connector": "DE-9 female",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "RS-232C",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "serial-out",
+        "label": "Serial OUT",
+        "count": 1,
+        "connector": "DE-9 male",
+        "face": "side",
+        "direction": "out",
+        "role": "control",
+        "protocol": "RS-232C",
+        "note": "Link to next projector.",
+        "position": null
+      },
+      {
+        "id": "remote-in",
+        "label": "Remote 1 IN",
+        "count": 1,
+        "connector": "3.5 mm stereo jack",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "Wired remote",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "remote-out",
+        "label": "Remote 1 OUT",
+        "count": 1,
+        "connector": "3.5 mm stereo jack",
+        "face": "side",
+        "direction": "out",
+        "role": "control",
+        "protocol": "Wired remote link",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "parallel",
+        "label": "Remote 2 IN",
+        "count": 1,
+        "connector": "DE-9 female",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "Parallel remote",
+        "note": "Different interface from Serial IN.",
+        "position": null
+      },
+      {
+        "id": "usb",
+        "label": "USB",
+        "count": 1,
+        "connector": "USB-A",
+        "face": "side",
+        "direction": "io",
+        "role": "service",
+        "protocol": "USB",
+        "note": "Storage or optional AJ-WM50 wireless module.",
+        "position": null
+      },
+      {
+        "id": "dc",
+        "label": "DC OUT",
+        "count": 1,
+        "connector": "USB-A",
+        "face": "side",
+        "direction": "out",
+        "role": "power",
+        "protocol": "5 V DC, 2 A",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "lan",
+        "label": "LAN",
+        "count": 1,
+        "connector": "RJ45",
+        "face": "side",
+        "direction": "io",
+        "role": "control",
+        "protocol": "10/100 Ethernet, PJLink Class 2, Art-Net",
+        "note": "Optional SDM boards excluded from port totals.",
+        "position": null
+      },
+      {
+        "id": "hdmi",
+        "label": "HDMI IN",
+        "count": 2,
+        "connector": "HDMI",
+        "face": "side",
+        "direction": "in",
+        "role": "video",
+        "protocol": "HDMI / HDCP 2.3",
+        "note": "Accepts 4K60 input.",
+        "position": null
+      },
+      {
+        "id": "dp",
+        "label": "DisplayPort IN",
+        "count": 1,
+        "connector": "DisplayPort",
+        "face": "side",
+        "direction": "in",
+        "role": "video",
+        "protocol": "DisplayPort / HDCP 2.3",
+        "note": "Accepts 4K60 input.",
+        "position": null
+      },
+      {
+        "id": "ac",
+        "label": "AC IN",
+        "count": 1,
+        "connector": "AC inlet",
+        "face": "side",
+        "direction": "in",
+        "role": "power",
+        "protocol": "100–120 or 200–240 V AC",
+        "note": "Light output limited on 100–120 V.",
+        "position": null
+      }
+    ]
+  },
+  {
+    "id": "panasonic-pt-rz17k",
+    "brand": "Panasonic",
+    "model": "PT-RZ17K",
+    "kind": "projector",
+    "partNumber": null,
+    "rackU": null,
+    "rackWidth": null,
+    "size": [
+      0.55,
+      0.22,
+      0.57
+    ],
+    "sizeNote": "Approximate cabinet only, excluding protrusions. See hardware for the installation envelope. Regional power cord suffix varies.",
+    "checked": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+        "title": "PT-RQ25K series · Specifications",
+        "section": "PT-RZ17K column, Terminals, Dimensions, Power supply"
+      },
+      {
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/208536#page=36",
+        "title": "PT-RQ25K series · Functional Manual DPQP1406ZF/X1",
+        "section": "pp. 36, 38, side panel and terminal functions"
+      }
+    ],
+    "ports": [
+      {
+        "id": "sync-in",
+        "label": "Multi Sync IN / 3D Sync 1",
+        "count": 1,
+        "connector": "BNC",
+        "face": "side",
+        "direction": "io",
+        "role": "sync",
+        "protocol": "Multi Sync / 3D Sync",
+        "note": "Input for projector sync or input/output for 3D.",
+        "position": null
+      },
+      {
+        "id": "sync-out",
+        "label": "Multi Sync OUT / 3D Sync 2",
+        "count": 1,
+        "connector": "BNC",
+        "face": "side",
+        "direction": "out",
+        "role": "sync",
+        "protocol": "Multi Sync / 3D Sync",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "serial-in",
+        "label": "Serial IN",
+        "count": 1,
+        "connector": "DE-9 female",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "RS-232C",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "serial-out",
+        "label": "Serial OUT",
+        "count": 1,
+        "connector": "DE-9 male",
+        "face": "side",
+        "direction": "out",
+        "role": "control",
+        "protocol": "RS-232C",
+        "note": "Link to next projector.",
+        "position": null
+      },
+      {
+        "id": "remote-in",
+        "label": "Remote 1 IN",
+        "count": 1,
+        "connector": "3.5 mm stereo jack",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "Wired remote",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "remote-out",
+        "label": "Remote 1 OUT",
+        "count": 1,
+        "connector": "3.5 mm stereo jack",
+        "face": "side",
+        "direction": "out",
+        "role": "control",
+        "protocol": "Wired remote link",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "parallel",
+        "label": "Remote 2 IN",
+        "count": 1,
+        "connector": "DE-9 female",
+        "face": "side",
+        "direction": "in",
+        "role": "control",
+        "protocol": "Parallel remote",
+        "note": "Different interface from Serial IN.",
+        "position": null
+      },
+      {
+        "id": "usb",
+        "label": "USB",
+        "count": 1,
+        "connector": "USB-A",
+        "face": "side",
+        "direction": "io",
+        "role": "service",
+        "protocol": "USB",
+        "note": "Storage or optional AJ-WM50 wireless module.",
+        "position": null
+      },
+      {
+        "id": "dc",
+        "label": "DC OUT",
+        "count": 1,
+        "connector": "USB-A",
+        "face": "side",
+        "direction": "out",
+        "role": "power",
+        "protocol": "5 V DC, 2 A",
+        "note": null,
+        "position": null
+      },
+      {
+        "id": "lan",
+        "label": "LAN",
+        "count": 1,
+        "connector": "RJ45",
+        "face": "side",
+        "direction": "io",
+        "role": "control",
+        "protocol": "10/100 Ethernet, PJLink Class 2, Art-Net",
+        "note": "Optional SDM boards excluded from port totals.",
+        "position": null
+      },
+      {
+        "id": "hdmi",
+        "label": "HDMI IN",
+        "count": 2,
+        "connector": "HDMI",
+        "face": "side",
+        "direction": "in",
+        "role": "video",
+        "protocol": "HDMI / HDCP 2.3",
+        "note": "Accepts 4K60 input.",
+        "position": null
+      },
+      {
+        "id": "dp",
+        "label": "DisplayPort IN",
+        "count": 1,
+        "connector": "DisplayPort",
+        "face": "side",
+        "direction": "in",
+        "role": "video",
+        "protocol": "DisplayPort / HDCP 2.3",
+        "note": "Accepts 4K60 input.",
+        "position": null
+      },
+      {
+        "id": "ac",
+        "label": "AC IN",
+        "count": 1,
+        "connector": "AC inlet",
+        "face": "side",
+        "direction": "in",
+        "role": "power",
+        "protocol": "100–120 or 200–240 V AC",
+        "note": "Light output limited on 100–120 V.",
+        "position": null
+      }
+    ]
+  }
+]

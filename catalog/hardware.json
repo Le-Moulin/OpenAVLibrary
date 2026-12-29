@@ -2318,7 +2318,26 @@
         ],
         "maxHz": 60
       }
-    ]
+    ],
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V11HA68840",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-pu2213b-projector/p/34377",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946703251",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-pu2213b-projector/p/34377",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-pu2213b-projector/p/34377"
   },
   {
     "id": "epson-eb-pu2113w",
@@ -13548,7 +13567,26 @@
     "weight": 5,
     "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/713d4d21958df4776e5ba4d010b7e0f3cc57b3ed/original?assetDescr=ELPLX02S_UST-Lens-Specification-Sheet-CPD-61038.pdf#page=2",
     "cadUrl": "https://dl.epson.jp/support/manual/data/elp/setup/pu22xx_lx02s_outline.zip",
-    "cadScope": "assembly"
+    "cadScope": "assembly",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004X0B",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplx02s---ust---eb-pu2000-series/p/31858",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946696140",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplx02s---ust---eb-pu2000-series/p/31858",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplx02s---ust---eb-pu2000-series/p/31858"
   },
   {
     "id": "epson-elplx02ws",
@@ -13703,7 +13741,26 @@
     ],
     "weight": 2.3,
     "geometrySource": "https://pdf.projectorpoint.co.uk/pub/media/pp_products/projectors/epson/epson_lens-data1.pdf#page=2",
-    "lensDiameter": 0.15
+    "lensDiameter": 0.15,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004UA3",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946674407",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974"
   },
   {
     "id": "epson-elplu04",
@@ -13738,7 +13795,26 @@
     ],
     "weight": 3.1,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
-    "lensDiameter": 0.15
+    "lensDiameter": 0.15,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004U04",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614373",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588"
   },
   {
     "id": "epson-elplw05",
@@ -13773,7 +13849,26 @@
     ],
     "weight": 1.45,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
-    "lensDiameter": 0.135
+    "lensDiameter": 0.135,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004W05",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw05---wide-zoom-1---eb-pu-series/p/19589",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614366",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw05---wide-zoom-1---eb-pu-series/p/19589",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw05---wide-zoom-1---eb-pu-series/p/19589"
   },
   {
     "id": "epson-elplw08",
@@ -13808,7 +13903,26 @@
     ],
     "weight": 3.05,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.14
+    "lensDiameter": 0.14,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004W08",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946662947",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974"
   },
   {
     "id": "epson-elplw06",
@@ -13843,7 +13957,26 @@
     ],
     "weight": 2.95,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
-    "lensDiameter": 0.1298
+    "lensDiameter": 0.1298,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004W06",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614359",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590"
   },
   {
     "id": "epson-elplm08",
@@ -13878,7 +14011,34 @@
     ],
     "weight": 1.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.115
+    "lensDiameter": 0.115,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M08",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm08---mid-throw-1---eb-pu1000-series/p/19594",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614427",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm08---mid-throw-1---eb-pu1000-series/p/19594",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "sku",
+        "issuer": "visunext.de",
+        "market": "DE",
+        "value": "1161190",
+        "source": "https://www.visunext.de/p/epson-elplm08-beamer-objektiv-1161190/",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm08---mid-throw-1---eb-pu1000-series/p/19594"
   },
   {
     "id": "epson-elplm15",
@@ -13909,7 +14069,26 @@
     ],
     "weight": 1.9,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.1112
+    "lensDiameter": 0.1112,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0F",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946645162",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183"
   },
   {
     "id": "epson-elplm09",
@@ -13965,7 +14144,26 @@
     ],
     "weight": 2.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0A",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614489",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013"
   },
   {
     "id": "epson-elplm11",
@@ -13996,7 +14194,26 @@
     ],
     "weight": 2.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0B",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614496",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014"
   },
   {
     "id": "epson-elpll08",
@@ -14027,7 +14244,26 @@
     ],
     "weight": 2.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004L08",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614434",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596"
   },
   {
     "id": "epson-elplm08-pu10",
@@ -14060,7 +14296,34 @@
     ],
     "weight": 1.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.115
+    "lensDiameter": 0.115,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M08",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm08---mid-throw-1---eb-pu1000-series/p/19594",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614427",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm08---mid-throw-1---eb-pu1000-series/p/19594",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "sku",
+        "issuer": "visunext.de",
+        "market": "DE",
+        "value": "1161190",
+        "source": "https://www.visunext.de/p/epson-elplm08-beamer-objektiv-1161190/",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm08---mid-throw-1---eb-pu1000-series/p/19594"
   },
   {
     "id": "epson-elplx01-pu10",
@@ -14256,7 +14519,26 @@
     ],
     "weight": 3.1,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
-    "lensDiameter": 0.15
+    "lensDiameter": 0.15,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004U04",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614373",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588"
   },
   {
     "id": "epson-elplu03-pu10",
@@ -14322,7 +14604,26 @@
     ],
     "weight": 2.3,
     "geometrySource": "https://pdf.projectorpoint.co.uk/pub/media/pp_products/projectors/epson/epson_lens-data1.pdf#page=2",
-    "lensDiameter": 0.15
+    "lensDiameter": 0.15,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004UA3",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946674407",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974"
   },
   {
     "id": "epson-elplw04-pu10",
@@ -14382,7 +14683,26 @@
     ],
     "weight": 2.95,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
-    "lensDiameter": 0.1298
+    "lensDiameter": 0.1298,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004W06",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614359",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590"
   },
   {
     "id": "epson-elplw05-pu10",
@@ -14415,7 +14735,26 @@
     ],
     "weight": 1.45,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
-    "lensDiameter": 0.135
+    "lensDiameter": 0.135,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004W05",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw05---wide-zoom-1---eb-pu-series/p/19589",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614366",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw05---wide-zoom-1---eb-pu-series/p/19589",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw05---wide-zoom-1---eb-pu-series/p/19589"
   },
   {
     "id": "epson-elplw08-pu10",
@@ -14448,7 +14787,26 @@
     ],
     "weight": 3.05,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.14
+    "lensDiameter": 0.14,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004W08",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946662947",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974"
   },
   {
     "id": "epson-elplm06-pu10",
@@ -14508,7 +14866,26 @@
     ],
     "weight": 2.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0A",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614489",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013"
   },
   {
     "id": "epson-elplm07-pu10",
@@ -14568,7 +14945,26 @@
     ],
     "weight": 2.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0B",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614496",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014"
   },
   {
     "id": "epson-elplm09-pu10",
@@ -14628,7 +15024,26 @@
     ],
     "weight": 1.9,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.1112
+    "lensDiameter": 0.1112,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0F",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946645162",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183"
   },
   {
     "id": "epson-elpls04-pu10",
@@ -14715,7 +15130,26 @@
     ],
     "weight": 2.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004L08",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614434",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596"
   },
   {
     "id": "epson-elplr04-pu10",
@@ -14779,7 +15213,26 @@
     ],
     "weight": 1.9,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.1112
+    "lensDiameter": 0.1112,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0F",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946645162",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183"
   },
   {
     "id": "epson-elplm09-pq",
@@ -14884,7 +15337,26 @@
     "weight": 5,
     "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/713d4d21958df4776e5ba4d010b7e0f3cc57b3ed/original?assetDescr=ELPLX02S_UST-Lens-Specification-Sheet-CPD-61038.pdf#page=2",
     "cadUrl": "https://dl.epson.jp/support/manual/data/elp/setup/pq22xx_lx02s_outline.zip",
-    "cadScope": "assembly"
+    "cadScope": "assembly",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004X0B",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplx02s---ust---eb-pu2000-series/p/31858",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946696140",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplx02s---ust---eb-pu2000-series/p/31858",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplx02s---ust---eb-pu2000-series/p/31858"
   },
   {
     "id": "epson-elplx02w-pq",
@@ -15025,7 +15497,26 @@
     ],
     "weight": 2.3,
     "geometrySource": "https://pdf.projectorpoint.co.uk/pub/media/pp_products/projectors/epson/epson_lens-data1.pdf#page=2",
-    "lensDiameter": 0.15
+    "lensDiameter": 0.15,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004UA3",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946674407",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974"
   },
   {
     "id": "epson-elplu04-pq",
@@ -15062,7 +15553,26 @@
     ],
     "weight": 3.1,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
-    "lensDiameter": 0.15
+    "lensDiameter": 0.15,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004U04",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614373",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588"
   },
   {
     "id": "epson-elplw05-pq",
@@ -15099,7 +15609,26 @@
     ],
     "weight": 1.45,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
-    "lensDiameter": 0.135
+    "lensDiameter": 0.135,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004W05",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw05---wide-zoom-1---eb-pu-series/p/19589",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614366",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw05---wide-zoom-1---eb-pu-series/p/19589",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw05---wide-zoom-1---eb-pu-series/p/19589"
   },
   {
     "id": "epson-elplw08-pq",
@@ -15136,7 +15665,26 @@
     ],
     "weight": 3.05,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.14
+    "lensDiameter": 0.14,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004W08",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946662947",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974"
   },
   {
     "id": "epson-elplw06-pq",
@@ -15173,7 +15721,26 @@
     ],
     "weight": 2.95,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
-    "lensDiameter": 0.1298
+    "lensDiameter": 0.1298,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004W06",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614359",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590"
   },
   {
     "id": "epson-elplm08-pq",
@@ -15210,7 +15777,34 @@
     ],
     "weight": 1.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.115
+    "lensDiameter": 0.115,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M08",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm08---mid-throw-1---eb-pu1000-series/p/19594",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614427",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm08---mid-throw-1---eb-pu1000-series/p/19594",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "sku",
+        "issuer": "visunext.de",
+        "market": "DE",
+        "value": "1161190",
+        "source": "https://www.visunext.de/p/epson-elplm08-beamer-objektiv-1161190/",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm08---mid-throw-1---eb-pu1000-series/p/19594"
   },
   {
     "id": "epson-elplm10-pq",
@@ -15247,7 +15841,26 @@
     ],
     "weight": 2.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0A",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614489",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013"
   },
   {
     "id": "epson-elplm11-pq",
@@ -15284,7 +15897,26 @@
     ],
     "weight": 2.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0B",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614496",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014"
   },
   {
     "id": "epson-elpll08-pq",
@@ -15321,7 +15953,26 @@
     ],
     "weight": 2.2,
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004L08",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614434",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596"
   },
   {
     "id": "epson-elplu02-pu20",
@@ -19064,7 +19715,26 @@
       0.12
     ],
     "shiftSource": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=33",
-    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/school_and_bussiness_use.htm#EB-L890E/L895E/L690E/L890U/L790U/L690U"
+    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/school_and_bussiness_use.htm#EB-L890E/L895E/L690E/L890U/L790U/L690U",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V11HB24040",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l890e---8%C2%A0000%C2%A0lumens%2C-4ke%2C-projecteur-compact/p/52440",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946737928",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l890e---8%C2%A0000%C2%A0lumens%2C-4ke%2C-projecteur-compact/p/52440",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l890e---8%C2%A0000%C2%A0lumens%2C-4ke%2C-projecteur-compact/p/52440"
   },
   {
     "id": "epson-eb-l895e",
@@ -19291,7 +19961,26 @@
       0.12
     ],
     "shiftSource": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=33",
-    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/school_and_bussiness_use.htm#EB-L890E/L895E/L690E/L890U/L790U/L690U"
+    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/school_and_bussiness_use.htm#EB-L890E/L895E/L690E/L890U/L790U/L690U",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V11HB27040",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l890u---8%C2%A0000%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52443",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946737959",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l890u---8%C2%A0000%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52443",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l890u---8%C2%A0000%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52443"
   },
   {
     "id": "epson-eb-l895u",
@@ -19365,7 +20054,26 @@
       -0.12,
       0.12
     ],
-    "shiftSource": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=33"
+    "shiftSource": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=33",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V11HB27140",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l895u---8%C2%A0000%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52446",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946737966",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l895u---8%C2%A0000%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52446",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l895u---8%C2%A0000%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52446"
   },
   {
     "id": "epson-eb-l790u",
@@ -19440,7 +20148,26 @@
       0.12
     ],
     "shiftSource": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=33",
-    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/school_and_bussiness_use.htm#EB-L890E/L895E/L690E/L890U/L790U/L690U"
+    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/school_and_bussiness_use.htm#EB-L890E/L895E/L690E/L890U/L790U/L690U",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V11HB28040",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l790u---7%C2%A0300%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52431",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946737973",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l790u---7%C2%A0300%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52431",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l790u---7%C2%A0300%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52431"
   },
   {
     "id": "epson-eb-l690u",
@@ -19515,7 +20242,26 @@
       0.12
     ],
     "shiftSource": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=33",
-    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/school_and_bussiness_use.htm#EB-L890E/L895E/L690E/L890U/L790U/L690U"
+    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/school_and_bussiness_use.htm#EB-L890E/L895E/L690E/L890U/L790U/L690U",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V11HB29040",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l690u---6%C2%A0500%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52428",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946737980",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l690u---6%C2%A0500%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52428",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/projector/gamme-professionnelle/eb-l690u---6%C2%A0500%C2%A0lumens%2C-wuxga%2C-projecteur-compact/p/52428"
   },
   {
     "id": "epson-eb-l790se",
@@ -31626,7 +32372,26 @@
       0.247
     ],
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004L08",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614434",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elpll08---long-throw---eb-pu-series/p/19596"
   },
   {
     "id": "epson-elpll11h-xq",
@@ -31691,7 +32456,26 @@
       0.21,
       0.34
     ],
-    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/713d4d21958df4776e5ba4d010b7e0f3cc57b3ed/original?assetDescr=ELPLX02S_UST-Lens-Specification-Sheet-CPD-61038.pdf#page=2"
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/713d4d21958df4776e5ba4d010b7e0f3cc57b3ed/original?assetDescr=ELPLX02S_UST-Lens-Specification-Sheet-CPD-61038.pdf#page=2",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004X0B",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplx02s---ust---eb-pu2000-series/p/31858",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946696140",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplx02s---ust---eb-pu2000-series/p/31858",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplx02s---ust---eb-pu2000-series/p/31858"
   },
   {
     "id": "epson-elplx02ws-xq",
@@ -31824,7 +32608,26 @@
       0.24
     ],
     "geometrySource": "https://pdf.projectorpoint.co.uk/pub/media/pp_products/projectors/epson/epson_lens-data1.pdf#page=2",
-    "lensDiameter": 0.15
+    "lensDiameter": 0.15,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004UA3",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946674407",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974"
   },
   {
     "id": "epson-elplu04-xq",
@@ -31860,7 +32663,26 @@
       0.267
     ],
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
-    "lensDiameter": 0.15
+    "lensDiameter": 0.15,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004U04",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614373",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplu04---short-throw-off-axis-2---eb-pu-series/p/19588"
   },
   {
     "id": "epson-elplw08-xq",
@@ -31896,7 +32718,26 @@
       0.2635
     ],
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.14
+    "lensDiameter": 0.14,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004W08",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946662947",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw08---wide-throw---eb-pu2000-series/p/26974"
   },
   {
     "id": "epson-elplw06-xq",
@@ -31932,7 +32773,26 @@
       0.236
     ],
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
-    "lensDiameter": 0.1298
+    "lensDiameter": 0.1298,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004W06",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614359",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplw06---wide-zoom-2---eb-pu-series/p/19590"
   },
   {
     "id": "epson-elplm15-xq",
@@ -31968,7 +32828,26 @@
       0.202
     ],
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.1112
+    "lensDiameter": 0.1112,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0F",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946645162",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm15---mid-throw---eb-pu-series/p/22183"
   },
   {
     "id": "epson-elplm10-xq",
@@ -32004,7 +32883,26 @@
       0.243
     ],
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0A",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614489",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm10---mid-throw-3---eb-pu-series/p/20013"
   },
   {
     "id": "epson-elplm11-xq",
@@ -32040,6 +32938,25 @@
       0.245
     ],
     "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
-    "lensDiameter": 0.104
+    "lensDiameter": 0.104,
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H004M0B",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946614496",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/lens---elplm11---mid-throw-4---eb-pu-series/p/20014"
   }
 ]

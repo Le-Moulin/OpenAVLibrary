@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open AV Library · Partners</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f2f5f4;color:#163431;font:17px/1.5 system-ui}
+main{width:min(100%,42rem);margin:auto;padding:2rem 1rem}header{display:flex;justify-content:space-between;align-items:center}
+form{padding:clamp(1rem,4vw,2rem);background:white;border-radius:1rem}label{display:block;margin:1rem 0}
+input,select,textarea,button{font:inherit;padding:.65rem;border:1px solid #879e98;border-radius:.45rem;color:inherit;background:white}
+input:not([type=checkbox]),select,textarea{width:100%;margin-top:.35rem}input[type=checkbox]{width:1.15rem;height:1.15rem;vertical-align:middle}
+button{background:#105851;color:white;cursor:pointer}button:disabled{opacity:.5}#status{color:#982f18}
+h1{font-size:1.7rem}h2{font-size:1.1rem;overflow-wrap:anywhere}p{overflow-wrap:anywhere}
+</style>
+<main>
+<header><strong>Open AV Library</strong><select id="lang" aria-label="Langue / Language" style="width:auto"><option value="fr">FR</option><option value="en">EN</option></select></header>
+<h1></h1>
+<p id="info"></p>
+<form></form>
+<p id="status" role="alert"></p>
+</main>
+<script src="/partners.js"></script>
+</html>

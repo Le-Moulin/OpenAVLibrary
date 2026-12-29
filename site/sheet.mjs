@@ -226,6 +226,7 @@ export function sheetPages({item,lang='en',version='',main,other,notes,notesTitl
   const fields=[...other,...main].filter(([,v])=>v!=null&&v!=='')
   if(item.kind==='projector'&&fit&&lens.diagonalRange)fields.push(['diagonalRange',lens.diagonalRange.map(number).join(' – ')+' '+tr('inches')])
   if(item.kind==='projector'&&fit&&lens.throwDistance)fields.push(['throwDistance',lens.throwDistance.map(number).join(' – ')+' m'])
+  for(const code of item.identifiers||[])fields.push([code.type.toUpperCase()+' · '+code.issuer+' · '+code.market,code.value])
   if(item.braceDiameter)fields.push(['diagonal',number(item.braceDiameter*1000)+' mm'])
   if((fit||item.geometryProfile?.lensLength)&&fields.some(([k])=>k==='size')){
     fields[fields.findIndex(([k])=>k==='size')]=['bodySize',other.find(([k])=>k==='size')[1]]
@@ -329,7 +330,7 @@ export function exportData(item,rows,charts={},archives={},lang='en',wording={},
   const profile=item.lensProfiles?.[lens?.id]
   const candidate=charts[lens?.id||item.id]
   const chart=lens&&candidate?.bodies&&!candidate.bodies.includes(item.id)?undefined:candidate
-  const references=[['product',item.url],['geomSource',item.geometrySource],['specSource',item.source],
+  const references=[['product',item.url],['mediaSource',item.photoPage],...(item.identifiers||[]).map(c=>[c.type.toUpperCase()+' · '+c.issuer,c.source]),['geomSource',item.geometrySource],['specSource',item.source],
     ...(item.modelFiles||[]).map(f=>[f.format+' · '+t(f.scope,lang)+' · '+f.label,f.url]),
     [item.cadScope==='assembly'?'mountedPlan':'cadSource',item.cadUrl],['mountedPlan',item.mountSource],['matchingSource',item.compatibilitySource],['signalSource',item.inputSource],
     ['shiftSource',item.shiftSource],['pairSource',profile?.source],['shiftSource',profile?.shiftSource],

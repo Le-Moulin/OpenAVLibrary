@@ -1,0 +1,33 @@
+name: Upstream review
+on:
+  schedule:
+    - cron: '21 6 1 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    if: github.repository == 'Le-Moulin/OpenAVLibrary' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/upstream.py > changes.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Summarize upstream changes
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          r=json.load(open('changes.json'))
+          print('Records or license files changed:',len(r['changes']))
+          print('License review required:',r['licenseReview'])
+          print('[Review upstream changes]('+r['comparison']+')')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: upstream-review
+          path: changes.json
+          retention-days: 75

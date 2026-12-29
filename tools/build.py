@@ -1,7 +1,7 @@
 """Generate the portable OAVL release, without a network or project files."""
 import argparse, hashlib, json
 from pathlib import Path
-from check_catalog import check, references, source_url, vector, positive
+from check_catalog import check, references, source_url, vector, positive, identifiers_ok
 
 ROOT=Path(__file__).resolve().parents[1]
 read=lambda p: json.loads(p.read_text(encoding="utf-8"))
@@ -18,7 +18,7 @@ def build(verify):
     known={r["id"]:r["kind"] for r in rows}
     for item in accessories:
         links=item["compatibleProjectors"]
-        if (item["kind"]!="accessory" or item["accessoryType"] not in ("frame","enclosure")
+        if (not identifiers_ok(item) or item["kind"]!="accessory" or item["accessoryType"] not in ("frame","enclosure")
                 or not source_url(item.get("url")) or item["id"] in known
                 or len(set(links))!=len(links) or any(known.get(k)!="projector" for k in links)
                 or (links and not source_url(item.get("compatibilitySource")))
@@ -41,8 +41,12 @@ def build(verify):
     files["hardware.json"]=encode(rows)
     frames=encode(accessories)
     manifest={"extensions":{"accessories.json":{"records":len(accessories),"sha256":hashlib.sha256(frames).hexdigest()}},
-        "format":"oavl-1","version":"0.6.0","license":"CC0-1.0","records":len(rows),
+        "format":"oavl-1","version":"0.7.0","license":"CC0-1.0","records":len(rows),
         "sha256":{k:hashlib.sha256(v).hexdigest() for k,v in files.items()}}
+    systems=out/"systems.json"
+    modules=read(systems)
+    audit(modules)
+    manifest["extensions"][systems.name]={"records":len(modules),"sha256":hashlib.sha256(systems.read_bytes()).hexdigest()}
     files["manifest.json"]=encode(manifest)
     files["accessories.json"]=frames
     if not verify:out.mkdir(exist_ok=True,parents=True)
@@ -51,7 +55,7 @@ def build(verify):
     outputs[out.parent/"NOTICE.txt"]=notices
     for dest,data in outputs.items():
         if verify:
-            if not dest.is_file() or dest.read_bytes()!=data: raise SystemExit("Stale output: "+k)
+            if not dest.is_file() or dest.read_bytes()!=data: raise SystemExit("Stale output: "+dest.name)
         else: dest.write_bytes(data)
     print("OAVL",manifest["version"],len(rows),"records",sum(len(r.get("lenses",[])) for r in rows),"pairs")
 if __name__=="__main__":

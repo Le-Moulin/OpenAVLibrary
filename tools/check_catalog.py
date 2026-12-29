@@ -119,6 +119,28 @@ def shape_fields(row, need):
                      and all(positive(v) for v in values.values()), f"invalid optical data for {lens}")
 
 
+def identifiers_ok(row):
+    if "photoPage" in row and not source_url(row["photoPage"]):
+        return False
+    ids=row.get("identifiers",[])
+    if not isinstance(ids,list):return False
+    seen=set()
+    for c in ids:
+        if not isinstance(c,dict) or set(c)!={"type","value","issuer","market","source","checked"}:return False
+        if not all(text(v) for v in c.values()) or c["type"] not in ("mpn","gtin","sku"):return False
+        if not source_url(c["source"]) or not re.fullmatch("[A-Z]{2}",c["market"]):return False
+        try:date.fromisoformat(c["checked"])
+        except ValueError:return False
+        k=(c["type"],c["issuer"],c["market"],c["value"])
+        if k in seen:return False
+        seen.add(k)
+        v=c["value"]
+        if c["type"]=="gtin":
+            if not (v.isascii() and v.isdigit() and len(v) in (8,12,13,14) and int(v)):return False
+            if sum(int(n)*(3 if i%2 else 1) for i,n in enumerate(reversed(v)))%10:return False
+    return True
+
+
 def check(rows):
     if not isinstance(rows, list) or not rows:
         return ["Expected a non-empty array of hardware"]
@@ -137,6 +159,7 @@ def check(rows):
             if not ok:
                 errors.append(f"{key} — {what}")
 
+        need(identifiers_ok(row),"invalid identifier or photo page")
         kind = row.get("kind")
         need(kind in ("projector","lens","led","truss","camera","light","base"), "unknown kind")
         need(all(text(row.get(k)) for k in ("brand", "model")), "missing product name")

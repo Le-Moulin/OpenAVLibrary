@@ -58,3 +58,7 @@ node --test tools/*.test.mjs edge/*.test.mjs
 ```
 
 Technical data use [CC0-1.0](licenses/CC0-1.0.txt) and code uses [Apache-2.0](LICENSE). Product names, cited documents and third-party resources remain with their respective owners. See [NOTICE](NOTICE). Maintained by Le Moulin Computer Club.
+
+## Equipment planning
+
+Try the [rack and patch editor](https://le-moulin.github.io/OpenAVLibrary/rack.html) or the [local photo studio](https://le-moulin.github.io/OpenAVLibrary/media.html). Read about [physical sockets](docs/systems.md), [media rights and coordinates](docs/media.md), [identifier provenance and upstream review](docs/upstream.md) and the [optional local partner inbox](docs/partners.md).
