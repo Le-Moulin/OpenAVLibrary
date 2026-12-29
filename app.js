@@ -668,7 +668,7 @@ async function submitContribution(event) {
 }
 
 function render() {
-  const help = route.page==='detail' ? 'models' : route.page==='catalog' ? 'start' : route.page
+  const help = route.page==='detail' ? 'models' : route.page==='catalog' ? 'overview' : route.page
   $('#manual').href='./docs.html?lang='+lang+'#'+help
   for (const page of pages) $('#' + page + '-page').hidden = page !== route.page
   for (const link of document.querySelectorAll('[data-nav]')) {
