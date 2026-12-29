@@ -1,5 +1,5 @@
 name: Equipment record
-description: Suggest a new hardware profile or a correction. Les propositions en français sont bienvenues.
+description: Suggest a new hardware profile or a correction. Proposals in English or French are welcome.
 title: "[Catalog] "
 body:
   - type: input

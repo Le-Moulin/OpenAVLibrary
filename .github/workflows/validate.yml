@@ -15,4 +15,4 @@ jobs:
       - run: python3 tools/build.py --check
       - run: python3 -m unittest discover -s tools
       - run: python3 -m unittest discover -s server
-      - run: node --test tools/*.test.mjs
+      - run: node --test tools/*.test.mjs edge/*.test.mjs

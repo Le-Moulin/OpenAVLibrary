@@ -1,7 +1,7 @@
 """Generate the portable OAVL release, without a network or project files."""
 import argparse, hashlib, json
 from pathlib import Path
-from check_catalog import check, references
+from check_catalog import check, references, source_url, vector, positive
 
 ROOT=Path(__file__).resolve().parents[1]
 read=lambda p: json.loads(p.read_text(encoding="utf-8"))
@@ -12,7 +12,20 @@ def build(verify):
     out=ROOT/"site"/"data"
     rows=read(source/"hardware.json")
     for path in sorted((ROOT/"additions").glob("*.json")):
-        rows.extend(read(path))
+        if path.name!="accessories.json": rows.extend(read(path))
+    # Keep the 0.1 hardware contract readable by existing applications.
+    accessories=read(ROOT/"additions"/"accessories.json")
+    known={r["id"]:r["kind"] for r in rows}
+    for item in accessories:
+        links=item["compatibleProjectors"]
+        if (item["kind"]!="accessory" or item["accessoryType"] not in ("frame","enclosure")
+                or not source_url(item.get("url")) or item["id"] in known
+                or len(set(links))!=len(links) or any(known.get(k)!="projector" for k in links)
+                or (links and not source_url(item.get("compatibilitySource")))
+                or ("size" in item and not vector(item["size"],3))
+                or ("weight" in item and not positive(item["weight"]))):
+            raise SystemExit("Invalid accessory: "+item["id"])
+        known[item["id"]]=item["kind"]
     errors=check(rows) or references(rows,read(source/"archives.json"),read(source/"optics.json"))
     if errors: raise SystemExit("\n".join(errors))
     def audit(obj):
@@ -23,12 +36,15 @@ def build(verify):
                 audit(v)
         elif isinstance(obj,list):
             for v in obj:audit(v)
-    audit(rows)
+    audit(rows+accessories)
     files={x.name:x.read_bytes() for x in sorted(source.glob("*.json"))}
     files["hardware.json"]=encode(rows)
-    manifest={"format":"oavl-1","version":"0.1.0","license":"CC0-1.0","records":len(rows),
+    frames=encode(accessories)
+    manifest={"extensions":{"accessories.json":{"records":len(accessories),"sha256":hashlib.sha256(frames).hexdigest()}},
+        "format":"oavl-1","version":"0.2.0","license":"CC0-1.0","records":len(rows),
         "sha256":{k:hashlib.sha256(v).hexdigest() for k,v in files.items()}}
     files["manifest.json"]=encode(manifest)
+    files["accessories.json"]=frames
     if not verify:out.mkdir(exist_ok=True,parents=True)
     for k,data in files.items():
         dest=out/k

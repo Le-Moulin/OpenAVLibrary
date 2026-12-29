@@ -1,6 +1,12 @@
 {
+  "extensions": {
+    "accessories.json": {
+      "records": 8,
+      "sha256": "e60ff1274690563b252aff00b9f9f3e877152a36d7103c40f3f1a63c71a3501b"
+    }
+  },
   "format": "oavl-1",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "CC0-1.0",
   "records": 686,
   "sha256": {

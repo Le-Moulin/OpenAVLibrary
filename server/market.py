@@ -219,11 +219,14 @@ class Catalog:
         with self._lock:
             try:
                 info = self.path.stat()
-                version = info.st_ino, info.st_size, info.st_mtime_ns
+                extra = self.path.with_name("accessories.json")
+                version = info.st_ino, info.st_size, info.st_mtime_ns, extra.stat().st_mtime_ns if extra.exists() else None
                 if version != self._version:
                     items = json.loads(self.path.read_text(encoding="utf-8"))
                     if not isinstance(items, list):
                         raise ValueError
+                    if extra.is_file():
+                        items = items + json.loads(extra.read_text(encoding="utf-8"))
                     self._ids = frozenset(item["id"] for item in items if isinstance(item, dict))
                     self._version = version
             except (OSError, ValueError, TypeError, KeyError):

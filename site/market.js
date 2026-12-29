@@ -1,4 +1,6 @@
+import {localPreferences,markets,apiRoot} from './locale.mjs'
 const labels={
+  choose:['Choisir un pays','Choose a country'],
   contribute:['+ Contribuer','+ Contribute'],
   title:['Repères de prix','Price reference'],
   calc:['Calculateur','Calculator'],market:['Prix','Prices'],
@@ -9,7 +11,7 @@ const labels={
   explain:['Une observation récente par source indépendante, après modération. La médiane demande au moins trois sources pour les offres publiques et cinq pour les autres séries. Les quartiles apparaissent dès dix sources.','After moderation, one recent observation per independent source. Medians require three sources for public offers or five for other series. Quartiles appear from ten sources.'],
   explain2:['Les offres expirent après 14 jours, les devis après 90 jours, les achats neufs après 180 jours et les ventes d’occasion après un an. Une absence de prix ne signifie ni rupture de stock ni fin de production.','Listings expire after 14 days, quotes after 90 days, new purchases after 180 days and used sales after a year. No price does not mean out of stock or discontinued.'],
   method:['Comment lire les indices ?','How are prices calculated?'],give:['Proposer un relevé','Share a price'],
-  private:['Sans nom, justificatif ni tarif confidentiel.','No names, receipts or confidential prices.'],
+  private:['Sans nom, justificatif ni tarif confidentiel. Examen privé pendant 90 jours maximum.','No names, receipts or confidential prices. Private review for up to 90 days.'],
   kind:['Nature du relevé','Observation type'],date:['Date du relevé','Date observed'],tax:['Base fiscale','Tax basis'],excl:['HT','Excl. tax'],incl:['TTC','Incl. tax'],
   company:['Site public du revendeur (facultatif)','Public dealer website (optional)'],url:['Lien public vers l’offre','Public listing URL'],amount:['Montant','Amount'],
   pledge:['Je peux partager ce prix pour le calcul de la médiane.','I can share this price for calculating the median.'],
@@ -25,11 +27,11 @@ const labels={
 }
 const $=id=>document.getElementById(id)
 const params=new URLSearchParams(location.search)
-let lang=params.get('lang')==='en'?'en':'fr'
+let {lang,country:initialCountry}=localPreferences()
 const t=k=>labels[k][lang==='en'?1:0]
-const currencies={FR:'EUR',BE:'EUR',DE:'EUR',ES:'EUR',IT:'EUR',NL:'EUR',US:'USD',CA:'CAD'}
-let online=false,seq=0
-const rows=await fetch('./data/hardware.json').then(r=>r.json())
+const currencies=markets
+let online=false,seq=0,searchTimer,requestController
+const rows=(await Promise.all(['hardware','accessories'].map(k=>fetch('./data/'+k+'.json').then(r=>r.json())))).flat()
 const byId=new Map(rows.map(r=>[r.id,r]))
 const nameOf=r=>r.brand+' '+r.model+(r.kind==='lens'&&r.throwRange?' · '+r.throwRange.join('–'):'')
 function populate(id,options,chosen){
@@ -49,7 +51,7 @@ function inputs(){
   if(kind!=='used')$('tax').value='excl'
   $('urlField').querySelector('span').textContent=t(kind==='new'?'url':'company')
   $('source').required=kind==='new'
-  $('amountLabel').textContent=t('amount')+' · '+currencies[$('country').value]+' '+t($('tax').value)
+  $('amountLabel').textContent=t('amount')+' · '+(currencies[$('country').value]||'—')+' '+t($('tax').value)
   $('rule').textContent=t(kind==='used'?'usedNote':'rule')
   $('date').max=new Date().toISOString().slice(0,10)
   $('submit').textContent=t(online?'send':'export')
@@ -61,15 +63,18 @@ function resetEntry(){
 async function show(){
   const ref=++seq,id=$('item').value,country=$('country').value
   online=false
+  requestController?.abort()
+  requestController=new AbortController()
   $('results').replaceChildren()
   $('model').textContent=byId.has(id)?nameOf(byId.get(id)):t('missing')
   $('status').textContent=id?t('wait'):''
   $('submit').disabled=true
   inputs()
+  if(!country){$('status').textContent=t('choose');return}
   if(!id)return
   try{
-    if(location.hostname.endsWith('.github.io'))throw Error()
-    const res=await fetch('./api/prices?'+new URLSearchParams({id,country}),{cache:'no-store',credentials:'omit'})
+    if(!apiRoot&&location.hostname.endsWith('.github.io'))throw Error()
+    const res=await fetch(apiRoot+'/api/prices?'+new URLSearchParams({id,country}),{cache:'no-store',credentials:'omit',signal:requestController.signal})
     if(!res.ok)throw Error()
     const data=await res.json()
     if(ref!==seq)return
@@ -91,19 +96,25 @@ async function show(){
 function language(){
   document.documentElement.lang=lang
   document.title=t('market')+' · Open AV Library'
-  try {localStorage.setItem('openAVLanguage',lang)} catch {}
+
   $('language').textContent=lang==='fr'?'EN':'FR'
   for(const e of document.querySelectorAll('[data-i]'))e.textContent=t(e.dataset.i)
   $('query').placeholder=t('placeholder')
   $('item').setAttribute('aria-label',t('item'))
   const names=new Intl.DisplayNames([lang],{type:'region'})
-  populate('country',Object.keys(currencies).map(k=>[k,names.of(k)]),$('country').value||'FR')
+  populate('country',[['',t('choose')],...Object.keys(currencies).map(k=>[k,names.of(k)]).sort((a,b)=>a[1].localeCompare(b[1],lang))],$('country').value||initialCountry)
   populate('kind',['new','paid','quote','used'].map(k=>[k,t(k)]),$('kind').value)
   list($('item').value||params.get('id'))
 }
-$('language').onclick=()=>{lang=lang==='fr'?'en':'fr';language()}
-$('query').oninput=()=>{resetEntry();list($('item').value)}
-for(const id of ['country','item'])$(id).onchange=()=>{resetEntry();show()}
+$('language').onclick=()=>{lang=lang==='fr'?'en':'fr';try{localStorage.setItem('openAVLanguage',lang)}catch{};const next=new URL(location.href);next.searchParams.set('lang',lang);history.replaceState(null,'',next);language()}
+$('query').oninput=()=>{
+  resetEntry()
+  clearTimeout(searchTimer)
+  seq++
+  $('submit').disabled=true
+  searchTimer=setTimeout(()=>list($('item').value),270)
+}
+for(const id of ['country','item'])$(id).onchange=()=>{if(id==='country'){initialCountry=$('country').value;try{localStorage.setItem('openAVMarket',initialCountry)}catch{}}resetEntry();show()}
 for(const id of ['kind','tax'])$(id).onchange=()=>{resetEntry();inputs()}
 $('form').onsubmit=async e=>{
   e.preventDefault()
@@ -121,14 +132,14 @@ $('form').onsubmit=async e=>{
   }
   $('submit').disabled=true
   try{
-    const r=await fetch('./api/contributions',{method:'POST',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+    const r=await fetch(apiRoot+'/api/contributions',{method:'POST',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
     if(!r.ok)throw Error()
     const {trackingUrl}=await r.json()
     if(!/^\/api\/contributions\/[a-zA-Z0-9_-]+$/.test(trackingUrl))throw Error()
     const link=document.createElement('a')
-    link.href=trackingUrl;link.rel='noreferrer';link.textContent=t('track')
+    link.href=apiRoot+trackingUrl;link.rel='noreferrer';link.textContent=t('track')
     note.append(t('ok'),link);resetEntry()
   }catch{note.textContent=t('error')}
-  finally{$('submit').disabled=!$('item').value}
+  finally{$('submit').disabled=!$('item').value||!$('country').value}
 }
 language()

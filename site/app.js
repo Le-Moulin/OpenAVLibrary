@@ -1,19 +1,18 @@
+import {localPreferences,apiRoot} from './locale.mjs'
 import { envelopeFor, mountEnvelope } from './envelope.mjs'
 import { t } from './i18n.js'
-import { evaluate, chartFor } from './optics.mjs'
-import { paintCalc } from './illustration.js'
+import { evaluate, chartFor, solveZoom, pivotProjection } from './optics.mjs'
+import { paintCalc, paintShift } from './illustration.js'
 
 const $ = (selector) => document.querySelector(selector)
 const familyList = ['projector', 'lens', 'led', 'truss', 'base', 'accessory']
 const pages = ['catalog', 'detail', 'calculator', 'contribute']
 const state = { family: 'projector', brand: '', query: '', order: 'suggested', limit: 24 }
-const calc = { by: 'body', body: '', lens: '', width: 6, distance: 12, x: 0, y: 0, efficiency: 100 }
+const defaultCalc = { by: 'body', body: '', lens: '', width: 6, distance: 12, x: 0, y: 0, efficiency: 100, lock: 'free', orientation: 'landscape' }
+const calc = { ...defaultCalc }
 const collators = { fr: new Intl.Collator('fr', { numeric: true }), en: new Intl.Collator('en', { numeric: true }) }
 const formatters = { fr: new Intl.NumberFormat('fr', { maximumFractionDigits: 3 }), en: new Intl.NumberFormat('en', { maximumFractionDigits: 3 }) }
-let lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'fr'
-if (!new URLSearchParams(location.search).has('lang')) {
-  try { lang = localStorage.getItem('openAVLanguage') === 'en' ? 'en' : 'fr' } catch {}
-}
+let {lang}=localPreferences()
 let rows = [], charts = {}, wording = {}, byId = new Map(), lensBodies = new Map(), stats = new Map()
 let brands = [], loadStatus = 'loading', draft
 let route = { page: 'catalog' }
@@ -65,6 +64,7 @@ function updateShell() {
   $('#language').setAttribute('aria-label', lang === 'fr' ? 'Read in English' : 'Lire en français')
   $('#navigation').setAttribute('aria-label', lang === 'fr' ? 'Navigation principale' : 'Main navigation')
   $('#market-link').href = marketHref()
+  for(const a of document.querySelectorAll('a[href^="./api.html"]'))a.href='./api.html?lang='+lang
   for (const element of document.querySelectorAll('[data-text]')) element.textContent = l(element.dataset.text)
   for (const element of document.querySelectorAll('[data-placeholder]')) element.placeholder = l(element.dataset.placeholder)
   for (const element of document.querySelectorAll('[data-label]')) element.setAttribute('aria-label', l(element.dataset.label))
@@ -79,13 +79,13 @@ async function load() {
   render()
   try {
     const [responses, textData] = await Promise.all([
-      Promise.all(['hardware', 'optics'].map((file) => fetch('./data/' + file + '.json'))),
+      Promise.all(['hardware', 'optics', 'accessories'].map((file) => fetch('./data/' + file + '.json'))),
       fetch('./data/wording.json').then((r) => r.ok ? r.json() : {}).catch(() => ({}))
     ])
     if (responses.some((response) => !response.ok)) throw new Error('HTTP')
-    const [hardware, optics] = await Promise.all(responses.map((response) => response.json()))
+    const [hardware, optics, accessories] = await Promise.all(responses.map((response) => response.json()))
     if (!Array.isArray(hardware) || !optics || typeof optics !== 'object') throw new Error('Format')
-    rows = hardware.filter((x) => x?.id && x?.brand && x?.model && familyList.includes(x.kind))
+    rows = hardware.concat(accessories).filter((x) => x?.id && x?.brand && x?.model && familyList.includes(x.kind))
     charts = optics
     wording = textData
     byId = new Map(rows.map((item) => [item.id, item]))
@@ -141,14 +141,15 @@ function equipmentTable(items){
     led:['pitch','resolutionShort','cabinets','nits'],
     truss:['length','axis','tubeDiameter','mass'],
     base:['sizeShort','mass'],
+    accessory:['typeShort','fitting','sizeShort','mass'],
     all:['typeShort','specifics','mass']
   }[family]||['sizeShort','mass']
   function cell(row,k) {
     const metrics={
-      typeShort:labelFor(row.kind),specifics:cardSummary(row)[0],fluxShort:unit(row.lumens,'lm'),
+      typeShort:row.accessoryType?l(row.accessoryType):labelFor(row.kind),specifics:cardSummary(row)[0],fluxShort:unit(row.lumens,'lm'),
       resolutionShort:vec(row.resolution),mass:unit(row.weight,'kg'),
       ratios:row.lenses?.length?row.lenses.length+' '+l('lens').toLowerCase():range(row.throwRange),
-      fitting:lensBodies.get(row.id)?.length,shiftH:range(row.shiftRange?.slice(0,2),'%',100),
+      fitting:row.compatibleProjectors?.length||lensBodies.get(row.id)?.length,shiftH:range(row.shiftRange?.slice(0,2),'%',100),
       shiftV:range(row.shiftRange?.slice(2),'%',100),pitch:unit(row.pitch,'mm'),
       cabinets:vec(row.panelSize,'',1000),nits:unit(row.nits,'cd/m²'),
       length:unit(row.size?.[0],'m'),axis:vec(row.size?.slice(1),'',1000),
@@ -186,7 +187,7 @@ function renderResults() {
     if (state.brand && item.brand !== state.brand) return false
     if (!q.length) return true
     const hay = norm([item.brand, item.model, item.id, labelFor(item.kind), item.displayTechnology, item.lightSource,
-      item.environment, item.resolution?.map(String).join('x'), ...(item.tags ?? [])].join(' '))
+      item.environment, item.accessoryType, item.accessoryType && l(item.accessoryType),item.compatibleProjectors?.join(' '), item.resolution?.map(String).join('x'), ...(item.tags ?? [])].join(' '))
     const compact = hay.replace(/[-_]/g, '')
     return q.every((term) => hay.includes(term) || compact.includes(term.replace(/[-_]/g, '')))
   })
@@ -264,6 +265,10 @@ function renderDetail() {
     ['weight', unit(item.weight, 'kg')],
     ...(item.dimensionBasis ? [['dimensionBasis', dimensionBases[item.dimensionBasis]?.[lang === 'en' ? 1 : 0] ?? localized(item.dimensionBasis)]] : [])
   ]
+  const attachments=item.kind==='accessory'?item.compatibleProjectors.map(id=>byId.get(id)).filter(Boolean):rows.filter(a=>a.compatibleProjectors?.includes(item.id))
+  const frameInfo=(attachments.length||item.kind==='accessory')?'<div class="panel"><h2>'+l(item.kind==='accessory'?'bodyList':'accessory')+'</h2>'+
+    attachments.map(a=>'<div class="link-row">'+internal('detail',a.id,nameOf(a))+'<span>'+clean(a.accessoryType?l(a.accessoryType):'')+'</span></div>').join('')+
+    (attachments.length?'':'<p class="notes">'+l('noCompatible')+'</p>')+'<p class="notes calc-note">'+l('checkMount')+'</p></div>':''
   const compatible = item.kind === 'lens' ? lensBodies.get(item.id) ?? [] : linkedLenses(item)
   const chart = item.kind === 'projector' ? chartFor(item, undefined, charts) : charts[item.id]
   const compatibility = item.kind === 'projector' || item.kind === 'lens' ?
@@ -278,7 +283,7 @@ function renderDetail() {
   const notesTitle = lang === 'en' && notes === item.notes ? 'originalNotes' : 'notes'
   target.innerHTML = '<div class="inner-page">' + back +
     '<div class="page-heading"><div class="detail-header">' + '<div><div class="eyebrow">' +
-    clean(item.brand) + ' · ' + labelFor(item.kind) + '</div><h1>' + clean(item.model) + '</h1></div></div>' +
+    clean(item.brand) + ' · ' + (item.accessoryType?l(item.accessoryType):labelFor(item.kind)) + '</div><h1>' + clean(item.model) + '</h1></div></div>' +
     '<div class="actions">' + (item.kind === 'projector' || item.kind === 'lens' ? internal('calculator', item.id, l('useCalculator') + ' ↗', 'button') : '') +
     '<a href="' + marketHref(item) + '" class="button outline">' + l('seePrices') + '</a>' +
     internal('contribute', item.id, l('correction'), 'button outline') + '</div></div><div class="columns"><div>' +
@@ -287,8 +292,8 @@ function renderDetail() {
     (notes ? '<div class="panel"><h2>' + l(notesTitle) + '</h2><p class="notes">' + clean(notes) + '</p></div>' : '') +
     '</div><div><div class="panel"><h2>' + l('sources') + '</h2>' +
     sourceList([['product', item.url], ['specSource', item.source], ['geomSource', item.geometrySource],
-      ['shiftSource', item.shiftSource], ['chartSource', chart?.source], ['cadSource', item.cadUrl]]) +
-    '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + (envelope ? '<div data-envelope></div>' : '') + compatibility +
+      ['shiftSource', item.shiftSource], ['chartSource', chart?.source], ['cadSource', item.cadUrl],['matchingSource',item.compatibilitySource]]) +
+    '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + (envelope ? '<div data-envelope></div>' : '') + frameInfo + compatibility +
     '</div></div></div>'
   if (envelope) releaseEnvelope = mountEnvelope(target.querySelector('[data-envelope]'), envelope, lang)
 }
@@ -296,19 +301,24 @@ function renderDetail() {
 const sorted = (items) => [...items].sort((a,b) => collators[lang].compare(nameOf(a), nameOf(b)))
 function initializeCalculator() {
   const item = byId.get(route.id)
+  const saved = new URLSearchParams(location.hash.split('?')[1] || '')
+  if (item || saved.size) Object.assign(calc, defaultCalc)
   if (item?.kind === 'lens') {
     calc.by = 'lens'
     calc.lens = item.id
+    if (lensBodies.get(item.id)?.some(({id}) => id === saved.get('body'))) calc.body = saved.get('body')
   } else if (item?.kind === 'projector') {
     calc.by = 'body'
     calc.body = item.id
+    if (item.lenses?.includes(saved.get('lens'))) calc.lens = saved.get('lens')
   }
-  const saved = new URLSearchParams(location.hash.split('?')[1]||'')
-  if(item?.kind==='projector'&&item.lenses?.includes(saved.get('lens')))calc.lens=saved.get('lens')
-  for(const key of ['distance','width','x','y','efficiency']) {
-    const v=Number(saved.get(key))
-    if(saved.has(key)&&finite(v)&&Math.abs(v)<100000)calc[key]=v
+  for (const key of ['distance', 'width', 'x', 'y', 'efficiency']) {
+    const raw = saved.get(key)
+    const value = Number(raw)
+    if (raw?.trim() && finite(value) && Math.abs(value) < 100000) calc[key] = value
   }
+  if (['width', 'distance'].includes(saved.get('lock'))) calc.lock = saved.get('lock')
+  if (saved.get('orientation') === 'portrait') calc.orientation = 'portrait'
   normalizeCalculator()
 }
 
@@ -329,30 +339,63 @@ function normalizeCalculator() {
   return { bodies: available, lenses: sorted(lenses) }
 }
 
-function numberField(key, label, step, options = '', hint = '') {
-  return '<label>' + l(label) + '<input type="number" step="' + step + '" name="' + key + '" value="' +
-    (finite(calc[key]) ? calc[key] : '') + '" ' + options + '>' + (hint ? '<small>' + l(hint) + '</small>' : '') + '</label>'
+const calcIcons = {
+  link: '<path d="M9 10.5l4-4a2.5 2.5 0 0 1 3.5 3.5l-3.1 3.1M11 9.5l-4 4a2.5 2.5 0 0 1-3.5-3.5l3.1-3.1"/>',
+  landscape: '<rect x="3" y="5" width="14" height="10" rx="1"/>',
+  portrait: '<rect x="5" y="3" width="10" height="14" rx="1"/>'
+}
+const calcIcon = (key) => '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">' + calcIcons[key] + '</svg>'
+
+function calcChoice(name, entries, value, label) {
+  return '<div class="calc-segments" role="group" aria-label="' + l(label) + '">' + entries.map(([key, text, icon]) =>
+    '<button type="button" data-calc-action="' + name + '" data-value="' + key + '" aria-pressed="' + (key === value) + '">' +
+    (icon ? calcIcon(icon) : '') + l(text) + '</button>').join('') + '</div>'
+}
+
+function calcField(key, label, units, min, max, step) {
+  return '<div class="calc-field"><label for="calc-' + key + '">' + l(label) + '</label>' +
+    '<span class="calc-entry"><input id="calc-' + key + '" type="number" step="any" name="' + key + '"' +
+    (['width', 'distance'].includes(key) ? ' min=".01"' : key === 'efficiency' || key === 'lensZoom' ? ' min="0" max="100"' : '') +
+    ' aria-label="' + l(label) + ' (' + units + ')" aria-describedby="calc-info-' + key + '"><span aria-hidden="true">' + units + '</span></span>' +
+    '<input class="calc-range" type="range" min="' + min + '" max="' + max + '" step="' + step + '" data-range="' + key +
+    '" aria-label="' + l(label) + ' (' + units + ')" aria-describedby="calc-info-' + key + '">' +
+    '<small id="calc-info-' + key + '" class="calc-field-note"></small></div>'
 }
 
 function renderCalculator() {
   const page = $('#calculator-page')
-  const back = internal('catalog', '', '← ' + l('back'), 'quiet-link back-link')
   const choices = normalizeCalculator()
-  const selects = (key, label, items, fallback) => '<label>' + l(label) + '<select name="' + key + '"' + (!items.length ? ' disabled' : '') + '>' +
+  const selects = (key, label, items, fallback) => '<label class="calc-select">' + l(label) +
+    '<select name="' + key + '"' + (!items.length ? ' disabled' : '') + '>' +
     (items.length ? items.map((item) => selectedOption(item.id, nameOf(item), calc[key])).join('') : selectedOption('', fallback, '')) + '</select></label>'
   const chooseBody = selects('body', 'pickBody', choices.bodies, l('noPair'))
   const chooseLens = selects('lens', 'pickLens', choices.lenses, byId.get(calc.body)?.lenses?.length ? l('unlisted') : l('fixed'))
-  page.innerHTML = '<div class="inner-page">' + back + '<div class="page-heading"><h1>' + l('calcTitle') + '</h1><p>' + l('calcBody') +
-    '</p></div>' + (loadStatus !== 'ready' ? empty(loadStatus, loadStatus === 'loadError') :
-    '<div class="columns"><div class="panel"><h2>' + l('setup') + '</h2><form id="calc-form" class="form-grid">' +
-    '<div class="full chips mode"><button class="chip" type="button" data-mode="body" aria-pressed="' + (calc.by === 'body') + '">' + l('startBody') +
-    '</button><button class="chip" type="button" data-mode="lens" aria-pressed="' + (calc.by === 'lens') + '">' + l('startLens') + '</button></div>' +
-    (calc.by === 'lens' ? chooseLens + chooseBody : chooseBody + chooseLens) +
-    numberField('width', 'calcWidth', '.01', 'min=".01"') + numberField('distance', 'calcDistance', '.01', 'min=".01"') +
-    numberField('x', 'calcShiftH', 'any') + numberField('y', 'calcShiftV', 'any') +
-    '<p class="full notes">' + l('shiftHelp') + '</p>' + numberField('efficiency', 'calcEfficiency', '1', 'min="0" max="100"') +
-    '</form><div id="calculator-links" class="actions"></div></div><div class="panel"><h2>' + l('results') + '</h2>' +
-    '<canvas aria-hidden="true" class="calc-visual" id="calc-diagram"></canvas><div id="calc-results" aria-live="polite"></div></div></div>') + '</div>'
+  page.innerHTML = '<div class="inner-page calc-workspace"><div class="calc-title"><h1>' + l('calcTitle') +
+    '</h1><a id="calc-share" class="button outline" hidden>' + calcIcon('link') + '<span>' + l('copyCalc') +
+    '</span></a><span id="calc-share-status" class="sr" role="status"></span></div>' +
+    (loadStatus !== 'ready' ? empty(loadStatus, loadStatus === 'loadError') :
+      '<div class="calc-layout"><form id="calc-form" class="calc-card">' +
+      '<section class="calc-section"><div class="calc-section-head"><h2>' + l('calcEquipment') + '</h2>' +
+      calcChoice('by', [['body','startBody'],['lens','startLens']], calc.by, 'calcEquipment') + '</div><div class="calc-pair">' +
+      (calc.by === 'lens' ? chooseLens + chooseBody : chooseBody + chooseLens) + '</div></section>' +
+      '<section class="calc-section"><div class="calc-section-head"><h2>' + l('calcGeometry') + '</h2></div>' +
+      calcChoice('orientation', [['landscape','calcLandscape','landscape'],['portrait','calcPortrait','portrait']], calc.orientation, 'calcOrientation') +
+      '<p id="calc-pivot-note" class="calc-hint" hidden>' + l('calcPivotHelp') + '</p>' +
+      '<div class="calc-lock"><span>' + l('calcConstraint') + '</span>' +
+      calcChoice('lock', [['free','calcFree'],['width','calcWidthShort'],['distance','calcThrowShort']], calc.lock, 'calcConstraint') + '</div>' +
+      calcField('width', 'calcWidthShort', 'm', '.01', '30', '.01') + calcField('distance', 'calcThrowShort', 'm', '.01', '50', '.01') +
+      calcField('lensZoom', 'opticalZoom', '%', '0', '100', '.1') + '</section>' +
+      '<section class="calc-section"><h2>' + l('calcShift') + '</h2>' +
+      calcField('x', 'calcShiftShortH', '%', '-60', '60', '.1') + calcField('y', 'calcShiftShortV', '%', '-60', '60', '.1') +
+      '<p class="calc-hint">' + l('shiftHelp') + '</p></section>' +
+      '<section class="calc-section">' + calcField('efficiency', 'calcFlux', '%', '0', '100', '1') + '</section></form>' +
+      '<div class="calc-preview"><section class="calc-card calc-result"><div class="calc-section-head"><h2>' + l('calcProjection') +
+      '</h2><span class="calc-status" id="calc-status" role="status"></span></div>' +
+      '<div id="calc-results"></div><canvas aria-hidden="true" class="calc-drawing" id="calc-diagram"></canvas></section>' +
+      '<section class="calc-card calc-shift-card"><div class="calc-section-head"><h2>' + l('calcShiftEnvelope') +
+      '</h2><span class="calc-status" id="calc-shift-status"></span></div><canvas aria-hidden="true" id="calc-shift-diagram"></canvas>' +
+      '<div id="calc-shift-caption" class="calc-hint"></div></section>' +
+      '<details class="calc-card calc-method"><summary>' + l('calcReferences') + '</summary><div id="calc-details"></div></details></div></div>') + '</div>'
   renderCalculatorOutput()
 }
 
@@ -360,63 +403,117 @@ function rangeValue(array, units, factor = 1) {
   return array && array[0] > array[1] + 1e-6 ? l('nonePossible') : range(array, units, factor)
 }
 
-function renderCalculatorOutput() {
+const setCalcText = (element, value) => { if (element.textContent !== value) element.textContent = value }
+
+function updateCalcField(key, value, config) {
+  const number = $('#calc-' + key)
+  const slider = $('[data-range="' + key + '"]')
+  const { active, locked, min, max, note, band, refresh = false } = config
+  number.readOnly = !!locked
+  number.disabled = !active
+  slider.disabled = !active || !!locked || !(max > min)
+  if (refresh || number !== document.activeElement) {
+    number.value = finite(value) ? Number(value.toFixed(key === 'lensZoom' ? 1 : 3)) : ''
+  }
+  slider.min = min
+  slider.max = max
+  if (finite(value)) slider.value = Math.max(min, Math.min(max, value))
+  const percent = (number) => max > min ? Math.max(0, Math.min(100, (number - min) / (max - min) * 100)) + '%' : '0%'
+  slider.style.setProperty('--calc-low', percent(band?.[0] ?? min))
+  slider.style.setProperty('--calc-high', percent(band?.[1] ?? max))
+  setCalcText($('#calc-info-' + key), note || '')
+}
+
+function renderCalculatorOutput(refreshZoom = false) {
   const out = $('#calc-results')
-  const diagram = $('#calc-diagram')
   if (!out || route.page !== 'calculator') return
   const body = byId.get(calc.body)
   const lens = byId.get(calc.lens)
   const options = { ...calc, x: calc.x / 100, y: calc.y / 100, efficiency: calc.efficiency >= 0 && calc.efficiency <= 100 ? calc.efficiency / 100 : NaN }
   const result = evaluate(body, lens, charts, options)
-  $('#calculator-links').innerHTML = [body,lens].filter(Boolean).map((part) => internal('detail', part.id, nameOf(part) + ' ↗', 'button small outline')).join('')
-  if(body&&result){
-    const params=new URLSearchParams()
-    if(lens)params.set('lens',lens.id)
-    for(const k of ['width','distance','x','y','efficiency'])if(finite(calc[k]))params.set(k,calc[k])
-    const link=document.createElement('a')
-    link.className='button small outline'
-    link.href=href('calculator',body.id)+'?'+params
-    link.textContent=l('copyCalc')
-    link.onclick=async e=>{
-      e.preventDefault()
-      try{await navigator.clipboard.writeText(link.href);link.textContent=l('copied')}
-      catch{location.hash=link.hash}
-    }
-    $('#calculator-links').append(link)
+  const share = $('#calc-share')
+  share.hidden = !result
+  setCalcText(share.querySelector('span'), l('copyCalc'))
+  if (result) {
+    const params = new URLSearchParams()
+    if (calc.by === 'lens') params.set('body', body.id)
+    else if (lens) params.set('lens', lens.id)
+    for (const key of ['width','distance','x','y','efficiency']) if (finite(calc[key])) params.set(key, calc[key])
+    params.set('orientation', calc.orientation)
+    params.set('lock', calc.lock)
+    share.href = href('calculator', (calc.by === 'lens' ? lens : body).id) + '?' + params
   }
-  if (!result) {
-    out.innerHTML = '<p class="notes">' + l('noPair') + '</p>'
-    paintCalc(diagram, options, 'unknown')
-    return
+
+  $('#calc-pivot-note').hidden = calc.orientation !== 'portrait'
+  for (const [key, base, allowed] of [['width',30,result?.widthRange], ['distance',50,result?.distanceRange]]) {
+    const locked = calc.lock === key
+    const max = Math.max(base, allowed?.[1] || 0, finite(calc[key]) ? calc[key] : 0)
+    updateCalcField(key, calc[key], { active: true, locked, min: .01, max, band: allowed,
+      note: locked ? l('calcLocked') : allowed ? l('calcAllowed') + ' ' + rangeValue(allowed, 'm') : '' })
   }
-  const shift = finite(calc.x) && finite(calc.y) ? result.shift.status : 'unknown'
-  const status = result.zoom === 'fit' && shift !== 'fit' ? (shift === 'outside' ? 'badShift' : 'unknownShift') : result.zoom
-  const zoomClass = status === 'fit' ? '' : ['unknown','dimensions','unknownShift'].includes(status) ? ' uncertain' : ' fail'
-  const caution = ['epson-eb-pu2213b','epson-eb-pu2113w'].includes(body.id) && lens?.id==='epson-elplu03s' && result.diagonal>500
-    ? '<p class="notes focus-limit">'+external('https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=41',l('focusLimit'))+'</p>' : ''
-  const measurements = [
+  const zoomActive = !!(result?.chart || result?.ratio) && !result.fixedZoom && calc.lock !== 'free'
+  const zoomInRange = result?.zoomPosition >= -1e-6 && result?.zoomPosition <= 1 + 1e-6
+  updateCalcField('lensZoom', zoomInRange ? Math.max(0, Math.min(100, result.zoomPosition * 100)) : undefined,
+    {active: zoomActive, min: 0, max: 100, refresh: refreshZoom, note: result?.fixedZoom ? l('calcFixedZoom') :
+      !result?.chart && !result?.ratio ? l('unknownMethod') : zoomActive ? l('calcZoomStops') : l('calcZoomLock')})
+  for (const [key, pair, conditional] of [['x',0,result?.shift.horizontal], ['y',2,result?.shift.vertical]]) {
+    const full = result?.shift.limits?.slice(pair, pair + 2).map((value) => 100 * value)
+    const band = conditional?.map((value) => 100 * value)
+    const bounds = full ?? [-60, 60]
+    const value = calc[key]
+    updateCalcField(key, value, {active: !!result, locked: result?.shift.locked,
+      min: Math.min(bounds[0], finite(value) ? value : 0), max: Math.max(bounds[1], finite(value) ? value : 0), band,
+      note: band ? l('calcAllowed') + ' ' + rangeValue(band, '%') : result?.shift.limits ? l('nonePossible') : l('unknownShift')})
+  }
+  updateCalcField('efficiency', calc.efficiency, {active: true, min: 0, max: 100})
+
+  const status = result?.zoom ?? 'unknown'
+  const shift = result?.shift.status ?? 'unknown'
+  const setStatus = (element, type, message) => {
+    element.dataset.status = type
+    setCalcText(element, message)
+  }
+  setStatus($('#calc-status'), status, l(status))
+  setStatus($('#calc-shift-status'), shift, l(shift === 'outside' ? 'badShift' : shift === 'unknown' ? 'unknownShift' : 'fit'))
+  const caution = ['epson-eb-pu2213b','epson-eb-pu2113w'].includes(body?.id) && lens?.id === 'epson-elplu03s' && result?.diagonal > 500
+    ? '<p class="calc-hint focus-limit">' + external('https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=41', l('focusLimit')) + '</p>' : ''
+  const reading = (name, value) => '<div><dt>' + l(name) + '</dt><dd>' + clean(value ?? '—') + '</dd></div>'
+  out.innerHTML = !result ? '<p class="calc-hint">' + l('noPair') + '</p>' : '<dl class="calc-readings">' +
+    reading('calcImage', result.height ? vec([calc.width, result.height], 'm') : null) +
+    reading('calcDiagonal', unit(Math.round(result.diagonal), l('inches'))) +
+    reading('calcLux', unit(Math.round(result.lux), 'lx')) + '</dl>' + caution
+  $('#calc-shift-caption').textContent = result?.shift.polygon && !result.shift.locked
+    ? l('calcEnvelopeHelp') : result?.shift.locked ? l('calcFixedShift') : result?.shift.limits ? l('checkShift') : l('calcNoEnvelope')
+  $('#calc-details').innerHTML = !result ? '' : specs([
+    ['resolution', vec(result.resolution, 'px')],
     ['nominalDistance', rangeValue(result.distanceRange, 'm')],
     ['nominalWidth', rangeValue(result.widthRange, 'm')],
-    ['image', result.height ? vec([calc.width, result.height], 'm') : null],
-    ['imageDiag', unit(result.diagonal, l('inches'))],
-    ['shiftMatched', l(shift)],
-    ['shiftH', range(result.shift.limits?.slice(0, 2), '%', 100)],
-    ['shiftV', range(result.shift.vertical ?? result.shift.limits?.slice(2), '%', 100)],
+    ['throwDistance', range(result.distanceLimits, 'm')],
+    ['diagonalRange', range(result.diagonalLimits, l('inches'))],
+    ['throwRange', range(result.ratio, '')],
+    ['calcActualRatio', unit(result.effectiveRatio)],
     ...(result.fixedShift === undefined ? [] : [['fixedShift', formatFixed(result.fixedShift)]]),
     [lens ? 'fluxPair' : 'flux', nominalFlux(result.publishedFlux, body.lumensBasis)],
-    ...(lens && finite(result.referenceFlux) ? [['fluxBody', nominalFlux(result.referenceFlux, body.lumensBasis)]] : []),
-    ['illuminance', unit(result.lux, 'lx')]
-  ]
-  out.innerHTML = '<span class="result-badge' + zoomClass + '">' + l(status) + '</span>' + caution + specs(measurements) +
-    '<details class="calc-note"><summary>'+l('method')+'</summary><p class="notes calc-note">' + l(result.chart ? 'chartMethod' : result.ratio ? 'ratioMethod' : 'unknownMethod') +
-    (result.shift.interpolated ? ' ' + l('coupledShift') : shift === 'unknown' && result.shift.limits ? ' ' + l('checkShift') : '') +
-    ' ' + l('luxHelp') + '</p></details><div class="actions">' + sourceList([
-      ['chartSource', result.chart?.source], [lens ? 'pairSource' : 'specSource', result.specification], ['shiftSource', result.shiftSource]
-    ]) + '</div>'
-  paintCalc(diagram, options, result.zoom, result)
+    ...(finite(result.referenceFlux) ? [['fluxBody', nominalFlux(result.referenceFlux, body.lumensBasis)]] : [])
+  ]) + '<p class="calc-hint">' + l(result.chart ? 'chartMethod' : result.ratio ? 'ratioMethod' : 'unknownMethod') +
+    (result.fixedZoom || !result.chart && !result.ratio ? '' : ' ' + l('calcZoomModel')) + ' ' + l('luxHelp') +
+    (result.shift.interpolated ? ' ' + l('coupledShift') : '') + '</p>' + sourceList([
+    ['chartSource', result.chart?.source], [lens ? 'pairSource' : 'specSource', result.specification], ['shiftSource', result.shiftSource]
+  ]) + '<div class="actions">' + [body,lens].filter(Boolean).map((part) => internal('detail', part.id, nameOf(part) + ' ↗', 'button small outline')).join('') + '</div>'
+  paintCalc($('#calc-diagram'), options, status, result)
+  paintShift($('#calc-shift-diagram'), options, result)
 }
 
-const localSubmission = location.protocol !== 'file:' && !location.hostname.endsWith('.github.io')
+function applyCalcInput(key, value) {
+  if (key === 'lensZoom') {
+    const solution = solveZoom(byId.get(calc.body), byId.get(calc.lens), charts, { ...calc, zoom: value / 100 })
+    if (!solution) return
+    Object.assign(calc, solution)
+  } else calc[key] = value
+  renderCalculatorOutput()
+}
+
+const localSubmission = !!apiRoot || (location.protocol !== 'file:' && !location.hostname.endsWith('.github.io'))
 
 function renderContribution() {
   const item = byId.get(route.id)
@@ -483,7 +580,7 @@ async function submitContribution(event) {
   status.textContent = l('sending')
   try {
     const submission = data.notes ? { ...data, notes: data.notes.replace(/\s+/g, ' ') } : data
-    const reply = await fetch('/api/contributions', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(submission) })
+    const reply = await fetch(apiRoot+'/api/contributions', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(submission) })
     if (reply.status === 404 || reply.status === 405 || reply.status === 501) {
       status.textContent = l('noBackend')
       return
@@ -496,7 +593,7 @@ async function submitContribution(event) {
     status.textContent = l('submitted')
     if (typeof result.trackingUrl === 'string' && /^\/api\/contributions\/[A-Za-z0-9_-]+$/.test(result.trackingUrl)) {
       const follow = document.createElement('a')
-      follow.href = result.trackingUrl
+      follow.href = apiRoot+result.trackingUrl
       follow.className = 'text-link'
       follow.textContent = l('track')
       status.append(' ', follow)
@@ -601,19 +698,32 @@ $('#more').addEventListener('click', () => {
   state.limit += 24
   renderResults()
 })
-$('#main').addEventListener('click', (event) => {
-  const mode = event.target.closest('[data-mode]')
+$('#main').addEventListener('click', async (event) => {
   if (event.target.closest('[data-retry]')) load()
-  if (!mode) return
-  calc.by = mode.dataset.mode
+  const share = event.target.closest('#calc-share')
+  if (share && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    event.preventDefault()
+    try {
+      await navigator.clipboard.writeText(share.href)
+      setCalcText(share.querySelector('span'), l('copied'))
+      setCalcText($('#calc-share-status'), l('copied'))
+    } catch { location.hash = share.hash }
+    return
+  }
+  const action = event.target.closest('[data-calc-action]')
+  if (!action) return
+  const { calcAction, value } = action.dataset
+  if (calc[calcAction] === value) return
+  if (calcAction === 'orientation') {
+    Object.assign(calc, pivotProjection(calc, byId.get(calc.body)?.resolution, value))
+  } else calc[calcAction] = value
   renderCalculator()
-  document.querySelector('[data-mode="' + calc.by + '"]').focus()
+  $('[data-calc-action="' + calcAction + '"][data-value="' + value + '"]').focus({ preventScroll: true })
 })
 $('#main').addEventListener('input', (event) => {
   const field = event.target
-  if (field.closest('#calc-form') && field.type === 'number') {
-    calc[field.name] = field.valueAsNumber
-    renderCalculatorOutput()
+  if (field.closest('#calc-form') && (field.type === 'number' || field.type === 'range') && !field.readOnly && !field.disabled) {
+    applyCalcInput(field.dataset.range ?? field.name, field.valueAsNumber)
   }
   const form = field.closest('#contribution-form')
   if (form) {
@@ -627,7 +737,11 @@ $('#main').addEventListener('change', (event) => {
   if (!field.closest('#calc-form') || field.tagName !== 'SELECT') return
   calc[field.name] = field.value
   renderCalculator()
-  $('#calc-form [name="' + field.name + '"]').focus()
+  $('#calc-form [name="' + field.name + '"]').focus({ preventScroll: true })
+})
+$('#main').addEventListener('focusout', (event) => {
+  if (event.target.id !== 'calc-lensZoom') return
+  renderCalculatorOutput(true)
 })
 $('#main').addEventListener('submit', (event) => {
   if (event.target.id === 'contribution-form') submitContribution(event)

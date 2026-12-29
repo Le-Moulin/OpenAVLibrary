@@ -1,12 +1,13 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#192025">
-  <meta name="description" content="Un catalogue audiovisuel ouvert. Recherchez des projecteurs, optiques, dalles LED et structures, puis calculez le recul de projection.">
+  <meta name="description" content="Open audiovisual equipment, lens compatibility, rigging accessories and a projection calculator.">
   <title>Open AV Library</title>
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./calculator.css">
   <script type="module" src="./app.js"></script>
 </head>
 <body>
@@ -35,7 +36,7 @@
           <label><input id="has-size" type="checkbox"><span data-text="hasSize"></span></label>
           <label><input id="has-cad" type="checkbox"><span data-text="hasCad"></span></label>
         </fieldset>
-        <div class="rail-meta"><a href="./data/manifest.json">OAVL 0.1.0</a><a href="./data/hardware.json" download>JSON ↓</a></div>
+        <a class="quiet-link api-access" href="./api.html">API &amp; MCP ↗</a><div class="rail-meta"><a href="./data/manifest.json">OAVL 0.2.0</a><a href="./data/hardware.json" download>JSON ↓</a></div>
       </aside>
       <section class="library">
         <div class="tools"><label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><span class="sr" data-text="search"></span><input id="query" type="search" autocomplete="off" data-placeholder="searchHint"><kbd>/</kbd></label>
@@ -52,7 +53,8 @@
     <section id="contribute-page" hidden></section>
   </main>
   <footer class="wrap footer">
-    <a href="./data/manifest.json">Open AV Library · 0.1.0</a>
+    <a class="quiet-link" href="./api.html">API &amp; MCP</a>
+    <a href="./data/manifest.json">Open AV Library · 0.2.0</a>
     <a class="quiet-link" href="https://github.com/Le-Moulin/OpenAVLibrary" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
   </footer>
 </body>

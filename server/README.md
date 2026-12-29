@@ -1,61 +1,61 @@
-# Serveur de contributions Open AV Library
+# Open AV Library contribution service
 
-Python 3.11+ et SQLite, sans dépendance d’exécution supplémentaire. Le site et l’API sont servis à la même adresse. Les commandes ci-dessous partent de la racine du dépôt.
+The service requires Python 3.11+ and SQLite, with no additional runtime dependencies. It serves the site and API at the same address. Run these commands from the repository root.
 
 ```sh
 python3 server/oal.py serve
 ```
 
-Ouvrir [le site local](http://127.0.0.1:8080). La base par défaut est dans `server/.private/`. Utiliser `--db /chemin/prive/market.sqlite3` **avant** la sous-commande pour choisir le même emplacement en service et en modération. `--site` permet d’indiquer un autre dossier public. Le catalogue est lu dans `site/data/hardware.json`.
+Open [the local site](http://127.0.0.1:8080/). The database defaults to `server/.private/`. Pass `--db /private/path/market.sqlite3` **before** the subcommand to use the same path for serving and moderation. To serve another public directory, use `serve --site`. The catalog is loaded from `site/data/hardware.json`.
 
-## Modération
+## Moderation
 
 ```sh
 python3 server/oal.py schema
 python3 server/oal.py list
 python3 server/oal.py show 42
-python3 server/oal.py source-add groupe-revendeur --host magasin.example --host autre-enseigne.example
-python3 server/oal.py approve 42 --source groupe-revendeur
+python3 server/oal.py source-add retailer-group --host shop.example --host other-brand.example
+python3 server/oal.py approve 42 --source retailer-group
 python3 server/oal.py reject 42
 python3 server/oal.py prune
 ```
 
-Le terminal de modération et la base sont privés. `schema` affiche le contrat et les critères de contrôle. `schema --sql` donne le schéma SQLite. Pour un équipement, `approve 42` valide la fiche pour intégration éditoriale manuelle au catalogue. Pour un prix, le modérateur rapproche chaque enseigne de son organisation commerciale réelle et enregistre ses domaines publics. Les domaines de la même organisation partagent une seule clé. Une organisation sans domaine peut corroborer une transaction privée autorisée après vérification indépendante.
+The moderation terminal and database are private. `schema` displays the contract and validation criteria. `schema --sql` shows the SQLite schema. For equipment, `approve 42` approves the record for manual editorial integration into the catalog. For prices, the moderator finds the business organization behind the seller and registers its public domains. Domains owned by the same organization share one source key. An organization without a domain may corroborate an authorized private transaction after independent verification.
 
-Relever le prix unitaire du même matériel, hors livraison, installation, location, lot, reprise et accessoires. Vérifier la nature du relevé, sa date, sa devise et le droit d’utiliser l’information. Pour l’occasion et les prix payés, confirmer que la transaction est conclue. Refuser les informations invérifiables, les attestations sans corroboration et les données personnelles. Le formulaire ne reçoit que du JSON structuré. Toute source éventuelle désigne une page commerciale publique HTTPS. Le serveur retire les paramètres et fragments des liens de prix. Pour les fiches techniques, les liens vers un PDF public avec numéro de page sont acceptés. Aucun lien soumis n’est téléchargé par le serveur. Pour une corroboration privée, garder seulement la clé interne de l’organisation. Le registre ne doit contenir ni nom de contact, ni coordonnées, ni document.
+Record the unit price of the same equipment, excluding delivery, installation, rental, bundles, trade-ins and accessories. Verify the observation type, date, currency and permission to use the information. Confirm that used and paid prices reflect completed transactions. Reject unverifiable information, uncorroborated statements and personal data. The form accepts structured JSON only. A source URL must point to a public HTTPS commercial page for a price observation. The server strips query parameters and fragments from price URLs. Equipment proposals can reference public PDFs with page numbers. The server does not download user-submitted links. For private corroboration, keep only the organization's internal key. Exclude contact names, details and documents from the register.
 
-`reject` clôt une soumission et retire immédiatement son éventuel relevé. Exécuter `prune` régulièrement pour appliquer la rétention. Les dossiers en attente sont conservés 90 jours, de même que les décisions sur les propositions de matériel et les dossiers refusés. Les relevés approuvés sont conservés 90 jours au-delà de leur période d’éligibilité. Le contenu soumis d’un prix est effacé de la fiche après acceptation, qui conserve les champs normalisés nécessaires à l’indice.
+`reject` closes a submission and immediately removes its observation, if present. Run `prune` regularly to apply retention. Pending cases, equipment proposal decisions and rejected cases are kept for 90 days. Approved observations are kept for 90 days beyond their eligibility period. A price submission's payload is cleared after approval, leaving the normalized fields needed for the index.
 
 ## API
 
-`POST /api/contributions` avec `Content-Type: application/json`, même origine dans le navigateur, corps jusqu’à 4 Kio.
+Send `POST /api/contributions` with `Content-Type: application/json` from the same origin in a browser. The service accepts bodies up to 4 KiB.
 
 ```json
-{"type":"equipment","manufacturer":"Exemple","model":"X1","category":"projector","sourceUrl":"https://fabricant.example/x1"}
+{"type":"equipment","manufacturer":"Example","model":"X1","category":"projector","sourceUrl":"https://manufacturer.example/x1"}
 ```
 
 ```json
-{"type":"price","id":"panasonic-pt-rq25k","country":"FR","kind":"new","currency":"EUR","amount":12500,"tax":"excl","date":"2026-12-22","sourceUrl":"https://revendeur.example/pt-rq25k"}
+{"type":"price","id":"panasonic-pt-rq25k","country":"FR","kind":"new","currency":"EUR","amount":12500,"tax":"excl","date":"2026-12-22","sourceUrl":"https://reseller.example/pt-rq25k"}
 ```
 
-Les catégories sont `projector`, `lens`, `led`, `truss`, `base` et `accessory`. La proposition de matériel accepte un champ facultatif `notes` consacré aux caractéristiques techniques. Le montant est exprimé en unités monétaires, avec au plus deux décimales. Saisir une devise en code à trois lettres et un pays ISO 3166-1 alpha-2 en majuscules. Le neuf, les devis et les achats neufs réglés sont saisis HT. Les transactions d’occasion HT et TTC sont séparées. La source publique est exigée pour une offre neuve et facultative pour un devis ou une transaction.
+The equipment categories are `projector`, `lens`, `led`, `truss`, `base` and `accessory`. An equipment proposal can include an optional `notes` field for technical specifications. Amounts are in currency units with up to two decimal places. Use a three-letter currency code and an uppercase ISO 3166-1 alpha-2 country code. Submit new offers, quotes and completed purchases of new equipment excluding tax. Used transactions with and without tax are tracked separately. A public source is required for a new offer and optional for a quote or completed transaction.
 
-Le statut 202 renvoie `{"status":"pending","trackingUrl":"/api/contributions/<secret>"}`. Un GET à cette URL renvoie seulement `status`, qui devient `approved` ou `rejected` après modération. Garder ce lien privé. Il expire lors de la purge de la contribution. Les erreurs utilisent `{"error":"…"}`.
+A successful submission returns HTTP 202 and `{"status":"pending","trackingUrl":"/api/contributions/<secret>"}`. A GET to that URL returns only `status`, which becomes `approved` or `rejected` after moderation. Keep the link private. It expires when the submission is pruned. Errors use `{"error":"…"}`.
 
-`GET /api/prices?id=panasonic-pt-rq25k&country=FR` renvoie `{id,country,indices:[]}` quand aucun indice n’est éligible. Chaque indice contient `kind`, `tax`, `currency`, `median`, `samples`, `nSources`, `oldest`, `asOf`. Il peut inclure `q1` et `q3` à partir de dix organisations retenues. `oldest` et `asOf` sont les dates des observations retenues la plus ancienne et la plus récente.
+`GET /api/prices?id=panasonic-pt-rq25k&country=FR` returns `{id,country,indices:[]}` when no index is eligible. Each index includes `kind`, `tax`, `currency`, `median`, `samples`, `nSources`, `oldest` and `asOf`. It can include `q1` and `q3` when at least ten organizations are counted. The `oldest` and `asOf` fields give the dates of the oldest and newest observations included.
 
-| Nature | Valeur | Âge max. du relevé | Organisations min. | Embargo après approbation |
+| Observation | Value | Maximum observation age | Minimum organizations | Embargo after approval |
 |---|---|---|---|---|
-| Offre publique neuve HT | `new` | 14 j | 3 | 0 j |
-| Devis HT | `quote` | 90 j | 5 | 14 j |
-| Achat neuf réglé HT | `paid` | 180 j | 5 | 14 j |
-| Transaction d’occasion conclue | `used` | 365 j | 5 | 14 j |
+| Public offer for new equipment, excluding tax | `new` | 14 days | 3 | 0 days |
+| Quote excluding tax | `quote` | 90 days | 5 | 14 days |
+| Completed purchase of new equipment, excluding tax | `paid` | 180 days | 5 | 14 days |
+| Completed used equipment transaction | `used` | 365 days | 5 | 14 days |
 
-Les séries sont indépendantes par modèle, pays, nature, devise et fiscalité. Une organisation dispose d’un seul relevé, le plus récent dans la série. La médiane est calculée après exclusion des montants très éloignés de la médiane sur une échelle logarithmique. La tolérance est de 4,5 écarts absolus médians, bornée par des rapports de prix entre 2 et 4. Le seuil d’organisations s’applique après ce filtre. Les statistiques sont arrondies à trois chiffres significatifs au maximum. Il n’y a ni conversion de devise ni prix de transaction individuel exposé.
+Series are independent by model, country, observation type, currency and tax treatment. The newest observation per organization is eligible. The median is computed after excluding the amounts furthest from the median on a logarithmic scale. The tolerance is 4.5 median absolute deviations, bounded by price ratios of 2 and 4. The minimum number of organizations applies after filtering. Statistics are rounded to at most three significant figures. The service performs no currency conversion and exposes no individual transaction prices.
 
-Pour un site statique, `python3 server/oal.py export-prices --country FR > prix-fr.json` écrit `{country,generatedAt,items}` avec les mêmes données publiques par modèle, zéro ou plusieurs indices chacun. Générer ce fichier à nouveau pour appliquer la péremption des observations.
+To export a public price file for a static site, run `python3 server/oal.py export-prices --country FR > prices-fr.json`. This writes `{country,generatedAt,items}` with the same public data by model, including zero or more indices for each model. Regenerate the file to apply observation expiry.
 
-## Auto-hébergement
+## Self-hosting
 
 ```sh
 docker build -f server/Dockerfile -t openavlibrary .
@@ -63,7 +63,7 @@ docker run --name openavlibrary -p 127.0.0.1:8080:8080 -v oal-market:/var/lib/oa
 docker exec openavlibrary python server/oal.py --db /var/lib/oal/market.sqlite3 list
 ```
 
-Placer un proxy HTTPS devant le service depuis une adresse accessible à celui-ci. Préserver `Host`, limiter également le débit au niveau du proxy et désactiver ou expurger les journaux d’accès des liens `/api/contributions/<secret>`. La base et le volume de sauvegarde restent privés. Le service utilise une limite horaire globale et une limite par réseau d’origine. Pour distinguer les utilisateurs derrière le proxy, renseigner explicitement `serve --trusted-proxy ADRESSE_IP_DU_PROXY` et configurer le proxy pour **remplacer** `X-Real-IP` par l’adresse validée du client. Sans cette option, le serveur ignore cet en-tête et comptabilise le proxy comme une seule origine.
+Place an HTTPS reverse proxy in front of the service and use a backend address the proxy can reach. Preserve `Host`, rate-limit requests at the proxy and disable or redact access logs for `/api/contributions/<secret>`. Keep the database and backup volume private. The service enforces an hourly global limit and a limit per source network. To distinguish request sources behind the proxy, set `serve --trusted-proxy PROXY_IP_ADDRESS` and configure the proxy to **replace** `X-Real-IP` with the verified client address. Without that setting, the service ignores the header and counts the proxy as a single origin. This address is used for rate limiting. The site selects its language and market using browser preferences.
 
 ```sh
 python3 -m unittest discover -s server -v
