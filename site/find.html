@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Projector finder · Open AV Library</title>
+<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./calculator.css"><link rel="stylesheet" href="./find.css">
+<script type="module" src="./find.js"></script></head>
+<body>
+<header class="top" data-section="toolbox"></header>
+<main class="wrap finder">
+<div class="line"><h1 id="title"></h1><button class="button outline" id="share" disabled></button></div>
+<p role="alert" id="warning"></p>
+<div class="workspace">
+<form id="criteria"></form>
+<div id="output" hidden>
+<section id="compare"></section>
+<section id="results" tabindex="-1">
+<div class="line"><h2 id="count" aria-live="polite"></h2><div id="pages"></div></div>
+<div id="rows"></div>
+</section>
+</div>
+</div>
+</main></body></html>
