@@ -1,3 +1,4 @@
+import {openEquipment} from './equipment-picker.mjs'
 import {navigation,highlight} from './navigation.mjs'
 import {detailFields,dimensions,mountedCases} from './record.mjs'
 import {hasPlanningModel} from './planning.mjs'
@@ -394,21 +395,26 @@ function initializeCalculator() {
   normalizeCalculator()
 }
 
+let equipmentLists
 function normalizeCalculator() {
-  const bodies = rows.filter((item) => item.kind === 'projector')
-  const lenses = rows.filter((item) => item.kind === 'lens')
+  // Rendering the calculator (even a lock toggle) should not sort the full catalog again.
+  if(equipmentLists?.rows!==rows||equipmentLists.lang!==lang){
+    equipmentLists={rows,lang,bodies:sorted(rows.filter(item=>item.kind==='projector')),
+      lenses:sorted(rows.filter(item=>item.kind==='lens'))}
+  }
+  const {bodies,lenses}=equipmentLists
   if (calc.by === 'body') {
-    if (!bodies.some((item) => item.id === calc.body)) calc.body = bodies.find((body) => body.id === 'epson-eb-pu2220b')?.id ?? sorted(bodies)[0]?.id ?? ''
+    if (!bodies.some((item) => item.id === calc.body)) calc.body = bodies.find((body) => body.id === 'epson-eb-pu2220b')?.id ?? bodies[0]?.id ?? ''
     const available = sorted(linkedLenses(byId.get(calc.body)))
     if (!available.some((item) => item.id === calc.lens)) {
       calc.lens = available.find((item) => item.id === 'epson-elplm15')?.id ?? available[0]?.id ?? ''
     }
-    return { bodies: sorted(bodies), lenses: available }
+    return { bodies, lenses: available }
   }
-  if (!lenses.some((item) => item.id === calc.lens)) calc.lens = lenses.find((lens) => lens.id === 'epson-elplm15')?.id ?? sorted(lenses)[0]?.id ?? ''
+  if (!lenses.some((item) => item.id === calc.lens)) calc.lens = lenses.find((lens) => lens.id === 'epson-elplm15')?.id ?? lenses[0]?.id ?? ''
   const available = sorted(lensBodies.get(calc.lens) ?? [])
   if (!available.some((item) => item.id === calc.body)) calc.body = available.find((body) => body.id === 'epson-eb-pu2220b')?.id ?? available[0]?.id ?? ''
-  return { bodies: available, lenses: sorted(lenses) }
+  return { bodies: available, lenses }
 }
 
 const calcIcons = {
@@ -445,9 +451,9 @@ function renderCalculator() {
       clean(withLanguage(href('detail', current.id), lang, location.href)) + '" title="' + caption + '" aria-label="' + caption + '">' +
       calcIcon('record') + l('viewRecord') + '<span aria-hidden="true">↗</span></a>' : ''
     return '<div class="calc-device"><label class="calc-select">' + l(label) +
-      '<select name="' + key + '"' + (!items.length ? ' disabled' : '') + '>' +
-      (items.length ? items.map((item) => selectedOption(item.id, nameOf(item), calc[key])).join('') : selectedOption('', fallback, '')) +
-      '</select></label>' + record + '</div>'
+      '<button class="calc-find" name="' + key + '" type="button" aria-haspopup="dialog" value="' + clean(calc[key]) + '"' +
+      (!items.length ? ' disabled' : '') + '><span>' + clean(current ? nameOf(current) : fallback) +
+      '</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5"/></svg></button></label>' + record + '</div>'
   }
   const modes=outputs(byId.get(calc.body))
   if(!modes.some(r=>r.join('x')===calc.mode))calc.mode=modes[0]?.join('x')||''
@@ -480,6 +486,22 @@ function renderCalculator() {
       '</h2><span class="calc-status" id="calc-shift-status"></span></div><canvas aria-hidden="true" id="calc-shift-diagram"></canvas>' +
       '<div id="calc-shift-caption" class="calc-hint"></div></section>' +
       '<details class="calc-card calc-method"><summary>' + l('calcReferences') + '</summary><div id="calc-details"></div></details></div></div>') + '</div>'
+  for (const button of page.querySelectorAll('.calc-find')) {
+    const key=button.name
+    button.onclick=()=>openEquipment({
+      key, items:key==='body'?choices.bodies:choices.lenses,
+      partner:key===calc.by?null:byId.get(calc[calc.by]),
+      calc,lang,l,n,clean,lensBodies,
+      choose(id,body,mode){
+        const previous=calc.body
+        calc[key]=id
+        if(body)calc.body=body
+        if(mode||calc.body!==previous||(key==='lens'&&calc.by==='lens'&&!byId.get(previous)?.lenses?.includes(id)))calc.mode=mode||''
+        renderCalculator()
+        $('#calc-form [name="'+key+'"]').focus({preventScroll:true})
+      }
+    })
+  }
   renderCalculatorOutput()
 }
 
@@ -707,6 +729,7 @@ async function submitContribution(event) {
 }
 
 function render() {
+  $('dialog.equipment-picker[open]')?.close()
   highlight(route.page==='calculator'?'toolbox':route.page==='detail'?'catalog':route.page)
   for (const page of pages) $('#' + page + '-page').hidden = page !== route.page
   if (route.page === 'detail') {
@@ -838,7 +861,6 @@ $('#main').addEventListener('change', (event) => {
   const field = event.target
   if (field.closest('#contribution-form')) draft = { id: route.id, ...Object.fromEntries(new FormData(field.form)) }
   if (!field.closest('#calc-form') || field.tagName !== 'SELECT') return
-  if(field.name==='body')calc.mode=''
   calc[field.name] = field.value
   renderCalculator()
   $('#calc-form [name="' + field.name + '"]').focus({ preventScroll: true })
