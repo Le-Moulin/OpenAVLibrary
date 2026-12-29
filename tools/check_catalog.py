@@ -187,7 +187,7 @@ def check(rows):
                 valid = positive if field in ("size","viewingAngle") else number
                 n = 2 if field in ("fixedShift","viewingAngle") else 3
                 need(vector(row[field], n, valid), f"invalid {field}")
-        for field in ("throwDistance","diagonalRange"):
+        for field in ("throwDistance","wideThrowDistance","diagonalRange"):
             if field in row:
                 v = row[field]
                 need(vector(v,2) and v[0] <= v[1], f"invalid {field}")

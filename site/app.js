@@ -637,8 +637,14 @@ function installationNote(ref){
     [tr('Bas de l’image au-dessus du support','Image bottom above support','Base de imagen sobre la mesa','Bildunterkante über Tisch'),ref.bottomMm],
     [tr('Façade–écran','Front to screen','Frontal a pantalla','Front–Leinwand'),ref.frontMm]
   ].map(([label,mm])=>'<li>'+label+' · '+mm.join(' ± ')+' mm</li>').join(''):''
-  return '<div class="calc-hint focus-limit">'+external(ref.source,title)+' · '+note+
-    (dimensions?'<ul>'+dimensions+'</ul>':' '+tr('Diagonales horizontales documentées','Landscape sizes','Diagonales en horizontal','Querformat')+' · '+ref.sizes.join('″, ')+'″')+'</div>'
+  const widthLabel=tr('Largeur publiée','Published width','Ancho publicado','Dokumentierte Breite')
+  const controls=calc.orientation==='landscape'
+    ? '<div class="placement-widths"><span>'+widthLabel+'</span>'+ref.sizes.map(({diagonalIn,widthMm})=>
+        '<button type="button" class="chip" data-panel-width="'+widthMm+'" aria-pressed="'+(ref.diagonalIn===diagonalIn)+'"'+
+        (calc.lock==='width'?' disabled':'')+'>'+diagonalIn+'″ · '+n(widthMm)+' mm</button>').join('')+'</div>'
+    : '<p>'+tr('Table disponible en paysage.','Table available in landscape.','Tabla disponible en horizontal.','Tabelle nur im Querformat.')+'</p>'
+  return '<div class="calc-hint focus-limit">'+external(ref.source,title)+' · '+note+controls+
+    (dimensions?'<ul aria-live="polite">'+dimensions+'</ul>':'')+'</div>'
 }
 
 function rangeValue(array, units, factor = 1) {
@@ -1023,6 +1029,13 @@ $('#main').addEventListener('click', async (event) => {
       setCalcText(share.querySelector('span'), l('copied'))
       setCalcText($('#calc-share-status'), l('copied'))
     } catch { location.hash = share.hash }
+    return
+  }
+  const widthChoice=event.target.closest('button[data-panel-width]')
+  if(widthChoice && calc.lock!=='width' && calc.orientation==='landscape'){
+    const mm=Number(widthChoice.dataset.panelWidth)
+    applyCalcInput('width',mm/1000)
+    $('#calc-results button[data-panel-width="'+mm+'"]')?.focus({preventScroll:true})
     return
   }
   const action = event.target.closest('[data-calc-action]')

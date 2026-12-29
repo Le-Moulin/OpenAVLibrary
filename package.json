@@ -1,6 +1,6 @@
 {
   "name": "@le-moulin/open-av-library",
-  "version": "0.9.0-rc.1",
+  "version": "0.9.0-rc.2",
   "description": "Portable open audiovisual equipment data and lookup helpers",
   "license": "(CC0-1.0 AND Apache-2.0)",
   "type": "module",

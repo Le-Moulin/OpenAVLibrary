@@ -153,3 +153,7 @@ body:has(.equipment-picker[open]) {overflow:hidden}
 }
 #alternatives:not([hidden]){display:inline-block;margin-top:12px}
 @media(max-height:570px){.equipment-tools{max-height:36dvh;overflow-y:auto}.equipment-head{padding-top:6px}.equipment-bar{padding-block:3px}}
+.placement-widths{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px;color:var(--ink)}
+.placement-widths span{flex-basis:100%}
+.placement-widths .chip{min-height:40px;font-size:12px;padding:6px 9px}
+.placement-widths .chip[aria-pressed=true]{color:var(--violet-dark);background:var(--pale);border-color:currentColor}

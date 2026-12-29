@@ -69,10 +69,11 @@ const tabletopRows = [
 function placementReference(body,orientation,width){
   if(!['appotronics-al-uh535a','appotronics-al-uk535a'].includes(body.id))return
   const source='https://en.appotronics.com/uploads/soft/20250122/U-series-1737535272.pdf#page=4'
-  const rows=tabletopRows.filter(([size])=>inside(size,body.diagonalRange))
+  const bounds=body.id==='appotronics-al-uh535a'?[80,120]:[100,150]
+  const rows=tabletopRows.filter(([size])=>inside(size,bounds))
   const row=orientation==='landscape'&&rows.find(([size,w])=>
     Math.abs(width*1000-w)<=.5||Math.abs(width-size*.0254*16/Math.hypot(16,9))<1e-6)
-  const base={source,orientation:'landscape',sizes:rows.map(r=>r[0])}
+  const base={source,orientation:'landscape',sizes:rows.map(r=>({diagonalIn:r[0],widthMm:r[1]}))}
   if(!row)return base
   const [diagonalIn,widthMm,a,da,b,db,c,dc]=row
   return {...base,diagonalIn,widthMm,lensMm:[a,da],bottomMm:[b,db],frontMm:[c,dc]}

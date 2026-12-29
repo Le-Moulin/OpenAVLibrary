@@ -153,6 +153,7 @@ export const labels = {
   displayTechnology: ['Technologie', 'Technology', "Tecnología de imagen", "Bildtechnologie"],
   opticalZoom: ['Zoom optique', 'Optical zoom', "Zoom óptico", "Optischer Zoom"],
   throwRange: ['Rapport de projection', 'Throw ratio', "Relación de proyección", "Projektionsverhältnis"],
+  wideThrowDistance: ['Recul au grand-angle', 'Wide-end throw', 'Distancia en gran angular', 'Abstand bei Weitwinkel'],
   throwDistance: ['Distance publiée', 'Published distance', "Distancia publicada", "Veröffentlichte Projektionsdistanz"],
   diagonalRange: ['Diagonale publiée', 'Published diagonal', "Diagonal publicada", "Veröffentlichte Bilddiagonale"],
   shiftH: ['Décentrement horizontal', 'Horizontal lens shift', "Desplazamiento horizontal de lente", "Horizontale Objektivverschiebung"],

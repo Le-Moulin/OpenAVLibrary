@@ -51,7 +51,7 @@ def build(verify):
     files["hardware.json"]=encode(rows)
     frames=encode(accessories)
     manifest={"extensions":{"accessories.json":{"records":len(accessories),"sha256":hashlib.sha256(frames).hexdigest()}},
-        "format":"oavl-1","version":"0.9.0-rc.1","license":"CC0-1.0","records":len(rows),
+        "format":"oavl-1","version":"0.9.0-rc.2","license":"CC0-1.0","records":len(rows),
         "sha256":{k:hashlib.sha256(v).hexdigest() for k,v in files.items()}}
     systems=out/"systems.json"
     modules=read(systems)
