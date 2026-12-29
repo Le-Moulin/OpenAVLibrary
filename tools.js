@@ -1,4 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
+import {preview} from './tool-art.mjs'
+import {projects,directoryGroups} from './directory.mjs'
 import './navigation.mjs'
 import {localPreferences,localString,mountLanguage,withLanguage} from './locale.mjs'
 import {t as shared} from './i18n.js'
@@ -12,27 +14,53 @@ for(const a of document.querySelectorAll('main a[href^="./"]'))a.href=url(a.href
 mountLanguage($('language'),lang,(_,next)=>location.assign(next))
 $('title').textContent=t('Outils du catalogue','Catalogue tools','Herramientas del catálogo','Katalogwerkzeuge')
 document.title=$('title').textContent+' · Open AV Library'
-$('mission').textContent=t('Vérifiez une configuration à partir des fiches techniques. Pour concevoir une installation complète, passez aux logiciels spécialisés.','Check a setup against equipment records. Use specialist software for complete installation design.','Comprueba una configuración con las fichas técnicas. Usa software especializado para diseñar instalaciones completas.','Konfigurationen anhand von Gerätedaten prüfen. Für die vollständige Planung empfiehlt sich Fachsoftware.')
-function row(parent,name,description,href,label){
- const div=document.createElement('div')
- div.className='entry'
- for(const [tag,value] of [['strong',name],['span',description],['a',label]]){
-   const el=document.createElement(tag)
-   el.textContent=value
-   if(tag==='a')el.href=href.startsWith('./')?url(href):href
-   div.append(el)
+function card(key,href,title,description,action,tag){
+ const a=document.createElement('a')
+ a.className='tool '+key
+ a.href=url(href)
+ a.innerHTML='<div class="art">'+preview(key)+'</div><div class="copy"><h2></h2><p></p><span class="launch"></span></div>'
+ a.querySelector('h2').textContent=title
+ a.querySelector('p').textContent=description
+ a.querySelector('.launch').textContent=action+' →'
+ if(tag){
+   const badge=document.createElement('span')
+   badge.className='badge'
+   badge.textContent=tag
+   a.querySelector('.art').append(badge)
  }
- $(parent).append(div)
+ $('utilities').append(a)
 }
-const open=t('Ouvrir →','Open →','Abrir →','Öffnen →')
-row('utilities',shared('calculator',lang),t('Recul, zoom, décentrement et pixels sur une surface plane.','Throw, zoom, shift and pixels on a flat screen.','Distancia, zoom, desplazamiento y píxeles en pantalla plana.','Abstand, Zoom, Shift und Pixel auf einer ebenen Fläche.'),'./#calculator',open)
-row('utilities',shared('systems',lang),t('Prototype · 7 modèles. Comptez les unités et reliez les prises. Format et débit à confirmer.','Prototype · 7 models. Count rack units and connect sockets. Verify format and data rate separately.','Prototipo · 7 modelos. Cuenta unidades y conecta tomas. Comprueba formato y velocidad.','Prototyp · 7 Modelle. Höheneinheiten zählen und Buchsen verbinden. Format und Datenrate separat prüfen.'),'./rack.html',open)
-row('utilities',shared('market',lang),t('Consultez les observations disponibles par marché.','Check available observations by market.','Consulta los datos disponibles por mercado.','Verfügbare Marktdaten prüfen.'),'./market.html',open)
-$('external').textContent=t('Logiciels libres complémentaires','Related open-source software','Software libre complementario','Ergänzende freie Software')
-$('explain').textContent=t('OAVL produit les fichiers à importer dans ces logiciels. Une intégration directe demande une preuve publiée par le projet.','OAVL provides files for import into these tools. Direct use requires published evidence from the project.','OAVL crea archivos para importar en estos programas. El uso directo requiere pruebas publicadas por el proyecto.','OAVL liefert Importdateien für diese Programme. Für eine direkte Integration ist ein öffentlicher Nachweis des Projekts erforderlich.')
-const guide=t('Mode d’emploi','Instructions','Instrucciones','Anleitung')
-row('list','Blend Calc · MIT',t('Export JSON · Recouvrement de plusieurs images sur écran plat ou courbe.','JSON export · Blend multiple images on flat or curved screens.','Exportación JSON · Solapar imágenes en pantallas planas o curvas.','JSON-Export · Überblendung auf flachen oder gekrümmten Flächen.'),'https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/blend-calc.md',guide)
-row('list','LED Wall Configurator · Apache-2.0',t('Export par dalle · Composez un mur et numérotez les panneaux.','Panel export · Lay out a wall and number the panels.','Exportación por panel · Diseña una pared y numera los paneles.','Modulexport · Wand planen und Module nummerieren.'),'https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/resources.md#projection-and-led-walls',guide)
+card('projection','./#calculator',
+ t('Calculateur de projection','Projection calculator','Calculadora de proyección','Projektionsrechner'),
+ t('Choisissez une optique et vérifiez le recul et le décentrement disponibles.','Choose a lens and check throw distance and available shift.','Elige una óptica y comprueba la distancia y el desplazamiento disponible.','Objektiv auswählen, Abstand und verfügbaren Lens-Shift prüfen.'),
+ t('Calculer le recul','Calculate throw','Calcular la distancia','Abstand berechnen'))
+card('rack','./rack.html',shared('systems',lang),
+ t('Assemblez un rack, reliez les prises et exportez votre liste de câbles.','Assemble a rack, connect sockets and export a cable list.','Monta un rack, conecta las tomas y exporta la lista de cables.','Rack bestücken, Buchsen verbinden und Kabelliste exportieren.'),
+ t('Configurer un rack','Build a rack','Configurar un rack','Rack planen'),t('Prototype','Prototype','Prototipo','Prototyp'))
+card('market','./market.html',
+ t('Repères de prix','Price reference','Referencias de precios','Preisübersicht'),
+ t('Recherchez un modèle et consultez les prix relevés dans votre pays.','Find a model and check reported prices in your country.','Busca un modelo y consulta los precios registrados en tu país.','Modell suchen und gemeldete Preise in Ihrem Land prüfen.'),
+ t('Consulter les prix','Check prices','Consultar precios','Preise ansehen'))
+$('external').textContent=t('Logiciels complémentaires','Related software','Software complementario','Ergänzende Software')
+for(const {mode,items} of directoryGroups(projects)){
+ const h=document.createElement('h3')
+ h.textContent=mode==='direct'?t('Utilisent OAVL','Built with OAVL','Usan OAVL','Mit OAVL entwickelt'):t('Compatibles avec les exports OAVL','Compatible with OAVL exports','Compatibles con las exportaciones de OAVL','Import von OAVL-Dateien')
+ $('list').append(h)
+ for(const project of items){
+   const row=document.createElement('div')
+   row.className='entry'
+   const name=document.createElement('strong'),license=document.createElement('small'),desc=document.createElement('span'),link=document.createElement('a')
+   name.textContent=project.name
+   license.textContent=project.license
+   name.append(license)
+   desc.textContent=localString(project.description,lang)
+   link.href=project.guide
+   link.textContent=t('Mode d’emploi','Instructions','Instrucciones','Anleitung')+' ↗'
+   link.setAttribute('aria-label',link.textContent+' · '+project.name)
+   row.append(name,desc,link)
+   $('list').append(row)
+ }
+}
 $('suggest').textContent=t('Proposer un projet sur GitHub ↗','Submit a project on GitHub ↗','Proponer un proyecto en GitHub ↗','Projekt auf GitHub vorschlagen ↗')
 $('rules').textContent=t('Critères de référencement','Listing criteria','Criterios de inclusión','Aufnahmekriterien')
 $('help').textContent=t('Enrichir la bibliothèque','Improve the library','Mejorar la biblioteca','Bibliothek ergänzen')
