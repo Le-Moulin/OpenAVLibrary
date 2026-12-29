@@ -54,6 +54,30 @@ function shiftProfile(body, lens, pair, x, y, orientation) {
   }
 }
 
+// Appotronics U series installation drawing, p. 4, upright only.
+// Diagonal in inches, image width, A lens to screen, B image bottom above
+// supporting surface and C front to screen, each distance and ± value in mm.
+// The nominal 0.25 ratio is inconsistent with A. Never infer a zoom span
+// from manufacturing tolerances or interpolate an undocumented throw.
+const tabletopRows = [
+  [80,1771,395,12,304,16,56,12],
+  [90,1992,451,14,332,18,112,14],
+  [100,2214,496,15,360,20,157,15],
+  [120,2657,606,18,415,24,267,18],
+  [150,3321,761,22,498,30,422,22]
+]
+function placementReference(body,orientation,width){
+  if(!['appotronics-al-uh535a','appotronics-al-uk535a'].includes(body.id))return
+  const source='https://en.appotronics.com/uploads/soft/20250122/U-series-1737535272.pdf#page=4'
+  const rows=tabletopRows.filter(([size])=>inside(size,body.diagonalRange))
+  const row=orientation==='landscape'&&rows.find(([size,w])=>
+    Math.abs(width*1000-w)<=.5||Math.abs(width-size*.0254*16/Math.hypot(16,9))<1e-6)
+  const base={source,orientation:'landscape',sizes:rows.map(r=>r[0])}
+  if(!row)return base
+  const [diagonalIn,widthMm,a,da,b,db,c,dc]=row
+  return {...base,diagonalIn,widthMm,lensMm:[a,da],bottomMm:[b,db],frontMm:[c,dc]}
+}
+
 function projectionModel(body, lens, charts, orientation, width) {
   if (!compatible(body, lens)) return null
   const optic = lens || body
@@ -65,7 +89,8 @@ function projectionModel(body, lens, charts, orientation, width) {
   const diagonal = width > 0 && inchesPerMetre ? width * inchesPerMetre : undefined
   const diagonalLimits = [pair?.diagonalRange, optic.diagonalRange, body.diagonalRange].find(positiveRange)
   const distanceLimits = [pair?.throwDistance, optic.throwDistance, lens ? undefined : body.throwDistance].find(positiveRange)
-  const ratio = [pair?.throwRange, optic.throwRange].find(positiveRange)
+  const placement = !lens && placementReference(body,orientation,width)
+  const ratio = placement ? undefined : [pair?.throwRange, optic.throwRange].find(positiveRange)
   let chart = chartFor(body, lens, charts)
   const alongWidth = (rule, w) => rule[0] * w + rule[1]
   function rulesFor(chart) {
@@ -77,7 +102,7 @@ function projectionModel(body, lens, charts, orientation, width) {
     chart = undefined
     rules = rulesFor(chart)
   }
-  return { optic, pair, aspect, nativeScale, diagonal, diagonalLimits, distanceLimits, inchesPerMetre, ratio, chart, rules }
+  return { placement, optic, pair, aspect, nativeScale, diagonal, diagonalLimits, distanceLimits, inchesPerMetre, ratio, chart, rules }
 }
 
 /** Solve against the same wide and tele equations used by evaluate. Zoom is 0–1 from wide to tele. */
@@ -98,6 +123,7 @@ export function evaluate(body, lens, charts, { distance, width, x = 0, y = 0, ef
   const model = projectionModel(body, lens, charts, orientation, width)
   if (!model) return null
   const { optic, pair, aspect, nativeScale, diagonal, diagonalLimits, distanceLimits, inchesPerMetre, ratio, chart, rules } = model
+  const placement=model.placement
   const dimOK = Number.isFinite(width) && width > 0 && Number.isFinite(distance) && distance > 0
   const rawDistance = rules && width > 0 ? rules.map(([m, b]) => m * width + b) : undefined
   const clipped = rawDistance && distanceLimits
@@ -114,12 +140,12 @@ export function evaluate(body, lens, charts, { distance, width, x = 0, y = 0, ef
     else widthRange[1] = Math.max(...widthRange)
   }
   const invalidDistance = distanceLimits && distance > 0 && !inside(distance, distanceLimits)
-  const invalidWidth = diagonalLimits && diagonal && !inside(diagonal, diagonalLimits)
+  const invalidWidth = !placement?.diagonalIn && diagonalLimits && diagonal && !inside(diagonal, diagonalLimits)
   const zoom = !dimOK ? 'dimensions' : invalidDistance ? 'distance' : invalidWidth ? 'diagonal' : noThrow ? 'distance' : !distanceRange ? 'unknown' :
     inside(distance, distanceRange) ? 'fit' : distance < distanceRange[0] ? 'near' : 'far'
   const zoomSpan = rawDistance ? rawDistance[1] - rawDistance[0] : undefined
   const zoomPosition = zoomSpan > 1e-7 && dimOK ? (distance - rawDistance[0]) / zoomSpan : undefined
-  const fixedZoom = rules && rules[0][0] === rules[1][0] && rules[0][1] === rules[1][1]
+  const fixedZoom = !!placement || rules && rules[0][0] === rules[1][0] && rules[0][1] === rules[1][1]
   const shift = shiftProfile(body, lens, pair, x, y, orientation)
   const nativeFixedShift = pair?.fixedShift ?? optic.fixedShift ?? (lens ? undefined : body.fixedShift)
   const fixedShift = orientation === 'portrait' && validPair(nativeFixedShift) ? rotate(nativeFixedShift) : nativeFixedShift
@@ -133,6 +159,7 @@ export function evaluate(body, lens, charts, { distance, width, x = 0, y = 0, ef
   const lux = !['LED','center'].includes(lumensBasis) && area && Number.isFinite(publishedFlux) && Number.isFinite(efficiency)
     ? publishedFlux * efficiency / area : undefined
   return {
+    ...(placement ? {placement} : {}),
     chart, mechanical: !!distanceLimits, ratio, distanceRange, widthRange, distanceLimits, diagonalLimits,
     ...(noThrow ? { noThrow: true } : {}),
     zoom, zoomPosition, fixedZoom, shift, fixedShift, height, area, diagonal, resolution, publishedFlux, lumensBasis, referenceFlux, lux,

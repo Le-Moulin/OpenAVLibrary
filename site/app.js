@@ -627,6 +627,20 @@ function renderCalculator() {
   renderCalculatorOutput()
 }
 
+function installationNote(ref){
+  if(!ref)return ''
+  const tr=(...labels)=>localString(labels,lang)
+  const title=tr('Pose sur table · p. 4','Tabletop setup · p. 4','Montaje en mesa · pág. 4','Tischaufstellung · S. 4')
+  const note=tr('Le rapport nominal diffère du plan.','The nominal ratio differs from the drawing.','La relación nominal difiere del plano.','Der Nennwert weicht vom Plan ab.')
+  const dimensions=ref.lensMm ? [
+    [tr('Objectif–écran','Lens to screen','Objetivo a pantalla','Objektiv–Leinwand'),ref.lensMm],
+    [tr('Bas de l’image au-dessus du support','Image bottom above support','Base de imagen sobre la mesa','Bildunterkante über Tisch'),ref.bottomMm],
+    [tr('Façade–écran','Front to screen','Frontal a pantalla','Front–Leinwand'),ref.frontMm]
+  ].map(([label,mm])=>'<li>'+label+' · '+mm.join(' ± ')+' mm</li>').join(''):''
+  return '<div class="calc-hint focus-limit">'+external(ref.source,title)+' · '+note+
+    (dimensions?'<ul>'+dimensions+'</ul>':' '+tr('Diagonales horizontales documentées','Landscape sizes','Diagonales en horizontal','Querformat')+' · '+ref.sizes.join('″, ')+'″')+'</div>'
+}
+
 function rangeValue(array, units, factor = 1) {
   return array && array[0] > array[1] + 1e-6 ? l('nonePossible') : range(array, units, factor)
 }
@@ -721,7 +735,7 @@ function renderCalculatorOutput(refreshZoom = false) {
     reading('calcDiagonal', unit(Math.round(result.diagonal), l('inches'))) +
     reading('calcLux', unit(Math.round(result.lux), 'lx')) + '</dl>' +
     (px?'<dl class="calc-readings">'+reading('resolutionShort',working)+reading('density',unit(px.ppm,'px/m'))+reading('projectedPitch',unit(px.mm,'mm'))+'</dl>':'')+
-    (px&&calc.mode!==body.resolution.join('x')?'<p class="calc-hint">'+l('modeHint')+'</p>':'')+pixelLink()+caution
+    (px&&calc.mode!==body.resolution.join('x')?'<p class="calc-hint">'+l('modeHint')+'</p>':'')+pixelLink()+caution+installationNote(result.placement)
   $('#calc-shift-caption').hidden=!result?.shift.limits
   $('#calc-shift-diagram').hidden=!result?.shift.limits
   $('#calc-shift-caption').textContent = result?.shift.polygon && !result.shift.locked
