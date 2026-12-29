@@ -52,3 +52,11 @@ Use `resources/list` and `resources/templates/list` to discover resources, and `
 Check JSON-RPC `error` first, then tool result `isError` for invalid arguments or unresolved equipment and pairings. Examples include `-32602` for malformed RPC parameters or an unknown tool, `-32002` for an unavailable resource or an uninitialized local connection, and `-32700` for unparseable JSON. The remote transport can return HTTP `403` for a rejected origin, `405` for a method other than POST or OPTIONS, `406` for an incompatible Accept header, `413` for an oversized body and `415` for a non-JSON content type.
 
 Run `node --test tools/mcp.test.mjs` from the checkout to verify the local catalogue and protocol code. For embedding the handler, see the [repository MCP documentation](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/mcp.md).
+
+## Interactive projection result {#widget}
+
+In a client with MCP Apps support, including compatible ChatGPT sessions, `calculate_projection` can display a card. Switch between metres and feet or expand the optical limits. Check zoom and shift separately. An unverified value needs confirmation from the manufacturer.
+
+Open `calculatorUrl` to adjust the same inputs in the public calculator. Positive shift goes right and up, including in portrait. The optional `mode` uses the device raster before rotation, such as `2560x1600`, and changes pixel density only. If a dimension in metres or an absolute percentage reaches 100000, `calculatorLinkWarning` explains why the calculator cannot restore it.
+
+Use `libraryUrl` for equipment pages. Clients without a card receive the same links in the JSON and text. The links use the current public catalogue.

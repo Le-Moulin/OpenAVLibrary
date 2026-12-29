@@ -1,3 +1,4 @@
+import {assistantButton,ask} from './assistant.mjs'
 import {openEquipment} from './equipment-picker.mjs'
 import {navigation,highlight} from './navigation.mjs'
 import {detailFields,dimensions,mountedCases} from './record.mjs'
@@ -94,6 +95,9 @@ function updateShell() {
     render()
   })
   $('#market-link').href = marketHref()
+  const bar=$('.library-tools')
+  bar.querySelector('[data-assistant]')?.remove()
+  bar.insertAdjacentHTML('beforeend',assistantButton(lang))
   for(const a of document.querySelectorAll('a[data-localized-link]'))a.href=withLanguage(a.href,lang)
   for (const element of document.querySelectorAll('[data-text]')) element.textContent = l(element.dataset.text)
   for (const element of document.querySelectorAll('[data-placeholder]')) element.placeholder = l(element.dataset.placeholder)
@@ -335,7 +339,7 @@ function renderDetail() {
     (envelope ? '<div data-envelope></div>' : '')+
     '<div class="panel product-tools"><a href="'+marketHref(item)+'">'+l('relatedPrice')+' →</a>'+
     (/^panasonic-pt-r(q25|q18|z24|z17)k$/.test(item.id)?'<a href="./rack.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('systems')+' →</a>':'')+
-    '<a href="./media.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('studio')+' →</a></div>'+
+    '<a href="./media.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('studio')+' →</a>'+assistantButton(lang)+'</div>'+
     '<div class="panel"><h2>' + l('sources') + '</h2>' +
     sourceList([['product', item.url],['makerPhotos',item.photoPage], ['signalSource',item.inputSource], ['specSource', item.source], ['geomSource', item.geometrySource],
       ['shiftSource', item.shiftSource], ['chartSource', chart?.source], [item.cadScope==='assembly'?'mountedPlan':'cadSource',item.modelFiles?.some(f=>f.url===item.cadUrl)?null:item.cadUrl],['mountedPlan',item.mountSource],['matchingSource',item.compatibilitySource]]) +
@@ -461,7 +465,7 @@ function renderCalculator() {
   const chooseBody = selects('body', 'pickBody', choices.bodies, l('noPair'))
   const chooseLens = selects('lens', 'pickLens', choices.lenses, byId.get(calc.body)?.lenses?.length ? l('unlisted') : l('fixed'))
   page.innerHTML = '<div class="inner-page calc-workspace"><div class="calc-title"><h1>' + l('calcTitle') +
-    '</h1><a id="calc-share" class="button outline" hidden>' + calcIcon('link') + '<span>' + l('copyCalc') +
+    '</h1>'+assistantButton(lang)+'<a id="calc-share" class="button outline" hidden>' + calcIcon('link') + '<span>' + l('copyCalc') +
     '</span></a><span id="calc-share-status" class="sr" role="status"></span></div>' +
     (loadStatus !== 'ready' ? empty(loadStatus, loadStatus === 'loadError') :
       '<div class="calc-layout"><form id="calc-form" class="calc-card">' +
@@ -815,6 +819,14 @@ $('#more').addEventListener('click', () => {
   renderResults()
 })
 $('#main').addEventListener('click', async (event) => {
+  if(event.target.closest('[data-assistant]')){
+    const context=route.page==='calculator'?{calc,item:byId.get(calc.body),lensName:byId.get(calc.lens)?.model}
+      :route.page==='detail'?{item:byId.get(route.id)}
+      :{filters:[state.family==='all'?'':labelFor(state.family),state.brand,state.query,
+        ...[...document.querySelectorAll('.rail input:checked')].map(e=>e.parentElement.textContent.trim())]}
+    ask(lang,context)
+    return
+  }
   const shortLink=event.target.closest('#short-link')
   if(shortLink&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey){
     event.preventDefault()

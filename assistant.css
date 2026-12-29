@@ -1,0 +1,33 @@
+.ask-agent{display:inline-flex;gap:6px;align-items:center;font-size:13px;font-weight:500;line-height:1.5;color:var(--soft);background:none;border:none;padding:0}
+.ask-agent:hover,.agent-dialog summary:hover{color:var(--violet-dark)}
+.library-tools .ask-agent{margin-left:auto}
+.calc-title .ask-agent{margin-left:auto;min-height:36px}
+.product-tools .ask-agent{padding:11px 0;border-top:1px solid var(--line)}
+.agent-dialog{width:min(510px,calc(100% - 24px));max-height:90dvh;padding:23px;border:1px solid var(--line);border-radius:12px;color:var(--ink);box-shadow:0 12px 50px #12233420}
+.agent-dialog::backdrop{background:#0b152866}
+.agent-top,.agent-endpoint{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.agent-top h2{margin:0;font-size:20px;letter-spacing:-.03em}
+.agent-top button{background:none;border:0;color:var(--soft);font-size:24px;padding:0 5px}
+.agent-dialog textarea{display:block;width:100%;margin:16px 0 12px;padding:12px;line-height:1.55;resize:vertical;min-height:168px;background:#f8fafc;overflow-wrap:anywhere}
+.agent-dialog p,.agent-status{color:var(--soft);font-size:13px;margin:10px 0 0}
+.agent-dialog details{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}
+.agent-dialog summary{cursor:pointer;font-weight:550}
+.agent-endpoint{margin:14px 0}
+.agent-endpoint input{flex:1;font-family:var(--mono);font-size:12px;min-width:0}
+.agent-status:empty{display:none}
+@media(max-width:680px){
+ .library-tools .ask-agent{margin-left:0}
+ .calc-title{flex-wrap:wrap;gap:6px}
+ .calc-title h1{width:100%}
+ .calc-title .ask-agent{margin:0}
+ .agent-dialog{padding:16px}
+ .agent-dialog textarea{font-size:16px;min-height:200px}
+ .agent-endpoint{align-items:stretch;flex-direction:column}
+}
+.connect-mcp{border:1px solid var(--line);border-radius:8px;padding:20px;margin-block:18px 24px}
+.connect-mcp h2{margin:0}
+.connect-mcp .agent-endpoint input{font-size:14px}
+.connect-links{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;font-size:13px}
+.connect-links .ask-agent{color:var(--violet-dark);font-weight:600}
+.connect-links a{text-decoration:none}
+.connect-links a:hover,.connect-links .ask-agent:hover{text-decoration:underline}

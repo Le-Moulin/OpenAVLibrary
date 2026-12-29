@@ -52,3 +52,11 @@ Mit `resources/list` und `resources/templates/list` ermitteln Sie verfügbare Re
 Prüfen Sie zuerst `error` in JSON-RPC und dann `isError` im Werkzeugergebnis, um ungültige Angaben oder unbekannte Geräte und Kombinationen zu erkennen. Beispiele sind `-32602` für fehlerhafte RPC-Parameter oder ein unbekanntes Werkzeug, `-32002` für eine nicht verfügbare Ressource oder eine nicht initialisierte lokale Verbindung und `-32700` für nicht lesbares JSON. Der Remote-Transport kann HTTP `403` bei abgelehntem Ursprung, `405` bei Methoden außer POST und OPTIONS, `406` bei einem inkompatiblen Accept-Header, `413` bei zu großem Inhalt und `415` bei einem nicht unterstützten Inhaltstyp zurückgeben.
 
 Führen Sie im lokalen Repository `node --test tools/mcp.test.mjs` aus, um den lokalen Katalog und den Protokollcode zu prüfen. Details zum Einbinden des Handlers stehen in der [MCP-Dokumentation im Repository](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/mcp.md).
+
+## Interaktives Projektionsergebnis {#widget}
+
+In Clients mit Unterstützung für MCP Apps, darunter auch einige ChatGPT-Sitzungen, kann `calculate_projection` eine Karte anzeigen. Wechseln Sie zwischen Metern und Fuß oder klappen Sie die optischen Grenzen auf. Prüfen Sie Zoom und Objektivversatz getrennt. Lassen Sie ungeprüfte Werte vom Hersteller bestätigen.
+
+Öffnen Sie `calculatorUrl`, um dieselben Einstellungen im öffentlichen Rechner anzupassen. Ein positiver Versatz weist nach rechts und oben, auch im Hochformat. Der optionale Parameter `mode` verwendet die Geräteauflösung vor der Drehung, etwa `2560x1600`. Er ändert nur die Pixeldichte. Erreicht ein Maß in Metern oder der Betrag eines Prozentwerts 100000, erklärt `calculatorLinkWarning`, warum der Rechner diesen Wert nicht übernehmen kann.
+
+Mit `libraryUrl` öffnen Sie die Geräteseiten. Clients ohne Karte erhalten dieselben Links im JSON und im Text. Die Links verwenden den aktuellen öffentlichen Katalog.

@@ -15,11 +15,18 @@ li{padding-block:5px}
 ul{padding-inline-start:18px}
 </style>
 <script type="module" src="./api.js"></script>
+<link rel="stylesheet" href="./assistant.css">
 </head>
 <body>
 <header class="top" data-section="developers"></header>
 <main>
 <h1>API &amp; MCP</h1>
+<section class="connect-mcp">
+<h2 data-i="assistantSetup"></h2>
+<p data-i="remoteSetup"></p>
+<div class="agent-endpoint"><input id="endpoint" aria-label="MCP" readonly value="https://api.openavlibrary.org/mcp"><button class="button" type="button" id="copyEndpoint" data-i="copyAddress"></button></div>
+<div class="connect-links"><span id="example"></span><a href="./docs.html#mcp/widget" data-i="widget" data-localized-link></a><a href="./docs.html#mcp/local" data-i="localSetup" data-localized-link></a></div>
+</section>
 <p><a href="./docs.html#api" data-i="httpGuide" data-localized-link>HTTP guide</a> · <a href="./docs.html#mcp" data-i="mcpGuide" data-localized-link>MCP guide</a></p>
 <p data-i="publicReads">Public reads without a key. For bulk integration, download the data or run the local server.</p>
 <h2>HTTP · JSON</h2><p><a href="./openapi.json">OpenAPI 3.1</a></p>
@@ -29,10 +36,6 @@ ul{padding-inline-start:18px}
 <li><a href="https://api.openavlibrary.org/v1/equipment/epson-elpmb59/compatibility" data-i="frameCompatibility">List compatible projectors for a frame</a></li>
 <li><a href="https://api.openavlibrary.org/v1/projection?projectorId=epson-eb-pu2213b&amp;lensId=epson-elplu03s&amp;width=15.4&amp;distance=7.7" data-i="checkProjection">Check a projection at 7.70 m</a></li>
 </ul>
-<h2>MCP · Streamable HTTP</h2>
-<code>https://api.openavlibrary.org/mcp</code>
-<p data-i="remoteSetup">Add this URL as a remote HTTP server in an MCP client. No account required.</p>
-<p><a href="./docs.html#mcp/local" data-localized-link data-i="localSetup">Local setup and tools</a></p>
 <h2><a href="./docs.html#api/responses" data-i="limits" data-localized-link>Cache and limits</a></h2>
 <p><a href="./data/manifest.json" data-i="manifest">Manifest</a> · <a href="./data/hardware.json" data-i="calcEquipment">Equipment</a> · <a href="./data/accessories.json" data-i="accessory">Accessories</a> · <a href="./data/optics.json" data-i="formulas">Optics</a> · <a href="./docs.html#data/files" data-localized-link data-i="downloads">Data guide</a></p>
 </main></body></html>
