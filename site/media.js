@@ -436,3 +436,4 @@ form.onsubmit=async e=>{
   }catch{$('message').textContent=t('saveError')}
 }
 translate()
+document.querySelector('.layout').hidden=false

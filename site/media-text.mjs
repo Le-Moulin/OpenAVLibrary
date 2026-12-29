@@ -17,7 +17,7 @@ export const words={
   example:['Exemple synthétique 2U · Aucun produit réel','Synthetic 2U example · No real product','Ejemplo sintético de 2U · Producto ficticio','Synthetisches 2-HE-Beispiel · Kein reales Produkt'],
   title:['Redresser une photo de façade','Straighten a panel photo','Enderezar una foto del panel','Frontfoto entzerren'],
   privacy:['Traitement local. Aucune photo envoyée.','Processed locally. No photo is uploaded.','Procesamiento local. No se envían fotos.','Lokale Verarbeitung ohne Upload.'],
-  purpose:['Marquez les quatre coins de la face avant ou arrière pour obtenir une vue de face en PNG.','Mark the four corners of a front or rear panel to export a straight-on PNG.','Marca las cuatro esquinas del panel frontal o trasero y exporta la vista rectificada en PNG.','Die vier Ecken der Vorder- oder Rückseite markieren und die entzerrte Ansicht als PNG speichern.'],
+  purpose:['Transformez une photo prise de biais en vue de face ou de dos au format PNG.','Turn an angled photo into a straight front or rear view in PNG format.','Convierte una foto en perspectiva en una vista frontal o trasera en PNG.','Ein schräg aufgenommenes Foto als gerade Vorder- oder Rückansicht im PNG-Format exportieren.'],
   before:['Photo en perspective','Angled photo','Foto en perspectiva','Schrägaufnahme'],
   after:['Façade redressée','Straightened panel','Panel rectificado','Entzerrte Ansicht'],
   back:['Retour à la fiche','Back to record','Volver a la ficha','Zum Produkt'],
