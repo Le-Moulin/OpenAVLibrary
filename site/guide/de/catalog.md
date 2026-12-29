@@ -13,9 +13,9 @@ Wählen Sie unter Projektoren **Höchster Lichtstrom**, um nach Nennlichtstrom d
 
 Die Filter kombinieren Lichtquelle, Bildchip, Ausgabeauflösung, Format, Lichtstrom und Masse. Das Projektionsverhältnis muss im Bereich mindestens eines dokumentierten Objektivs liegen. Ein unbekannter Status bestätigt keine Verfügbarkeit.
 
-Das Fotosymbol öffnet die Herstellerseite, teilweise für eine ganze Serie. Eigene Fotos bleiben in diesem Browser und erscheinen im Katalog und im Vergleich. Im Eintrag können Sie das Foto entfernen.
+Fotos erscheinen im Katalog und im Vergleich. „Serie“ kennzeichnet ein gemeinsames Bild mehrerer Modelle.
 
-[Modelle mit Foto anzeigen](./index.html?photos=1). Öffentliche Bilder mit Quellenangabe werden von Wikimedia geladen. Dabei wird Ihre IP-Adresse übertragen. Ihr lokales Foto hat Vorrang.
+[Modelle mit Foto anzeigen](./index.html?photos=1). Hersteller, ihre Bilddienste oder Wikimedia erhalten Ihre IP-Adresse. Schalten Sie „Externe Fotos“ aus, um diese Anfragen zu stoppen. Eigene Fotos haben Vorrang.
 
 ## Eintrag lesen {#record}
 

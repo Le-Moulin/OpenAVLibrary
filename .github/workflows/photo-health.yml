@@ -1,0 +1,18 @@
+name: Manufacturer image availability
+on:
+  schedule:
+    - cron: '39 7 3 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.repository == 'Le-Moulin/OpenAVLibrary' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/photo-health.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash

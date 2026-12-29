@@ -1,8 +1,9 @@
+import {photoToggle} from './public-photos.mjs'
 // SPDX-License-Identifier: Apache-2.0
 import './navigation.mjs'
 import {technologyControls,technicalLine,matchesTech} from './projector-filters.mjs'
 import {openEquipment} from './equipment-picker.mjs'
-import {gallery,localPhoto,savedPhotos,showPhotos} from './product-photos.mjs'
+import {localPhoto,savedPhotos,showPhotos} from './product-photos.mjs'
 import {t as shared,equipmentTerm} from './i18n.js'
 import {localPreferences, localString, mountLanguage, withLanguage} from './locale.mjs'
 import {findSetups, compareSetups} from './finder.mjs'
@@ -134,8 +135,7 @@ function zoom(item){
   return '<span class="track" aria-label="Zoom '+pct(item.zoomPosition)+'" title="Zoom '+pct(item.zoomPosition)+'"><i style="left:'+Math.max(0,Math.min(100,item.zoomPosition*100))+'%"></i></span>'
 }
 function identity(item){
-  return localPhoto(item.body,item.photo,lang)+esc(item.projectorName)+'<small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small>'+
-   (gallery(item.body)?'<a class="quiet-link maker" target="_blank" rel="noopener noreferrer" href="'+esc(gallery(item.body))+'">'+shared('projectorPhotos',lang)+' ↗</a>':'')
+  return localPhoto(item.body,item.photo,lang)+esc(item.projectorName)+'<small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small>'
 }
 function comparison(items){
   const shiftLimits=(i,axis)=>range(i[axis],'%')+(i.interpolated?' *':'')
@@ -352,6 +352,7 @@ function start(db){
     if(country&&input.has('country'))params.set('country',country)
     history.replaceState(null,'','?'+params)
   }
+  photoToggle($('photo-toggle'),lang,render)
   form.oninput=e=>{
     if(e?.target===fields.brand&&fields.brand.value){
       const matches=p=>p.brand===fields.brand.value

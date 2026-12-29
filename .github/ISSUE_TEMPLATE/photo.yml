@@ -1,0 +1,27 @@
+name: Product photo removal or correction
+description: Request removal of an image, report an incorrect variant or fix a credit.
+title: "[Photo] "
+body:
+  - type: markdown
+    attributes:
+      value: This is a public request. A product link is enough to start a review. Do not upload images, identity documents, personal details, contracts or private evidence. Requests in English, French, German and Spanish are welcome.
+  - type: input
+    id: record
+    attributes:
+      label: OAVL equipment ID or public record URL
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Request
+      options:
+        - Remove the photograph and its fallback URLs
+        - Wrong product or variant
+        - Incorrect attribution
+        - Broken image
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Optional details
+      description: Indicate the scope if other products or an entire brand are affected. Public URLs only.
