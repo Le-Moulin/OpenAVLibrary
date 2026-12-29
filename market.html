@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Prix · Open AV Library</title>
+  <link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./market.css">
+  <script type="module" src="./market.js"></script>
+</head>
+<body>
+  <header class="top"><div class="wrap top-inner">
+    <a class="wordmark" href="./"><span class="mark" aria-hidden="true"></span><span>Open AV <strong>Library</strong></span></a>
+    <nav><a href="./#catalog">Catalogue</a><a href="./#calculator" data-i="calc"></a><a href="./market.html" aria-current="page" data-i="market"></a></nav>
+    <div class="top-actions"><button class="lang" id="language"></button><a class="button small outline contribute-nav" href="./#contribute" data-i="contribute"></a></div>
+  </div></header>
+  <main class="wrap prices">
+    <section class="intro"><h1 data-i="title"></h1></section>
+    <div class="grid-market">
+      <section>
+        <div class="choose">
+          <label><span data-i="item"></span><input id="query" type="search" autocomplete="off"></label>
+          <label><span data-i="area"></span><select id="country"></select></label>
+        </div>
+        <select id="item" size="8" aria-label="Modèle"></select>
+        <section class="indices"><h2 id="model"></h2><p id="status" role="status"></p><div id="results"></div></section>
+        <details><summary data-i="method"></summary><p data-i="explain"></p><p data-i="explain2"></p></details>
+      </section>
+      <section class="submission">
+        <h2 data-i="give"></h2>
+        <form id="form">
+          <label><span data-i="kind"></span><select id="kind"></select></label>
+          <div class="pair"><label><span id="amountLabel"></span><input id="amount" inputmode="decimal" type="number" step=".01" min=".01" max="100000000" required></label>
+          <label><span data-i="date"></span><input id="date" type="date" required></label></div>
+          <label id="taxField" hidden><span data-i="tax"></span><select id="tax"><option value="excl" data-i="excl"></option><option value="incl" data-i="incl"></option></select></label>
+          <label id="urlField"><span data-i="url"></span><input id="source" placeholder="https://" type="url" pattern="https://.+" maxlength="900"></label>
+          <p id="rule"></p><p data-i="private"></p>
+          <label class="pledge"><input type="checkbox" required><span data-i="pledge"></span></label>
+          <button type="submit" class="button" id="submit"></button>
+          <p id="response" role="status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+</body></html>
