@@ -23,8 +23,8 @@
   "records": 2461,
   "sha256": {
     "archives.json": "34cebd6d77b47a375faa035be32004213c5781f8b02fe4ae1c1a15fcdf5ffdb6",
-    "hardware.json": "70f0f4d19fb67875f946b9cd1f9ff746734f80217d80e3e833abd7aa2b8d8cd0",
-    "optics.json": "10a8360ee9fa3d8fb20dfcdbe0d2d5fedc1f4a3a37dfe6e69e8435cd52a26929",
-    "wording.json": "1d90cb40ff18d494f6855a34a4f5a687a56a02b490c825c8ee43b8350f890598"
+    "hardware.json": "4d1c7946a3256777038f830babba4af5765f762b578a9ebbfec38fdbaed80747",
+    "optics.json": "3170133e6762d3657a8c51f737d9b4d940825cb1473ec837a4dd05265c0dfd0d",
+    "wording.json": "addfebde7a39f56605c097436fdd1a8e03eb58c750efb9a754c746c04835be0b"
   }
 }

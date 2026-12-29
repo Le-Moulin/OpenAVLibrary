@@ -33876,7 +33876,7 @@
     ],
     "weight": 3.2,
     "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle020_spec_en.pdf#page=1",
-    "notes": "Valeurs du couple avec PT-RZ990L en WUXGA 16:10. Le rapport nominal correspond à une diagonale de 150 pouces et la distance se mesure depuis l’avant de l’optique. Régler le décentrement avant de poser le dispositif de fixation et vérifier l’enveloppe combinée sur le diagramme Panasonic, p. 8."
+    "notes": "Courbes WUXGA 16:10 pour PT-RZ990L, PT-RZ890L, PT-RZ790L et PT-RZ690L. Le rapport nominal correspond à une diagonale de 150 pouces et la distance se mesure depuis l’avant de l’optique. Régler le décentrement avant de poser le dispositif de fixation et vérifier l’enveloppe combinée sur le diagramme Panasonic, p. 8."
   },
   {
     "id": "roe-visual-rb2-3",

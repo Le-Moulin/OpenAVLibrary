@@ -1586,7 +1586,10 @@
       10
     ],
     "bodies": [
-      "panasonic-pt-rz990l"
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
     ]
   },
   "panasonic-et-dle170": {
