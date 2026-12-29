@@ -4,6 +4,8 @@ L’écran mesure 8 m de large. Vous disposez de 4,20 m de recul. L’Epson EB-P
 
 ## Tester le recul {#try}
 
+Sélectionnez une borne sous **Largeur** ou **Recul** pour appliquer sa valeur exacte. Le lien partagé conserve les décimales masquées à l’écran.
+
 Mesurez le recul sur l’axe optique, depuis le repère du plan constructeur. Quelques centimètres pris à l’arrière du châssis peuvent changer le résultat, surtout avec une courte focale.
 
 À 4,20 m, cette optique couvre la largeur demandée. Essayez **3,50 m**. Même au grand-angle, l’image est trop petite. À **5 m**, elle est trop grande même en butée téléobjectif. Le lien reprend votre réglage dans le calculateur.

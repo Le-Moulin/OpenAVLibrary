@@ -4,6 +4,8 @@ You have an 8 m wide screen and 4.20 m of throw. Can the Epson EB-PU2213B with a
 
 ## Test the distance {#try}
 
+Select a limit under **Width** or **Throw distance** to use the exact value. Shared links retain the digits hidden by display rounding.
+
 Measure along the optical axis from the reference point in the manufacturer's drawing. Using the back of the housing instead can change the answer, particularly with a short-throw lens.
 
 At 4.20 m, this lens covers the requested width. Try **3.50 m**. The image is too small even at the wide end. At **5 m**, it is too large even at the telephoto end. The link opens your current example in the calculator.

@@ -4,6 +4,8 @@ Tienes una pantalla de 8 m de ancho y 4,20 m de distancia de proyección. ¿Pued
 
 ## Prueba la distancia {#try}
 
+Elige un límite de **Anchura** o **Distancia de proyección** para aplicar su valor exacto. El enlace compartido conserva los decimales ocultos.
+
 Mide a lo largo del eje óptico desde el punto de referencia que indica el plano del fabricante. Medir desde la parte trasera de la carcasa puede cambiar el resultado, sobre todo con un objetivo de tiro corto.
 
 A 4,20 m, este objetivo cubre el ancho solicitado. Prueba con **3,50 m**. La imagen es demasiado pequeña incluso en la posición gran angular. A **5 m**, es demasiado grande incluso en la posición teleobjetivo. El enlace abre en la calculadora el ejemplo con los valores que hayas introducido.

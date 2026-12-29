@@ -4,6 +4,8 @@ Sie haben eine 8 m breite Leinwand und 4,20 m Projektionsabstand. Kann der Epson
 
 ## Abstand testen {#try}
 
+Wählen Sie unter **Breite** oder **Projektionsdistanz** einen Grenzwert aus. Der Freigabelink behält die nicht angezeigten Nachkommastellen bei.
+
 Messen Sie entlang der optischen Achse ab dem Bezugspunkt in der Herstellerzeichnung. Eine Messung ab der Gehäuserückseite kann das Ergebnis verändern, besonders bei einem Kurzdistanzobjektiv.
 
 Bei 4,20 m erreicht das Objektiv die gewünschte Bildbreite. Probieren Sie **3,50 m** aus. Das Bild ist selbst in Weitwinkelstellung zu klein. Bei **5 m** ist es selbst in Telestellung zu groß. Der Link öffnet das Beispiel mit den aktuell eingestellten Werten im Rechner.

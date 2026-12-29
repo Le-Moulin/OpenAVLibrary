@@ -672,6 +672,35 @@ function updateCalcField(key, value, config) {
   setCalcText($('#calc-info-' + key), note || '')
 }
 
+// Keep calculated stops at full precision even when the displayed metres round
+// to the wrong side of an endpoint. Only offer a stop the engine accepts.
+function renderStops(key,allowed,body,lens,options){
+  if(calc.lock===key||!allowed||allowed.some(v=>!finite(v)||v<.01))return
+  const stops=Math.abs(allowed[1]-allowed[0])<1e-10?[allowed[0]]:allowed
+  const precise=new Intl.NumberFormat(lang,{maximumFractionDigits:7})
+  const near=stops.length===2&&n(stops[0])===n(stops[1])
+  if(!stops.every(v=>evaluate(body,lens,charts,{...options,[key]:v})?.zoom==='fit'))return
+  const info=$('#calc-info-'+key)
+  const field=l(key==='width'?'calcWidthShort':'calcThrowShort')
+  const use=localString(['Appliquer','Apply','Aplicar','Übernehmen'],lang)
+  info.replaceChildren(l('calcAllowed')+' ')
+  for(const [index,v] of stops.entries()){
+    if(index)info.append(' – ')
+    const link=document.createElement('button')
+    link.type='button'
+    link.className='calc-stop'
+    link.dataset.stop=index
+    link.textContent=(near?precise.format(v):n(v))+' m'
+    link.title=use+' · '+field+' · '+precise.format(v)+' m'
+    link.setAttribute('aria-label',link.title)
+    link.onclick=()=>{
+      applyCalcInput(key,v)
+      info.querySelector('[data-stop="'+index+'"]')?.focus({preventScroll:true})
+    }
+    info.append(link)
+  }
+}
+
 function renderCalculatorOutput(refreshZoom = false) {
   const out = $('#calc-results')
   if (!out || route.page !== 'calculator') return
@@ -706,6 +735,7 @@ function renderCalculatorOutput(refreshZoom = false) {
     const max = Math.max(base, allowed?.[1] || 0, finite(calc[key]) ? calc[key] : 0)
     updateCalcField(key, calc[key], { active: true, locked, min: .01, max, band: allowed,
       note: locked ? l('calcLocked') : allowed ? l('calcAllowed') + ' ' + rangeValue(allowed, 'm') : '' })
+    renderStops(key,allowed,body,lens,options)
   }
   const zoomActive = !!(result?.chart || result?.ratio) && !result.fixedZoom && calc.lock !== 'free'
   const zoomInRange = result?.zoomPosition >= -1e-6 && result?.zoomPosition <= 1 + 1e-6
