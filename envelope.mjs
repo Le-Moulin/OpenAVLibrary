@@ -2,6 +2,7 @@ import {compactGLB,drawCompact} from './compact.mjs'
 import {planningModel,fittedLenses} from './planning.mjs'
 const languageText = {
   fr: {
+    lensInfo: "Objectif seul. Diamètre et longueur documentés, bagues et verre indicatifs.",
     trussInfo: "Treillis indicatif. Vérifier les diagonales et raccords sur le plan fabricant.", ledInfo: "Dimensions de la dalle. Châssis arrière schématique.", lensChoice: "Objectif monté", lensRef: "Source de l’optique", onlyEnvelope: "Gabarit seul", tubeInfo: "Modèle indicatif. Dimensions hors raccords, sans validation de charge.",
     volume: 'Gabarit d’encombrement 3D',
     volumeInfo: 'Volume simplifié aux cotes du catalogue.',
@@ -15,6 +16,7 @@ const languageText = {
     modelInfo: 'Objectif inclus. Formes et grilles indicatives.'
   },
   en: {
+    lensInfo: "Detached lens. Published diameter and length. Rings and glass are schematic.",
     trussInfo: "Illustrative bracing. Check webbing and connectors on the manufacturer drawing.", ledInfo: "Cabinet dimensions. Rear frame is schematic.", lensChoice: "Fitted lens", lensRef: "Lens reference", onlyEnvelope: "Envelope only", tubeInfo: "Illustrative tube. Excludes connectors and load ratings.",
     volume: '3D clearance envelope',
     volumeInfo: 'Simplified volume from catalogue dimensions.',
@@ -28,6 +30,7 @@ const languageText = {
     modelInfo: 'Lens included. Housing details and vents are approximate.'
   },
   es: {
+    lensInfo: "Objetivo suelto. Diámetro y longitud documentados. Aros y vidrio esquemáticos.",
     trussInfo: "Celosía orientativa. Comprueba diagonales y uniones en el plano del fabricante.", ledInfo: "Dimensiones del panel. Bastidor posterior esquemático.", lensChoice: "Objetivo montado", lensRef: "Fuente del objetivo", onlyEnvelope: "Solo volumen", tubeInfo: "Tubo orientativo. Sin conectores ni cálculo de cargas.",
     volume: 'Volumen exterior 3D',
     volumeInfo: 'Volumen simplificado según las cotas del catálogo.',
@@ -41,6 +44,7 @@ const languageText = {
     modelInfo: 'Incluye la óptica. Las formas y rejillas son aproximadas.'
   },
   de: {
+    lensInfo: "Einzelobjektiv. Durchmesser und Länge laut Datenblatt. Ringe und Glas schematisch.",
     trussInfo: "Diagonalen schematisch. Streben und Verbinder anhand der Herstellerzeichnung prüfen.", ledInfo: "Modulabmessungen. Rückrahmen schematisch.", lensChoice: "Montiertes Objektiv", lensRef: "Objektivdaten", onlyEnvelope: "Nur Hüllkörper", tubeInfo: "Schematisches Rohr ohne Verbinder und Traglastangaben.",
     volume: '3D-Hüllkörper',
     volumeInfo: 'Vereinfachter Hüllkörper nach Katalogmaßen.',
@@ -333,7 +337,7 @@ export function mountEnvelope(root, envelope, language, item=envelope, lookup=ne
       title.textContent=detailed?mode:translate('volume')
       canvas.setAttribute('aria-label',title.textContent)
       toggle.textContent=detailed?translate(model.kind==='projector'||model.kind==='compact'?'body':'onlyEnvelope'):mode
-      const info=model.kind==='truss'?(item.section==='tube'?'tubeInfo':'trussInfo'):model.kind==='led'?'ledInfo':'modelInfo'
+      const info=model.kind==='truss'?(item.section==='tube'?'tubeInfo':'trussInfo'):model.kind==='led'?'ledInfo':model.kind==='lens'?'lensInfo':'modelInfo'
       note.textContent=translate(detailed?info:'volumeInfo')
       if(model.lensId){
         select.disabled=!detailed

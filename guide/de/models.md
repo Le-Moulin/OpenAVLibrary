@@ -39,3 +39,11 @@ Verwenden Sie am Desktop den Filter **3D-Modell**. Wählen Sie beim [Epson EB-PU
 Die 3D-Auswahl umfasst passende Objektive mit dokumentiertem Überstand und Durchmesser. Spiegeloptiken benötigen eigene Zeichnungen. Die Nennlage ist ohne Lens Shift dargestellt. Die Mittelmarkierung ist mechanisch. Prüfen Sie den Bezugspunkt für den Projektionsabstand im Datenblatt.
 
 Beispiele sind die [Dreipunkttraverse](./index.html#detail/prolyte-h30d-l200) und das [LED-Modul](./index.html#detail/roe-visual-bp2v2). Querschnitt und Gurtrohrdurchmesser folgen dem Datenblatt. Diagonalen und Modulrückseiten sind schematisch. Montagepläne und Lasttabellen gesondert prüfen.
+
+## Zeichnungen und externe 3D-Dateien finden {#external}
+
+Am Desktop zeigt **Externe 3D-Datei** Einträge mit STEP-, Revit- oder BIMobject-Links. Prüfen Sie den Umfang. Eine Serie kann mehrere Varianten enthalten. Eine Baugruppe kann Projektor und Objektiv umfassen. Die Dateien bleiben beim Anbieter und können ein Konto oder eine Lizenz erfordern.
+
+Für den Transport gelten die Maße des Einzelobjektivs. Bei der Montage zählt der Überstand zusätzlich zur Gehäusetiefe. Das [Epson ELPLU03S](./index.html#detail/epson-elplu03s) ist 240 mm lang. Am EB-PU2213B ragt es 60 mm aus dem 492 mm tiefen Gehäuse heraus. Insgesamt sind es **552 mm**.
+
+Beim [BenQ LS1ST4](./index.html#detail/benq-ls1st4) zeigt die Zeichnung die Gesamttiefe mit dem LU9800. Die Länge des Einzelobjektivs ist unbekannt. Prüfen Sie Befestigung, Verstellbereich und Freiräume anhand der Originalzeichnung.

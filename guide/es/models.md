@@ -39,3 +39,11 @@ En el ordenador, activa el filtro **Modelo 3D**. En el [Epson EB-PU2213B](./inde
 El selector 3D incluye objetivos compatibles con diámetro y saliente documentados. Las ópticas con espejo requieren planos específicos. Se representa la posición nominal sin desplazamiento óptico. La marca central es una referencia mecánica. Comprueba el origen de la distancia de proyección en la tabla del fabricante.
 
 Prueba el [truss triangular](./index.html#detail/prolyte-h30d-l200) y el [panel LED](./index.html#detail/roe-visual-bp2v2). La sección y el diámetro de los tubos principales siguen la ficha técnica. Las diagonales y la parte posterior del panel son ilustrativas. Consulta por separado los planos de montaje y las tablas de cargas.
+
+## Buscar planos y archivos 3D externos {#external}
+
+En el ordenador, **Archivo 3D externo** filtra las fichas con enlaces STEP, Revit o BIMobject. Comprueba el alcance. Una serie puede cubrir varias configuraciones. Un conjunto puede incluir el proyector y el objetivo. Los archivos siguen alojados por sus editores y pueden requerir una cuenta o una licencia.
+
+Usa las medidas de **Objetivo suelto** para el transporte. Para el montaje, suma el saliente a la profundidad del cuerpo. El [Epson ELPLU03S](./index.html#detail/epson-elplu03s) mide 240 mm de largo. En el EB-PU2213B sobresale 60 mm del cuerpo de 492 mm. La profundidad total es **552 mm**.
+
+El plano del [BenQ LS1ST4](./index.html#detail/benq-ls1st4) da la profundidad total con el LU9800. La longitud del objetivo suelto se desconoce. Comprueba fijaciones, recorrido y espacio libre en el plano original.

@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Open AV Library",
-    "version": "0.5.0",
+    "version": "0.6.0",
     "description": "Public read-only catalogue. Metric distances, full-frame fractional shift, no keys. Use static snapshots for bulk reads."
   },
   "servers": [
@@ -725,6 +725,59 @@
           },
           "model": {
             "type": "string"
+          },
+          "modelFiles": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "format": {
+                  "type": "string",
+                  "enum": [
+                    "STEP",
+                    "Revit",
+                    "BIMobject"
+                  ]
+                },
+                "scope": {
+                  "type": "string",
+                  "enum": [
+                    "series",
+                    "assembly",
+                    "productModel"
+                  ]
+                },
+                "label": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              }
+            }
+          },
+          "lensDiameter": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "mountSource": {
+            "type": "string",
+            "format": "uri"
+          },
+          "cadUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "geometrySource": {
+            "type": "string",
+            "format": "uri"
+          },
+          "cadScope": {
+            "type": "string",
+            "enum": [
+              "assembly"
+            ]
           },
           "url": {
             "type": "string",

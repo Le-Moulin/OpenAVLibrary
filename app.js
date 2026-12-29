@@ -1,4 +1,4 @@
-import {detailFields,dimensions} from './record.mjs'
+import {detailFields,dimensions,mountedCases} from './record.mjs'
 import {hasPlanningModel} from './planning.mjs'
 import {ledWall} from './led-wall.mjs'
 import {snapshot} from './archives.mjs'
@@ -197,7 +197,8 @@ function renderResults() {
   $('#inventory-title').textContent=state.family==='all'?l('total'):labelFor(state.family)
   const filtered = rows.filter((item) => {
     if($('#has-model').checked && !hasPlanningModel(item))return false
-    if($('#has-cad').checked && !item.cadUrl)return false
+    if($('#has-external-model').checked && !item.modelFiles?.length)return false
+    if($('#has-cad').checked && !item.cadUrl && !item.modelFiles?.length)return false
     if($('#has-size').checked && !item.size)return false
     if (state.family !== 'all' && item.kind !== state.family) return false
     if (state.brand && item.brand !== state.brand) return false
@@ -270,6 +271,14 @@ function renderDetail() {
     attachments.map(a=>'<div class="link-row">'+internal('detail',a.id,nameOf(a))+'<span>'+clean(a.accessoryType?l(a.accessoryType):'')+'</span></div>').join('')+
     (attachments.length?'':'<p class="notes">'+l('noCompatible')+'</p>')+'<p class="notes calc-note">'+l('checkMount')+'</p></div>':''
   const compatible = item.kind === 'lens' ? lensBodies.get(item.id) ?? [] : linkedLenses(item)
+  const cases=mountedCases(item,compatible)
+  const installs=cases.length?'<div class="panel"><h2>'+l('mountedDims')+'</h2>'+
+    '<p class="notes">'+l(item.size?'mountedHint':'noDetached')+'</p>'+
+    cases.map(m=>'<div class="mount-line"><div>'+internal('detail',m.id,m.name)+' '+external(m.source,l('mountedPlan'),'quiet-link')+'</div>'+
+      '<span>'+l('protrusion')+' '+n(m.extensionMm)+' · '+l('installedDepth')+' '+n(m.totalMm)+'</span></div>').join('')+'</div>':''
+  const files=item.modelFiles?.length?'<div class="panel"><h2>'+l('source3D')+'</h2><ul class="source-list">'+
+    item.modelFiles.map(f=>'<li>'+external(f.url,f.format+' · '+f.label)+'<small>'+l(f.scope)+'</small></li>').join('')+
+    '</ul><p class="notes calc-note">'+l('sourceInfo')+'</p></div>':''
   const chart = item.kind === 'projector' ? chartFor(item, undefined, charts) : charts[item.id]
   const compatibility = item.kind === 'projector' || item.kind === 'lens' ?
     '<div class="panel"><h2>' + l(item.kind === 'lens' ? 'bodyList' : 'lensList') + '</h2>' +
@@ -299,8 +308,8 @@ function renderDetail() {
     (notes ? '<div class="panel"><h2>' + l(notesTitle) + '</h2><p class="notes" lang="' + notesLang + '">' + clean(notes) + '</p></div>' : '') +
     '</div><div><div class="panel"><h2>' + l('sources') + '</h2>' +
     sourceList([['product', item.url], ['signalSource',item.inputSource], ['specSource', item.source], ['geomSource', item.geometrySource],
-      ['shiftSource', item.shiftSource], ['chartSource', chart?.source], ['cadSource', item.cadUrl],['matchingSource',item.compatibilitySource]]) +
-    '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + (envelope ? '<div data-envelope></div>' : '') + frameInfo + compatibility +
+      ['shiftSource', item.shiftSource], ['chartSource', chart?.source], [item.cadScope==='assembly'?'mountedPlan':'cadSource',item.modelFiles?.some(f=>f.url===item.cadUrl)?null:item.cadUrl],['mountedPlan',item.mountSource],['matchingSource',item.compatibilitySource]]) +
+    '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + (envelope ? '<div data-envelope></div>' : '') + files + installs + frameInfo + compatibility +
     '</div></div></div>'
   const pdf=target.querySelector('[data-export]')
   const formats=target.querySelector('.asset-export')
@@ -717,7 +726,7 @@ $('#families').addEventListener('click',e=>{
   if(button) {chooseFamily(button.dataset.family);$('#families [aria-pressed=true]').focus({preventScroll:true})}
 })
 $('#mobile-family').onchange=e=>chooseFamily(e.target.value)
-for(const key of ['has-size','has-cad','has-model'])$('#'+key).onchange=renderResults
+for(const key of ['has-size','has-cad','has-model','has-external-model'])$('#'+key).onchange=renderResults
 document.addEventListener('keydown',e=>{
   if(route.page==='catalog'&&e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.matches('input,textarea,select')){
     e.preventDefault();$('#query').focus()

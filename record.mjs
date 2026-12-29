@@ -61,9 +61,22 @@ export function detailFields(item,lang,wording={}){
   if (item.averagePower) main.push(['averagePower',unit(item.averagePower,'W')])
   if (item.scanRatio) main.push(['scanRatio',item.scanRatio])
   const other = [
-    ['size', vec(item.size, 'mm', 1000)], ...(item.kind === 'led' ? [['panelSize', vec(item.panelSize, 'mm', 1000)]] : []),
+    [item.kind==='lens'&&item.size?'detached':'size', vec(item.size, 'mm', 1000)], ...(item.kind === 'led' ? [['panelSize', vec(item.panelSize, 'mm', 1000)]] : []),
     ['weight', unit(item.weight, 'kg')],
     ...(item.dimensionBasis ? [['dimensionBasis', dimensionBases[item.dimensionBasis] ? l(dimensionBases[item.dimensionBasis]) : localized(item.dimensionBasis)]] : [])
   ]
   return {main,other}
+}
+
+// A pair's axial protrusion is measured from the front of the chassis.
+// The complete lens also has a section inside the chassis.
+export function mountedCases(lens,bodies){
+  if(lens.kind!=='lens')return []
+  const mm=n=>Math.round(n*1e6)/1000
+  return bodies.flatMap(body=>{
+    const p=body.lensProfiles?.[lens.id]
+    if(!body.size||!p?.source||!(p.lensLength>0))return []
+    return [{id:body.id,name:body.brand+' '+body.model,source:p.source,
+      bodyMm:mm(body.size[2]),extensionMm:mm(p.lensLength),totalMm:mm(body.size[2]+p.lensLength)}]
+  })
 }
