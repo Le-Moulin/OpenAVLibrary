@@ -66,6 +66,16 @@ function parseRoute() {
 }
 
 function updateShell() {
+  // A deep equipment page uses the root as its asset base. Hash links resolve
+  // against that base too, so carry the selected locale across navigation.
+  const base=document.querySelector('base')
+  if(base&&location.hostname==='openavlibrary.org'){
+    const home=new URL('/',location.origin)
+    home.searchParams.set('lang',lang)
+    const country=new URLSearchParams(location.search).get('country')
+    if(country&&/^[A-Z]{2}$/.test(country))home.searchParams.set('country',country)
+    base.href=home.href
+  }
   document.documentElement.lang = lang
   document.querySelector('meta[name=description]').content = l('siteDescription')
   $('#navigation').setAttribute('aria-label', l('navigation'))
