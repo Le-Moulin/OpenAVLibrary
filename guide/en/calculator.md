@@ -2,6 +2,8 @@
 
 Check whether a projector and lens can fill a flat image from a proposed position. The [calculator](./index.html#calculator) evaluates throw and lens shift separately and estimates average incident light where a rated output is available.
 
+[Find and compare projectors](./find.html?lang=en&width=15.4&distance=7.7)
+
 ## Set up the projection {#setup}
 
 Select the model to search by name or part number. Filter projectors by brand, resolution and brightness, or lenses by brand and throw ratio. The second choice shows documented matches. Discontinued models remain visible.

@@ -1,0 +1,8 @@
+#contribute-page .proposal-notice {
+  margin-bottom: 16px;
+  padding: 12px 15px;
+  color: var(--ink);
+  background: var(--pale);
+  border-left: 3px solid var(--violet);
+  border-radius: var(--radius);
+}

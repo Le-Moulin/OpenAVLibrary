@@ -54,6 +54,15 @@ const market=`
    <g fill="#4a3932">${[16,32,25,48,38].map((h,i)=>`<rect x="${94+i*16}" y="${88-h}" width="10" height="${h}" rx="1.5" fill="${i===3?'#eb8b36':'#56443b'}"/>`).join('')}</g>
    <path d="M91 96h81M92 104h47" stroke="#c8b39e" stroke-width="2"/>
  </g>`
+const finder=`
+<g stroke="#554586" stroke-width="1.6" stroke-linejoin="round">
+ <path d="M37 33h95v62H37z" fill="#faf9ff"/><path d="M168 33h95v62h-95z" fill="#faf9ff"/>
+ <path d="M37 33l48 79 47-79z" fill="#bba8fa" opacity=".65"/>
+ <path d="M168 33l48 79 47-79z" fill="#95bafd" opacity=".65"/>
+ <path d="M37 33l48 79-48-17zM132 33l-47 79 47-17zM168 33l48 79-48-17zM263 33l-47 79 47-17z" fill="#e1dcfa"/>
+ <path d="M85 33v79M216 33v79M150 25v105" stroke-dasharray="4 4" opacity=".6"/>
+ ${[85,216].map(x=>`<g transform="translate(${x} 117)"><rect x="-26" y="-8" width="52" height="22" rx="4" fill="#403764"/><circle cy="-3" r="8" fill="#b8a2ff"/><circle cx="2" cy="-5" r="3" stroke="none" fill="white"/></g>`).join('')}
+</g>`
 export function preview(key){
-  return '<svg viewBox="0 0 300 154" aria-hidden="true" focusable="false">'+({projection,rack,market})[key]+'</svg>'
+  return '<svg viewBox="0 0 300 154" aria-hidden="true" focusable="false">'+({projection,rack,market,finder})[key]+'</svg>'
 }

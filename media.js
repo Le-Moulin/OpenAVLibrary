@@ -5,6 +5,34 @@ import {demoImage,demoCorners} from './media-demo.mjs'
 import {words} from './media-text.mjs'
 import {dimensions,fullFrame,rectify,sidecar} from './media.mjs'
 
+import {readPanel,panelPoints} from './photo-handoff.mjs'
+
+let panel={},invalidLink=false
+try{panel=readPanel(location.search)}catch{invalidLink=true}
+const notice=document.createElement('p')
+notice.setAttribute('role','status')
+document.getElementById('purpose').after(notice)
+function explainLink(){
+  notice.hidden=!invalidLink&&!panel.view
+  if(notice.hidden)return
+  const lines=invalidLink?[
+    'Lien invalide. Aucun réglage appliqué. Vous pouvez continuer manuellement.',
+    'Invalid link. No settings applied. You can continue manually.',
+    'Enlace no válido. No se aplicaron ajustes. Puedes continuar manualmente.',
+    'Ungültiger Link. Keine Einstellungen übernommen. Manuelle Bearbeitung möglich.'
+  ]:[
+    'Proposition du lien pour chaque import local, hors démo. Vérifiez la référence, la vue et le cadrage. Aucune photo transmise.',
+    'Link suggestions for each local import, excluding the demo. Check the ID, view and crop. No photo sent.',
+    'Sugerencia del enlace para cada importación local, excepto la demo. Verifica la referencia, la vista y el encuadre. No se envía ninguna foto.',
+    'Vorschlag aus dem Link für jeden lokalen Import außer der Demo. ID, Ansicht und Ausschnitt prüfen. Kein Foto übertragen.'
+  ]
+  const parts=[localString(lines,lang)]
+  if(panel.widthMm)parts.push(panel.widthMm+' × '+panel.heightMm+' mm.')
+  else if(panel.corners)parts.push(localString(['Saisissez les dimensions pour afficher le résultat.','Enter dimensions for a preview.','Introduce las dimensiones para la vista previa.','Für die Vorschau Maße eingeben.'],lang))
+  if(panel.corners)parts.push(localString(['Quatre coins proposés.','Four suggested corners.','Cuatro esquinas sugeridas.','Vier vorgeschlagene Ecken.'],lang))
+  notice.textContent=parts.join(' ')
+}
+
 const $=id=>document.getElementById(id)
 const form=document.querySelector('form')
 const downloads=form.querySelectorAll('button[type=submit]')
@@ -15,7 +43,8 @@ const handles=[]
 function translate(){
   document.documentElement.lang=lang
   const back=$('returnToProduct')
-  const id=new URLSearchParams(location.search).get('id')
+  explainLink()
+  const id=panel.id
   if(id&&/^[a-z0-9-]+$/.test(id)&&new URLSearchParams(location.search).get('from')!=='rack'){
     back.hidden=false
     back.href='./?lang='+lang+'#detail/'+id
@@ -28,7 +57,8 @@ function translate(){
   listZones()
   schedule()
 }
-$('productId').value=new URLSearchParams(location.search).get('id')||''
+$('productId').value=panel.id||''
+if(panel.view)$('view').value=panel.view
 mountLanguage($('language'),lang,(next,url)=>{
   lang=next
   history.replaceState(null,'',url)
@@ -146,8 +176,9 @@ async function load(file,demo=false){
     source=pixels
     document.querySelector('.studio').classList.add('editing')
     $('size').textContent=w+' × '+h+' px'
-    $('width').value=demo?482.6:w
-    $('height').value=demo?88.9:h
+    // A crop has no known physical aspect unless both measures were supplied.
+    $('width').value=demo?482.6:panel.widthMm??(panel.corners?'':w)
+    $('height').value=demo?88.9:panel.heightMm??(panel.corners?'':h)
     if(demo!==synthetic){
       const ids=['productId','revision','view']
       if(demo)identity=ids.map(id=>$(id).value)
@@ -169,7 +200,7 @@ async function load(file,demo=false){
     $('reset').disabled=false
     $('empty').hidden=true
     $('frame').hidden=false
-    corners=demo?demoCorners():fullFrame()
+    corners=demo?demoCorners():panel.corners?panelPoints(panel.corners):fullFrame()
     zones=[]
     listZones()
     updateCorners()

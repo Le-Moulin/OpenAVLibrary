@@ -1,6 +1,8 @@
 import {localString} from './locale.mjs'
 
 export const labels = {
+  finder:['Trouver un projecteur','Projector finder','Buscar un proyector','Projektor finden'],
+  alternatives:['Comparer d’autres configurations','Compare alternatives','Comparar alternativas','Alternativen vergleichen'],
   copyShort:['Copier le lien court','Copy short link','Copiar enlace corto','Kurzlink kopieren'],
   toolbox:['Outils','Tools','Herramientas','Werkzeuge'],
   developers:['Développeurs','Developers','Desarrollo','Entwicklung'],

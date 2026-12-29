@@ -40,6 +40,13 @@ El servidor carga `hardware.json`, `optics.json` y, si existe, `accessories.json
 | `get_equipment` | `id`. Devuelve la ficha completa con fecha y su URI. |
 | `get_compatibility` | `id`, `limit` y `offset` opcionales. Devuelve las combinaciones documentadas y sus fuentes. |
 | `calculate_projection` | `projectorId`, `distance`, `width`, y `lensId`, `x`, `y`, `efficiency` y `orientation` opcionales. Indica `lensId` para ópticas intercambiables. |
+| `find_projection_setups` | Buscar combinaciones para la pantalla `width, distance · minLux, minPixels, x, y, orientation, efficiency, includeUnknown, brand, projectorId, lensId, limit (1–20), offset → searchUrl` |
+| `compare_projection_setups` | Comparar de 2 a 4 combinaciones `width, distance, choices[{projectorId, lensId?}] · x, y, orientation, efficiency → comparisonUrl` |
+| `prepare_equipment_proposal` | Crear un borrador para revisar sin enviarlo. Solo datos públicos. `sourceUrl, notes, (id / manufacturer + model + category), lang? → reviewUrl` |
+| `prepare_panel_photo` | Preparar el recorte local sin enviar imágenes. `id, view · widthMm + heightMm, corners → studioUrl` |
+| `calculate_led_wall` | Dimensiones, píxeles, peso y potencia de los paneles. `id, columns, rows` |
+| `prepare_equipment_list` | Cantidades y precios unitarios opcionales aportados por el usuario. `lines[{id, quantity, unitPrice?}], currency` |
+| `check_signal_route` | Comprobar la función de las tomas. Verificar el formato de señal por separado. `fromId, toId, fromPort, toPort` |
 
 Todas las palabras normalizadas deben coincidir. `brand` debe coincidir con el nombre normalizado completo del fabricante. Las páginas tienen 20 elementos por omisión y un máximo de 100. Para continuar, repite los argumentos con `offset` igual a `nextOffset`. Usa el identificador exacto que devuelve la búsqueda.
 

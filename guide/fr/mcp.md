@@ -40,6 +40,13 @@ Le serveur charge `hardware.json`, `optics.json` et, s’il est présent, `acces
 | `get_equipment` | `id`. Renvoie la fiche complète datée et son URI. |
 | `get_compatibility` | `id`, `limit` et `offset` facultatifs. Renvoie les correspondances documentées avec leurs sources. |
 | `calculate_projection` | `projectorId`, `distance`, `width`, `lensId`, `x`, `y`, `efficiency`, `orientation` facultatifs sauf les trois premiers. Indiquez `lensId` pour une optique interchangeable. |
+| `find_projection_setups` | Rechercher des couples selon la géométrie `width, distance · minLux, minPixels, x, y, orientation, efficiency, includeUnknown, brand, projectorId, lensId, limit (1–20), offset → searchUrl` |
+| `compare_projection_setups` | Comparer 2 à 4 couples `width, distance, choices[{projectorId, lensId?}] · x, y, orientation, efficiency → comparisonUrl` |
+| `prepare_equipment_proposal` | Préparer un brouillon à relire. Aucun envoi. Informations publiques uniquement. `sourceUrl, notes, (id / manufacturer + model + category), lang? → reviewUrl` |
+| `prepare_panel_photo` | Préparer le cadrage local sans transmettre de photo. `id, view · widthMm + heightMm, corners → studioUrl` |
+| `calculate_led_wall` | Dimensions, pixels, masse et puissance des dalles. `id, columns, rows` |
+| `prepare_equipment_list` | Quantités et prix unitaires facultatifs fournis par vous. `lines[{id, quantity, unitPrice?}], currency` |
+| `check_signal_route` | Vérifier le rôle des prises. Confirmer le format du signal séparément. `fromId, toId, fromPort, toPort` |
 
 Tous les mots normalisés de la requête doivent correspondre. `brand` correspond au nom complet normalisé du fabricant. Les pages contiennent 20 fiches par défaut et 100 au maximum. Répétez les mêmes arguments avec `offset` réglé sur `nextOffset` pour poursuivre. Utilisez l’identifiant exact donné par la recherche.
 

@@ -2,6 +2,8 @@
 
 Vérifiez qu’un projecteur et son optique couvrent une image plane depuis un point prévu. Le [calculateur](./index.html#calculator) contrôle séparément le recul et le décentrement et estime l’éclairement moyen incident quand le flux nominal est renseigné.
 
+[Trouver et comparer des projecteurs](./find.html?lang=fr&width=15.4&distance=7.7)
+
 ## Définir l’implantation {#setup}
 
 Cliquez sur le modèle pour rechercher une référence. Filtrez les projecteurs par marque, définition et flux lumineux, ou les optiques par marque et rapport de projection. Le second choix reste limité aux associations documentées. Les modèles arrêtés restent visibles.
