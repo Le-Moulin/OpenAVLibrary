@@ -5,7 +5,13 @@
     "brand": "Panasonic",
     "model": "PT-RQ25K",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
+    "lensProfiles": {
+      "panasonic-et-d3les20": {
+        "lumens": 20000,
+        "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+      }
+    },
     "lumens": 20000,
     "lumensBasis": "ANSI",
     "power": 1490,
@@ -57,7 +63,8 @@
       70,
       1000
     ],
-    "notes": "Les limites de diagonale et de décentrement dépendent de l’objectif.",
+    "notes": "20 000 lm avec l’ET-D3LES20 sous 200–240 V. Le flux, la diagonale et le décentrement dépendent de l’objectif.",
+    "notesEn": "20,000 lm with the ET-D3LES20 at 200–240 V. Output, diagonal and shift limits depend on the lens.",
     "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RQ25K%20Series_cad_1.pdf",
     "geometryProfile": {
       "body": "touring",

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "christie-captiva-dwu500s",
+    "brand": "Christie",
+    "model": "Captiva DWU500S",
+    "url": "https://www.christiedigital.com/products/projectors/all-projectors/captiva-dwu500s/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.christiedigital.com/globalassets/resources/public/020-103551-01-christie-lit-tech-ref-captiva-dwu500s-ltr.pdf#page=1",
+    "geometrySource": "https://www.christiedigital.com/products/projectors/all-projectors/captiva-dwu500s/",
+    "lumens": 4500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "throwRatio": 0.25,
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwModel": "ust",
+    "diagonalRange": [
+      130,
+      150
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "power": 350,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 5.8,
+    "size": [
+      0.383,
+      0.088,
+      0.318
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRatio": "url",
+      "throwRange": "url",
+      "throwModel": "url",
+      "diagonalRange": "source",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url"
+    },
+    "notesEn": "The fixed 0.25:1 ratio gives a nominal estimate. For installation, use Christie’s 130–150 inch table and measure from the center of the front foot. With image width W in cm, the distance limits in cm are 0.253 × W − 0.2434 and 0.253 × W + 0.0740, subject to ±5% lens variation. Dimensions exclude feet. Maximum draw is specified at 110 V with ±15% tolerance."
+  }
+]

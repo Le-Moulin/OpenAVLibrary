@@ -1,6 +1,7 @@
 """Generate the portable OAVL release, without a network or project files."""
 import argparse, hashlib, json
 from pathlib import Path
+from projector_inventory import load_batches, validate_batch, check_lenses
 from check_catalog import check, references, source_url, vector, positive, identifiers_ok
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -12,9 +13,18 @@ def build(verify):
     out=ROOT/"site"/"data"
     rows=read(source/"hardware.json")
     for path in sorted((ROOT/"additions").glob("*.json")):
-        if path.name!="accessories.json": rows.extend(read(path))
-    # Keep the 0.1 hardware contract readable by existing applications.
+        if path.name!="accessories.json" and not path.name.endswith("-inventory.json"):
+            rows.extend(read(path))
     accessories=read(ROOT/"additions"/"accessories.json")
+    try:
+        minimal, full, lenses = load_batches(ROOT/"additions")
+        validate_batch(rows + accessories, minimal, full)
+        check_lenses(rows + accessories, minimal + full, full, lenses)
+    except ValueError as error:
+        raise SystemExit(str(error)) from error
+    rows.extend(full)
+    rows.extend(lenses)
+    # Keep the 0.1 hardware contract readable by existing applications.
     known={r["id"]:r["kind"] for r in rows}
     for item in accessories:
         links=item["compatibleProjectors"]
@@ -36,17 +46,28 @@ def build(verify):
                 audit(v)
         elif isinstance(obj,list):
             for v in obj:audit(v)
-    audit(rows+accessories)
+    audit(rows+accessories+minimal)
     files={x.name:x.read_bytes() for x in sorted(source.glob("*.json"))}
     files["hardware.json"]=encode(rows)
     frames=encode(accessories)
     manifest={"extensions":{"accessories.json":{"records":len(accessories),"sha256":hashlib.sha256(frames).hexdigest()}},
-        "format":"oavl-1","version":"0.7.0","license":"CC0-1.0","records":len(rows),
+        "format":"oavl-1","version":"0.8.0","license":"CC0-1.0","records":len(rows),
         "sha256":{k:hashlib.sha256(v).hexdigest() for k,v in files.items()}}
     systems=out/"systems.json"
     modules=read(systems)
     audit(modules)
     manifest["extensions"][systems.name]={"records":len(modules),"sha256":hashlib.sha256(systems.read_bytes()).hexdigest()}
+    controls=read(ROOT/"modules/pjlink/pjlink.json")
+    audit(controls)
+    if any(known.get(k)!="projector" for k in controls["models"]):
+        raise SystemExit("Unknown PJLink projector")
+    files["pjlink.json"]=encode(controls)
+    manifest["extensions"]["pjlink.json"]={
+        "records":len(controls["models"]), "sha256":hashlib.sha256(files["pjlink.json"]).hexdigest()}
+    inventory=encode(minimal)
+    manifest["extensions"]["projector-inventory.json"]={
+        "records":len(minimal), "sha256":hashlib.sha256(inventory).hexdigest()}
+    files["projector-inventory.json"]=inventory
     files["manifest.json"]=encode(manifest)
     files["accessories.json"]=frames
     if not verify:out.mkdir(exist_ok=True,parents=True)

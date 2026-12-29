@@ -30,7 +30,7 @@ def urls(value):
 def inventory():
     data = ROOT / "site/data"
     items = defaultdict(set)
-    for name in ("hardware", "accessories", "optics", "systems"):
+    for name in ("hardware", "accessories", "optics", "systems", "projector-inventory", "pjlink"):
         doc = json.loads((data / (name+".json")).read_text())
         records = ((r["id"], r) for r in doc) if isinstance(doc,list) else doc.items()
         for equipment_id, row in records:

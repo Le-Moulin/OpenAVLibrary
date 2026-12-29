@@ -1,0 +1,1685 @@
+[
+  {
+    "id": "digital-projection-e-vision-12000i-4k-plus-124-318",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision 12000i 4K+ · 124-318",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12016",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.31,
+      0.33
+    ],
+    "throwRatio": 0.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-12000i-4k-plus-124-319",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision 12000i 4K+ · 124-319",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12016",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.55,
+      0.75
+    ],
+    "throwRatio": 0.55,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-12000i-4k-plus-124-320",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision 12000i 4K+ · 124-320",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12016",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.74,
+      1.08
+    ],
+    "throwRatio": 0.74,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-12000i-4k-plus-124-321",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision 12000i 4K+ · 124-321",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12016",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.05,
+      1.41
+    ],
+    "throwRatio": 1.05,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-12000i-4k-plus-124-322",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision 12000i 4K+ · 124-322",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12016",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.4,
+      2.11
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-12000i-4k-plus-124-323",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision 12000i 4K+ · 124-323",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12016",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.1,
+      4.0
+    ],
+    "throwRatio": 2.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-12000i-4k-plus-124-446",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision 12000i 4K+ · 124-446",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12016",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.9,
+      7.0
+    ],
+    "throwRatio": 3.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-11000-4k-uhd-117-341",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 11000 4K-UHD · 117-341",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=865",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-11000-4k-uhd-115-339",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 11000 4K-UHD · 115-339",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=865",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.74,
+      0.93
+    ],
+    "throwRatio": 0.74,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-11000-4k-uhd-112-499",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 11000 4K-UHD · 112-499",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=865",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.76,
+      0.76
+    ],
+    "throwRatio": 0.76,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-11000-4k-uhd-112-500",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 11000 4K-UHD · 112-500",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=865",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.24,
+      1.78
+    ],
+    "throwRatio": 1.24,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-11000-4k-uhd-112-501",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 11000 4K-UHD · 112-501",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=865",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.71,
+      2.25
+    ],
+    "throwRatio": 1.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-11000-4k-uhd-112-502",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 11000 4K-UHD · 112-502",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=865",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.2,
+      3.67
+    ],
+    "throwRatio": 2.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-11000-4k-uhd-112-503",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 11000 4K-UHD · 112-503",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=865",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.54,
+      5.36
+    ],
+    "throwRatio": 3.54,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-11000-4k-uhd-112-504",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 11000 4K-UHD · 112-504",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=865",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.24,
+      8.27
+    ],
+    "throwRatio": 5.24,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-15000-wu-117-341",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 15000 WU · 117-341",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=874",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-15000-wu-115-339",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 15000 WU · 115-339",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=874",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.75,
+      0.93
+    ],
+    "throwRatio": 0.75,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-15000-wu-112-499",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 15000 WU · 112-499",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=874",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.76,
+      0.76
+    ],
+    "throwRatio": 0.76,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-15000-wu-112-500",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 15000 WU · 112-500",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=874",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.25,
+      1.79
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-15000-wu-112-501",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 15000 WU · 112-501",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=874",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.73,
+      2.27
+    ],
+    "throwRatio": 1.73,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-15000-wu-112-502",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 15000 WU · 112-502",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=874",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.22,
+      3.67
+    ],
+    "throwRatio": 2.22,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-15000-wu-112-503",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 15000 WU · 112-503",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=874",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.58,
+      5.38
+    ],
+    "throwRatio": 3.58,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-15000-wu-112-504",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 15000 WU · 112-504",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=874",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.31,
+      8.26
+    ],
+    "throwRatio": 5.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-13000-wu-117-341",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 13000 WU · 117-341",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=873",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-13000-wu-115-339",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 13000 WU · 115-339",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=873",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.75,
+      0.93
+    ],
+    "throwRatio": 0.75,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-13000-wu-112-499",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 13000 WU · 112-499",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=873",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.76,
+      0.76
+    ],
+    "throwRatio": 0.76,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-13000-wu-112-500",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 13000 WU · 112-500",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=873",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.25,
+      1.79
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-13000-wu-112-501",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 13000 WU · 112-501",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=873",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.73,
+      2.27
+    ],
+    "throwRatio": 1.73,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-13000-wu-112-502",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 13000 WU · 112-502",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=873",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.22,
+      3.67
+    ],
+    "throwRatio": 2.22,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-13000-wu-112-503",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 13000 WU · 112-503",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=873",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.58,
+      5.38
+    ],
+    "throwRatio": 3.58,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-13000-wu-112-504",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 13000 WU · 112-504",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=873",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.31,
+      8.26
+    ],
+    "throwRatio": 5.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-laser-18k-120-624",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision Laser 18K · 120-624",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11800",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.9,
+      1.2
+    ],
+    "throwRatio": 0.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-laser-18k-120-625",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision Laser 18K · 120-625",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11800",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.56
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-laser-18k-120-626",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision Laser 18K · 120-626",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11800",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-laser-18k-120-627",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision Laser 18K · 120-627",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11800",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.0,
+      4.0
+    ],
+    "throwRatio": 2.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-laser-18k-120-628",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision Laser 18K · 120-628",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11800",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.0,
+      7.0
+    ],
+    "throwRatio": 4.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-27000-wu-123-417",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 27000 WU · 123-417",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11807",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-27000-wu-120-624",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 27000 WU · 120-624",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11807",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.9,
+      1.2
+    ],
+    "throwRatio": 0.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-27000-wu-120-625",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 27000 WU · 120-625",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11807",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.56
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-27000-wu-120-626",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 27000 WU · 120-626",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11807",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-27000-wu-120-627",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 27000 WU · 120-627",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11807",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.0,
+      4.0
+    ],
+    "throwRatio": 2.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-27000-wu-120-628",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 27000 WU · 120-628",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11807",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.0,
+      7.0
+    ],
+    "throwRatio": 4.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-27000-wu-123-418",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 27000 WU · 123-418",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11807",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.9,
+      10.3
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-30000-wu-123-417",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 30000 WU · 123-417",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11819",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-30000-wu-124-441",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 30000 WU · 124-441",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11819",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.9,
+      1.2
+    ],
+    "throwRatio": 0.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-30000-wu-124-442",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 30000 WU · 124-442",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11819",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.56
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-30000-wu-124-443",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 30000 WU · 124-443",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11819",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-30000-wu-124-444",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 30000 WU · 124-444",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11819",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.0,
+      4.0
+    ],
+    "throwRatio": 2.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-30000-wu-124-445",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 30000 WU · 124-445",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11819",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.0,
+      7.0
+    ],
+    "throwRatio": 4.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-30000-wu-123-418",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "M-Vision 30000 WU · 123-418",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11819",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.9,
+      10.3
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu-120-510",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU · 120-510",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu-120-511",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU · 120-511",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.65,
+      0.85
+    ],
+    "throwRatio": 0.65,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu-120-827",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU · 120-827",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu-105-607",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU · 105-607",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu-105-608",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU · 105-608",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.12,
+      1.12
+    ],
+    "throwRatio": 1.12,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu-109-236",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU · 109-236",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu-105-610",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU · 105-610",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.39,
+      1.87
+    ],
+    "throwRatio": 1.39,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu-105-611",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU · 105-611",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.87,
+      2.56
+    ],
+    "throwRatio": 1.87,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu-105-612",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU · 105-612",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.56,
+      4.16
+    ],
+    "throwRatio": 2.56,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu-105-613",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU · 105-613",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.16,
+      6.96
+    ],
+    "throwRatio": 4.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu-109-235",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU · 109-235",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.92,
+      10.36
+    ],
+    "throwRatio": 6.92,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-41000-4k-uhd-120-510",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 41000 4K-UHD · 120-510",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11905",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-41000-4k-uhd-120-511",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 41000 4K-UHD · 120-511",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11905",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.65,
+      0.85
+    ],
+    "throwRatio": 0.65,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-41000-4k-uhd-120-827",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 41000 4K-UHD · 120-827",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11905",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-41000-4k-uhd-109-236",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 41000 4K-UHD · 109-236",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11905",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-41000-4k-uhd-105-610",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 41000 4K-UHD · 105-610",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11905",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.39,
+      1.87
+    ],
+    "throwRatio": 1.39,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-41000-4k-uhd-105-611",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 41000 4K-UHD · 105-611",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11905",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.87,
+      2.56
+    ],
+    "throwRatio": 1.87,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-41000-4k-uhd-105-612",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 41000 4K-UHD · 105-612",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11905",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.56,
+      4.16
+    ],
+    "throwRatio": 2.56,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-41000-4k-uhd-105-613",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 41000 4K-UHD · 105-613",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11905",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.16,
+      6.96
+    ],
+    "throwRatio": 4.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-41000-4k-uhd-109-235",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 41000 4K-UHD · 109-235",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11905",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.92,
+      10.36
+    ],
+    "throwRatio": 6.92,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu-120-510",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU · 120-510",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu-120-511",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU · 120-511",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.65,
+      0.85
+    ],
+    "throwRatio": 0.65,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu-120-827",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU · 120-827",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu-105-607",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU · 105-607",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu-105-608",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU · 105-608",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.12,
+      1.12
+    ],
+    "throwRatio": 1.12,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu-109-236",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU · 109-236",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu-105-610",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU · 105-610",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.39,
+      1.87
+    ],
+    "throwRatio": 1.39,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu-105-611",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU · 105-611",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.87,
+      2.56
+    ],
+    "throwRatio": 1.87,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu-105-612",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU · 105-612",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.56,
+      4.16
+    ],
+    "throwRatio": 2.56,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu-105-613",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU · 105-613",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.16,
+      6.96
+    ],
+    "throwRatio": 4.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu-109-235",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU · 109-235",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.92,
+      10.36
+    ],
+    "throwRatio": 6.92,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-33000-4k-uhd-120-510",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 33000 4K-UHD · 120-510",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11900",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-33000-4k-uhd-120-511",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 33000 4K-UHD · 120-511",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11900",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.65,
+      0.85
+    ],
+    "throwRatio": 0.65,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-33000-4k-uhd-120-827",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 33000 4K-UHD · 120-827",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11900",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-33000-4k-uhd-109-236",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 33000 4K-UHD · 109-236",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11900",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-33000-4k-uhd-105-610",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 33000 4K-UHD · 105-610",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11900",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.39,
+      1.87
+    ],
+    "throwRatio": 1.39,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-33000-4k-uhd-105-611",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 33000 4K-UHD · 105-611",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11900",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.87,
+      2.56
+    ],
+    "throwRatio": 1.87,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-33000-4k-uhd-105-612",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 33000 4K-UHD · 105-612",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11900",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.56,
+      4.16
+    ],
+    "throwRatio": 2.56,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-33000-4k-uhd-105-613",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 33000 4K-UHD · 105-613",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11900",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.16,
+      6.96
+    ],
+    "throwRatio": 4.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-33000-4k-uhd-109-235",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 33000 4K-UHD · 109-235",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11900",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.92,
+      10.36
+    ],
+    "throwRatio": 6.92,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-26000-4k-uhd-120-510",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 26000 4K-UHD · 120-510",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11903",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-26000-4k-uhd-120-511",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 26000 4K-UHD · 120-511",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11903",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.65,
+      0.85
+    ],
+    "throwRatio": 0.65,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-26000-4k-uhd-120-827",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 26000 4K-UHD · 120-827",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11903",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-26000-4k-uhd-109-236",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 26000 4K-UHD · 109-236",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11903",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-26000-4k-uhd-105-610",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 26000 4K-UHD · 105-610",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11903",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.39,
+      1.87
+    ],
+    "throwRatio": 1.39,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-26000-4k-uhd-105-611",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 26000 4K-UHD · 105-611",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11903",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.87,
+      2.56
+    ],
+    "throwRatio": 1.87,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-26000-4k-uhd-105-612",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 26000 4K-UHD · 105-612",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11903",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.56,
+      4.16
+    ],
+    "throwRatio": 2.56,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-26000-4k-uhd-105-613",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 26000 4K-UHD · 105-613",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11903",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.16,
+      6.96
+    ],
+    "throwRatio": 4.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-26000-4k-uhd-109-235",
+    "kind": "lens",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 26000 4K-UHD · 109-235",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11903",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.92,
+      10.36
+    ],
+    "throwRatio": 6.92,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  }
+]

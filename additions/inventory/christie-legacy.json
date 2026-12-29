@@ -1,0 +1,102 @@
+[
+  {
+    "id": "christie-boxer-2k30",
+    "brand": "Christie",
+    "model": "Boxer 2K30",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/boxer-2k30/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-boxer-4k30",
+    "brand": "Christie",
+    "model": "Boxer 4K30",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/boxer-4k30/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-crimson-hd25",
+    "brand": "Christie",
+    "model": "Crimson HD25",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-crimson-wu25",
+    "brand": "Christie",
+    "model": "Crimson WU25",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-d13hd-hs",
+    "brand": "Christie",
+    "model": "D13HD-HS",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13hd-hs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-d13wu-hs",
+    "brand": "Christie",
+    "model": "D13WU-HS",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13wu-hs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-dhd600-g",
+    "brand": "Christie",
+    "model": "DHD600-G",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dhd600-g/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-dwu850-gs",
+    "brand": "Christie",
+    "model": "DWU850-GS",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu850-gs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-mirage-304k",
+    "brand": "Christie",
+    "model": "Mirage 304K",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-mirage-4k25",
+    "brand": "Christie",
+    "model": "Mirage 4K25",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-roadie-4k45",
+    "brand": "Christie",
+    "model": "Roadie 4K45",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "resolution": [
+      4096,
+      2160
+    ]
+  },
+  {
+    "id": "christie-roadster-hd10k-m",
+    "brand": "Christie",
+    "model": "Roadster HD10K-M",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  }
+]

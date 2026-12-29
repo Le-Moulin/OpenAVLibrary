@@ -1,0 +1,382 @@
+[
+  {
+    "id": "fujifilm-fp-zuh12000-fp-zl125",
+    "kind": "lens",
+    "brand": "Fujifilm",
+    "model": "FP-ZUH12000 · FP-ZL125",
+    "url": "https://www.fujifilm.com/nl/en/business/optical-devices/projector/fpzuh12000/specifications",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.25,
+      2
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "fujifilm-fp-zuh12000-fp-zl034",
+    "kind": "lens",
+    "brand": "Fujifilm",
+    "model": "FP-ZUH12000 · FP-ZL034",
+    "url": "https://www.fujifilm.com/nl/en/business/optical-devices/projector/fpzuh12000/specifications",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.34,
+      0.41
+    ],
+    "throwRatio": 0.34,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "fujifilm-fp-zuh12000-fp-zl050",
+    "kind": "lens",
+    "brand": "Fujifilm",
+    "model": "FP-ZUH12000 · FP-ZL050",
+    "url": "https://www.fujifilm.com/nl/en/business/optical-devices/projector/fpzuh12000/specifications",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.5,
+      0.65
+    ],
+    "throwRatio": 0.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "vivitek-du9057z-d99-1520",
+    "kind": "lens",
+    "brand": "Vivitek",
+    "model": "DU9057Z · D99-1520",
+    "url": "https://vivitek.eu/product/du9057z/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "vivitek-du9057z-d98-ust01",
+    "kind": "lens",
+    "brand": "Vivitek",
+    "model": "DU9057Z · D98-UST01",
+    "url": "https://vivitek.eu/product/du9057z/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "throwModel": "ust",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    }
+  },
+  {
+    "id": "vivitek-du9057z-d99-0912",
+    "kind": "lens",
+    "brand": "Vivitek",
+    "model": "DU9057Z · D99-0912",
+    "url": "https://vivitek.eu/product/du9057z/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.9,
+      1.2
+    ],
+    "throwRatio": 0.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "vivitek-du9057z-d99-1215",
+    "kind": "lens",
+    "brand": "Vivitek",
+    "model": "DU9057Z · D99-1215",
+    "url": "https://vivitek.eu/product/du9057z/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.25,
+      1.56
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "vivitek-du9057z-d99-2040",
+    "kind": "lens",
+    "brand": "Vivitek",
+    "model": "DU9057Z · D99-2040",
+    "url": "https://vivitek.eu/product/du9057z/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2,
+      4
+    ],
+    "throwRatio": 2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "vivitek-du9057z-d99-4070",
+    "kind": "lens",
+    "brand": "Vivitek",
+    "model": "DU9057Z · D99-4070",
+    "url": "https://vivitek.eu/product/du9057z/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4,
+      7
+    ],
+    "throwRatio": 4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "vivitek-du9057z-d98-69103",
+    "kind": "lens",
+    "brand": "Vivitek",
+    "model": "DU9057Z · D98-69103",
+    "url": "https://vivitek.eu/product/du9057z/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.9,
+      10.3
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "appotronics-al-mu500a-1-1-6-1",
+    "kind": "lens",
+    "brand": "Appotronics",
+    "model": "AL-MU500A · 1–1.6:1",
+    "url": "https://appotronicsusa.com/wp-content/uploads/2022/08/Appotronics-M5-Series-Tech-Spec-2023.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1,
+      1.6
+    ],
+    "throwRatio": 1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Body-specific optical profile identified by nominal ratio. No order code asserted."
+  },
+  {
+    "id": "appotronics-al-mu500a-0-7-0-9-1",
+    "kind": "lens",
+    "brand": "Appotronics",
+    "model": "AL-MU500A · 0.7–0.9:1",
+    "url": "https://appotronicsusa.com/wp-content/uploads/2022/08/Appotronics-M5-Series-Tech-Spec-2023.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.7,
+      0.9
+    ],
+    "throwRatio": 0.7,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Body-specific optical profile identified by nominal ratio. No order code asserted."
+  },
+  {
+    "id": "appotronics-al-mu500a-1-54-2-48-1",
+    "kind": "lens",
+    "brand": "Appotronics",
+    "model": "AL-MU500A · 1.54–2.48:1",
+    "url": "https://appotronicsusa.com/wp-content/uploads/2022/08/Appotronics-M5-Series-Tech-Spec-2023.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.54,
+      2.48
+    ],
+    "throwRatio": 1.54,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Body-specific optical profile identified by nominal ratio. No order code asserted."
+  },
+  {
+    "id": "appotronics-al-sk20kap-al-xl110ma",
+    "kind": "lens",
+    "brand": "Appotronics",
+    "model": "AL-SK20KAP · AL-XL110MA",
+    "url": "https://www.appotronicsglobal.com/projectors-al-sk20kap",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.14,
+      1.51
+    ],
+    "throwRatio": 1.14,
+    "diagonalRange": [
+      100,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "appotronics-al-sk20kap-al-xl036fr",
+    "kind": "lens",
+    "brand": "Appotronics",
+    "model": "AL-SK20KAP · AL-XL036FR",
+    "url": "https://www.appotronicsglobal.com/projectors-al-sk20kap",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.36,
+      0.36
+    ],
+    "throwRatio": 0.36,
+    "diagonalRange": [
+      100,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "appotronics-al-sk20kap-al-xl240la",
+    "kind": "lens",
+    "brand": "Appotronics",
+    "model": "AL-SK20KAP · AL-XL240LA",
+    "url": "https://www.appotronicsglobal.com/projectors-al-sk20kap",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.4,
+      3.8
+    ],
+    "throwRatio": 2.4,
+    "diagonalRange": [
+      100,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "appotronics-al-sk20kap-al-xl085fr",
+    "kind": "lens",
+    "brand": "Appotronics",
+    "model": "AL-SK20KAP · AL-XL085FR",
+    "url": "https://www.appotronicsglobal.com/projectors-al-sk20kap",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.85,
+      1.1
+    ],
+    "throwRatio": 0.85,
+    "diagonalRange": [
+      100,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "appotronics-al-sk20kap-al-xl070fr",
+    "kind": "lens",
+    "brand": "Appotronics",
+    "model": "AL-SK20KAP · AL-XL070FR",
+    "url": "https://www.appotronicsglobal.com/projectors-al-sk20kap",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.7,
+      0.85
+    ],
+    "throwRatio": 0.7,
+    "diagonalRange": [
+      100,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "appotronics-al-sk20kap-al-xl053fr",
+    "kind": "lens",
+    "brand": "Appotronics",
+    "model": "AL-SK20KAP · AL-XL053FR",
+    "url": "https://www.appotronicsglobal.com/projectors-al-sk20kap",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.53,
+      0.63
+    ],
+    "throwRatio": 0.53,
+    "diagonalRange": [
+      100,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "appotronics-al-sk20kap-al-xl150ma",
+    "kind": "lens",
+    "brand": "Appotronics",
+    "model": "AL-SK20KAP · AL-XL150MA",
+    "url": "https://www.appotronicsglobal.com/projectors-al-sk20kap",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.4
+    ],
+    "throwRatio": 1.5,
+    "diagonalRange": [
+      100,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    }
+  }
+]

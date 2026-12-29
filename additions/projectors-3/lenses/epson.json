@@ -1,0 +1,167 @@
+[
+  {
+    "id": "epson-elplm12-eb-l25000u",
+    "kind": "lens",
+    "brand": "Epson",
+    "model": "ELPLM12 · EB-L25000U",
+    "url": "https://www.epson.com.au/downloads/pdf/Projector_Installation_Guide_August_2018.pdf#page=7",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.74,
+      2.35
+    ],
+    "throwRatio": 1.74,
+    "diagonalRange": [
+      100,
+      1000
+    ],
+    "opticalZoom": 1.35,
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.3,
+      0.3,
+      -0.65,
+      0.65
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "epson-elplu05-eb-l25000u",
+    "kind": "lens",
+    "brand": "Epson",
+    "model": "ELPLU05 · EB-L25000U",
+    "url": "https://www.epson.com.au/downloads/pdf/Projector_Installation_Guide_August_2018.pdf#page=7",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.9,
+      1.09
+    ],
+    "throwRatio": 0.9,
+    "diagonalRange": [
+      100,
+      1000
+    ],
+    "opticalZoom": 1.21,
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.25,
+      0.25,
+      -0.55,
+      0.55
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "epson-elplw07-eb-l25000u",
+    "kind": "lens",
+    "brand": "Epson",
+    "model": "ELPLW07 · EB-L25000U",
+    "url": "https://www.epson.com.au/downloads/pdf/Projector_Installation_Guide_August_2018.pdf#page=7",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.29,
+      1.76
+    ],
+    "throwRatio": 1.29,
+    "diagonalRange": [
+      100,
+      1000
+    ],
+    "opticalZoom": 1.37,
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.3,
+      0.3,
+      -0.65,
+      0.65
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "epson-elplm13-eb-l25000u",
+    "kind": "lens",
+    "brand": "Epson",
+    "model": "ELPLM13 · EB-L25000U",
+    "url": "https://www.epson.com.au/downloads/pdf/Projector_Installation_Guide_August_2018.pdf#page=7",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.28,
+      3.46
+    ],
+    "throwRatio": 2.28,
+    "diagonalRange": [
+      100,
+      1000
+    ],
+    "opticalZoom": 1.52,
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.3,
+      0.3,
+      -0.65,
+      0.65
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "epson-elpll09-eb-l25000u",
+    "kind": "lens",
+    "brand": "Epson",
+    "model": "ELPLL09 · EB-L25000U",
+    "url": "https://www.epson.com.au/downloads/pdf/Projector_Installation_Guide_August_2018.pdf#page=7",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.79,
+      7.2
+    ],
+    "throwRatio": 4.79,
+    "diagonalRange": [
+      100,
+      1000
+    ],
+    "opticalZoom": 1.5,
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.25,
+      0.25,
+      -0.55,
+      0.55
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  }
+]

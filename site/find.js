@@ -21,6 +21,7 @@ const labels = {
   efficiency:t('Flux utile','Light output','Flujo útil','Lichtanteil'), orientation:t('Orientation','Orientation','Orientación','Ausrichtung'),
   brand:t('Marque','Brand','Marca','Marke'), projectorId:t('Projecteur','Projector','Proyector','Projektor'),
   lensId:t('Optique','Lens','Óptica','Objektiv'), builtin:t('Optique intégrée','Built-in lens','Óptica integrada','Fest verbaut'),
+  supplied:t('Optique fournie','Supplied lens','Óptica incluida','Mitgeliefertes Objektiv'),
   resolution:t('Définition','Resolution','Resolución','Auflösung'), lux:t('Éclairement','Illuminance','Iluminancia','Beleuchtungsstärke'),
   minLux:'Min. lx', minPixels:t('Largeur min. (px)','Min. width (px)','Ancho mín. (px)','Min. Breite (px)'),
   zoom:'Zoom', shift:t('Décentrement','Lens shift','Desplazamiento','Lens-Shift'),
@@ -131,7 +132,7 @@ function zoom(item){
   return '<span class="track" aria-label="Zoom '+pct(item.zoomPosition)+'" title="Zoom '+pct(item.zoomPosition)+'"><i style="left:'+Math.max(0,Math.min(100,item.zoomPosition*100))+'%"></i></span>'
 }
 function identity(item){
-  return esc(item.projectorName)+'<small>'+esc(item.lensName||labels.builtin)+'</small>'
+  return esc(item.projectorName)+'<small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small>'
 }
 function comparison(items){
   const shiftLimits=(i,axis)=>range(i[axis],'%')+(i.interpolated?' *':'')
@@ -215,7 +216,7 @@ function start(db){
   }
   body.onchange=()=>{
     const ids=byId.get(body.value)?.lenses||[]
-    fill(lens,ids.map(id=>byId.get(id)).filter(Boolean).sort(sort),ids.length?null:body.value?labels.builtin:labels.lensId)
+    fill(lens,ids.map(id=>byId.get(id)).filter(Boolean).sort(sort),ids.length?null:body.value?(byId.get(body.value)?.lensConfiguration==='supplied'?labels.supplied:labels.builtin):labels.lensId)
     lens.disabled=!ids.length
     refreshAdd()
   }
@@ -246,7 +247,7 @@ function start(db){
     else{
       if(choices.length){
         const {projectorId,lensId}=choices[0]
-        compare.insertAdjacentHTML('beforeend','<strong>'+esc(name(byId.get(projectorId)))+' · '+esc(lensId?name(byId.get(lensId)):labels.builtin)+'</strong>')
+        compare.insertAdjacentHTML('beforeend','<strong>'+esc(name(byId.get(projectorId)))+' · '+esc(lensId?name(byId.get(lensId)):(byId.get(projectorId)?.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</strong>')
       }
       compare.insertAdjacentHTML('beforeend','<p>'+t('Choisissez 2 à 4 configurations dans les résultats, ou ajoutez-les ici, même hors plage.',
         'Pick 2–4 setups from the results or add them here, even outside the target range.',
@@ -263,11 +264,11 @@ function start(db){
   function row(item,index){
     const selected=choices.some(i=>key(i)===key(item))
     const action=selected?labels.remove:labels.add
-    return '<div class="data"><div>'+calculator(item,esc(item.projectorName))+'<small>'+esc(item.lensName||labels.builtin)+'</small></div>'+
+    return '<div class="data"><div>'+calculator(item,esc(item.projectorName))+'<small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small></div>'+
       '<div>'+range(item.distanceRange,'m')+zoom(item)+'</div><div>'+(item.resolution?.join(' × ')||'—')+
       '<small>'+labels.shift+' · '+(item.shift==='fit'?'✓':labels.unknown)+'</small></div><div><strong>'+fmt(item.lux,'lx')+
       '</strong><small>'+fmt(item.publishedFlux,'lm')+'</small></div><button class="chip" data-item="'+index+'" aria-pressed="'+selected+'" title="'+action+
-      '" aria-label="'+action+' · '+esc(item.projectorName)+' '+esc(item.lensName||labels.builtin)+'" '+(!selected&&choices.length===4?'disabled':'')+'>'+(selected?'✓':'+')+'</button>'+
+      '" aria-label="'+action+' · '+esc(item.projectorName)+' '+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'" '+(!selected&&choices.length===4?'disabled':'')+'>'+(selected?'✓':'+')+'</button>'+
       (item.status==='unknown'?'<div class="reason">'+status(item)+'</div>':'')+
       (item.fixedShift?'<div class="reason">'+t('Décalage fixe','Fixed offset','Desfase fijo','Fester Versatz')+' · '+item.fixedShift.map(pct).join(' / ')+'</div>':'')+'</div>'
   }

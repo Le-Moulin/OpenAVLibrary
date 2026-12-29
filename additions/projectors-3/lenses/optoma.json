@@ -1,0 +1,308 @@
+[
+  {
+    "id": "optoma-bx-cta21-zk1050",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA21 · ZK1050",
+    "url": "https://region-resource.optoma.com/products/import/Documents/ce904684-011b-4e79-8cb5-e0b8f48f50e6.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.12,
+      2.83
+    ],
+    "throwRatio": 2.12,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta26-zk1050",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA26 · ZK1050",
+    "url": "https://region-resource.optoma.com/products/import/Documents/ce904684-011b-4e79-8cb5-e0b8f48f50e6.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.73
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta20-zk1050",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA20 · ZK1050",
+    "url": "https://region-resource.optoma.com/products/import/Documents/ce904684-011b-4e79-8cb5-e0b8f48f50e6.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.7,
+      2.12
+    ],
+    "throwRatio": 1.7,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta22-zk1050",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA22 · ZK1050",
+    "url": "https://region-resource.optoma.com/products/import/Documents/ce904684-011b-4e79-8cb5-e0b8f48f50e6.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.83,
+      5.66
+    ],
+    "throwRatio": 2.83,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta23-zk1050",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA23 · ZK1050",
+    "url": "https://region-resource.optoma.com/products/import/Documents/ce904684-011b-4e79-8cb5-e0b8f48f50e6.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.66,
+      10.18
+    ],
+    "throwRatio": 5.66,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta21-zk1320",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA21 · ZK1320",
+    "url": "https://au.optoma.com/product/bx-cta21",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.8,
+      2.4
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta11-zk1320",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA11 · ZK1320",
+    "url": "https://au.optoma.com/product/bx-cta11",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.78,
+      0.9
+    ],
+    "throwRatio": 0.78,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta20-zk1320",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA20 · ZK1320",
+    "url": "https://au.optoma.com/product/bx-cta20",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.44,
+      1.8
+    ],
+    "throwRatio": 1.44,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta22-zk1320",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA22 · ZK1320",
+    "url": "https://au.optoma.com/product/bx-cta22",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.4,
+      4.8
+    ],
+    "throwRatio": 2.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta23-zk1320",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA23 · ZK1320",
+    "url": "https://au.optoma.com/product/bx-cta23",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.8,
+      8.64
+    ],
+    "throwRatio": 4.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta27-zk1320",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA27 · ZK1320",
+    "url": "https://au.optoma.com/product/bx-cta27",
+    "checked": "2026-12-29",
+    "throwRange": [
+      8.64,
+      12.96
+    ],
+    "throwRatio": 8.64,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta21-zu1700-zu2200",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA21 · ZU1700-ZU2200",
+    "url": "https://au.optoma.com/product/bx-cta21",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta11-zu1700-zu2200",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA11 · ZU1700-ZU2200",
+    "url": "https://au.optoma.com/product/bx-cta11",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.65,
+      0.75
+    ],
+    "throwRatio": 0.65,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta20-zu1700-zu2200",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA20 · ZU1700-ZU2200",
+    "url": "https://au.optoma.com/product/bx-cta20",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta22-zu1700-zu2200",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA22 · ZU1700-ZU2200",
+    "url": "https://au.optoma.com/product/bx-cta22",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2,
+      4
+    ],
+    "throwRatio": 2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta23-zu1700-zu2200",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA23 · ZU1700-ZU2200",
+    "url": "https://au.optoma.com/product/bx-cta23",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4,
+      7.2
+    ],
+    "throwRatio": 4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta27-zu1700-zu2200",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA27 · ZU1700-ZU2200",
+    "url": "https://au.optoma.com/product/bx-cta27",
+    "checked": "2026-12-29",
+    "throwRange": [
+      7.2,
+      10.8
+    ],
+    "throwRatio": 7.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-bx-cta19-zu1700-zu2200",
+    "kind": "lens",
+    "brand": "Optoma",
+    "model": "BX-CTA19 · ZU1700-ZU2200",
+    "url": "https://au.optoma.com/product/bx-cta19",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.02,
+      1.36
+    ],
+    "throwRatio": 1.02,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  }
+]

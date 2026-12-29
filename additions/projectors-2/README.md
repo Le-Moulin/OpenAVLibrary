@@ -1,0 +1,8 @@
+# Second projector batch
+
+Both tiers are part of the standard build. Run `python3 tools/build.py --check` and `node --test tools/projectors-2.test.mjs` to verify the released snapshot.
+
+- [Full records](full/) add nominal calculations to hardware.json. Each technical field points to a manufacturer reference through factSources. The starting ratio is the wide endpoint. A fixed optical ratio has identical endpoints. Digital zoom, signal compatibility and center brightness do not supply optical range, native resolution or ANSI flux.
+- [Minimal records](minimal/) enter projector-inventory.json only. The manufacturer URL supports the model and any native resolution. A separate lifecycleSource takes precedence for discontinuation. Regional availability can differ. The Sony discontinuations were checked in both the [US](https://pro.sony/ue_US/products/laser-projectors?discontinued=true) and [UK](https://pro.sony/en_GB/products/laser-projectors?discontinued=true) lists. Missing status remains unknown.
+- The [PT-VMZ50 specification](https://na.panasonic.com/ns/265468_vmz50_spec_en.pdf#page=3) gives the measurement standard in footnote 2. ViewSonic dimensions were reordered from width, depth, height to width, height, depth. ViewSonic power refers to Normal mode. The LS960WU has independent axis limits with no verified combined envelope. The [LS832WU](https://www.viewsonic.com/global/products/projectors/LS832WU) remains inventory-only pending confirmation of the installation datum.
+- Preserve exact suffixes, including the Christie 4K1000A-KS TAA version and the Panasonic PT-REQ15L body without a lens. No optional lens, regional synonym or compatibility link is inferred from a similar name.

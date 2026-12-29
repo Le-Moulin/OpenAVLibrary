@@ -34,3 +34,16 @@ Open AV Library makes its verified facts, calculations and original notes availa
 - Existing Christie drawings supply body-specific protrusions. Standalone lens lengths remain unconfirmed. Manufacturer STEP archives for the M RGB and Griffyn series apply to the projector assemblies. The OAVL viewer models only selected straight barrels with a known axis and diameter.
 - [Barco TDE8555](https://www.barco.com/en/support/docs/tde8555) and [TDE8878](https://www.barco.com/en/support/docs/TDE8878) provide drawing references for folded TLD+ variants. Verify the article number and configuration before using these drawings.
 - For [EFUN Glory](https://www.efun-china.com/en/products/glory/) the published depth and height order needs clarification. Dimensions remain unset. For [SIM2 Crystal 4SH](https://sim2.com/product/crystal-4sh/) the axis order is corroborated by the [distributor listing](https://www.ajasom.net/produto/sim2/super-hybrid/crystal-4sh-black).
+
+## Projector inventory batches
+
+Use manufacturer pages and manuals to verify the exact designation, including suffixes, market and lens package. A family heading cannot establish a model. Keep the two tiers disjoint.
+
+- Put identity-only arrays in [inventory/](inventory/). The build emits `projector-inventory.json` as a checksummed manifest extension. Each row has an ID, brand, model, review date and manufacturer URL. That URL supports every included fact unless an explicit `lifecycleSource` supports the discontinued status. Optional `resolution` is the published native raster. An absent status means unknown. Never pass these rows to a calculator.
+- Put calculation records in `*-inventory.json` here. They enter `hardware.json` and must pass the usual hardware checks. Move a verified identity to this tier under its existing ID once the active raster, rated lumens and basis, and applicable optical range are documented. Do not select an arbitrary optional lens. Keep any physical matrix separate from pixel-shifted output.
+- The primary `url` establishes identity. Map each technical field in `factSources` to `url`, `source` or a direct manufacturer HTTPS URL. Use `geometrySource` for the dimensional reference. For these batches `throwRatio` initializes the calculator at the published wide endpoint or at the arithmetic midpoint of `throwRange` when marked `midpoint`. Neither is a claim about a factory setting.
+- Run `python3 tools/build.py`, then `python3 tools/build.py --check` and the test suites. The offline checks verify structure, source domains, references and collisions. Review the cited tables and footnotes independently. Check differently named regional products and packages manually before assigning a new ID.
+
+The [Panasonic kits](panasonic-supplied-inventory.json) use the supplied zoom only. The L versions have separate identities. No optional lens compatibility follows from a matching family name. The [Christie Captiva](christie-inventory.json) uses a nominal fixed ratio. Its installation limits use the front foot as the datum and do not describe zoom travel.
+
+The [Epson Pro guides](inventory/epson-pro.json) distinguish U, UH, UNL and UHNL designations. The L1715SNL has a different native raster from the L1750UNL. The L1060W and L1070W variants omit resolution because the features and specification sections of guide CPD57486 disagree.

@@ -27,6 +27,7 @@ function blendLens({ body, lens, profile }, charts) {
   const range = profile?.throwRange ?? optic.throwRange
   if (!validRange(range)) throw new Error(`Missing or invalid throw range for ${body.id} / ${optic.id}`)
 
+  const configuration = body.lensConfiguration === 'supplied' ? 'supplied' : 'integrated'
   const mode = profile?.shiftMode ?? optic.shiftMode
   const shift = mode === 'locked' || mode === 'none' ? [0, 0, 0, 0] : profile?.shiftRange ?? optic.shiftRange
   const shiftAtLimit = profile?.shiftAtLimit ?? optic.shiftAtLimit
@@ -51,8 +52,8 @@ function blendLens({ body, lens, profile }, charts) {
     (profile?.shiftSource ?? optic.shiftSource) && `Shift source: ${profile?.shiftSource ?? optic.shiftSource}`,
   ].filter(Boolean).join('\n')
   return {
-    id: lens ? `oavl-${lens.id}` : `oavl-integrated-${body.id}`,
-    name: lens ? lens.model : `${body.model} integrated lens`,
+    id: lens ? `oavl-${lens.id}` : `oavl-${configuration}-${body.id}`,
+    name: lens ? lens.model : `${body.model} ${configuration} lens`,
     throwRatioMin: range[0], throwRatioMax: range[1],
     ...symmetricShift(shift), notes,
   }

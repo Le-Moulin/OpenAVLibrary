@@ -1,0 +1,36 @@
+[
+  {
+    "id": "panasonic-et-d75le20-4k-plus",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE20 · 4K+",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/et-d75le20_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.79,
+      2.59
+    ],
+    "throwRatio": 1.79,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-dle170-rw730",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE170 · PT-RW730",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz770/spec/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.8,
+      2.5
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "panasonic-pt-vmz50",
+    "brand": "Panasonic",
+    "model": "PT-VMZ50",
+    "url": "https://na.panasonic.com/ns/265468_vmz50_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "source": "https://na.panasonic.com/ns/265468_vmz50_spec_en.pdf#page=3",
+    "geometrySource": "https://na.panasonic.com/ns/265468_vmz50_spec_en.pdf#page=3",
+    "notesEn": "Normal power and light output in Dynamic picture mode. The ISO/IEC 21118:2012 measurement basis appears in footnote 2 on page 3. Mass is approximate.",
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "source",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "diagonalRange": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "weight": "source",
+      "size": "source",
+      "dimensionBasis": "source"
+    },
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lumens": 5000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwRatio": 1.09,
+    "opticalZoom": 1.6,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "power": 370,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 7.2,
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "With legs at shortest position"
+  }
+]

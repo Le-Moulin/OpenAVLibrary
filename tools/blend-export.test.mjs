@@ -24,7 +24,8 @@ test('Blend Calc series preserve the OAVL compatibility graph and integrated len
     assert.equal(projector.lumens, body.lumens)
     assert.equal(projector.unverified, true)
     const series = seriesById.get(projector.lensSeriesId)
-    const lensIds = body.lenses?.length ? body.lenses.map((id) => `oavl-${id}`) : [`oavl-integrated-${body.id}`]
+    const configuration = body.lensConfiguration ?? 'integrated'
+    const lensIds = body.lenses?.length ? body.lenses.map((id) => `oavl-${id}`) : [`oavl-${configuration}-${body.id}`]
     assert.deepEqual(series.lenses.map((lens) => lens.id), lensIds)
     for (const lens of series.lenses) {
       assert(lens.throwRatioMin > 0)

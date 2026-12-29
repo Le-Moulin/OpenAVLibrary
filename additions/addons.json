@@ -348,6 +348,7 @@
     "source": "https://www.phocealight.fr/produit/pack-ecran-gamme-gemini/",
     "checked": "2026-12-29",
     "pitch": 3.9,
+    "nitsRange": [700, 1000],
     "nits": 1000,
     "resolution": [
       128,

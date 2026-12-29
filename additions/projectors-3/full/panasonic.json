@@ -1,0 +1,475 @@
+[
+  {
+    "id": "panasonic-pt-req15l",
+    "brand": "Panasonic",
+    "model": "PT-REQ15L",
+    "url": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 15000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.36,
+      2.1
+    ],
+    "throwRatio": 1.36,
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "source": "https://docs.connect.panasonic.com/projector/products/req15/options/",
+    "power": 1140,
+    "weight": 27,
+    "size": [
+      0.498,
+      0.212,
+      0.538
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
+    "notesEn": "Bare chassis with feet retracted. ET-C1S600 is optional on the L version. The displayed resolution requires Quad Pixel Drive. Maximum consumption is 1090 W at 200–240 V.",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lenses": [
+      "panasonic-et-c1s600"
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "powerBasis": "maximum",
+    "dimensionBasis": "Without lens, feet retracted",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "matrixResolution": "url",
+      "lenses": "source",
+      "inputVoltage": "url",
+      "powerBasis": "url",
+      "dimensionBasis": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rq13k",
+    "brand": "Panasonic",
+    "model": "PT-RQ13K",
+    "url": "https://na.panasonic.com/ns/92753_PT-RQ13K_Catalog_English.pdf#page=1",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      5120,
+      3200
+    ],
+    "lumens": 10000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.79,
+      2.59
+    ],
+    "throwRatio": 1.79,
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/et-d75le20_spec_en.pdf#page=1",
+    "power": 913,
+    "weight": 49,
+    "size": [
+      0.578,
+      0.3235,
+      0.74
+    ],
+    "geometrySource": "https://na.panasonic.com/ns/92753_PT-RQ13K_Catalog_English.pdf#page=1",
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "notesEn": "Normal-mode power. Quad Pixel Drive requires RGB input for this resolution. The ET-D75LE20 is optional. The published throw range applies to the 4K+ format.",
+    "matrixResolution": [
+      2560,
+      1600
+    ],
+    "lenses": [
+      "panasonic-et-d75le20-4k-plus"
+    ],
+    "dimensionBasis": "Including protrusions and feet at minimum height",
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "diagonalRange": "url",
+      "matrixResolution": "url",
+      "lenses": "source",
+      "dimensionBasis": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url",
+      "shiftMode": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rq32k",
+    "brand": "Panasonic",
+    "model": "PT-RQ32K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq32k/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      5120,
+      3200
+    ],
+    "lumens": 26000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.79,
+      2.59
+    ],
+    "throwRatio": 1.79,
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq32k/accessories/",
+    "power": 2400,
+    "weight": 83,
+    "size": [
+      0.7,
+      0.418,
+      1.25
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rq32k/spec/",
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "notesEn": "High mode at 200 V. Average power in High mode. Output is restricted below 200 V. Displayed resolution requires Quad Pixel Drive. The ET-D75LE20 is optional. The published throw range applies to the 4K+ format.",
+    "matrixResolution": [
+      2560,
+      1600
+    ],
+    "lenses": [
+      "panasonic-et-d75le20-4k-plus"
+    ],
+    "dimensionBasis": "Including protrusions and feet at minimum height",
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "diagonalRange": "url",
+      "matrixResolution": "url",
+      "lenses": "source",
+      "dimensionBasis": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url",
+      "shiftMode": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rw730",
+    "brand": "Panasonic",
+    "model": "PT-RW730",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz770/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ],
+    "kind": "projector",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.8,
+      2.5
+    ],
+    "throwRatio": 1.8,
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "power": 593,
+    "weight": 23.2,
+    "size": [
+      0.498,
+      0.2,
+      0.581
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz770/spec/",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "notesEn": "Normal-mode consumption. Dimensions and mass include the supplied lens.",
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "lenses": [
+      "panasonic-et-dle170-rw730"
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "With supplied lens and feet retracted",
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.6
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "diagonalRange": "url",
+      "matrixResolution": "url",
+      "lenses": "url",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url",
+      "shiftRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz120",
+    "brand": "Panasonic",
+    "model": "PT-RZ120",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RZ120_4P_ctlg_Global_PC_1P_1.pdf#page=4",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 1.71,
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "power": 1100,
+    "weight": 23.6,
+    "size": [
+      0.498,
+      0.2005,
+      0.581
+    ],
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RZ120_4P_ctlg_Global_PC_1P_1.pdf#page=4",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "notesEn": "The standard lens table gives more precise ratios than the rounded specifications. Dimensions and mass include the supplied lens.",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lenses": [
+      "panasonic-et-dle170"
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "With supplied lens and feet retracted",
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "diagonalRange": "url",
+      "matrixResolution": "url",
+      "lenses": "url",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url",
+      "shiftRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-vx610",
+    "brand": "Panasonic",
+    "model": "PT-VX610",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2022-09/vx610_spec_en.pdf#page=2",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ],
+    "kind": "projector",
+    "lumens": 5500,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.17,
+      1.9
+    ],
+    "throwRatio": 1.17,
+    "lightSource": "Lamp",
+    "displayTechnology": "3LCD",
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-08/vz580_manual_en.pdf#page=131",
+    "power": 400,
+    "weight": 4.8,
+    "size": [
+      0.389,
+      0.125,
+      0.332
+    ],
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-08/vz580_manual_en.pdf#page=131",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "notesEn": "Power and voltage apply outside North America. The operating manual gives a mass of 4.8 kg, while the specification sheet lists 4.9 kg. The panel resolution follows the model-specific manual table.",
+    "dimensionBasis": "With feet retracted",
+    "opticalZoom": 1.6,
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "factSources": {
+      "resolution": "source",
+      "lumens": "source",
+      "lumensBasis": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-08/vz580_manual_en.pdf#page=132",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "source",
+      "displayTechnology": "source",
+      "power": "source",
+      "weight": "source",
+      "size": "source",
+      "diagonalRange": "source",
+      "dimensionBasis": "source",
+      "opticalZoom": "source",
+      "matrixResolution": "source",
+      "inputVoltage": "source"
+    }
+  },
+  {
+    "id": "panasonic-pt-vz580",
+    "brand": "Panasonic",
+    "model": "PT-VZ580",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/vz580_spec_en_1.pdf#page=2",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwRatio": 1.09,
+    "lightSource": "Lamp",
+    "displayTechnology": "3LCD",
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-08/vz580_manual_en.pdf#page=131",
+    "power": 410,
+    "weight": 4.8,
+    "size": [
+      0.389,
+      0.125,
+      0.332
+    ],
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-08/vz580_manual_en.pdf#page=131",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "notesEn": "Power and voltage apply outside North America. The operating manual gives a mass of 4.8 kg, while the specification sheet lists 4.9 kg. The panel resolution follows the model-specific manual table.",
+    "dimensionBasis": "With feet retracted",
+    "opticalZoom": 1.6,
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "factSources": {
+      "resolution": "source",
+      "lumens": "source",
+      "lumensBasis": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-08/vz580_manual_en.pdf#page=132",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "source",
+      "displayTechnology": "source",
+      "power": "source",
+      "weight": "source",
+      "size": "source",
+      "diagonalRange": "source",
+      "dimensionBasis": "source",
+      "opticalZoom": "source",
+      "matrixResolution": "source",
+      "inputVoltage": "source"
+    }
+  }
+]

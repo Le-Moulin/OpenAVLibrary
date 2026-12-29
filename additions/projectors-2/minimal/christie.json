@@ -1,0 +1,70 @@
+[
+  {
+    "id": "christie-boxer-2k25",
+    "brand": "Christie",
+    "model": "Boxer 2K25",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-101777-16-Christie-LIT-MAN-USR-Boxer-4K.pdf#page=62",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "christie-boxer-4k20",
+    "brand": "Christie",
+    "model": "Boxer 4K20",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-101777-16-Christie-LIT-MAN-USR-Boxer-4K.pdf#page=62",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "christie-roadster-hd20k-j",
+    "brand": "Christie",
+    "model": "Roadster HD20K-J",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-j-series-brochure.pdf#page=16",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "christie-roadster-splus20k",
+    "brand": "Christie",
+    "model": "Roadster S+20K",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-roadster-series-brochure.pdf#page=3",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "christie-lx1500",
+    "brand": "Christie",
+    "model": "LX1500",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-000013-01-lx1500-lamp-filter-replacement-instruction-sheet.pdf#page=1",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "christie-matrix-4000",
+    "brand": "Christie",
+    "model": "Matrix 4000",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/013-100342-01-christie-sxp-hd-stacking-frame-instructions.pdf#page=1",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "christie-4k1000a-ks",
+    "brand": "Christie",
+    "model": "4K1000A-KS",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/korus-series-data-sheet.pdf#page=2",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "christie-dhd800",
+    "brand": "Christie",
+    "model": "DHD800",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dhd800/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-dwu1052-q",
+    "brand": "Christie",
+    "model": "DWU1052-Q",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu1052-q/",
+    "checked": "2026-12-29"
+  }
+]

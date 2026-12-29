@@ -103,7 +103,7 @@ function calculatorLink(projectorId, lensId, { width, distance, x, y, efficiency
 
 function summary(row) {
   const { id, kind, brand, model, url, checked, accessoryType } = row
-  return { id, kind, brand, model, url, checked, ...(accessoryType && { accessoryType }), uri: equipmentUri(id), libraryUrl: libraryUrl(id) }
+  return { id, kind, brand, model, url, checked, ...(row.lensConfiguration && {lensConfiguration:row.lensConfiguration}), ...(row.inventoryOnly && {inventoryOnly:true}), ...(accessoryType && { accessoryType }), uri: equipmentUri(id), libraryUrl: libraryUrl(id) }
 }
 
 function paginate(items, { limit = 20, offset = 0 }) {
@@ -114,9 +114,17 @@ function paginate(items, { limit = 20, offset = 0 }) {
 
 export class ToolError extends Error {}
 
-export function createCatalogTools({ hardware, optics, accessories = [] }) {
+export function createCatalogTools({ hardware, optics, accessories = [], inventory = [], pjlink }) {
   const db = validateCatalog({ hardware, optics, accessories })
-  const rows = hardware.concat(accessories)
+  const basics=inventory.map(r=>({...r,kind:'projector',inventoryOnly:true}))
+  const lookup = new Map()
+  for (const r of basics) {
+    validateIdentity(r,['projector'])
+    if(db.get(r.id)||lookup.has(r.id))throw new TypeError('Duplicate inventory ID')
+    lookup.set(r.id,r)
+  }
+  const item=id=>db.get(id)??lookup.get(id)
+  const rows = hardware.concat(accessories,basics)
   const searchIndex = rows.map(row => ({ row, text: normalize(collectText(row).join(' ')+' '+outputTerms(row)), brand: normalize(row.brand) }))
   const links = new Map(rows.map(row => [row.id, []]))
   function connect(a, b, relationship, source) {
@@ -135,7 +143,7 @@ export function createCatalogTools({ hardware, optics, accessories = [] }) {
     }
   }
   function get(id) {
-    const row = db.get(id)
+    const row = item(id)
     if (!row) throw new ToolError('Unknown equipment ID: ' + id)
     return row
   }
@@ -146,9 +154,9 @@ export function createCatalogTools({ hardware, optics, accessories = [] }) {
         counts: Object.fromEntries(equipmentKinds.map(kind => [kind, rows.filter(row => row.kind === kind).length])),
         collections: ['hardware', 'optics', 'accessories'].map(name => resourceBase + name)
       },
-      hardware, optics, accessories
+      hardware, optics, accessories, inventory:basics
     },
-    item: db.get,
+    item,
     search({ query = '', kind, brand, accessoryType, ...page }) {
       const text = normalize(query)
       const terms = text ? text.split(' ') : []
@@ -160,12 +168,16 @@ export function createCatalogTools({ hardware, optics, accessories = [] }) {
       return paginate(matching.map(entry => summary(entry.row)), page)
     },
     equipment({ id }) {
-      return { equipment: get(id), uri: equipmentUri(id), libraryUrl: libraryUrl(id) }
+      const equipment=get(id)
+      const profile=pjlink?.profiles?.[pjlink?.models?.[id]]
+      const control=profile && {...profile,source:pjlink.sources[profile.source],checked:pjlink.checked}
+      return { equipment, uri:equipmentUri(id), libraryUrl:libraryUrl(id), ...(control && {pjlink:control}) }
     },
     compatibility({ id, ...page }) {
       return { equipment: summary(get(id)), ...paginate(links.get(id), page) }
     },
     projection({ projectorId, lensId, distance, width, x = 0, y = 0, efficiency = 1, orientation = 'landscape', mode }) {
+      if(lookup.has(projectorId))throw new ToolError('Inventory record only. Optical data unavailable.')
       let pair
       try {
         pair = db.pair(projectorId, lensId)

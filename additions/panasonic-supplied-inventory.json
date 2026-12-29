@@ -1,0 +1,437 @@
+[
+  {
+    "id": "panasonic-pt-rz990",
+    "brand": "Panasonic",
+    "model": "PT-RZ990",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lensConfiguration": "supplied",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 9400,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 2.06,
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 880,
+    "powerBasis": "maximum",
+    "weight": 23,
+    "size": [
+      0.498,
+      0.2,
+      0.581
+    ],
+    "dimensionBasis": "With supplied lens and legs at shortest position",
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "notesEn": "Supplied zoom only. Initial ratio at midrange. Mass is approximate.",
+    "factSources": {
+      "lensConfiguration": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "midpoint",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url",
+      "shiftRange": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz890",
+    "brand": "Panasonic",
+    "model": "PT-RZ890",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lensConfiguration": "supplied",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 8500,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 2.06,
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 770,
+    "powerBasis": "maximum",
+    "weight": 23,
+    "size": [
+      0.498,
+      0.2,
+      0.581
+    ],
+    "dimensionBasis": "With supplied lens and legs at shortest position",
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "notesEn": "Supplied zoom only. Initial ratio at midrange. Mass is approximate.",
+    "factSources": {
+      "lensConfiguration": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "midpoint",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url",
+      "shiftRange": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz790",
+    "brand": "Panasonic",
+    "model": "PT-RZ790",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lensConfiguration": "supplied",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 2.06,
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 630,
+    "powerBasis": "maximum",
+    "weight": 22.1,
+    "size": [
+      0.498,
+      0.2,
+      0.581
+    ],
+    "dimensionBasis": "With supplied lens and legs at shortest position",
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "notesEn": "Supplied zoom only. Initial ratio at midrange. Mass is approximate.",
+    "factSources": {
+      "lensConfiguration": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "midpoint",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url",
+      "shiftRange": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz690",
+    "brand": "Panasonic",
+    "model": "PT-RZ690",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lensConfiguration": "supplied",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 6000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 2.06,
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 565,
+    "powerBasis": "maximum",
+    "weight": 22.1,
+    "size": [
+      0.498,
+      0.2,
+      0.581
+    ],
+    "dimensionBasis": "With supplied lens and legs at shortest position",
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "notesEn": "Supplied zoom only. Initial ratio at midrange. Mass is approximate.",
+    "factSources": {
+      "lensConfiguration": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "midpoint",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url",
+      "shiftRange": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-mz882",
+    "brand": "Panasonic",
+    "model": "PT-MZ882",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lensConfiguration": "supplied",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 8200,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 2.185,
+    "displayTechnology": "LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 465,
+    "powerBasis": "maximum",
+    "weight": 18.6,
+    "size": [
+      0.561,
+      0.224,
+      0.439
+    ],
+    "dimensionBasis": "With supplied lens and legs at shortest position",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "notesEn": "Supplied zoom only. Initial ratio at midrange. Mass is approximate. Maximum power is lower at 200–240 V. Shift limits depend on the lens.",
+    "factSources": {
+      "lensConfiguration": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "midpoint",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-mz782",
+    "brand": "Panasonic",
+    "model": "PT-MZ782",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lensConfiguration": "supplied",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7500,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 2.185,
+    "displayTechnology": "LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 435,
+    "powerBasis": "maximum",
+    "weight": 18.6,
+    "size": [
+      0.561,
+      0.224,
+      0.439
+    ],
+    "dimensionBasis": "With supplied lens and legs at shortest position",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "notesEn": "Supplied zoom only. Initial ratio at midrange. Mass is approximate. Maximum power is lower at 200–240 V. Shift limits depend on the lens.",
+    "factSources": {
+      "lensConfiguration": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "midpoint",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-mz682",
+    "brand": "Panasonic",
+    "model": "PT-MZ682",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lensConfiguration": "supplied",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 6500,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 2.185,
+    "displayTechnology": "LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 360,
+    "powerBasis": "maximum",
+    "weight": 17.6,
+    "size": [
+      0.561,
+      0.224,
+      0.439
+    ],
+    "dimensionBasis": "With supplied lens and legs at shortest position",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "notesEn": "Supplied zoom only. Initial ratio at midrange. Mass is approximate. Maximum power is lower at 200–240 V. Shift limits depend on the lens.",
+    "factSources": {
+      "lensConfiguration": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "midpoint",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url"
+    }
+  }
+]

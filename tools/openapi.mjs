@@ -25,7 +25,7 @@ const api={openapi:'3.1.0',info:{title:'Open AV Library',version,description:'Pu
   '/v1/equipment':get('searchEquipment','Search equipment',[
     param('q',{type:'string',maxLength:160}),param('brand',string,false,'Exact manufacturer name'),
     param('kind',kind),param('accessoryType',{type:'string',enum:accessoryTypes}),...page],pageOf(ref('Equipment'))),
-  '/v1/equipment/{id}':get('getEquipment','Read specification and sources',[id],object({equipment:ref('Equipment'),uri:string})),
+  '/v1/equipment/{id}':get('getEquipment','Read specification and sources',[id],object({equipment:ref('Equipment'),uri:string,libraryUrl:string,pjlink:{type:'object'}})),
   '/v1/equipment/{id}/compatibility':get('getCompatibility','List documented pairings',[id,...page],
     {...pageOf(ref('Pair')),properties:{...pageOf(ref('Pair')).properties,equipment:ref('Equipment')}}),
   '/v1/projection':get('calculateProjection','Check a projector and lens',[
@@ -39,7 +39,7 @@ const api={openapi:'3.1.0',info:{title:'Open AV Library',version,description:'Pu
   PixelMode:object({name:string,aliases:{type:'array',items:string},aspect:string,
     resolution:{type:'array',minItems:2,maxItems:2,items:{type:'integer',minimum:1}},
     pixels:{type:'integer',minimum:1},ppm:{type:'number',exclusiveMinimum:0},mm:{type:'number',exclusiveMinimum:0}}),
-  Equipment:object({id:string,kind,brand:string,model:string,
+  Equipment:object({id:string,kind,brand:string,model:string,inventoryOnly:{type:'boolean'},nitsRange:{type:'array',minItems:2,maxItems:2,items:{type:'number',exclusiveMinimum:0}},
     identifiers:{type:'array',items:object({type:{type:'string',enum:['mpn','sku','gtin']},value:string,issuer:string,market:string,source:{type:'string',format:'uri'},checked:{type:'string',format:'date'}})},
     photoPage:{type:'string',format:'uri'},modelFiles:{type:'array',items:object({format:{type:'string',enum:['STEP','Revit','BIMobject']},
       scope:{type:'string',enum:['series','assembly','productModel']},label:string,url:{type:'string',format:'uri'}})},

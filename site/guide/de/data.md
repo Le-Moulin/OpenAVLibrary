@@ -34,6 +34,8 @@ Eine geprüfte Version mit der Anwendung ausliefern. Das Python-Beispiel prüft 
 | [manifest.json](./data/manifest.json) | Format `oavl-1`, Version, Lizenz, Anzahl der Geräte in der Haupttabelle und SHA-256-Prüfsummen. |
 | [hardware.json](./data/hardware.json) | Array mit Projektoren, Objektiven, LED-Panels, Traversensegmenten und Bodenplatten. |
 | [accessories.json](./data/accessories.json) | Erweiterungsarray für Rahmen und Gehäuse. `compatibleProjectors` verweist auf Gerätekennungen. |
+| [projector-inventory.json](./data/projector-inventory.json) | Herstellerreferenzen ohne Berechnungsdaten. Die Suche kennzeichnet sie mit `inventoryOnly`. |
+| [pjlink.json](./data/pjlink.json) | PJLink-Funktionen je Modell mit Bedingungen und Handbuchseiten. |
 | [systems.json](./data/systems.json) | Maße, Rackbelegung, Buchsen und Quellen. |
 | [optics.json](./data/optics.json) | Herstellerdiagramme zum Projektionsabstand je Objektivkennung bzw. je Projektor mit festem Objektiv, mit Quellen und den passenden Projektoren. |
 | [archives.json](./data/archives.json) | Archivierte Quellen-URLs mit getrennten Archivierungs- und Prüfzeitpunkten. |

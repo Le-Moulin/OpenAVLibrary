@@ -1,0 +1,189 @@
+[
+  {
+    "id": "sony-vpll-z4111",
+    "kind": "lens",
+    "brand": "Sony",
+    "model": "VPLL-Z4111",
+    "url": "https://pro.sony/s3/2020/11/18104118/MK20404V1_l.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.3,
+      1.96
+    ],
+    "throwRatio": 1.3,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "sony-vpll-z4107",
+    "kind": "lens",
+    "brand": "Sony",
+    "model": "VPLL-Z4107",
+    "url": "https://pro.sony/s3/2020/11/18104118/MK20404V1_l.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.75,
+      0.94
+    ],
+    "throwRatio": 0.75,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "sony-vpll-4008",
+    "kind": "lens",
+    "brand": "Sony",
+    "model": "VPLL-4008",
+    "url": "https://pro.sony/s3/2020/11/18104118/MK20404V1_l.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1,
+      1
+    ],
+    "throwRatio": 1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "sony-vpll-z4015",
+    "kind": "lens",
+    "brand": "Sony",
+    "model": "VPLL-Z4015",
+    "url": "https://pro.sony/s3/2020/11/18104118/MK20404V1_l.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.85,
+      2.44
+    ],
+    "throwRatio": 1.85,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "sony-vpll-z4019",
+    "kind": "lens",
+    "brand": "Sony",
+    "model": "VPLL-Z4019",
+    "url": "https://pro.sony/s3/2020/11/18104118/MK20404V1_l.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.41,
+      3.07
+    ],
+    "throwRatio": 2.41,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "sony-vpll-z4025",
+    "kind": "lens",
+    "brand": "Sony",
+    "model": "VPLL-Z4025",
+    "url": "https://pro.sony/s3/2020/11/18104118/MK20404V1_l.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.02,
+      5.58
+    ],
+    "throwRatio": 3.02,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "sony-vpll-z4045",
+    "kind": "lens",
+    "brand": "Sony",
+    "model": "VPLL-Z4045",
+    "url": "https://pro.sony/s3/2020/11/18104118/MK20404V1_l.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.56,
+      7.5
+    ],
+    "throwRatio": 5.56,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "sony-vpll-z7013",
+    "kind": "lens",
+    "brand": "Sony",
+    "model": "VPLL-Z7013",
+    "url": "https://pro.sony/s3/cms-static-content/uploadfile/83/1237495066083.pdf#page=40",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.27,
+      2.73
+    ],
+    "throwRatio": 1.27,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "sony-vpll-z7008",
+    "kind": "lens",
+    "brand": "Sony",
+    "model": "VPLL-Z7008",
+    "url": "https://pro.sony/s3/cms-static-content/uploadfile/83/1237495066083.pdf#page=40",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.8,
+      1.02
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "sony-vpll-z8014",
+    "kind": "lens",
+    "brand": "Sony",
+    "model": "VPLL-Z8014",
+    "url": "https://pro.sony/ue_US/products/projector-lenses/vpll-z8014",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.4,
+      2.73
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "sony-vpll-z8008",
+    "kind": "lens",
+    "brand": "Sony",
+    "model": "VPLL-Z8008",
+    "url": "https://pro.sony/s3/2020/07/24134350/Datasheet-VPL-GTZ380.pdf",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.8,
+      1.02
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  }
+]

@@ -168,6 +168,9 @@ def check(rows):
             date.fromisoformat(row.get("checked", ""))
         except (ValueError,TypeError):
             need(False, "invalid URL or date")
+        if "nitsRange" in row:
+            bounds=row["nitsRange"]
+            need(kind=="led" and vector(bounds,2,positive) and bounds[0]<=bounds[1] and bounds[1]==row.get("nits"),"invalid brightness range")
         for field in ("power","weight","nits","lumens","pitch","throwRatio","massPerMeter",
                       "declaredLoad","refreshRate","tubeDiameter","aperture","sensorWidth"):
             if field in row:

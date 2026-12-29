@@ -1,4 +1,13 @@
 export const words={
+  assist:['Guider avec 2 coins','Guide with 2 corners','Guiar con 2 esquinas','Mit 2 Ecken führen'],
+  firstHint:['Touchez le coin haut gauche.','Tap the top left corner.','Toca la esquina superior izquierda.','Oben links tippen.'],
+  lastHint:['Puis le bas droit de la même face.','Now tap the bottom right of the same panel.','Ahora toca abajo a la derecha del mismo panel.','Dann unten rechts auf derselben Fläche tippen.'],
+  fromHandles:['Utiliser 1 et 3','Use 1 and 3','Usar 1 y 3','1 und 3 verwenden'],
+  checkHint:['Vérifiez le tracé jaune et les dimensions.','Check the yellow outline and dimensions.','Comprueba el contorno amarillo y las medidas.','Gelben Umriss und Maße prüfen.'],
+  noHint:['Bords incertains. Ajustez les coins.','Unclear edges. Adjust the corners.','Bordes imprecisos. Ajusta las esquinas.','Kanten unklar. Ecken anpassen.'],
+  checkAreas:['Revérifiez les zones.','Check zones again.','Revisa las zonas.','Bereiche erneut prüfen.'],
+  acceptHint:['Appliquer le tracé','Apply outline','Aplicar contorno','Umriss übernehmen'],
+  cancelHint:['Annuler','Cancel','Cancelar','Abbrechen'],
   rack:['Rack','Rack','Rack','Rack'],
   tryDemo:['Essayer avec cet exemple','Try this example','Probar este ejemplo','Beispiel ausprobieren'],
   example:['Exemple synthétique 2U · Aucun produit réel','Synthetic 2U example · No real product','Ejemplo sintético de 2U · Producto ficticio','Synthetisches 2-HE-Beispiel · Kein reales Produkt'],

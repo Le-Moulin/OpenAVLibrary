@@ -13,6 +13,10 @@ Usa **Mayor flujo luminoso** en Proyectores para ordenar los cuerpos por el fluj
 
 ## Lee la ficha {#record}
 
+Selecciona **Con datos de proyección** para ocultar las fichas parciales. Admiten correcciones y enlazan al fabricante. No intervienen en el cálculo. Un modelo descatalogado puede seguir en alquiler.
+
+Abre **PJLink** para consultar las funciones y sus fuentes. La ausencia de sección indica que falta la revisión. El sitio no envía comandos.
+
 Si la fuente original no responde, abre la copia con fecha cuando esté disponible. En las fichas LED, **LED Wall Configurator ↓** descarga un panel. Guarda tu diseño antes de importar el archivo.
 
 | Campo | Cómo usarlo |
@@ -44,3 +48,5 @@ Las medidas están en milímetros. Cada vista tiene su propia escala. Si falta l
 ## De la referencia al cableado {#workshops}
 
 Busca por referencia del fabricante (MPN), GTIN o SKU del vendedor. Comprueba mercado y variante. En el [rack](./rack.html?lang=es), conecta dos tomas y verifica el formato de señal. JSON permite reabrir el proyecto. CSV enumera las conexiones. El [taller fotográfico](./media.html?lang=es) rectifica localmente un panel plano a partir de sus cuatro esquinas. Guarda el PNG y el JSON de las zonas.
+
+Elige **Guiar con 2 esquinas** y señala las esquinas superior izquierda e inferior derecha de la misma cara. Comprueba el contorno amarillo antes de aplicarlo. Si los bordes son ambiguos, ajusta las cuatro esquinas.

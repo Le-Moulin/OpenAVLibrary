@@ -1,0 +1,1130 @@
+[
+  {
+    "id": "barco-g50-w8",
+    "brand": "Barco",
+    "model": "G50-W8",
+    "url": "https://assets.barco.com/m/4bfcd99ea103a702/original/G50-W8-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/r9832755",
+    "geometrySource": "https://assets.barco.com/m/4bfcd99ea103a702/original/G50-W8-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 13,
+    "size": [
+      0.486,
+      0.1812,
+      0.376
+    ],
+    "power": 500,
+    "throwRatio": 0.95,
+    "throwRange": [
+      0.95,
+      1.22
+    ],
+    "lenses": [
+      "barco-g-r9832755",
+      "barco-g-r9802300",
+      "barco-g-r9832781",
+      "barco-g-r9832756",
+      "barco-g-r9832778"
+    ],
+    "dimensionBasis": "Excluding feet",
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Mass excludes the lens. Power is rated at 110 V and drops to 490 W at 220 V.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "dimensionBasis": "url"
+    }
+  },
+  {
+    "id": "barco-g62-w11",
+    "brand": "Barco",
+    "model": "G62-W11",
+    "url": "https://assets.barco.com/m/6aac5da9e8b88559/original/G62-W11-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/r9832755",
+    "geometrySource": "https://assets.barco.com/m/6aac5da9e8b88559/original/G62-W11-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 10000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 22.7,
+    "size": [
+      0.484,
+      0.195,
+      0.529
+    ],
+    "power": 970,
+    "throwRatio": 0.95,
+    "throwRange": [
+      0.95,
+      1.22
+    ],
+    "lenses": [
+      "barco-g-r9832755",
+      "barco-g-r9802300",
+      "barco-g-r9832781",
+      "barco-g-r9832756",
+      "barco-g-r9832778"
+    ],
+    "powerBasis": "maximum",
+    "dimensionBasis": "Excluding feet",
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Mass excludes the lens.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url",
+      "dimensionBasis": "url"
+    }
+  },
+  {
+    "id": "barco-g62-w14",
+    "brand": "Barco",
+    "model": "G62-W14",
+    "url": "https://assets.barco.com/asset/8ba06afb-1d2f-4d1e-8732-94f41ac0e7cb/G62-W14-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/r9832755",
+    "geometrySource": "https://assets.barco.com/asset/8ba06afb-1d2f-4d1e-8732-94f41ac0e7cb/G62-W14-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 11500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 22.7,
+    "size": [
+      0.484,
+      0.195,
+      0.529
+    ],
+    "power": 970,
+    "throwRatio": 0.95,
+    "throwRange": [
+      0.95,
+      1.22
+    ],
+    "lenses": [
+      "barco-g-r9832755",
+      "barco-g-r9802300",
+      "barco-g-r9832781",
+      "barco-g-r9832756",
+      "barco-g-r9832778"
+    ],
+    "powerBasis": "maximum",
+    "dimensionBasis": "Excluding feet",
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Mass excludes the lens.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url",
+      "dimensionBasis": "url"
+    }
+  },
+  {
+    "id": "barco-g100-w22",
+    "brand": "Barco",
+    "model": "G100-W22",
+    "url": "https://assets.barco.com/m/65f051bcac7e2970/original/G100-W22-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/r9802184",
+    "geometrySource": "https://assets.barco.com/m/65f051bcac7e2970/original/G100-W22-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 18500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 54,
+    "size": [
+      0.65,
+      0.251,
+      0.71
+    ],
+    "power": 1380,
+    "throwRatio": 1.5,
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "lenses": [
+      "barco-gc-r9802184",
+      "barco-gc-r9802181",
+      "barco-gc-r9802185",
+      "barco-gc-r9802186"
+    ],
+    "powerBasis": "maximum",
+    "dimensionBasis": "Excluding feet",
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Mass excludes the lens. Maximum power at 220 V.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url",
+      "dimensionBasis": "url"
+    }
+  },
+  {
+    "id": "barco-g100-w25",
+    "brand": "Barco",
+    "model": "G100-W25",
+    "url": "https://assets.barco.com/m/467622f5d7947761/original/G100-W25-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/r9802184",
+    "geometrySource": "https://assets.barco.com/m/467622f5d7947761/original/G100-W25-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 21100,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 55.2,
+    "size": [
+      0.65,
+      0.251,
+      0.71
+    ],
+    "power": 1500,
+    "throwRatio": 1.5,
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "lenses": [
+      "barco-gc-r9802184",
+      "barco-gc-r9802181",
+      "barco-gc-r9802185",
+      "barco-gc-r9802186"
+    ],
+    "powerBasis": "maximum",
+    "dimensionBasis": "Excluding feet",
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Mass excludes the lens.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url",
+      "dimensionBasis": "url"
+    }
+  },
+  {
+    "id": "barco-i600-4k8",
+    "brand": "Barco",
+    "model": "I600-4K8",
+    "url": "https://assets.barco.com/asset/688d1e72-9310-4b93-adf6-22ea8e5e5f08/I600-4K8-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/R9803070",
+    "geometrySource": "https://assets.barco.com/asset/688d1e72-9310-4b93-adf6-22ea8e5e5f08/I600-4K8-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 8000,
+    "lumensBasis": "ISO",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 21.5,
+    "size": [
+      0.522,
+      0.198,
+      0.494
+    ],
+    "power": 640,
+    "throwRatio": 1,
+    "throwRange": [
+      1,
+      1.4
+    ],
+    "lenses": [
+      "barco-ild-r9803070",
+      "barco-ild-r9803071",
+      "barco-ild-r9803061",
+      "barco-ild-r9803075",
+      "barco-ild-r9803073"
+    ],
+    "powerBasis": "typical",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Mass excludes the lens. Output resolution differs from the native matrix.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url",
+      "matrixResolution": "url"
+    }
+  },
+  {
+    "id": "barco-i600-4k10",
+    "brand": "Barco",
+    "model": "I600-4K10",
+    "url": "https://assets.barco.com/asset/946502b0-0028-4b01-8f7e-227f1bb45b93/I600-4K10-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/R9803070",
+    "geometrySource": "https://assets.barco.com/asset/946502b0-0028-4b01-8f7e-227f1bb45b93/I600-4K10-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 10000,
+    "lumensBasis": "ISO",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 23.6,
+    "size": [
+      0.522,
+      0.198,
+      0.494
+    ],
+    "power": 860,
+    "throwRatio": 1,
+    "throwRange": [
+      1,
+      1.4
+    ],
+    "lenses": [
+      "barco-ild-r9803070",
+      "barco-ild-r9803071",
+      "barco-ild-r9803061",
+      "barco-ild-r9803075",
+      "barco-ild-r9803073"
+    ],
+    "powerBasis": "typical",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Mass excludes the lens. Output resolution differs from the native matrix.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url",
+      "matrixResolution": "url"
+    }
+  },
+  {
+    "id": "barco-i600-4k15",
+    "brand": "Barco",
+    "model": "I600-4K15",
+    "url": "https://assets.barco.com/m/710289a2abf9ce1c/original/I600-4K15-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/R9803070",
+    "geometrySource": "https://assets.barco.com/m/710289a2abf9ce1c/original/I600-4K15-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 14000,
+    "lumensBasis": "ISO",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 23.7,
+    "size": [
+      0.522,
+      0.198,
+      0.494
+    ],
+    "power": 1200,
+    "throwRatio": 1,
+    "throwRange": [
+      1,
+      1.4
+    ],
+    "lenses": [
+      "barco-ild-r9803070",
+      "barco-ild-r9803071",
+      "barco-ild-r9803061",
+      "barco-ild-r9803075",
+      "barco-ild-r9803073"
+    ],
+    "powerBasis": "typical",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Mass excludes the lens. Output resolution differs from the native matrix.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url",
+      "matrixResolution": "url"
+    }
+  },
+  {
+    "id": "barco-f80-4k12",
+    "brand": "Barco",
+    "model": "F80-4K12",
+    "url": "https://assets.barco.com/m/29aa4fe3b5ec26fc/original/F80-4K12-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/r9801722",
+    "geometrySource": "https://assets.barco.com/m/29aa4fe3b5ec26fc/original/F80-4K12-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 10700,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 26.8,
+    "size": [
+      0.48,
+      0.227,
+      0.68
+    ],
+    "power": 1200,
+    "throwRatio": 1,
+    "throwRange": [
+      1,
+      1.35
+    ],
+    "lenses": [
+      "barco-gld-r9801722",
+      "barco-gld-r9801724",
+      "barco-gld-r9801720"
+    ],
+    "powerBasis": "maximum",
+    "matrixResolution": [
+      2716,
+      1600
+    ],
+    "dimensionBasis": "Excluding feet",
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Use the 0.67-inch WQXGA+ lens ratios. Mass excludes the lens.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url",
+      "matrixResolution": "url",
+      "dimensionBasis": "url"
+    }
+  },
+  {
+    "id": "barco-f80-q12",
+    "brand": "Barco",
+    "model": "F80-Q12",
+    "url": "https://assets.barco.com/m/7e4b7e647868ac21/original/F80-Q12-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/r9801722",
+    "geometrySource": "https://assets.barco.com/m/7e4b7e647868ac21/original/F80-Q12-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      2716,
+      1600
+    ],
+    "lumens": 10700,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 26.8,
+    "size": [
+      0.48,
+      0.227,
+      0.68
+    ],
+    "power": 1200,
+    "throwRatio": 1,
+    "throwRange": [
+      1,
+      1.35
+    ],
+    "lenses": [
+      "barco-gld-r9801722",
+      "barco-gld-r9801724",
+      "barco-gld-r9801720"
+    ],
+    "powerBasis": "maximum",
+    "matrixResolution": [
+      2716,
+      1600
+    ],
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Use the 0.67-inch WQXGA+ lens ratios. Mass excludes the lens.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url",
+      "matrixResolution": "url"
+    }
+  },
+  {
+    "id": "barco-f70-w6",
+    "brand": "Barco",
+    "model": "F70-W6",
+    "url": "https://assets.barco.com/m/169a7be97fbdfb0c/original/F70-W6-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/R9801230",
+    "geometrySource": "https://assets.barco.com/m/169a7be97fbdfb0c/original/F70-W6-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 5900,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 37,
+    "size": [
+      0.475,
+      0.286,
+      0.593
+    ],
+    "power": 1100,
+    "throwRatio": 1.12,
+    "throwRange": [
+      1.12,
+      1.58
+    ],
+    "lenses": [
+      "barco-fldplus-w-r9801230",
+      "barco-fldplus-w-r9801226",
+      "barco-fldplus-w-r9801295"
+    ],
+    "powerBasis": "maximum",
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Typical ANSI output.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "barco-f70-4k6",
+    "brand": "Barco",
+    "model": "F70-4K6",
+    "url": "https://assets.barco.com/m/3a2a31a525356edf/original/F70-4K6-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.barco.com/en/support/spare-parts/R9801230",
+    "geometrySource": "https://assets.barco.com/m/3a2a31a525356edf/original/F70-4K6-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 5400,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 37,
+    "size": [
+      0.475,
+      0.286,
+      0.593
+    ],
+    "power": 1100,
+    "throwRatio": 1.2,
+    "throwRange": [
+      1.2,
+      1.7
+    ],
+    "lenses": [
+      "barco-fldplus-4k-r9801230",
+      "barco-fldplus-4k-r9801226",
+      "barco-fldplus-4k-r9801295"
+    ],
+    "powerBasis": "maximum",
+    "matrixResolution": [
+      2560,
+      1600
+    ],
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. Typical ANSI output. The selected raster is the 16:10 output mode.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url",
+      "matrixResolution": "url"
+    }
+  },
+  {
+    "id": "barco-slm-r9-plus-performer",
+    "brand": "Barco",
+    "model": "SLM R9+ Performer",
+    "url": "https://assets.barco.com/m/7824182eef777d12/original/SLM-R9-Performer-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://assets.barco.com/m/7824182eef777d12/original/SLM-R9-Performer-en-Spec-sheet.pdf",
+    "geometrySource": "https://assets.barco.com/m/7824182eef777d12/original/SLM-R9-Performer-en-Spec-sheet.pdf",
+    "resolution": [
+      1400,
+      1050
+    ],
+    "lumens": 9000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Xenon lamp",
+    "displayTechnology": "3-chip DLP",
+    "inputVoltage": [
+      200,
+      240
+    ],
+    "weight": 56,
+    "size": [
+      0.585,
+      0.429,
+      0.876
+    ],
+    "power": 2250,
+    "throwRatio": 1.45,
+    "throwRange": [
+      1.45,
+      1.85
+    ],
+    "lenses": [
+      "barco-slm-r9842060",
+      "barco-slm-r9842040",
+      "barco-slm-r9840770",
+      "barco-slm-r9842080",
+      "barco-slm-r9842100",
+      "barco-slm-r9842120"
+    ],
+    "notesEn": "Selected compatible lenses only. Choose the installed lens. The initial ratio is the first listed lens at its wide end. The effective ratios on page 3 differ from the nominal lens names on page 2.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url"
+    }
+  },
+  {
+    "id": "barco-f70-w8",
+    "brand": "Barco",
+    "model": "F70-W8",
+    "url": "https://assets.barco.com/m/6fef64747825e3a3/original/F70-W8-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "geometrySource": "https://assets.barco.com/m/6fef64747825e3a3/original/F70-W8-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 8000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 37,
+    "size": [
+      0.475,
+      0.286,
+      0.593
+    ],
+    "power": 1100,
+    "throwRatio": 1.12,
+    "throwRange": [
+      1.12,
+      1.58
+    ],
+    "lenses": [
+      "barco-fldplus-w-r9801230",
+      "barco-fldplus-w-r9801226",
+      "barco-fldplus-w-r9801295"
+    ],
+    "powerBasis": "maximum",
+    "notesEn": "Selected compatible FLD+ lenses only. Choose the installed lens. The initial setting uses the wide end of the EN43. Barco does not state a photometric standard.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url"
+    },
+    "source": "https://www.barco.com/en/support/spare-parts/R9801230"
+  },
+  {
+    "id": "barco-f70-4k8",
+    "brand": "Barco",
+    "model": "F70-4K8",
+    "url": "https://assets.barco.com/asset/abb3c94e-a165-4f75-86b9-46fb10a87e7f/F70-4K8-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "geometrySource": "https://assets.barco.com/asset/abb3c94e-a165-4f75-86b9-46fb10a87e7f/F70-4K8-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 7500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 37,
+    "size": [
+      0.475,
+      0.286,
+      0.593
+    ],
+    "power": 1100,
+    "throwRatio": 1.2,
+    "throwRange": [
+      1.2,
+      1.7
+    ],
+    "lenses": [
+      "barco-fldplus-4k-r9801230",
+      "barco-fldplus-4k-r9801226",
+      "barco-fldplus-4k-r9801295"
+    ],
+    "powerBasis": "maximum",
+    "matrixResolution": [
+      2560,
+      1600
+    ],
+    "notesEn": "Selected compatible FLD+ lenses only. Choose the installed lens. The initial setting uses the wide end of the EN43. Barco does not state a photometric standard.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "throwRatio": "source",
+      "throwRange": "source",
+      "lenses": "url",
+      "powerBasis": "url",
+      "matrixResolution": "url"
+    },
+    "source": "https://www.barco.com/en/support/spare-parts/R9801230"
+  },
+  {
+    "id": "barco-sp2k-9s",
+    "brand": "Barco",
+    "model": "SP2K-9S",
+    "url": "https://assets.barco.com/m/28c6be96e3ae8954/original/SP2K-9S-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "geometrySource": "https://assets.barco.com/m/28c6be96e3ae8954/original/SP2K-9S-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 8000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.65,
+      0.42,
+      0.88
+    ],
+    "dimensionBasis": "Projector including feet",
+    "power": 1000,
+    "weight": 68,
+    "lenses": [
+      "barco-sp2k-9s-ratio-1p2-1p7",
+      "barco-sp2k-9s-ratio-0p83-1p2",
+      "barco-sp2k-9s-ratio-1p34-1p9",
+      "barco-sp2k-9s-ratio-1p5-2p15",
+      "barco-sp2k-9s-ratio-1p7-2p55",
+      "barco-sp2k-9s-ratio-2-3p9"
+    ],
+    "throwRange": [
+      1.2,
+      1.7
+    ],
+    "throwRatio": 1.2,
+    "notesEn": "Typical native brightness. Lens profiles identify published throw ratios, not part numbers. Select the installed lens. Supply ranges are 110–130 V and 200–240 V. Mass includes feet.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "power": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-sp4k-12c",
+    "brand": "Barco",
+    "model": "SP4K-12C",
+    "url": "https://assets.barco.com/m/5f78e84585e17836/original/SP4K-12C-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "geometrySource": "https://assets.barco.com/m/5f78e84585e17836/original/SP4K-12C-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 12500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.71,
+      0.547,
+      1.07
+    ],
+    "dimensionBasis": "Projector including feet",
+    "power": 1350,
+    "weight": 90,
+    "lenses": [
+      "barco-sp4k-12c-ratio-1p2-1p8",
+      "barco-sp4k-12c-ratio-0p8-1p16",
+      "barco-sp4k-12c-ratio-1p09-1p4",
+      "barco-sp4k-12c-ratio-1p4-2p05",
+      "barco-sp4k-12c-ratio-1p6-2p5",
+      "barco-sp4k-12c-ratio-1p95-3p2",
+      "barco-sp4k-12c-ratio-2p4-3p9"
+    ],
+    "throwRange": [
+      1.2,
+      1.8
+    ],
+    "throwRatio": 1.2,
+    "inputVoltage": [
+      200,
+      240
+    ],
+    "notesEn": "Typical native brightness. Lens profiles identify published throw ratios, not part numbers. Select the installed lens. C lens holder only. The optional B holder uses different lenses and increases depth to 1,132 mm.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "power": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "inputVoltage": "url"
+    }
+  },
+  {
+    "id": "barco-xdm-4k25",
+    "brand": "Barco",
+    "model": "XDM-4K25",
+    "url": "https://assets.barco.com/m/47c4a3716abf6c10/original/XDM-4K25-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "geometrySource": "https://assets.barco.com/m/47c4a3716abf6c10/original/XDM-4K25-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 23500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "RGB Laser",
+    "size": [
+      0.71,
+      0.547,
+      1.07
+    ],
+    "dimensionBasis": "Projector including feet",
+    "power": 2400,
+    "weight": 140,
+    "lenses": [
+      "barco-xdm-4k25-ratio-1p3-1p8",
+      "barco-xdm-4k25-ratio-0p38",
+      "barco-xdm-4k25-ratio-0p64-0p82",
+      "barco-xdm-4k25-ratio-0p8-1p16",
+      "barco-xdm-4k25-ratio-1p09-1p4",
+      "barco-xdm-4k25-ratio-1p8-2p4",
+      "barco-xdm-4k25-ratio-2p4-3p9",
+      "barco-xdm-4k25-ratio-3p9-6p5",
+      "barco-xdm-4k25-ratio-6p5-9p7"
+    ],
+    "throwRange": [
+      1.3,
+      1.8
+    ],
+    "throwRatio": 1.3,
+    "inputVoltage": [
+      200,
+      240
+    ],
+    "notesEn": "Typical native brightness. Lens profiles identify published throw ratios, not part numbers. Select the installed lens. Mass includes the frame. Dimensions refer to the projector with feet.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "power": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "inputVoltage": "url",
+      "lifecycle": "https://www.barco.com/en/support/xdm-4k25"
+    }
+  },
+  {
+    "id": "barco-xdx-4k40",
+    "brand": "Barco",
+    "model": "XDX-4K40",
+    "url": "https://assets.barco.com/m/6ed7ab822bfdc545/original/XDX-4K40-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "geometrySource": "https://assets.barco.com/m/6ed7ab822bfdc545/original/XDX-4K40-en-Spec-sheet.pdf#page=2",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 40000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "RGB Laser",
+    "size": [
+      0.76,
+      0.612,
+      1.47
+    ],
+    "dimensionBasis": "Projector including feet",
+    "power": 3900,
+    "weight": 206,
+    "lenses": [
+      "barco-xdx-4k40-ratio-1p13-1p72",
+      "barco-xdx-4k40-ratio-0p72",
+      "barco-xdx-4k40-ratio-1",
+      "barco-xdx-4k40-ratio-1p46-2p1",
+      "barco-xdx-4k40-ratio-2-3p35",
+      "barco-xdx-4k40-ratio-2p53-4p98",
+      "barco-xdx-4k40-ratio-4p98-7p69"
+    ],
+    "throwRange": [
+      1.13,
+      1.72
+    ],
+    "throwRatio": 1.13,
+    "inputVoltage": [
+      200,
+      240
+    ],
+    "notesEn": "Typical native brightness. Lens profiles identify published throw ratios, not part numbers. Select the installed lens. Brightness tolerance is ±10%. Mass includes the frame. Dimensions refer to the projector with feet.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "power": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "inputVoltage": "url",
+      "lifecycle": "https://www.barco.com/en/support/xdx-4k40"
+    }
+  }
+]

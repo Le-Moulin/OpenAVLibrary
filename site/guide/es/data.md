@@ -34,6 +34,8 @@ Distribuye una versión verificada con la aplicación. El ejemplo Python consult
 | [manifest.json](./data/manifest.json) | Formato `oavl-1`, versión, licencia, cantidad de registros principales y sumas SHA-256. |
 | [hardware.json](./data/hardware.json) | Lista de proyectores, objetivos, paneles LED, trusses y bases. |
 | [accessories.json](./data/accessories.json) | Lista de extensión para bastidores y carcasas. `compatibleProjectors` hace referencia a identificadores de equipos. |
+| [projector-inventory.json](./data/projector-inventory.json) | Referencias del fabricante sin datos de cálculo. La búsqueda las marca con `inventoryOnly`. |
+| [pjlink.json](./data/pjlink.json) | Funciones PJLink por modelo con condiciones y páginas de los manuales. |
 | [systems.json](./data/systems.json) | Dimensiones, espacio en rack, tomas y fuentes. |
 | [optics.json](./data/optics.json) | Gráficos de distancia de los fabricantes por identificador de objetivo o de proyector con óptica fija, con fuentes y cuerpos aplicables. |
 | [archives.json](./data/archives.json) | URL archivadas de las fuentes y fechas separadas de captura y verificación. |

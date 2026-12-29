@@ -25,8 +25,9 @@ const cache=new WeakMap()
 function describe(item){
   if(cache.has(item))return cache.get(item)
   const modes=outputs(item)
-  const status=item.lifecycle?.source && ['current','discontinued'].includes(item.lifecycle.status)
-    ? item.lifecycle.status : 'unknown'
+  const value=typeof item.lifecycle==='string'?item.lifecycle:item.lifecycle?.status
+  const proof=typeof item.lifecycle==='string'?(item.lifecycleSource||item.url):item.lifecycle?.source
+  const status=proof && ['current','discontinued'].includes(value)?value:'unknown'
   const terms=[item.brand,item.model,item.id,...(item.identifiers||[]).map(x=>x.value),
     ...(item.variants||[]),item.lumens,item.displayTechnology,item.lightSource,
     ...modes.flatMap(mode=>[mode.join('x'),...raster(mode).aliases])]
@@ -97,7 +98,7 @@ export function openEquipment({key,items,partner,lensBodies,calc,lang,l,n,clean,
       <div class="equipment-filters">
         ${select('brand','brand',brands)}
         ${key==='body'?select('resolution','resolutionShort',modes,modeName)+number('minimum')+number('maximum'):number('ratio')}
-        ${index.some(r=>r.status!=='unknown')?select('lifecycle','lifecycle',['current','discontinued','unknown'],t):''}
+        ${index.some(r=>r.status!=='unknown')?select('lifecycle','lifecycle',['current','discontinued','unknown'].filter(v=>index.some(r=>r.status===v)),t):''}
       </div>
     </form>
     <div class="equipment-bar"><span role="status"></span><button type="button" data-reset>${t('reset')}</button>

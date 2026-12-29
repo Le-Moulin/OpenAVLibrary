@@ -36,7 +36,7 @@ function setup(body, lens, optics, input) {
   if (!resolution) unknowns.push('resolution')
   const outside = !['fit','unknown'].includes(zoom) || shift === 'outside'
   return {
-    projectorId:body.id, projectorName:fullName(body), lensId:lens?.id ?? null, lensName:lens ? fullName(lens) : null,
+    projectorId:body.id, projectorName:fullName(body), lensId:lens?.id ?? null, lensName:lens ? fullName(lens) : null,lensConfiguration:body.lensConfiguration,
     status:outside ? 'outside' : unknowns.length ? 'unknown' : 'fit', unknowns,
     zoom, shift, distanceRange, zoomPosition, fixedZoom, fixedShift,
     shiftHorizontal:r.shift.horizontal, shiftVertical:r.shift.vertical, interpolated:r.shift.interpolated,

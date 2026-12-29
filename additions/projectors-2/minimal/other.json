@@ -1,0 +1,69 @@
+[
+  {
+    "id": "appotronics-al-mu500a",
+    "brand": "Appotronics",
+    "model": "AL-MU500A",
+    "url": "https://appotronicsusa.com/wp-content/uploads/2022/08/Appotronics-M5-Series-Tech-Spec-2023.pdf#page=2",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "appotronics-al-sk20kap",
+    "brand": "Appotronics",
+    "model": "AL-SK20KAP",
+    "url": "https://en.appotronics.com/professional-display/products/index180.html",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "soundcore-nebula-p1i",
+    "brand": "soundcore",
+    "model": "Nebula P1i",
+    "url": "https://www.soundcore.com/products/d2200-nebula-p1i-smart-portable-projector-with-flippable-speakers?variant=46385797497022",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "fujifilm-fp-zuh12000",
+    "brand": "Fujifilm",
+    "model": "FP-ZUH12000",
+    "url": "https://global.fujifilm.com/en/business-optical-devices/projector/fpzuh12000",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "ricoh-pj-wxl4760",
+    "brand": "Ricoh",
+    "model": "PJ WXL4760",
+    "url": "https://www.ricoh.co.jp/products/list/ricoh-pj-wxl4760",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "vankyo-performance-v630",
+    "brand": "VANKYO",
+    "model": "Performance V630",
+    "url": "https://ivankyo.com/pages/vankyo-performance-v630-projector",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "viewsonic-ls832wu",
+    "brand": "ViewSonic",
+    "model": "LS832WU",
+    "url": "https://www.viewsonic.com/global/products/projectors/LS832WU",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "vivitek-du9057z",
+    "brand": "Vivitek",
+    "model": "DU9057Z",
+    "url": "https://vivitek.eu/product/du9057z/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "yaber-k2s",
+    "brand": "Yaber",
+    "model": "K2s",
+    "url": "https://www.yaber.com/products/k2s-smart-projector",
+    "checked": "2026-12-29"
+  }
+]

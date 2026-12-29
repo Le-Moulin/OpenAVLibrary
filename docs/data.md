@@ -61,3 +61,9 @@ Run `node tools/geometry-coverage.mjs > coverage.csv` outside the public directo
 The full dataset remains available through the original IDs. [Panasonic CAD](https://docs.connect.panasonic.com/projector/download/cad/index.html) and [lens downloads](https://docs.connect.panasonic.com/projector/download/cad/option.html) distinguish Revit families, STEP assemblies and lens drawings. The series label identifies the intended host. A matching lens on a different projector can have a different protrusion. STEP and Revit links point to the publisher. BIMobject links open catalogue listings and can require registration. No external model is bundled. Downloads have not been tested in every target CAD application.
 
 For archival research, a missing standalone size is an open question. Never derive it by subtracting a chassis depth from an installed depth. A header or filename check cannot verify a fit.
+
+## Projector lookup and calculation
+
+Keep the primary hardware snapshot and the manufacturer's [identity extension](../site/data/projector-inventory.json) separate. The website and HTTP/MCP search expose the latter with `kind: projector` and `inventoryOnly: true`. These entries can be corrected but cannot be calculated. Use an existing ID when promoting it. A supplied zoom is marked `lensConfiguration: supplied`. This does not imply a built-in lens or compatibility with another zoom. Where available, `factSources` resolves field-level evidence and `lifecycleSource` supports discontinuation.
+
+The optional [PJLink reference](../modules/pjlink/README.md) is descriptive only. Full equipment responses include `pjlink` when reviewed. Follow the source page for each capability. Absence of a profile means unknown. The LED field `nitsRange` gives a documented brightness interval. Its upper limit remains in `nits` for compatibility.

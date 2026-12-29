@@ -1,0 +1,211 @@
+[
+  {
+    "id": "viewsonic-ls740hd",
+    "kind": "projector",
+    "brand": "ViewSonic",
+    "model": "LS740HD",
+    "url": "https://www.viewsonic.com/global/products/projectors/LS740HD",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.286,
+      0.129,
+      0.216
+    ],
+    "weight": 3,
+    "power": 210,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "opticalZoom": 1.3,
+    "geometrySource": "https://www.viewsonic.com/global/products/projectors/LS740HD",
+    "notesEn": "Normal-mode power. Optical range excludes digital zoom. Verify installation distances against the model drawing.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "diagonalRange": "url",
+      "dimensionBasis": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls960wu",
+    "kind": "projector",
+    "brand": "ViewSonic",
+    "model": "LS960WU",
+    "url": "https://www.viewsonic.com/global/products/projectors/LS960WU",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 8500,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.25,
+      2
+    ],
+    "throwRatio": 1.25,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.486,
+      0.186,
+      0.433
+    ],
+    "weight": 13.7,
+    "power": 545,
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "opticalZoom": 1.6,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "shiftRange": [
+      -0.25,
+      0.25,
+      -0.55,
+      0.55
+    ],
+    "geometrySource": "https://www.viewsonic.com/global/products/projectors/LS960WU",
+    "notesEn": "Normal-mode power. Optical range excludes digital zoom. Verify installation distances against the model drawing.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "diagonalRange": "url",
+      "dimensionBasis": "url",
+      "opticalZoom": "url",
+      "inputVoltage": "url",
+      "shiftRange": "url"
+    }
+  },
+  {
+    "id": "viewsonic-lsd400hd-st",
+    "kind": "projector",
+    "brand": "ViewSonic",
+    "model": "LSD400HD-ST",
+    "url": "https://www.viewsonic.com/global/products/projectors/LSD400HD-ST",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.5,
+      0.5
+    ],
+    "throwRatio": 0.5,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.286,
+      0.129,
+      0.216
+    ],
+    "weight": 3.1,
+    "power": 143,
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "geometrySource": "https://www.viewsonic.com/global/products/projectors/LSD400HD-ST",
+    "notesEn": "Normal-mode power. Optical range excludes digital zoom. Verify installation distances against the model drawing.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "diagonalRange": "url",
+      "dimensionBasis": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ps502w",
+    "kind": "projector",
+    "brand": "ViewSonic",
+    "model": "PS502W",
+    "url": "https://www.viewsonic.com/global/products/projectors/PS502W",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.52,
+      0.52
+    ],
+    "throwRatio": 0.52,
+    "lightSource": "Lamp",
+    "size": [
+      0.309,
+      0.115,
+      0.234
+    ],
+    "weight": 2.87,
+    "power": 295,
+    "diagonalRange": [
+      60,
+      300
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "geometrySource": "https://www.viewsonic.com/global/products/projectors/PS502W",
+    "notesEn": "Normal-mode power. Optical range excludes digital zoom. Verify installation distances against the model drawing.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "diagonalRange": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url"
+    }
+  }
+]

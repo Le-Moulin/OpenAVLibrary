@@ -1,0 +1,426 @@
+[
+  {
+    "id": "christie-4k1000a-ks",
+    "brand": "Christie",
+    "model": "4K1000A-KS",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/korus-series-data_sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "geometrySource": "https://www.christiedigital.com/globalassets/resources/public/korus-series-data_sheet.pdf#page=2",
+    "source": "https://www.christiedigital.com/globalassets/resources/public/020-104045-01-christie-lit-tech-ref-korus-series-ltr.pdf",
+    "lumens": 8500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "size": [
+      0.535,
+      0.194,
+      0.416
+    ],
+    "dimensionBasis": "Without feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 656,
+    "weight": 17.25,
+    "lenses": [
+      "christie-korus-140-165103",
+      "christie-korus-140-164102",
+      "christie-korus-140-166104",
+      "christie-korus-140-144100",
+      "christie-korus-140-159106",
+      "christie-korus-140-110103",
+      "christie-korus-140-111104",
+      "christie-korus-140-116109"
+    ],
+    "throwRange": [
+      1.25,
+      2
+    ],
+    "throwRatio": 1.25,
+    "notesEn": "TAA version. Normal-mode power. The UST lens has a stated 10% light loss. Use the manufacturer equations from the front foot for installation.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    }
+  },
+  {
+    "id": "christie-dwu1052-q",
+    "brand": "Christie",
+    "model": "DWU1052-Q",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu1052-q/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.christiedigital.com/globalassets/resources/public/020-000919-03-christie-lit-tech-ref-dwu1052-q-ltr.pdf",
+    "lumens": 8900,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Lamp",
+    "lenses": [
+      "christie-dwu1052-q-121-120104-xx",
+      "christie-dwu1052-q-121-134109-xx",
+      "christie-dwu1052-q-121-118101-xx",
+      "christie-dwu1052-q-121-119102-xx",
+      "christie-dwu1052-q-121-122106-xx",
+      "christie-dwu1052-q-121-123107-xx",
+      "christie-dwu1052-q-121-124108-xx",
+      "christie-dwu1052-q-121-127101-xx"
+    ],
+    "throwRange": [
+      1.6,
+      2.4
+    ],
+    "throwRatio": 1.6,
+    "notesEn": "Nominal ratios. For installation consult the individual lens equations and measurement diagrams, especially for the mirror lens.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    }
+  },
+  {
+    "id": "christie-dhd800",
+    "brand": "Christie",
+    "model": "DHD800",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dhd800/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "lumens": 8000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Lamp",
+    "displayTechnology": "1-chip DLP",
+    "lenses": [
+      "christie-dhd800-103-120104-xx",
+      "christie-dhd800-103-117100-xx",
+      "christie-dhd800-103-118101-xx",
+      "christie-dhd800-103-121105-xx",
+      "christie-dhd800-103-122106-xx"
+    ],
+    "throwRange": [
+      1.8,
+      2.8
+    ],
+    "throwRatio": 1.8,
+    "notesEn": "Dual-lamp rating. Only the HD ratios are used.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "lifecycle": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-lx1500",
+    "brand": "Christie",
+    "model": "LX1500",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lx1500-brochure.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 15000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1024,
+      768
+    ],
+    "power": 1800,
+    "powerBasis": "maximum",
+    "lenses": [
+      "christie-lx1500-0-8-1",
+      "christie-lx1500-1-2-1",
+      "christie-lx1500-7-1",
+      "christie-lx1500-1-1-1-5-1",
+      "christie-lx1500-1-5-2-1",
+      "christie-lx1500-1-3-1-8-1",
+      "christie-lx1500-2-2-6-1",
+      "christie-lx1500-2-6-3-5-1",
+      "christie-lx1500-3-5-4-6-1",
+      "christie-lx1500-4-6-6-1",
+      "christie-lx1500-6-3-9-1"
+    ],
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "notesEn": "Lens-specific offset limits are unknown. The profiles are identified by their nominal ratios.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-splus20k",
+    "brand": "Christie",
+    "model": "Roadster S+20K",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-roadster-series-brochure.pdf#page=3",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "geometrySource": "https://www.christiedigital.com/globalassets/resources/public/christie-roadster-series-brochure.pdf#page=3",
+    "lumens": 20000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1400,
+      1050
+    ],
+    "weight": 72.6,
+    "size": [
+      0.622,
+      0.384,
+      0.815
+    ],
+    "power": 5000,
+    "powerBasis": "maximum",
+    "lenses": [
+      "christie-roadster-splus20k-0-73-1",
+      "christie-roadster-splus20k-1-2-1",
+      "christie-roadster-splus20k-1-45-1-8-1",
+      "christie-roadster-splus20k-1-8-2-5-1",
+      "christie-roadster-splus20k-2-5-4-5-1",
+      "christie-roadster-splus20k-4-5-7-3-1"
+    ],
+    "throwRange": [
+      0.73,
+      0.73
+    ],
+    "throwRatio": 0.73,
+    "notesEn": "Rated brightness tolerance is 10%. Profiles use the SXGA+ ratios.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "weight": "url",
+      "size": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-hd20k-j",
+    "brand": "Christie",
+    "model": "Roadster HD20K-J",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-j-series-brochure.pdf#page=16",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 18000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "weight": 72.5,
+    "power": 4000,
+    "inputVoltage": [
+      200,
+      240
+    ],
+    "lenses": [
+      "christie-roadster-hd20k-j-1-1-1",
+      "christie-roadster-hd20k-j-1-4-1-8-1",
+      "christie-roadster-hd20k-j-1-8-2-6-1",
+      "christie-roadster-hd20k-j-2-6-4-1-1",
+      "christie-roadster-hd20k-j-4-1-6-9-1",
+      "christie-roadster-hd20k-j-6-9-10-4-1"
+    ],
+    "throwRange": [
+      1.1,
+      1.1
+    ],
+    "throwRatio": 1.1,
+    "notesEn": "HD ratios only. The 20,000 lumen figure is a center measurement. Mass excludes the lens.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "weight": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-matrix-4000",
+    "brand": "Christie",
+    "model": "Matrix 4000",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-100001-07-christie-mirage-matrix-and-dlv-user-manual.pdf#page=125",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.christiedigital.com/globalassets/resources/public/020-100001-07-christie-mirage-matrix-and-dlv-user-manual.pdf#page=131",
+    "lumens": 5200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lenses": [
+      "christie-matrix-4000-104-110101-01",
+      "christie-matrix-4000-104-111101-01",
+      "christie-matrix-4000-104-116101-01",
+      "christie-matrix-4000-104-137101-01",
+      "christie-matrix-4000-104-112101-01",
+      "christie-matrix-4000-104-113101-01",
+      "christie-matrix-4000-104-114101-01",
+      "christie-matrix-4000-104-115101-01",
+      "christie-matrix-4000-104-130101-01"
+    ],
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "notesEn": "Nominal nine-point ANSI output with the aperture fully open. Use the HD lens table.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    }
+  },
+  {
+    "id": "christie-boxer-4k20",
+    "brand": "Christie",
+    "model": "Boxer 4K20",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-boxer-4k-specsheet.pdf#page=1",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "geometrySource": "https://www.christiedigital.com/globalassets/resources/public/christie-boxer-4k-specsheet.pdf#page=1",
+    "source": "https://www.christiedigital.com/globalassets/resources/public/020-101777-16-Christie-LIT-MAN-USR-Boxer-4K.pdf#page=66",
+    "lumens": 19500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "inputVoltage": [
+      200,
+      240
+    ],
+    "size": [
+      0.597,
+      0.305,
+      0.959
+    ],
+    "weight": 72.57,
+    "lightSource": "Lamp",
+    "lenses": [
+      "christie-boxer-4k20-144-110103-xx",
+      "christie-boxer-4k20-144-136101-xx",
+      "christie-boxer-4k20-144-111014-xx",
+      "christie-boxer-4k20-144-103105-xx",
+      "christie-boxer-4k20-144-104106-xx",
+      "christie-boxer-4k20-144-129103-xx",
+      "christie-boxer-4k20-144-130105-xx",
+      "christie-boxer-4k20-144-105107-xx",
+      "christie-boxer-4k20-144-131106-xx",
+      "christie-boxer-4k20-144-106108-xx",
+      "christie-boxer-4k20-144-107109-xx",
+      "christie-boxer-4k20-144-108100-xx",
+      "christie-boxer-4k20-144-109101-xx"
+    ],
+    "throwRange": [
+      0.72,
+      0.72
+    ],
+    "throwRatio": 0.72,
+    "notesEn": "Four-lamp configuration. The user guide on pages 66–67 supersedes the older lens list. Profiles include discontinued lenses.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "inputVoltage": "url",
+      "size": "url",
+      "weight": "url",
+      "lightSource": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    }
+  },
+  {
+    "id": "christie-boxer-2k25",
+    "brand": "Christie",
+    "model": "Boxer 2K25",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/chri4275_boxer_series_brochure_mar-16_en.pdf#page=5",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.christiedigital.com/globalassets/resources/public/020-102264-13-Christie-LIT-MAN-USR-Boxer-2K.pdf#page=65",
+    "lumens": 24500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "lenses": [
+      "christie-boxer-2k25-144-110103-xx",
+      "christie-boxer-2k25-144-136101-xx",
+      "christie-boxer-2k25-144-111014-xx",
+      "christie-boxer-2k25-144-103105-xx",
+      "christie-boxer-2k25-144-104106-xx",
+      "christie-boxer-2k25-144-129103-xx",
+      "christie-boxer-2k25-144-130105-xx",
+      "christie-boxer-2k25-144-105107-xx",
+      "christie-boxer-2k25-144-131106-xx",
+      "christie-boxer-2k25-144-106108-xx",
+      "christie-boxer-2k25-144-107109-xx",
+      "christie-boxer-2k25-144-108100-xx",
+      "christie-boxer-2k25-144-109101-xx"
+    ],
+    "throwRange": [
+      0.72,
+      0.72
+    ],
+    "throwRatio": 0.72,
+    "notesEn": "Five-lamp configuration. Pixel format from the 2K guide, page 60. Profiles include discontinued lenses.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://www.christiedigital.com/globalassets/resources/public/020-102264-13-Christie-LIT-MAN-USR-Boxer-2K.pdf#page=60",
+      "lightSource": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    }
+  }
+]

@@ -1,0 +1,144 @@
+[
+  {
+    "id": "sony-vpl-fhz101l",
+    "brand": "Sony",
+    "model": "VPL-FHZ101L",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/2020/11/18104118/MK20404V1_l.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "sony-vpl-fhz131l",
+    "brand": "Sony",
+    "model": "VPL-FHZ131L",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/2020/11/18104118/MK20404V1_l.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "sony-vpl-fhz61",
+    "brand": "Sony",
+    "model": "VPL-FHZ61",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/2018/08/23145449/VPL-FHZ58_61_66-Datasheet-EN.pdf#page=6",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true"
+  },
+  {
+    "id": "sony-vpl-fhz66",
+    "brand": "Sony",
+    "model": "VPL-FHZ66",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/2018/08/23145449/VPL-FHZ58_61_66-Datasheet-EN.pdf#page=6",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true"
+  },
+  {
+    "id": "sony-vpl-fhz70",
+    "brand": "Sony",
+    "model": "VPL-FHZ70",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/2019/05/13101953/BP000880_VPS_VPL-FHZ70_FHZ75_Leaflet_EN.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true"
+  },
+  {
+    "id": "sony-vpl-fhz75",
+    "brand": "Sony",
+    "model": "VPL-FHZ75",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/2019/05/13101953/BP000880_VPS_VPL-FHZ70_FHZ75_Leaflet_EN.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true"
+  },
+  {
+    "id": "sony-vpl-fhz80",
+    "brand": "Sony",
+    "model": "VPL-FHZ80",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/2021/10/13103040/MK21002V1-1.pdf#page=4",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "sony-vpl-fhz85",
+    "brand": "Sony",
+    "model": "VPL-FHZ85",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/2021/10/13103040/MK21002V1-1.pdf#page=4",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "sony-vpl-fhz91l",
+    "brand": "Sony",
+    "model": "VPL-FHZ91L",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/2020/11/18104118/MK20404V1_l.pdf#page=2",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "sony-vpl-gtz280",
+    "brand": "Sony",
+    "model": "VPL-GTZ280",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/cms-static-content/uploadfile/83/1237495066083.pdf#page=40",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true"
+  },
+  {
+    "id": "sony-vpl-gtz380",
+    "brand": "Sony",
+    "model": "VPL-GTZ380",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/2020/07/24134350/Datasheet-VPL-GTZ380.pdf",
+    "resolution": [
+      4096,
+      2160
+    ]
+  },
+  {
+    "id": "sony-vpl-xw5000es",
+    "brand": "Sony",
+    "model": "VPL-XW5000ES",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/2022/04/21081013/73942.008-SONY-XW5000-Projector-Data-SheetMR.pdf#page=2",
+    "resolution": [
+      3840,
+      2160
+    ]
+  }
+]

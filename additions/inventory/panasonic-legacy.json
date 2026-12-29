@@ -1,0 +1,155 @@
+[
+  {
+    "id": "panasonic-pt-rq35k",
+    "brand": "Panasonic",
+    "model": "PT-RQ35K",
+    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RQ35K_S_2P_ctlg_Eng_PC.pdf#page=2",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-rz34k",
+    "brand": "Panasonic",
+    "model": "PT-RZ34K",
+    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RQ35K_S_2P_ctlg_Eng_PC.pdf#page=2",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-dz21k",
+    "brand": "Panasonic",
+    "model": "PT-DZ21K",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2015-01/PT-DZ21K.pdf#page=11",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-dz780",
+    "brand": "Panasonic",
+    "model": "PT-DZ780",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/dz780_manual_en_1436854071_1.pdf#page=188",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-mz16kl",
+    "brand": "Panasonic",
+    "model": "PT-MZ16KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-mz13kl",
+    "brand": "Panasonic",
+    "model": "PT-MZ13KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-mz880",
+    "brand": "Panasonic",
+    "model": "PT-MZ880",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/mz880_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-mz780",
+    "brand": "Panasonic",
+    "model": "PT-MZ780",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/mz780_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-mz680",
+    "brand": "Panasonic",
+    "model": "PT-MZ680",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/mz680_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-mz570",
+    "brand": "Panasonic",
+    "model": "PT-MZ570",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz670/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-rcq10",
+    "brand": "Panasonic",
+    "model": "PT-RCQ10",
+    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RCQ10_2P_ctlg_Eng_PC.pdf#page=2",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-rcq80",
+    "brand": "Panasonic",
+    "model": "PT-RCQ80",
+    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RCQ10_2P_ctlg_Eng_PC.pdf#page=2",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-rz31k",
+    "brand": "Panasonic",
+    "model": "PT-RZ31K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz31k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-rz16k",
+    "brand": "Panasonic",
+    "model": "PT-RZ16K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz16k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-rz970",
+    "brand": "Panasonic",
+    "model": "PT-RZ970",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz970/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  }
+]

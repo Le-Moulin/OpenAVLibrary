@@ -1,0 +1,176 @@
+[
+  {
+    "id": "epson-co-fh01",
+    "brand": "Epson",
+    "model": "CO-FH01",
+    "url": "https://www.epson.co.uk/en_GB/products/projector/home-cinema/epson-co-fh01%2C-affordable-full-hd-1080-projector%2C-home-cinema%2C-gaming%2C-3%2C000-lumens%2C-3lcd%2C-391%22-display%2C-2-year-warranty/p/35472",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "epson-eb-2250u",
+    "brand": "Epson",
+    "model": "EB-2250U",
+    "url": "https://www.epson.co.uk/en_GB/products/projector/portable/eb-2250u-projector/p/21004",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "epson-eb-570",
+    "brand": "Epson",
+    "model": "EB-570",
+    "url": "https://www.epson.co.uk/en_GB/products/projector/ultra-short-throw/epson-eb-570/p/13108",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "epson-eb-695wi",
+    "brand": "Epson",
+    "model": "EB-695Wi",
+    "url": "https://www.epson.co.uk/en_GB/products/projector/ultra-short-throw/eb-695wi-projector/p/18733",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "epson-eb-e20",
+    "brand": "Epson",
+    "model": "EB-E20",
+    "url": "https://www.epson.co.uk/en_GB/products/projector/portable/eb-e20-projector/p/29757",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "epson-eb-l25000u",
+    "brand": "Epson",
+    "model": "EB-L25000U",
+    "url": "https://www.epson.co.uk/en_GB/products/projector/professional/eb-l25000u/p/20093",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "epson-eb-l730g",
+    "brand": "Epson",
+    "model": "EB-L730G",
+    "url": "https://www.epson.co.kr/WebControlforProjector",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "epson-eb-x51",
+    "brand": "Epson",
+    "model": "EB-X51",
+    "url": "https://www.epson.co.uk/en_GB/products/projector/portable/epson-eb-x51/p/29751",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "epson-eh-ls100",
+    "brand": "Epson",
+    "model": "EH-LS100",
+    "url": "https://www.epson.co.uk/en_GB/products/projector/home-cinema/eh-ls100/p/21955",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "epson-eh-ls9000b",
+    "brand": "Epson",
+    "model": "EH-LS9000B",
+    "url": "https://files.support.epson.com/docid/cpd6/cpd65958.pdf#page=1",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "epson-ex51",
+    "brand": "Epson",
+    "model": "EX51",
+    "url": "https://files.support.epson.com/pdf/ex31__/ex31__ug.pdf#page=103",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "epson-ex71",
+    "brand": "Epson",
+    "model": "EX71",
+    "url": "https://files.support.epson.com/pdf/ex31__/ex31__ug.pdf#page=103",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "epson-home-cinema-2350",
+    "brand": "Epson",
+    "model": "Home Cinema 2350",
+    "url": "https://epson.com/For-Home/Projectors/Streaming-Entertainment/Home-Cinema-2350-4K-PRO-UHD-3-Chip-3LCD-Smart-Streaming-Projector/p/V11HA73020",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "epson-lightscene-ev-110",
+    "brand": "Epson",
+    "model": "LightScene EV-110",
+    "url": "https://files.support.epson.com/docid/cpd6/cpd60194/source/product_info/concepts/ev110_115/projector_features_ev110_115.html",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "epson-powerlite-1770w",
+    "brand": "Epson",
+    "model": "PowerLite 1770W",
+    "url": "https://files.support.epson.com/pdf/pl1750/pl1750ug.pdf#page=153",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "epson-powerlite-992f",
+    "brand": "Epson",
+    "model": "PowerLite 992F",
+    "url": "https://epson.com/For-Work/Projectors/Classroom/PowerLite-992F-Full-HD-1080p-Classroom-Projector-with-Built-in-Wireless/p/V11H988020",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "epson-powerlite-pro-g6970wu",
+    "brand": "Epson",
+    "model": "PowerLite Pro G6970WU",
+    "url": "https://epson.com/For-Work/Projectors/Large-Venue/PowerLite-Pro-G6970WU-WUXGA-3LCD-Projector-with-Standard-Lens/p/V11H697020",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "epson-powerlite-x49",
+    "brand": "Epson",
+    "model": "PowerLite X49",
+    "url": "https://epson.com/For-Work/Projectors/Classroom/PowerLite-X49-3LCD-XGA-Classroom-Projector-with-HDMI/p/V11H982020",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ]
+  }
+]

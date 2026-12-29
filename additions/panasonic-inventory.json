@@ -1,0 +1,1958 @@
+[
+  {
+    "id": "panasonic-pt-lmz460",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LMZ460",
+    "url": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4600,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 240,
+    "weight": 4.2,
+    "size": [
+      0.349,
+      0.105,
+      0.309
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.36,
+      1.64
+    ],
+    "throwRatio": 1.36,
+    "powerBasis": "maximum",
+    "opticalZoom": 1.2,
+    "notesEn": "The throw range excludes digital zoom.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-lmz420",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LMZ420",
+    "url": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4200,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 240,
+    "weight": 4.2,
+    "size": [
+      0.349,
+      0.105,
+      0.309
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.36,
+      1.64
+    ],
+    "throwRatio": 1.36,
+    "powerBasis": "maximum",
+    "opticalZoom": 1.2,
+    "notesEn": "The throw range excludes digital zoom.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-lmw460",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LMW460",
+    "url": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4600,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 230,
+    "weight": 4.2,
+    "size": [
+      0.349,
+      0.105,
+      0.309
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.36,
+      1.64
+    ],
+    "throwRatio": 1.36,
+    "powerBasis": "maximum",
+    "opticalZoom": 1.2,
+    "notesEn": "The throw range excludes digital zoom.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-lmw420",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LMW420",
+    "url": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4200,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 230,
+    "weight": 4.2,
+    "size": [
+      0.349,
+      0.105,
+      0.309
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.36,
+      1.64
+    ],
+    "throwRatio": 1.36,
+    "powerBasis": "maximum",
+    "opticalZoom": 1.2,
+    "notesEn": "The throw range excludes digital zoom.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-lmx460",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LMX460",
+    "url": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4600,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1024,
+      768
+    ],
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 230,
+    "weight": 4.2,
+    "size": [
+      0.349,
+      0.105,
+      0.309
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.47,
+      1.77
+    ],
+    "throwRatio": 1.47,
+    "powerBasis": "maximum",
+    "opticalZoom": 1.2,
+    "notesEn": "The throw range excludes digital zoom.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-lmx420",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LMX420",
+    "url": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4200,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1024,
+      768
+    ],
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 230,
+    "weight": 4.2,
+    "size": [
+      0.349,
+      0.105,
+      0.309
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lmz460/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.47,
+      1.77
+    ],
+    "throwRatio": 1.47,
+    "powerBasis": "maximum",
+    "opticalZoom": 1.2,
+    "notesEn": "The throw range excludes digital zoom.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-tmz400",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-TMZ400",
+    "url": "https://docs.connect.panasonic.com/projector/products/tmz400/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 240,
+    "weight": 4.9,
+    "size": [
+      0.349,
+      0.138,
+      0.37
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/tmz400/spec/",
+    "diagonalRange": [
+      50,
+      105
+    ],
+    "throwRange": [
+      0.43,
+      0.43
+    ],
+    "throwRatio": 0.43,
+    "powerBasis": "maximum",
+    "notesEn": "The throw range excludes digital zoom.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-tmw380",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-TMW380",
+    "url": "https://docs.connect.panasonic.com/projector/products/tmz400/spec/",
+    "checked": "2026-12-29",
+    "lumens": 3800,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 230,
+    "weight": 4.9,
+    "size": [
+      0.349,
+      0.138,
+      0.37
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/tmz400/spec/",
+    "diagonalRange": [
+      50,
+      105
+    ],
+    "throwRange": [
+      0.43,
+      0.43
+    ],
+    "throwRatio": 0.43,
+    "powerBasis": "maximum",
+    "notesEn": "The throw range excludes digital zoom.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-tmx380",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-TMX380",
+    "url": "https://docs.connect.panasonic.com/projector/products/tmz400/spec/",
+    "checked": "2026-12-29",
+    "lumens": 3800,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1024,
+      768
+    ],
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 230,
+    "weight": 4.9,
+    "size": [
+      0.349,
+      0.138,
+      0.37
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/tmz400/spec/",
+    "diagonalRange": [
+      50,
+      105
+    ],
+    "throwRange": [
+      0.46,
+      0.46
+    ],
+    "throwRatio": 0.46,
+    "powerBasis": "maximum",
+    "notesEn": "The throw range excludes digital zoom.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-lw376",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LW376",
+    "url": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "checked": "2026-12-29",
+    "lumens": 3600,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 300,
+    "weight": 2.9,
+    "size": [
+      0.335,
+      0.096,
+      0.252
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.48,
+      1.78
+    ],
+    "throwRatio": 1.48,
+    "opticalZoom": 1.2,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-lw336",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LW336",
+    "url": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "checked": "2026-12-29",
+    "lumens": 3100,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 300,
+    "weight": 2.9,
+    "size": [
+      0.335,
+      0.096,
+      0.252
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.47,
+      1.77
+    ],
+    "throwRatio": 1.47,
+    "opticalZoom": 1.2,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-lb426",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LB426",
+    "url": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4100,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1024,
+      768
+    ],
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 300,
+    "weight": 2.9,
+    "size": [
+      0.335,
+      0.096,
+      0.252
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.48,
+      1.78
+    ],
+    "throwRatio": 1.48,
+    "opticalZoom": 1.2,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-lb386",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LB386",
+    "url": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "checked": "2026-12-29",
+    "lumens": 3800,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1024,
+      768
+    ],
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 300,
+    "weight": 2.9,
+    "size": [
+      0.335,
+      0.096,
+      0.252
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.48,
+      1.78
+    ],
+    "throwRatio": 1.48,
+    "opticalZoom": 1.2,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-lb356",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LB356",
+    "url": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "checked": "2026-12-29",
+    "lumens": 3300,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1024,
+      768
+    ],
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 300,
+    "weight": 2.9,
+    "size": [
+      0.335,
+      0.096,
+      0.252
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.48,
+      1.78
+    ],
+    "throwRatio": 1.48,
+    "opticalZoom": 1.2,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-lb306",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-LB306",
+    "url": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "checked": "2026-12-29",
+    "lumens": 3100,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1024,
+      768
+    ],
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 300,
+    "weight": 2.8,
+    "size": [
+      0.335,
+      0.096,
+      0.252
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/lb426/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.47,
+      1.77
+    ],
+    "throwRatio": 1.47,
+    "opticalZoom": 1.2,
+    "notesEn": "Availability varies by region.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-tw381r",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-TW381R",
+    "url": "https://docs.connect.panasonic.com/projector/products/tw381r/spec/",
+    "checked": "2026-12-29",
+    "lumens": 3300,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 300,
+    "weight": 3.9,
+    "size": [
+      0.335,
+      0.1341,
+      0.329
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/tw381r/spec/",
+    "diagonalRange": [
+      50,
+      100
+    ],
+    "throwRange": [
+      0.46,
+      0.46
+    ],
+    "throwRatio": 0.46,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-tw380",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-TW380",
+    "url": "https://docs.connect.panasonic.com/projector/products/tw381r/spec/",
+    "checked": "2026-12-29",
+    "lumens": 3300,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 300,
+    "weight": 3.9,
+    "size": [
+      0.335,
+      0.1341,
+      0.329
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/tw381r/spec/",
+    "diagonalRange": [
+      50,
+      100
+    ],
+    "throwRange": [
+      0.46,
+      0.46
+    ],
+    "throwRatio": 0.46,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-tx440",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-TX440",
+    "url": "https://docs.connect.panasonic.com/projector/products/tw381r/spec/",
+    "checked": "2026-12-29",
+    "lumens": 3800,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1024,
+      768
+    ],
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 300,
+    "weight": 3.9,
+    "size": [
+      0.335,
+      0.1341,
+      0.329
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/tw381r/spec/",
+    "diagonalRange": [
+      50,
+      100
+    ],
+    "throwRange": [
+      0.46,
+      0.46
+    ],
+    "throwRatio": 0.46,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-tx350",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-TX350",
+    "url": "https://docs.connect.panasonic.com/projector/products/tw381r/spec/",
+    "checked": "2026-12-29",
+    "lumens": 3200,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1024,
+      768
+    ],
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 300,
+    "weight": 3.9,
+    "size": [
+      0.335,
+      0.1341,
+      0.329
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/tw381r/spec/",
+    "diagonalRange": [
+      50,
+      100
+    ],
+    "throwRange": [
+      0.46,
+      0.46
+    ],
+    "throwRatio": 0.46,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-vw360",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VW360",
+    "url": "https://docs.connect.panasonic.com/projector/products/vw360/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 320,
+    "weight": 3.3,
+    "size": [
+      0.352,
+      0.098,
+      0.279
+    ],
+    "dimensionBasis": "W × H × D with feet retracted, including protrusions",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vw360/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.2,
+      1.9
+    ],
+    "throwRatio": 1.2,
+    "opticalZoom": 1.6,
+    "source": "https://b2b.cis.panasonic.com/upload/iblock/23f/cjqjix8uwlb0cl2ow2aao183a2xrdgjw.pdf#page=1",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-vx430",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VX430",
+    "url": "https://docs.connect.panasonic.com/projector/products/vw360/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4500,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1024,
+      768
+    ],
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 320,
+    "weight": 3.3,
+    "size": [
+      0.352,
+      0.098,
+      0.279
+    ],
+    "dimensionBasis": "W × H × D with feet retracted, including protrusions",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vw360/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.2,
+      1.9
+    ],
+    "throwRatio": 1.2,
+    "opticalZoom": 1.6,
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/vx430_spec_en.pdf#page=1",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-frq60",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-FRQ60",
+    "url": "https://docs.connect.panasonic.com/projector/products/frq60/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "matrixResolution": [
+      1920,
+      1080
+    ],
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 505,
+    "weight": 16.4,
+    "size": [
+      0.498,
+      0.168,
+      0.492
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/frq60/spec/",
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "throwRange": [
+      1.46,
+      2.93
+    ],
+    "throwRatio": 1.46,
+    "powerBasis": "maximum",
+    "opticalZoom": 2,
+    "shiftRange": [
+      -0.27,
+      0.34,
+      -0.48,
+      0.71
+    ],
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "notesEn": "Displayed resolution requires Quad Pixel Drive.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-frq50",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-FRQ50",
+    "url": "https://docs.connect.panasonic.com/projector/products/frq60/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "matrixResolution": [
+      1920,
+      1080
+    ],
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 480,
+    "weight": 16.1,
+    "size": [
+      0.498,
+      0.168,
+      0.492
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/frq60/spec/",
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "throwRange": [
+      1.46,
+      2.93
+    ],
+    "throwRatio": 1.46,
+    "powerBasis": "maximum",
+    "opticalZoom": 2,
+    "shiftRange": [
+      -0.27,
+      0.34,
+      -0.48,
+      0.71
+    ],
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "notesEn": "Displayed resolution requires Quad Pixel Drive.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-frz60",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-FRZ60",
+    "url": "https://docs.connect.panasonic.com/projector/products/frz60/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 540,
+    "weight": 16.1,
+    "size": [
+      0.498,
+      0.168,
+      0.492
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/frz60/spec/",
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "throwRange": [
+      1.46,
+      2.94
+    ],
+    "throwRatio": 1.46,
+    "powerBasis": "maximum",
+    "opticalZoom": 2,
+    "shiftRange": [
+      -0.27,
+      0.34,
+      -0.44,
+      0.64
+    ],
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-frz50",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-FRZ50",
+    "url": "https://docs.connect.panasonic.com/projector/products/frz60/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 465,
+    "weight": 16.0,
+    "size": [
+      0.498,
+      0.168,
+      0.492
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/frz60/spec/",
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "throwRange": [
+      1.46,
+      2.94
+    ],
+    "throwRatio": 1.46,
+    "powerBasis": "maximum",
+    "opticalZoom": 2,
+    "shiftRange": [
+      -0.27,
+      0.34,
+      -0.44,
+      0.64
+    ],
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-frz55",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-FRZ55",
+    "url": "https://docs.connect.panasonic.com/projector/products/frz55/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 465,
+    "weight": 16.4,
+    "size": [
+      0.498,
+      0.168,
+      0.481
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/frz55/spec/",
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "powerBasis": "maximum",
+    "shiftRange": [
+      -0.021,
+      0.021,
+      -0.044,
+      0.044
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-vmq85",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMQ85",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmq85/spec/",
+    "checked": "2026-12-29",
+    "lumens": 8000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 405,
+    "weight": 7.4,
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmq85/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwRatio": 1.09,
+    "powerBasis": "maximum",
+    "opticalZoom": 1.6,
+    "notesEn": "Displayed resolution requires Quad Pixel Drive. The throw range excludes digital zoom. Maximum power varies with supply voltage. The higher rating is shown.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-vmq75",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMQ75",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmq85/spec/",
+    "checked": "2026-12-29",
+    "lumens": 7300,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 350,
+    "weight": 7.0,
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmq85/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwRatio": 1.09,
+    "powerBasis": "maximum",
+    "opticalZoom": 1.6,
+    "notesEn": "Displayed resolution requires Quad Pixel Drive. The throw range excludes digital zoom. Maximum power varies with supply voltage. The higher rating is shown.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-vmq65",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMQ65",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmq85/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6500,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 325,
+    "weight": 6.9,
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmq85/spec/",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwRatio": 1.09,
+    "powerBasis": "maximum",
+    "opticalZoom": 1.6,
+    "notesEn": "Displayed resolution requires Quad Pixel Drive. The throw range excludes digital zoom. Maximum power varies with supply voltage. The higher rating is shown.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-vmz7st",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ7ST",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz7st/spec/",
+    "checked": "2026-12-29",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 345,
+    "weight": 8.4,
+    "size": [
+      0.414,
+      0.167,
+      0.424
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz7st/spec/",
+    "diagonalRange": [
+      70,
+      300
+    ],
+    "throwRange": [
+      0.797,
+      1.01
+    ],
+    "throwRatio": 0.797,
+    "powerBasis": "maximum",
+    "opticalZoom": 1.2,
+    "notesEn": "The throw range excludes digital zoom. Maximum power varies with supply voltage. The higher rating is shown.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-vmz6st",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ6ST",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz7st/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6200,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 320,
+    "weight": 8.3,
+    "size": [
+      0.414,
+      0.167,
+      0.424
+    ],
+    "dimensionBasis": "W × H × D with feet retracted",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz7st/spec/",
+    "diagonalRange": [
+      70,
+      300
+    ],
+    "throwRange": [
+      0.797,
+      1.01
+    ],
+    "throwRatio": 0.797,
+    "powerBasis": "maximum",
+    "opticalZoom": 1.2,
+    "notesEn": "The throw range excludes digital zoom. Maximum power varies with supply voltage. The higher rating is shown.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "powerBasis": "url",
+      "opticalZoom": "url"
+    }
+  }
+]

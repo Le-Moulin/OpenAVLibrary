@@ -31,10 +31,17 @@
             <strong data-i="drop"></strong><small>JPEG · PNG · WebP</small>
           </button>
           <div id="frame" hidden>
-            <canvas id="photo"></canvas>
+            <canvas id="photo"></canvas><span id="hintPoint" hidden></span>
             <canvas id="loupe" width="160" height="160" hidden aria-hidden="true"></canvas>
-            <svg viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"><path id="mask" fill-rule="evenodd"/><polygon id="outline" vector-effect="non-scaling-stroke"/></svg>
+            <svg viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"><path id="mask" fill-rule="evenodd"/><polygon id="outline" vector-effect="non-scaling-stroke"/><polygon id="suggestion" vector-effect="non-scaling-stroke"/></svg>
           </div>
+        </div>
+        <div class="editor-output row" id="guidance">
+          <button class="chip" id="assist" data-i="assist"></button>
+          <button class="chip" id="fromHandles" data-i="fromHandles" hidden></button>
+          <button class="chip" id="acceptHint" data-i="acceptHint" hidden></button>
+          <button class="chip" id="cancelHint" data-i="cancelHint" hidden></button>
+          <small id="hintStatus" role="status"></small>
         </div>
         <div class="photo-start"><button id="demo" class="button outline" data-i="tryDemo"></button><small data-i="privacy"></small></div>
         <p id="example" data-i="example" hidden></p>

@@ -14,6 +14,7 @@ jobs:
           node-version: 24
       - run: python3 tools/check_distribution.py
       - run: python3 tools/build.py --check
+      - run: python3 modules/pjlink/check.py
       - run: python3 -m unittest discover -s tools
       - run: python3 -m unittest discover -s server
       - run: node --test tools/*.test.mjs edge/*.test.mjs

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "barco-clm-hd8",
+    "brand": "Barco",
+    "model": "CLM HD8",
+    "url": "https://www.barco.com/en/support/clm-hd8",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-f90-4k13",
+    "brand": "Barco",
+    "model": "F90-4K13",
+    "url": "https://www.barco.com/en/support/f90-4k13",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-f90-w13",
+    "brand": "Barco",
+    "model": "F90-W13",
+    "url": "https://www.barco.com/en/support/f90-w13",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-hdf-w22",
+    "brand": "Barco",
+    "model": "HDF-W22",
+    "url": "https://www.barco.com/en/support/hdf-w22",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-hdf-w26",
+    "brand": "Barco",
+    "model": "HDF-W26",
+    "url": "https://www.barco.com/en/support/hdf-w26",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-hdf-w30-flex",
+    "brand": "Barco",
+    "model": "HDF-W30 FLEX",
+    "url": "https://www.barco.com/en/support/hdf-w30-flex",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-hdq-2k40",
+    "brand": "Barco",
+    "model": "HDQ-2K40",
+    "url": "https://www.barco.com/en/support/hdq-2k40",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-hdx-4k20-flex",
+    "brand": "Barco",
+    "model": "HDX-4K20 FLEX",
+    "url": "https://www.barco.com/en/support/hdx-4k20-flex",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-hdx-w14",
+    "brand": "Barco",
+    "model": "HDX-W14",
+    "url": "https://www.barco.com/en/support/hdx-w14",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-hdx-w20-flex",
+    "brand": "Barco",
+    "model": "HDX-W20 FLEX",
+    "url": "https://www.barco.com/en/support/hdx-w20-flex",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-udx-4k22",
+    "brand": "Barco",
+    "model": "UDX-4K22",
+    "url": "https://www.barco.com/en/support/udx-4k22",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-xdl-4k30",
+    "brand": "Barco",
+    "model": "XDL-4K30",
+    "url": "https://www.barco.com/en/support/xdl-4k30",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-xdl-4k60",
+    "brand": "Barco",
+    "model": "XDL-4K60",
+    "url": "https://www.barco.com/en/support/xdl-4k60",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  }
+]

@@ -1,0 +1,463 @@
+[
+  {
+    "id": "digital-projection-e-vision-12000i-4k-plus",
+    "brand": "Digital Projection",
+    "model": "E-Vision 12000i 4K+",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12016",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 10800,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lenses": [
+      "digital-projection-e-vision-12000i-4k-plus-124-318",
+      "digital-projection-e-vision-12000i-4k-plus-124-319",
+      "digital-projection-e-vision-12000i-4k-plus-124-320",
+      "digital-projection-e-vision-12000i-4k-plus-124-321",
+      "digital-projection-e-vision-12000i-4k-plus-124-322",
+      "digital-projection-e-vision-12000i-4k-plus-124-323",
+      "digital-projection-e-vision-12000i-4k-plus-124-446"
+    ],
+    "throwRange": [
+      0.31,
+      0.33
+    ],
+    "throwRatio": 0.31,
+    "notesEn": "Configuration 124-459. Nominal lens ratios only.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-11000-4k-uhd",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 11000 4K-UHD",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=865",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 9500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lenses": [
+      "digital-projection-e-vision-laser-11000-4k-uhd-117-341",
+      "digital-projection-e-vision-laser-11000-4k-uhd-115-339",
+      "digital-projection-e-vision-laser-11000-4k-uhd-112-499",
+      "digital-projection-e-vision-laser-11000-4k-uhd-112-500",
+      "digital-projection-e-vision-laser-11000-4k-uhd-112-501",
+      "digital-projection-e-vision-laser-11000-4k-uhd-112-502",
+      "digital-projection-e-vision-laser-11000-4k-uhd-112-503",
+      "digital-projection-e-vision-laser-11000-4k-uhd-112-504"
+    ],
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "notesEn": "Configuration 119-735. Nominal lens ratios only. Use the 4K-UHD output mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-15000-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 15000 WU",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=874",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 13500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lenses": [
+      "digital-projection-e-vision-laser-15000-wu-117-341",
+      "digital-projection-e-vision-laser-15000-wu-115-339",
+      "digital-projection-e-vision-laser-15000-wu-112-499",
+      "digital-projection-e-vision-laser-15000-wu-112-500",
+      "digital-projection-e-vision-laser-15000-wu-112-501",
+      "digital-projection-e-vision-laser-15000-wu-112-502",
+      "digital-projection-e-vision-laser-15000-wu-112-503",
+      "digital-projection-e-vision-laser-15000-wu-112-504"
+    ],
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "notesEn": "Configuration 120-994. Nominal lens ratios only.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-13000-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 13000 WU",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=873",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 12000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lenses": [
+      "digital-projection-e-vision-laser-13000-wu-117-341",
+      "digital-projection-e-vision-laser-13000-wu-115-339",
+      "digital-projection-e-vision-laser-13000-wu-112-499",
+      "digital-projection-e-vision-laser-13000-wu-112-500",
+      "digital-projection-e-vision-laser-13000-wu-112-501",
+      "digital-projection-e-vision-laser-13000-wu-112-502",
+      "digital-projection-e-vision-laser-13000-wu-112-503",
+      "digital-projection-e-vision-laser-13000-wu-112-504"
+    ],
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "notesEn": "Configuration 119-734. Nominal lens ratios only.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-laser-18k",
+    "brand": "Digital Projection",
+    "model": "M-Vision Laser 18K",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11800",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 16000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lenses": [
+      "digital-projection-m-vision-laser-18k-120-624",
+      "digital-projection-m-vision-laser-18k-120-625",
+      "digital-projection-m-vision-laser-18k-120-626",
+      "digital-projection-m-vision-laser-18k-120-627",
+      "digital-projection-m-vision-laser-18k-120-628"
+    ],
+    "throwRange": [
+      0.9,
+      1.2
+    ],
+    "throwRatio": 0.9,
+    "notesEn": "Configuration 118-053. Nominal lens ratios only.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-27000-wu",
+    "brand": "Digital Projection",
+    "model": "M-Vision 27000 WU",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11807",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 24000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lenses": [
+      "digital-projection-m-vision-27000-wu-123-417",
+      "digital-projection-m-vision-27000-wu-120-624",
+      "digital-projection-m-vision-27000-wu-120-625",
+      "digital-projection-m-vision-27000-wu-120-626",
+      "digital-projection-m-vision-27000-wu-120-627",
+      "digital-projection-m-vision-27000-wu-120-628",
+      "digital-projection-m-vision-27000-wu-123-418"
+    ],
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "notesEn": "Configuration 123-540. Nominal lens ratios only.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-30000-wu",
+    "brand": "Digital Projection",
+    "model": "M-Vision 30000 WU",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11819",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 30000,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lenses": [
+      "digital-projection-m-vision-30000-wu-123-417",
+      "digital-projection-m-vision-30000-wu-124-441",
+      "digital-projection-m-vision-30000-wu-124-442",
+      "digital-projection-m-vision-30000-wu-124-443",
+      "digital-projection-m-vision-30000-wu-124-444",
+      "digital-projection-m-vision-30000-wu-124-445",
+      "digital-projection-m-vision-30000-wu-123-418"
+    ],
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "notesEn": "Configuration 124-299. Nominal lens ratios only. The product page and data sheet disagree on ANSI output. Both give 30,000 ISO lumens.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-37000-wu",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 37000 WU",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11901",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 33000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lenses": [
+      "digital-projection-titan-laser-37000-wu-120-510",
+      "digital-projection-titan-laser-37000-wu-120-511",
+      "digital-projection-titan-laser-37000-wu-120-827",
+      "digital-projection-titan-laser-37000-wu-105-607",
+      "digital-projection-titan-laser-37000-wu-105-608",
+      "digital-projection-titan-laser-37000-wu-109-236",
+      "digital-projection-titan-laser-37000-wu-105-610",
+      "digital-projection-titan-laser-37000-wu-105-611",
+      "digital-projection-titan-laser-37000-wu-105-612",
+      "digital-projection-titan-laser-37000-wu-105-613",
+      "digital-projection-titan-laser-37000-wu-109-235"
+    ],
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "notesEn": "Configuration 119-704. Nominal lens ratios only. The dedicated specification distinguishes ISO from ANSI output. The series page uses a different brightness label.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-41000-4k-uhd",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 41000 4K-UHD",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11905",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 36000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lenses": [
+      "digital-projection-titan-laser-41000-4k-uhd-120-510",
+      "digital-projection-titan-laser-41000-4k-uhd-120-511",
+      "digital-projection-titan-laser-41000-4k-uhd-120-827",
+      "digital-projection-titan-laser-41000-4k-uhd-109-236",
+      "digital-projection-titan-laser-41000-4k-uhd-105-610",
+      "digital-projection-titan-laser-41000-4k-uhd-105-611",
+      "digital-projection-titan-laser-41000-4k-uhd-105-612",
+      "digital-projection-titan-laser-41000-4k-uhd-105-613",
+      "digital-projection-titan-laser-41000-4k-uhd-109-235"
+    ],
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "notesEn": "Configuration 121-654. Nominal lens ratios only.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-47000-wu",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 47000 WU",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=11906",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 42000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lenses": [
+      "digital-projection-titan-laser-47000-wu-120-510",
+      "digital-projection-titan-laser-47000-wu-120-511",
+      "digital-projection-titan-laser-47000-wu-120-827",
+      "digital-projection-titan-laser-47000-wu-105-607",
+      "digital-projection-titan-laser-47000-wu-105-608",
+      "digital-projection-titan-laser-47000-wu-109-236",
+      "digital-projection-titan-laser-47000-wu-105-610",
+      "digital-projection-titan-laser-47000-wu-105-611",
+      "digital-projection-titan-laser-47000-wu-105-612",
+      "digital-projection-titan-laser-47000-wu-105-613",
+      "digital-projection-titan-laser-47000-wu-109-235"
+    ],
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "notesEn": "Configuration 121-653. Nominal lens ratios only.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-33000-4k-uhd",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 33000 4K-UHD",
+    "url": "https://www.digitalprojection.com/ja/projectors/titan-laser-wuxga-4k-uhd/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.digitalprojection.com/projector-spec-new.php?id=11900",
+    "lumens": 31000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lenses": [
+      "digital-projection-titan-laser-33000-4k-uhd-120-510",
+      "digital-projection-titan-laser-33000-4k-uhd-120-511",
+      "digital-projection-titan-laser-33000-4k-uhd-120-827",
+      "digital-projection-titan-laser-33000-4k-uhd-109-236",
+      "digital-projection-titan-laser-33000-4k-uhd-105-610",
+      "digital-projection-titan-laser-33000-4k-uhd-105-611",
+      "digital-projection-titan-laser-33000-4k-uhd-105-612",
+      "digital-projection-titan-laser-33000-4k-uhd-105-613",
+      "digital-projection-titan-laser-33000-4k-uhd-109-235"
+    ],
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "notesEn": "Published light output from the corresponding model column, independent of the model number. Nominal lens ratios only.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "source",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    }
+  },
+  {
+    "id": "digital-projection-titan-laser-26000-4k-uhd",
+    "brand": "Digital Projection",
+    "model": "TITAN Laser 26000 4K-UHD",
+    "url": "https://www.digitalprojection.com/ja/projectors/titan-laser-wuxga-4k-uhd/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.digitalprojection.com/projector-spec-new.php?id=11903",
+    "lumens": 25000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lenses": [
+      "digital-projection-titan-laser-26000-4k-uhd-120-510",
+      "digital-projection-titan-laser-26000-4k-uhd-120-511",
+      "digital-projection-titan-laser-26000-4k-uhd-120-827",
+      "digital-projection-titan-laser-26000-4k-uhd-109-236",
+      "digital-projection-titan-laser-26000-4k-uhd-105-610",
+      "digital-projection-titan-laser-26000-4k-uhd-105-611",
+      "digital-projection-titan-laser-26000-4k-uhd-105-612",
+      "digital-projection-titan-laser-26000-4k-uhd-105-613",
+      "digital-projection-titan-laser-26000-4k-uhd-109-235"
+    ],
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "notesEn": "Published light output from the corresponding model column, independent of the model number. Nominal lens ratios only.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "source",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    }
+  }
+]

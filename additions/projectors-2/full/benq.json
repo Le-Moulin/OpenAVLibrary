@@ -1,0 +1,200 @@
+[
+  {
+    "id": "benq-lh860st",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "LH860ST",
+    "url": "https://www.benq.com/en-us/projector/house-mapping/lh860st/spec.html",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.5,
+      0.5
+    ],
+    "throwRatio": 0.5,
+    "lightSource": "Laser",
+    "size": [
+      0.3438,
+      0.136,
+      0.2655
+    ],
+    "weight": 5.2,
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "geometrySource": "https://www.benq.com/en-us/projector/house-mapping/lh860st/spec.html",
+    "notesEn": "Fixed ratio. The power table lists different test voltages in its heading and value. Mass tolerance is 0.1 kg.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url"
+    }
+  },
+  {
+    "id": "benq-th671st",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "TH671ST",
+    "url": "https://www.benq.com/en-us/projector/home-projectors/th671st/spec.html",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "lightSource": "Lamp",
+    "size": [
+      0.296,
+      0.12,
+      0.224
+    ],
+    "weight": 2.7,
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "opticalZoom": 1.2,
+    "power": 320,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/home-projectors/th671st/spec.html",
+    "notesEn": "Typical power at 110 V.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-lu710",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "LU710",
+    "url": "https://www.benq.com/en-us/business/projector/lu710/specifications.html",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.13,
+      1.46
+    ],
+    "throwRatio": 1.13,
+    "lightSource": "Laser",
+    "size": [
+      0.416,
+      0.166,
+      0.312
+    ],
+    "weight": 6.3,
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "opticalZoom": 1.3,
+    "power": 340,
+    "powerBasis": "maximum",
+    "geometrySource": "https://www.benq.com/en-us/business/projector/lu710/specifications.html",
+    "notesEn": "Maximum draw at 110 V. Normal mode is 290 W.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk710",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "TK710",
+    "url": "https://www.benq.com/en-ph/projector/home-projectors/tk710/spec.html",
+    "checked": "2026-12-29",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 3200,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwRatio": 1.15,
+    "lightSource": "Laser",
+    "size": [
+      0.3042,
+      0.1124,
+      0.2325
+    ],
+    "weight": 3,
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "opticalZoom": 1.3,
+    "power": 275,
+    "powerBasis": "maximum",
+    "geometrySource": "https://www.benq.com/en-ph/projector/home-projectors/tk710/spec.html",
+    "notesEn": "Published output raster. The vertical shift figure alone does not establish a travel envelope. Maximum draw at 110 V.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  }
+]

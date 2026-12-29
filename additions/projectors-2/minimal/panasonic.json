@@ -1,0 +1,88 @@
+[
+  {
+    "id": "panasonic-pt-d10000",
+    "brand": "Panasonic",
+    "model": "PT-D10000",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-dx610",
+    "brand": "Panasonic",
+    "model": "PT-DX610",
+    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/WORLD_EXPO_MILANO_2015.pdf#page=5",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-req15l",
+    "brand": "Panasonic",
+    "model": "PT-REQ15L",
+    "url": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-rq13k",
+    "brand": "Panasonic",
+    "model": "PT-RQ13K",
+    "url": "https://na.panasonic.com/ns/92753_PT-RQ13K_Catalog_English.pdf#page=1",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-rq32k",
+    "brand": "Panasonic",
+    "model": "PT-RQ32K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq32k/spec/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-rw730",
+    "brand": "Panasonic",
+    "model": "PT-RW730",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz770/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "panasonic-pt-rz120",
+    "brand": "Panasonic",
+    "model": "PT-RZ120",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RZ120_4P_ctlg_Global_PC_1P_1.pdf#page=4",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-rz430",
+    "brand": "Panasonic",
+    "model": "PT-RZ430",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/Het_Moesgaard_Museum-2024-04-24_17-12-30.pdf#page=3",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-vx610",
+    "brand": "Panasonic",
+    "model": "PT-VX610",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2022-09/vx610_spec_en.pdf#page=2",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "panasonic-pt-vz580",
+    "brand": "Panasonic",
+    "model": "PT-VZ580",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2017-04/vz580_spec_en.pdf#page=2",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  }
+]

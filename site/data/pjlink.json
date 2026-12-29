@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "checked": "2026-12-29",
+  "evidence": "manufacturerDocumentation",
+  "sources": {
+    "panasonic": {
+      "url": "https://bizpartner.panasonic.net/public/ppr/file_view/208536",
+      "revision": "DPQP1406ZF/X1",
+      "modelPage": 1
+    },
+    "epson": {
+      "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf",
+      "revision": "Rev.D, 2024-10",
+      "modelPage": 68
+    }
+  },
+  "models": {
+    "panasonic-pt-rq25k": "rq",
+    "panasonic-pt-rz24k": "rq",
+    "panasonic-pt-rq18k": "rq",
+    "panasonic-pt-rz17k": "rq",
+    "epson-eb-pu2220b": "pu22",
+    "epson-eb-pu2216b": "pu22",
+    "epson-eb-pu2213b": "pu22",
+    "epson-eb-pu2120w": "pu21",
+    "epson-eb-pu2116w": "pu21",
+    "epson-eb-pu2113w": "pu21"
+  },
+  "profiles": {
+    "rq": {
+      "source": "panasonic",
+      "manualFirmwareFrom": "4.00",
+      "class": 2,
+      "classPage": 315,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 315
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 315
+        },
+        "electricalSdiSelection": {
+          "status": "conditional",
+          "page": 315,
+          "conditionPage": 316,
+          "requiresBoard": "TY-SB01QS"
+        },
+        "videoOnlyMute": {
+          "status": "unknown"
+        },
+        "freeze": {
+          "status": "documented",
+          "page": 316
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 315
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 315
+        }
+      }
+    },
+    "pu22": {
+      "source": "epson",
+      "manualFirmwareFrom": null,
+      "class": 2,
+      "classPage": 68,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 67
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 67
+        },
+        "electricalSdiSelection": {
+          "status": "documented",
+          "page": 67
+        },
+        "videoOnlyMute": {
+          "status": "unsupported",
+          "page": 68
+        },
+        "freeze": {
+          "status": "documented",
+          "page": 70
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 68
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 68
+        }
+      }
+    },
+    "pu21": {
+      "source": "epson",
+      "manualFirmwareFrom": null,
+      "class": 2,
+      "classPage": 68,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 67
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 67
+        },
+        "electricalSdiSelection": {
+          "status": "unsupported",
+          "page": 67
+        },
+        "videoOnlyMute": {
+          "status": "unsupported",
+          "page": 68
+        },
+        "freeze": {
+          "status": "documented",
+          "page": 70
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 68
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 68
+        }
+      }
+    }
+  }
+}

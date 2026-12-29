@@ -2,6 +2,7 @@
 import {navigation} from './navigation.mjs'
 import {localPreferences,localString,mountLanguage} from './locale.mjs'
 import {demoImage,demoCorners} from './media-demo.mjs'
+import {guidedCorners} from './media-guide.mjs'
 import {words} from './media-text.mjs'
 import {dimensions,fullFrame,rectify,sidecar} from './media.mjs'
 
@@ -53,6 +54,7 @@ function translate(){
   document.title=t('title')+' · Open AV Library'
   for(const node of document.querySelectorAll('[data-i]'))node.textContent=t(node.dataset.i)
   navigation(lang)
+  showHint(hintState)
   handles.forEach((b,i)=>b.setAttribute('aria-label',t('corner')+' '+(i+1)))
   listZones()
   schedule()
@@ -112,6 +114,7 @@ for(let i=0;i<4;i++){
   handles.push(handle)
   handle.onpointerdown=e=>{
     if(!e.isPrimary||e.button!==0)return
+    cancelHint()
     handle.setPointerCapture(e.pointerId)
     magnify(i)
   }
@@ -126,13 +129,65 @@ for(let i=0;i<4;i++){
     const delta={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key]
     if(!Array.isArray(delta))return
     e.preventDefault()
+    cancelHint()
     const [x,y]=corners[i],step=e.shiftKey?10:1
     corners[i]=[clamp(x+step*delta[0]/source.width),clamp(y+step*delta[1]/source.height)]
     updateCorners()
     magnify(i)
   }
 }
-$('reset').onclick=()=>{corners=fullFrame();updateCorners()}
+// Only the explicit Apply action commits a proposal to the editable crop.
+let hintState='',firstHint=null,proposal=null
+function showHint(key){
+  hintState=key
+  const picking=key==='firstHint'||key==='lastHint'
+  $('frame').classList.toggle('picking',picking)
+  $('frame').classList.toggle('proposing',!!proposal)
+  $('hintPoint').hidden=!firstHint||!picking
+  $('assist').hidden=picking||!!proposal
+  $('fromHandles').hidden=key!=='firstHint'
+  $('acceptHint').hidden=!proposal
+  $('cancelHint').hidden=!picking&&!proposal
+  $('hintStatus').textContent=key?t(key):''
+}
+function cancelHint(message=''){
+  firstHint=proposal=null
+  $('suggestion').removeAttribute('points')
+  showHint(message)
+}
+function propose(a,b){
+  const photo=$('photo'),mini=document.createElement('canvas')
+  const scale=Math.min(1,480/Math.max(photo.width,photo.height))
+  mini.width=Math.max(1,Math.round(photo.width*scale))
+  mini.height=Math.max(1,Math.round(photo.height*scale))
+  try{
+    const ctx=mini.getContext('2d')
+    ctx.drawImage(photo,0,0,mini.width,mini.height)
+    proposal=guidedCorners(ctx.getImageData(0,0,mini.width,mini.height),a,b)
+  }catch{proposal=null}
+  if(!proposal)return cancelHint('noHint')
+  $('suggestion').setAttribute('points',proposal.join(' '))
+  showHint('checkHint')
+}
+$('assist').onclick=()=>showHint('firstHint')
+$('fromHandles').onclick=()=>propose(corners[0],corners[2])
+$('photo').onclick=e=>{
+  if(hintState==='firstHint'){
+    firstHint=coords(e,$('photo'))
+    $('hintPoint').style.left=firstHint[0]*100+'%'
+    $('hintPoint').style.top=firstHint[1]*100+'%'
+    showHint('lastHint')
+  }else if(hintState==='lastHint')propose(firstHint,coords(e,$('photo')))
+}
+$('cancelHint').onclick=()=>cancelHint()
+window.addEventListener('keydown',e=>{if(e.key==='Escape'&&hintState)cancelHint()})
+$('acceptHint').onclick=()=>{
+  if(!proposal)return
+  corners=proposal
+  cancelHint(zones.length?'checkAreas':'')
+  updateCorners()
+}
+$('reset').onclick=()=>{cancelHint();corners=fullFrame();updateCorners()}
 $('choose').onclick=$('empty').onclick=()=>$('file').click()
 $('file').onchange=e=>{
   load(e.target.files[0])
@@ -154,6 +209,7 @@ $('after').getContext('2d').putImageData(new ImageData(rectify(samplePixels,demo
 $('demo').onclick=()=>load(sample,true)
 async function load(file,demo=false){
   if(!file)return
+  cancelHint()
   const serial=++generation
   let bitmap
   try{
@@ -173,6 +229,7 @@ async function load(file,demo=false){
     photo.height=Math.max(1,Math.round(h*scale))
     photo.getContext('2d').drawImage(bitmap,0,0,photo.width,photo.height)
     const replacing=!!source
+    cancelHint()
     source=pixels
     document.querySelector('.studio').classList.add('editing')
     $('size').textContent=w+' × '+h+' px'

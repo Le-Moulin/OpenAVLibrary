@@ -30,7 +30,7 @@ function tool(name, title, description, properties, required = []) {
 
 const tools = [
   tool('search_catalog', 'Search the equipment catalogue',
-    'Search catalogue text, model identifiers and specifications. Query words can appear in any order. Use nextOffset with the same filters to read the next page.', {
+    'Search catalogue text, model identifiers and specifications. Records marked inventoryOnly cannot be used for projection. Query words can appear in any order. Use nextOffset with the same filters to read the next page.', {
       query: { type: 'string', maxLength: 500, default: '' },
       kind: { type: 'string', enum: equipmentKinds },
       brand: { type: 'string', minLength: 1, maxLength: 120 },
@@ -157,10 +157,11 @@ function asToolResult(data) {
 
 /** Accepts one decoded MCP request. Returns a JSON-RPC response, or undefined for a notification. */
 export function createMcpHandler({
-  hardware, optics, systems = [], accessories = [], catalogue = createCatalogTools({ hardware, optics, accessories }),
-  requireInitialization = true, version = '0.7.0'
+  hardware, optics, systems = [], inventory = [], pjlink, accessories = [], catalogue = createCatalogTools({ hardware, optics, accessories, inventory, pjlink }),
+  requireInitialization = true, version = '0.8.0'
 }) {
   const source = catalogue.resources
+  const draftSource = {...source,hardware:source.hardware.concat(source.inventory || [])}
   const implementations = new Map([
     ['search_catalog', catalogue.search],
     ['get_equipment', catalogue.equipment],
@@ -168,8 +169,8 @@ export function createMcpHandler({
     ['calculate_projection', catalogue.projection],
     ['find_projection_setups', args=>findSetups(source,{limit:5,...args})],
     ['compare_projection_setups', args=>compareSetups(source,args)],
-    ['prepare_equipment_proposal', args=>prepareProposal(source,args)],
-    ['prepare_panel_photo', args=>preparePanel(source,args)],
+    ['prepare_equipment_proposal', args=>prepareProposal(draftSource,args)],
+    ['prepare_panel_photo', args=>preparePanel(draftSource,args)],
     ['calculate_led_wall', args=>wallSummary(catalogue,args)],
     ['prepare_equipment_list', args=>billOfMaterials(catalogue,args)],
     ['check_signal_route', args=>signalCheck(systems,args)]

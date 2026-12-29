@@ -6,7 +6,7 @@ import {extname} from 'node:path'
 const root=new URL('../site/',import.meta.url)
 const read=f=>readFileSync(new URL(f,root),'utf8')
 const data=name=>JSON.parse(read('data/'+name+'.json'))
-const rows=data('hardware').concat(data('accessories'))
+const rows=data('hardware').concat(data('accessories'),data('projector-inventory'))
 const items=Object.fromEntries(rows.map(r=>[r.id,r.brand+' '+r.model]))
 if(Object.keys(items).length!==rows.length||rows.some(r=>!/^[a-z0-9-]+$/.test(r.id)||['find','calculator','docs','prices','contribute','api','tools','rack','media','projects'].includes(r.id)))throw Error('Short code collision')
 const files=readdirSync(new URL('data/',root)).filter(f=>f.endsWith('.json'))

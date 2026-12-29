@@ -1,6 +1,13 @@
 import {localString} from './locale.mjs'
 
 export const labels = {
+  calculable:['Avec données de projection','With projection data','Con datos de proyección','Mit Projektionsdaten'],
+  basicRecord:['Fiche partielle','Partial record','Ficha parcial','Teilprofil'],
+  saleStatus:['Commercialisation','Market status','Estado comercial','Verkaufsstatus'],
+  discontinued:['Modèle arrêté','Discontinued','Descatalogado','Eingestellt'],
+  supplied:['Optique fournie','Supplied lens','Óptica incluida','Mitgeliefertes Objektiv'],
+  completeRecord:['Compléter la fiche','Complete this record','Completar la ficha','Daten ergänzen'],
+  noOpticsYet:['Données optiques insuffisantes pour calculer une implantation.','Insufficient optical data for a projection calculation.','Datos ópticos insuficientes para el cálculo.','Optische Daten für die Berechnung unvollständig.'],
   finder:['Trouver un projecteur','Projector finder','Buscar un proyector','Projektor finden'],
   alternatives:['Comparer d’autres configurations','Compare alternatives','Comparar alternativas','Alternativen vergleichen'],
   copyShort:['Copier le lien court','Copy short link','Copiar enlace corto','Kurzlink kopieren'],

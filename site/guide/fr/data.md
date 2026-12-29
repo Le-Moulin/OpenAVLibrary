@@ -34,6 +34,8 @@ Embarquez une version vérifiée avec le logiciel. L’exemple Python lit le cac
 | [manifest.json](./data/manifest.json) | Format `oavl-1`, version publiée, licence, nombre de fiches de base et empreintes SHA-256. |
 | [hardware.json](./data/hardware.json) | Tableau des vidéoprojecteurs, optiques, dalles LED, structures et embases. |
 | [accessories.json](./data/accessories.json) | Extension pour les cadres et caissons. `compatibleProjectors` référence les identifiants du matériel. |
+| [projector-inventory.json](./data/projector-inventory.json) | Références constructeur sans données de calcul. La recherche les identifie par `inventoryOnly`. |
+| [pjlink.json](./data/pjlink.json) | Fonctions PJLink par modèle, conditions et renvois aux manuels. |
 | [systems.json](./data/systems.json) | Dimensions, occupation du rack, prises et sources. |
 | [optics.json](./data/optics.json) | Abaques de recul constructeur indexés par identifiant d’objectif ou de vidéoprojecteur à optique fixe, avec sources et châssis concernés. |
 | [archives.json](./data/archives.json) | Adresses archivées des sources avec dates distinctes de capture et de vérification. |

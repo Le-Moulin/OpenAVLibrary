@@ -1,0 +1,111 @@
+[
+  {
+    "id": "panasonic-pt-rq50k",
+    "brand": "Panasonic",
+    "model": "PT-RQ50K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq50k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      4096,
+      2160
+    ]
+  },
+  {
+    "id": "panasonic-pt-rz14k",
+    "brand": "Panasonic",
+    "model": "PT-RZ14K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz14k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-htq20",
+    "brand": "Panasonic",
+    "model": "PT-HTQ20",
+    "url": "https://docs.connect.panasonic.com/projector/products/htq20/spec/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-rq7l",
+    "brand": "Panasonic",
+    "model": "PT-RQ7L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-rq6l",
+    "brand": "Panasonic",
+    "model": "PT-RQ6L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "panasonic-pt-rz7l",
+    "brand": "Panasonic",
+    "model": "PT-RZ7L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-rz6l",
+    "brand": "Panasonic",
+    "model": "PT-RZ6L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-cmz50",
+    "brand": "Panasonic",
+    "model": "PT-CMZ50",
+    "url": "https://docs.connect.panasonic.com/projector/products/cmz50/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-mz882l",
+    "brand": "Panasonic",
+    "model": "PT-MZ882L",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-mz782l",
+    "brand": "Panasonic",
+    "model": "PT-MZ782L",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-mz682l",
+    "brand": "Panasonic",
+    "model": "PT-MZ682L",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ]
+  }
+]

@@ -12,7 +12,7 @@ const env={ASSETS:{fetch:async r=>{
 }}}
 const request=(href,method='GET')=>portal(new Request('https://'+href,{method}),env)
 test('every equipment shortcut has a public canonical page',async()=>{
- for(const key of ['hardware','accessories']){
+ for(const key of ['hardware','accessories','projector-inventory']){
   for(const item of JSON.parse(readFileSync(new URL('site/data/'+key+'.json',root)))){
    const link='openavlibrary.org/equipment/'+item.id
    const short=await request('oavl.org/'+item.id)

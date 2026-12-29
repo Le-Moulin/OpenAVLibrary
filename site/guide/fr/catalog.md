@@ -13,6 +13,10 @@ Dans la famille Vidéoprojecteurs, choisissez **Flux décroissant** pour trier l
 
 ## Lire une fiche {#record}
 
+Cochez **Avec données de projection** pour masquer les fiches partielles. Une fiche partielle renvoie vers le fabricant et peut être complétée. Elle est exclue des calculs. Un modèle arrêté peut rester disponible en location.
+
+Ouvrez **PJLink** sur une fiche documentée pour vérifier chaque fonction et sa source. Une section absente signifie que le modèle reste à étudier. Le site n’envoie aucune commande.
+
 Si le document d’origine est indisponible, ouvrez le lien d’archive daté lorsqu’il existe. Sur les fiches LED, **LED Wall Configurator ↓** exporte une dalle. Sauvegardez votre implantation avant d’importer le fichier.
 
 | Champ | À vérifier |
@@ -44,3 +48,5 @@ Les cotes sont en millimètres et les vues ont des échelles indépendantes. Si 
 ## Des références au câblage {#workshops}
 
 Recherchez une référence constructeur (MPN), un GTIN ou un SKU propre au vendeur. Vérifiez le marché et la variante. Dans le [rack](./rack.html?lang=fr), reliez deux prises et vérifiez le format du signal. Le JSON rouvre le projet, le CSV liste les liaisons. L’[atelier photo](./media.html?lang=fr) redresse localement une face plane à partir de ses quatre coins. Conservez le PNG et le JSON des zones.
+
+Dans l’outil photo, choisissez **Guider avec 2 coins**. Pointez le haut gauche et le bas droit de la même façade plane. Vérifiez le tracé jaune avant de l’appliquer. Si les bords sont incertains, ajustez les quatre poignées.

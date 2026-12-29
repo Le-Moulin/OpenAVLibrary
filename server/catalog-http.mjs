@@ -10,11 +10,11 @@ function snapshot(){
   const read=name=>readFileSync(new URL('../site/data/'+name,import.meta.url))
   const manifest=JSON.parse(read('manifest.json'))
   const data={version:manifest.version}
-  for(const name of ['hardware','accessories','optics','systems']){
+  for(const name of ['hardware','accessories','optics','systems','projector-inventory','pjlink']){
     const file=name+'.json',raw=read(file)
     const digest=manifest.sha256[file]??manifest.extensions[file].sha256
     if(createHash('sha256').update(raw).digest('hex')!==digest)throw Error('Stale '+file)
-    data[name]=JSON.parse(raw)
+    data[name==='projector-inventory'?'inventory':name]=JSON.parse(raw)
   }
   return data
 }

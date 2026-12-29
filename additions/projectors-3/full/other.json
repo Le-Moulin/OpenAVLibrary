@@ -1,0 +1,286 @@
+[
+  {
+    "id": "soundcore-nebula-p1i",
+    "brand": "soundcore",
+    "model": "Nebula P1i",
+    "url": "https://service.soundcore.com/product-description/a08e200000GX2eeAAD",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "geometrySource": "https://service.soundcore.com/product-description/a08e200000GX2eeAAD",
+    "lumens": 380,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.25,
+      1.25
+    ],
+    "size": [
+      0.204,
+      0.228,
+      0.183
+    ],
+    "weight": 3.3,
+    "lightSource": "LED",
+    "throwRatio": 1.25,
+    "notesEn": "Single nominal ratio. Net length is recorded as depth.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "size": "url",
+      "weight": "url",
+      "lightSource": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls832wu",
+    "brand": "ViewSonic",
+    "model": "LS832WU",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS832WU",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS832WU",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.253,
+      0.253
+    ],
+    "throwModel": "ust",
+    "size": [
+      0.382,
+      0.132,
+      0.318
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "diagonalRange": [
+      80,
+      170
+    ],
+    "weight": 5.8,
+    "lightSource": "Laser Phosphor",
+    "power": 328,
+    "throwRatio": 0.253,
+    "notesEn": "Nominal optical distance only. The installation clearance of 0.28 m for a 100-inch image uses a different reference. Do not use the optical ratio for wall clearance. Normal-mode power.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwModel": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url",
+      "weight": "url",
+      "lightSource": "url",
+      "power": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "fujifilm-fp-zuh12000",
+    "brand": "Fujifilm",
+    "model": "FP-ZUH12000",
+    "url": "https://www.fujifilm.com/nl/en/business/optical-devices/projector/fpzuh12000/specifications",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "geometrySource": "https://www.fujifilm.com/nl/en/business/optical-devices/projector/fpzuh12000/specifications",
+    "lumens": 12000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "size": [
+      0.535,
+      0.189,
+      0.396
+    ],
+    "dimensionBasis": "Excluding feet and protrusions",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "power": 900,
+    "powerBasis": "maximum",
+    "weight": 18.1,
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "lenses": [
+      "fujifilm-fp-zuh12000-fp-zl125",
+      "fujifilm-fp-zuh12000-fp-zl034",
+      "fujifilm-fp-zuh12000-fp-zl050"
+    ],
+    "throwRange": [
+      1.25,
+      2
+    ],
+    "throwRatio": 1.25,
+    "notesEn": "4K mode enabled. Reference output measured with FP-ZL125 at full power in Bright mode. Other lens outputs are unknown. Consult the projection tables for installation.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "matrixResolution": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "weight": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "vivitek-du9057z",
+    "brand": "Vivitek",
+    "model": "DU9057Z",
+    "url": "https://vivitek.eu/product/du9057z/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "geometrySource": "https://vivitek.eu/product/du9057z/",
+    "lumens": 27000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "weight": 45.4,
+    "size": [
+      0.6766,
+      0.27,
+      0.5988
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 1500,
+    "lightSource": "Laser Phosphor",
+    "displayTechnology": "1-chip DLP",
+    "lenses": [
+      "vivitek-du9057z-d99-1520",
+      "vivitek-du9057z-d98-ust01",
+      "vivitek-du9057z-d99-0912",
+      "vivitek-du9057z-d99-1215",
+      "vivitek-du9057z-d99-2040",
+      "vivitek-du9057z-d99-4070",
+      "vivitek-du9057z-d98-69103"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "notesEn": "Normal-mode power. Seven optional lenses. Travel limits must be checked with the selected lens.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "weight": "url",
+      "size": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "appotronics-al-mu500a",
+    "brand": "Appotronics",
+    "model": "AL-MU500A",
+    "url": "https://appotronicsusa.com/wp-content/uploads/2022/08/Appotronics-M5-Series-Tech-Spec-2023.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 4500,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "lenses": [
+      "appotronics-al-mu500a-1-1-6-1",
+      "appotronics-al-mu500a-0-7-0-9-1",
+      "appotronics-al-mu500a-1-54-2-48-1"
+    ],
+    "throwRange": [
+      1,
+      1.6
+    ],
+    "throwRatio": 1,
+    "notesEn": "Manual 1.0–1.6 zoom and two motorized options. Power is stated as an upper bound for standard mode and is left unset.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "inputVoltage": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "appotronics-al-sk20kap",
+    "brand": "Appotronics",
+    "model": "AL-SK20KAP",
+    "url": "https://www.appotronicsglobal.com/projectors-al-sk20kap",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 20000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "weight": 35,
+    "displayTechnology": "1-chip DLP",
+    "lenses": [
+      "appotronics-al-sk20kap-al-xl110ma",
+      "appotronics-al-sk20kap-al-xl036fr",
+      "appotronics-al-sk20kap-al-xl240la",
+      "appotronics-al-sk20kap-al-xl085fr",
+      "appotronics-al-sk20kap-al-xl070fr",
+      "appotronics-al-sk20kap-al-xl053fr",
+      "appotronics-al-sk20kap-al-xl150ma"
+    ],
+    "throwRange": [
+      1.14,
+      1.51
+    ],
+    "throwRatio": 1.14,
+    "notesEn": "The 21,000 lumen figure is a center measurement. Mass excludes the lens. Seven options are listed here. The long zoom has inconsistent tele endpoints and is omitted.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "weight": "url",
+      "displayTechnology": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  }
+]

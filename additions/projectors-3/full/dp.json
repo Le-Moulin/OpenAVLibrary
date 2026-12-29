@@ -1,0 +1,53 @@
+[
+  {
+    "id": "digital-projection-e-vision-laser-6500",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 6500",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2023/10/Ausschreibungstext-Digital-Projection-EV-6500.doc",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "geometrySource": "https://www.digitalprojection.com/wp-content/uploads/2023/10/Ausschreibungstext-Digital-Projection-EV-6500.doc",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 6500,
+    "lumensBasis": "ANSI",
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "weight": 25,
+    "size": [
+      0.517,
+      0.225,
+      0.47
+    ],
+    "dimensionBasis": "Excluding lens",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 600,
+    "lensConfiguration": "supplied",
+    "throwRange": [
+      1.54,
+      1.93
+    ],
+    "throwRatio": 1.54,
+    "notesEn": "WUXGA part 117-554 with the supplied standard zoom. Mass and dimensions exclude the lens. The manufacturer does not specify the power measurement mode.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "lensConfiguration": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  }
+]

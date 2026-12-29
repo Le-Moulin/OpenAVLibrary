@@ -1,0 +1,237 @@
+[
+  {
+    "id": "epson-powerlite-1780w",
+    "brand": "Epson",
+    "model": "PowerLite 1780W",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd52793/source/product_info/concepts/projector_features_pl1780w_1795f.html",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "epson-powerlite-1781w",
+    "brand": "Epson",
+    "model": "PowerLite 1781W",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd52793/source/product_info/concepts/projector_features_pl1780w_1795f.html",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "epson-powerlite-1785w",
+    "brand": "Epson",
+    "model": "PowerLite 1785W",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd52793/source/product_info/concepts/projector_features_pl1780w_1795f.html",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "epson-powerlite-1795f",
+    "brand": "Epson",
+    "model": "PowerLite 1795F",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd52793/source/product_info/concepts/projector_features_pl1780w_1795f.html",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "barco-g60-w7",
+    "brand": "Barco",
+    "model": "G60-W7",
+    "url": "https://www.barco.com/en/support/g60-w7",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-g60-w8",
+    "brand": "Barco",
+    "model": "G60-W8",
+    "url": "https://www.barco.com/en/support/g60-w8",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-g60-w10",
+    "brand": "Barco",
+    "model": "G60-W10",
+    "url": "https://www.barco.com/en/support/g60-w10",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "nec-np-m403w",
+    "brand": "NEC",
+    "model": "NP-M403W",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "nec-np-m363w",
+    "brand": "NEC",
+    "model": "NP-M363W",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "nec-np-m323w",
+    "brand": "NEC",
+    "model": "NP-M323W",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "nec-np-m353ws",
+    "brand": "NEC",
+    "model": "NP-M353WS",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "nec-np-m303ws",
+    "brand": "NEC",
+    "model": "NP-M303WS",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "nec-np-m403x",
+    "brand": "NEC",
+    "model": "NP-M403X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "nec-np-m363x",
+    "brand": "NEC",
+    "model": "NP-M363X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "nec-np-m323x",
+    "brand": "NEC",
+    "model": "NP-M323X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "nec-np-m283x",
+    "brand": "NEC",
+    "model": "NP-M283X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "nec-np-m333xs",
+    "brand": "NEC",
+    "model": "NP-M333XS",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "nec-np-m403h",
+    "brand": "NEC",
+    "model": "NP-M403H",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "nec-np-m323h",
+    "brand": "NEC",
+    "model": "NP-M323H",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "digital-projection-e-vision-8000i-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision 8000i WU",
+    "url": "https://www.digitalprojection.com/en/projectors/e-vision-8000i-wu/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "digital-projection-e-vision-10000i-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision 10000i WU",
+    "url": "https://www.digitalprojection.com/en/projectors/e-vision-10000i-wu/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "digital-projection-e-vision-13500i-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision 13500i WU",
+    "url": "https://www.digitalprojection.com/en/projectors/e-vision-13500i-wu/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "digital-projection-e-vision-16000i-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision 16000i WU",
+    "url": "https://www.digitalprojection.com/en/projectors/e-vision-16000i-wu/",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "digital-projection-e-vision-24000i-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision 24000i WU",
+    "url": "https://www.digitalprojection.com/en/projectors/e-vision-24000i-wu/",
+    "checked": "2026-12-29"
+  }
+]

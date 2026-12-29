@@ -275,3 +275,10 @@ kbd{position:absolute;right:12px;top:10px;border:1px solid var(--line);color:#72
  .product-actions .file-menu{flex:1}
  .product-actions summary{width:100%}
 }
+.identity-tag{display:block;color:var(--soft);font-size:11px;font-weight:400;margin-top:3px}
+.optical-filter{display:flex;align-items:center;gap:7px;margin:17px 0 0;font-size:13px}
+.basic-page{max-width:760px}
+.basic-page .button{margin-top:16px}
+.control-ref summary{cursor:pointer;font-weight:600;font-size:16px}
+.control-ref .notes{margin:12px 0}
+.control-ref dd a{white-space:nowrap;margin-left:4px}

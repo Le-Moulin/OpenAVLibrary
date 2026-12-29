@@ -67,7 +67,7 @@ function link(id, value, calculator = false) {
 function render() {
   const {input:i, optics:o, projector:p, lens:l} = data
   text('model',p.brand+' '+p.model)
-  text('lens',(l ? l.brand+' '+l.model : 'Integrated lens')+' · '+i.orientation)
+  text('lens',(l ? l.brand+' '+l.model : p.lensConfiguration==='supplied' ? 'Supplied lens' : 'Integrated lens')+' · '+i.orientation)
   text('image',lengthLabel(i.width)+' × '+lengthLabel(o.height))
   text('distance',lengthLabel(i.distance))
   text('lux',Number.isFinite(o.lux) ? num(o.lux)+' lx' : 'Unspecified')
