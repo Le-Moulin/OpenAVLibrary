@@ -36,6 +36,33 @@ def read(url, sha=None, target=None, contains=None, status=200):
         errors.append(url)
 
 
+def check_urllib():
+    # Keep this probe independent of the named smoke-test client.
+    paths = (main + '/equipment/panasonic-pt-rq25k?lang=fr',
+             main + '/equipment/phocea-media-gemini-p3-9-indoor-500-500-mm?lang=fr',
+             data + '/v1/manifest.json', api + '/v1/equipment/panasonic-pt-rq25k')
+    for url in paths:
+        try:
+            with urlopen(url, timeout=15) as response:
+                if response.status != 200:
+                    raise ValueError(f'HTTP {response.status}')
+                print('OK urllib', url)
+        except HTTPError as exc:
+            with exc:
+                code = '1010' if b'error code: 1010' in exc.read(256) else 'unknown'
+                print('FAIL urllib', url, exc.code, code, exc.headers.get('CF-Ray', '-'))
+            errors.append(url)
+        except (OSError, ValueError) as exc:
+            print('FAIL urllib', url, str(exc))
+            errors.append(url)
+
+
+if '--urllib-default' in sys.argv:
+    check_urllib()
+    if errors:
+        raise SystemExit(f'{len(errors)} default urllib checks failed')
+    raise SystemExit(0)
+
 read(main+'/',contains=b'Open AV Library')
 read('https://www.openavlibrary.org/tools', target=main+'/tools')
 for host in ('oavl.org','www.oavl.org'):

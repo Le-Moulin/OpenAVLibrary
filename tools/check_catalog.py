@@ -168,6 +168,13 @@ def check(rows):
             date.fromisoformat(row.get("checked", ""))
         except (ValueError,TypeError):
             need(False, "invalid URL or date")
+        if "fluxReference" in row:
+            ref=row["fluxReference"]
+            need(kind=="projector" and isinstance(ref,dict) and text(ref.get("mode"))
+                 and text(ref.get("lensId")) and ref.get("lensId") in row.get("lenses",[])
+                 and row.get("lensProfiles",{}).get(ref["lensId"],{}).get("lumens")==row.get("lumens")
+                 and vector(ref.get("voltage"),2,positive) and ref["voltage"][0]<=ref["voltage"][1],
+                 "invalid flux reference")
         if "nitsRange" in row:
             bounds=row["nitsRange"]
             need(kind=="led" and vector(bounds,2,positive) and bounds[0]<=bounds[1] and bounds[1]==row.get("nits"),"invalid brightness range")

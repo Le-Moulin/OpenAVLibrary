@@ -696,6 +696,8 @@ function renderCalculatorOutput(refreshZoom = false) {
     ['calcActualRatio', unit(result.effectiveRatio)],
     ...(result.fixedShift === undefined ? [] : [['fixedShift', formatFixed(result.fixedShift)]]),
     [lens ? 'fluxPair' : 'flux', nominalFlux(result.publishedFlux, body.lumensBasis)],
+    ...(body.fluxReference?.lensId===lens?.id && lens && body.fluxReference ?
+      [['pairSource',lens.model+' · '+body.fluxReference.mode+' · '+range(body.fluxReference.voltage,'V')]]:[]),
     ...(finite(result.referenceFlux) ? [['fluxBody', nominalFlux(result.referenceFlux, body.lumensBasis)]] : [])
   ]) + '<p class="calc-hint">' + l(result.chart ? 'chartMethod' : result.ratio ? 'ratioMethod' : 'unknownMethod') +
     (result.fixedZoom || !result.chart && !result.ratio ? '' : ' ' + l('calcZoomModel')) + ' ' + l('luxHelp') +

@@ -13,7 +13,8 @@
       }
     },
     "lumens": 20000,
-    "lumensBasis": "ANSI",
+    "lumensBasis": "ISO/IEC 21118:2020 / ANSI",
+    "fluxReference": {"lensId": "panasonic-et-d3les20", "mode": "Normal", "voltage": [200, 240]},
     "power": 1490,
     "weight": 35,
     "resolution": [
@@ -63,8 +64,8 @@
       70,
       1000
     ],
-    "notes": "20 000 lm avec l’ET-D3LES20 sous 200–240 V. Le flux, la diagonale et le décentrement dépendent de l’objectif.",
-    "notesEn": "20,000 lm with the ET-D3LES20 at 200–240 V. Output, diagonal and shift limits depend on the lens.",
+    "notes": "20 000 lm (ISO/IEC 21118:2020 et ANSI) avec l’ET-D3LES20 en mode Normal sous 200–240 V. Le flux, la diagonale et le décentrement dépendent de l’objectif.",
+    "notesEn": "20,000 lm (ISO/IEC 21118:2020 and ANSI) with the ET-D3LES20 in Normal mode at 200–240 V. Output, diagonal and shift limits depend on the lens.",
     "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RQ25K%20Series_cad_1.pdf",
     "geometryProfile": {
       "body": "touring",
