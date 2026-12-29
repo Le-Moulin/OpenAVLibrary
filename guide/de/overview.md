@@ -13,6 +13,8 @@ Zum ersten Mal hier? [Probieren Sie die Projektion auf einer 8 m breiten Leinwan
 
 ## Daten weiterverwenden {#integrate}
 
+Sie entwickeln Software? Lesen Sie die [Hinweise zu Integration und kommerzieller Nutzung](#data/integrate).
+
 [Laden Sie den Katalog herunter](#data/files), um offline zu arbeiten, [nutzen Sie die API](#api), [verbinden Sie einen Assistenten über MCP](#mcp) oder [betreiben Sie eine eigene Instanz](#hosting).
 
 ## Am Projekt mitwirken {#community}

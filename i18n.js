@@ -1,6 +1,7 @@
 import {localString} from './locale.mjs'
 
 export const labels = {
+  integrate:['Intégrer OAVL','Integrate OAVL','Integrar OAVL','OAVL integrieren'],
   identity:['Identifiants','Identifiers','Identificadores','Kennungen'],
   makerPhotos:['Photos du fabricant','Manufacturer photos','Fotos del fabricante','Herstellerfotos'],
   studio:['Atelier photo','Photo studio','Taller fotográfico','Fotowerkstatt'],

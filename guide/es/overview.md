@@ -13,6 +13,8 @@ OAVL es un catálogo abierto de equipos audiovisuales para técnicos, escenógra
 
 ## Reutilizar los datos {#integrate}
 
+¿Desarrollas software? Consulta las [opciones de integración y el uso comercial](#data/integrate).
+
 [Descarga el catálogo](#data/files) para trabajar sin conexión, [consulta la API](#api) desde una aplicación, [conecta un asistente mediante MCP](#mcp) o [aloja tu propia instancia](#hosting).
 
 ## Participar en el proyecto {#community}

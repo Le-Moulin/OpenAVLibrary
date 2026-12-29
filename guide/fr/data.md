@@ -2,6 +2,25 @@
 
 Utilisez les fichiers JSON UTF-8 publiés pour un catalogue hors ligne, un import en masse ou des calculs reproductibles. Les données techniques sont disponibles sous CC0-1.0. Préservez les identifiants stables et stockez séparément vos données de projet. [Manifeste](./data/manifest.json) · [Versions balisées](https://github.com/Le-Moulin/OpenAVLibrary/releases)
 
+## Choisir une intégration {#integrate}
+
+Pour une recherche ponctuelle, essayez l’[API publique](#api/first-request) sans clé. Pour une extension logicielle, embarquez une version des [fichiers JSON](#data/files) utiles. Pour calculer localement, utilisez les [modules JavaScript](#data/verify). Pour un assistant, choisissez [MCP](#mcp).
+
+Les logiciels libres et propriétaires peuvent utiliser les données techniques sous CC0. Pour redistribuer du code Apache-2.0, joignez la licence, conservez les mentions applicables et signalez les fichiers modifiés. Les médias tiers et les flux de prix sont exclus. L’API publique ne garantit pas de disponibilité. [NOTICE](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/NOTICE) · [Apache-2.0](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/LICENSE)
+
+## Essayer un import hors ligne {#offline}
+
+Enregistrez [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/515236635708f9d817229c84343dd6a610eb3d53/examples/import_catalog.py) dans le dossier courant du terminal. Cet exemple utilise Python 3.11 ou plus récent sans dépendance. Il vérifie l’archive et lit seulement le manifeste et le catalogue principal. Résultat attendu, version 0.7.0 et 789 fiches.
+
+~~~sh
+curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip -o data.zip
+python3 import_catalog.py data.zip 9d2049d349ab84fd27b6e4f36f3c99297eae86dcef3e8920410f17a2ee001f65
+~~~
+
+## Mettre à jour un projet existant {#upgrade}
+
+Conservez l’identifiant tel quel et la version avec le projet. Isolez les mesures locales. Examinez les identifiants absents et les changements avant migration. Ignorez les champs facultatifs inconnus et refusez un format inconnu. Gardez le ZIP précédent pour revenir en arrière. Ajoutez --previous ANCIEN.zip SHA256 à la commande Python pour comparer le catalogue principal. Vérifiez les extensions séparément.
+
 ## Fichiers publiés {#files}
 
 | Fichier | Contenu |

@@ -2,6 +2,25 @@
 
 Usa los archivos JSON en UTF-8 publicados para un catálogo sin conexión, una importación masiva o cálculos reproducibles. Los datos técnicos se ofrecen bajo CC0-1.0. Conserva los identificadores estables y guarda aparte los datos de tus proyectos. [Manifiesto de la versión](./data/manifest.json) · [Versiones etiquetadas](https://github.com/Le-Moulin/OpenAVLibrary/releases)
 
+## Elegir una integración {#integrate}
+
+Para búsquedas puntuales, prueba la [API pública](#api/first-request) sin clave. Para un complemento, incluye una versión de los [archivos JSON](#data/files) que necesitas. Para calcular localmente, usa los [módulos JavaScript](#data/verify). Para asistentes, elige [MCP](#mcp).
+
+Los productos libres y propietarios pueden usar los datos técnicos bajo CC0. Al redistribuir código Apache-2.0, incluye la licencia, conserva los avisos aplicables e identifica los archivos modificados. Los medios de terceros y los precios quedan fuera. La API pública no garantiza disponibilidad. [NOTICE](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/NOTICE) · [Apache-2.0](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/LICENSE)
+
+## Probar una importación local {#offline}
+
+Guarda [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/515236635708f9d817229c84343dd6a610eb3d53/examples/import_catalog.py) en el directorio actual del terminal. El ejemplo usa Python 3.11 o posterior sin dependencias. Verifica el archivo y lee solo el manifiesto y el catálogo principal. El resultado esperado es la versión 0.7.0 con 789 fichas.
+
+~~~sh
+curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip -o data.zip
+python3 import_catalog.py data.zip 9d2049d349ab84fd27b6e4f36f3c99297eae86dcef3e8920410f17a2ee001f65
+~~~
+
+## Actualizar un proyecto existente {#upgrade}
+
+Guarda el ID sin cambios y la versión junto con el proyecto. Separa las medidas locales. Revisa las bajas y modificaciones antes de migrar. Ignora campos opcionales desconocidos y rechaza formatos desconocidos. Guarda el ZIP anterior para volver atrás. Añade --previous ANTERIOR.zip SHA256 al comando Python para comparar el catálogo principal. Verifica las extensiones por separado.
+
 ## Archivos de la versión {#files}
 
 | Archivo | Contenido |
