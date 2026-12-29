@@ -1,0 +1,955 @@
+[
+  {
+    "id": "barco-hdx-w12",
+    "brand": "Barco",
+    "model": "HDX-W12",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/6a3d54e611afab76/original/HDX-W12-en-Spec-sheet.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 11000,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-hdx-w12-tldplus-1-5-2-1",
+      "barco-hdx-w12-tldplus-0-73-1",
+      "barco-hdx-w12-tldplus-1-2-1",
+      "barco-hdx-w12-tldplus-2-2-8-1",
+      "barco-hdx-w12-tldplus-2-8-4-5-1",
+      "barco-hdx-w12-tldplus-4-5-7-5-1",
+      "barco-hdx-w12-tldplus-7-5-11-5-1",
+      "barco-hdx-w12-tldplus-0-8-1-16-1",
+      "barco-hdx-w12-tldplus-1-16-1-5-1"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/hdx-w12"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-hdx-w18",
+    "brand": "Barco",
+    "model": "HDX-W18",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/1ea32be5599cc3a4/original/HDX-W18-en-Spec-sheet.pdf#page=3",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 16500,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-hdx-w18-tldplus-1-5-2-1",
+      "barco-hdx-w18-tldplus-0-73-1",
+      "barco-hdx-w18-tldplus-1-2-1",
+      "barco-hdx-w18-tldplus-2-2-8-1",
+      "barco-hdx-w18-tldplus-2-8-4-5-1",
+      "barco-hdx-w18-tldplus-4-5-7-5-1",
+      "barco-hdx-w18-tldplus-7-5-11-5-1",
+      "barco-hdx-w18-tldplus-0-8-1-16-1",
+      "barco-hdx-w18-tldplus-1-16-1-5-1"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/hdx-w18"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-rlm-w14",
+    "brand": "Barco",
+    "model": "RLM-W14",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/581d255e72e03aa2/original/RLM-W14-en-Spec-sheet.pdf#page=3",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 13500,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-rlm-w14-tldplus-1-5-2-1",
+      "barco-rlm-w14-tldplus-0-73-1",
+      "barco-rlm-w14-tldplus-1-2-1",
+      "barco-rlm-w14-tldplus-2-2-8-1",
+      "barco-rlm-w14-tldplus-2-8-4-5-1",
+      "barco-rlm-w14-tldplus-4-5-7-5-1",
+      "barco-rlm-w14-tldplus-7-5-11-5-1",
+      "barco-rlm-w14-tldplus-1-16-1-5-1"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/rlm-w14/documentation"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-flm-hd20",
+    "brand": "Barco",
+    "model": "FLM-HD20",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/4fca70c27faf61e1/original/FLM-HD20-en-Spec-sheet.pdf#page=3",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 19000,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-flm-hd20-tldplus-1-5-2-1",
+      "barco-flm-hd20-tldplus-0-73-1",
+      "barco-flm-hd20-tldplus-1-2-1",
+      "barco-flm-hd20-tldplus-2-2-8-1",
+      "barco-flm-hd20-tldplus-2-8-4-5-1",
+      "barco-flm-hd20-tldplus-4-5-7-5-1",
+      "barco-flm-hd20-tldplus-7-5-11-5-1",
+      "barco-flm-hd20-tldplus-1-25-1-6-1"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/flm-hd20"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-rlm-w8",
+    "brand": "Barco",
+    "model": "RLM-W8",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/686d86fd2137c2fc/original/RLM-W8-en-Spec-sheet.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7300,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-rlm-w8-lens-1-45-1-74-1",
+      "barco-rlm-w8-lens-0-77-1",
+      "barco-rlm-w8-lens-1-16-1",
+      "barco-rlm-w8-lens-1-74-2-17-1",
+      "barco-rlm-w8-lens-2-17-2-9-1",
+      "barco-rlm-w8-lens-2-9-4-34-1",
+      "barco-rlm-w8-lens-4-34-6-76-1"
+    ],
+    "throwRange": [
+      1.45,
+      1.74
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/rlm-w8"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-clm-r10plus",
+    "brand": "Barco",
+    "model": "CLM R10+",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/213069de173930ab/original/CLM-R10-en-Spec-sheet.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1400,
+      1050
+    ],
+    "lumens": 9500,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-clm-r10plus-lens-1-5-2-2-1",
+      "barco-clm-r10plus-lens-0-85-1",
+      "barco-clm-r10plus-lens-1-2-1-5-1",
+      "barco-clm-r10plus-lens-2-2-4-4-1",
+      "barco-clm-r10plus-lens-4-4-7-1"
+    ],
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/clm-r10"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-hd14k-m",
+    "brand": "Christie",
+    "model": "HD14K-M",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-hd14k-m/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 12500,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "christie-hd14k-m-ils-1-8-2-6-1",
+      "christie-hd14k-m-ils-0-67-1",
+      "christie-hd14k-m-ils-1-1-1",
+      "christie-hd14k-m-ils-1-16-1-49-1",
+      "christie-hd14k-m-ils-1-4-1-8-1",
+      "christie-hd14k-m-ils-2-6-4-1-1",
+      "christie-hd14k-m-ils-4-1-6-9-1",
+      "christie-hd14k-m-ils-6-9-10-4-1"
+    ],
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-wu14k-m",
+    "brand": "Christie",
+    "model": "WU14K-M",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-wu14k-m/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 12500,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "christie-wu14k-m-ils-1-8-2-6-1",
+      "christie-wu14k-m-ils-0-67-1",
+      "christie-wu14k-m-ils-1-1-1",
+      "christie-wu14k-m-ils-1-16-1-49-1",
+      "christie-wu14k-m-ils-1-4-1-8-1",
+      "christie-wu14k-m-ils-2-6-4-1-1",
+      "christie-wu14k-m-ils-4-1-6-9-1",
+      "christie-wu14k-m-ils-6-9-10-4-1"
+    ],
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-mirage-wu20k-j",
+    "brand": "Christie",
+    "model": "Mirage WU20K-J",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-wu20k-j/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 18000,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "christie-mirage-wu20k-j-ils-1-8-2-6-1",
+      "christie-mirage-wu20k-j-ils-0-67-1",
+      "christie-mirage-wu20k-j-ils-1-1-1",
+      "christie-mirage-wu20k-j-ils-1-16-1-49-1",
+      "christie-mirage-wu20k-j-ils-1-4-1-8-1",
+      "christie-mirage-wu20k-j-ils-2-6-4-1-1",
+      "christie-mirage-wu20k-j-ils-4-1-6-9-1",
+      "christie-mirage-wu20k-j-ils-6-9-10-4-1"
+    ],
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-wu20k-j",
+    "brand": "Christie",
+    "model": "Roadster WU20K-J",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-wu20k-j/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 18000,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "christie-roadster-wu20k-j-ils-1-8-2-6-1",
+      "christie-roadster-wu20k-j-ils-0-67-1",
+      "christie-roadster-wu20k-j-ils-1-1-1",
+      "christie-roadster-wu20k-j-ils-1-16-1-49-1",
+      "christie-roadster-wu20k-j-ils-1-4-1-8-1",
+      "christie-roadster-wu20k-j-ils-2-6-4-1-1",
+      "christie-roadster-wu20k-j-ils-4-1-6-9-1",
+      "christie-roadster-wu20k-j-ils-6-9-10-4-1"
+    ],
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-lwu501i",
+    "brand": "Christie",
+    "model": "LWU501i",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-lwu501i/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "notesEn": "The medium zoom is the standard lens. Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "christie-lwu501i-lens-1-5-3-1",
+      "christie-lwu501i-lens-0-8-1",
+      "christie-lwu501i-lens-1-2-1-8-1",
+      "christie-lwu501i-lens-2-8-4-9-1",
+      "christie-lwu501i-lens-4-9-8-3-1"
+    ],
+    "throwRange": [
+      1.5,
+      3
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+      "throwRatio": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+      "lifecycle": "url"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "panasonic-pt-mz10kl",
+    "brand": "Panasonic",
+    "model": "PT-MZ10KL",
+    "checked": "2026-12-29",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 10000,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Lens sold separately. ET-EMU100 excluded because its installation and firmware requirements are specific.",
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "lenses": [
+      "panasonic-et-ems600-mz16k-series",
+      "panasonic-et-emw200-mz16k-series",
+      "panasonic-et-emw300-mz16k-series",
+      "panasonic-et-emw400-mz16k-series",
+      "panasonic-et-emw500-mz16k-series",
+      "panasonic-et-emt700-mz16k-series",
+      "panasonic-et-emt800"
+    ],
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "throwRatio": 1.35,
+    "factSources": {
+      "diagonalRange": "url",
+      "lenses": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/mz16k/options/"
+  },
+  {
+    "id": "panasonic-pt-vw435n",
+    "brand": "Panasonic",
+    "model": "PT-VW435N",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/vw435n_sf_1420540723.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4300,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Normal lamp power. Nominal zoom range.",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.18,
+      1.9
+    ],
+    "throwRatio": 1.18,
+    "factSources": {
+      "diagonalRange": "url",
+      "lumens": "url",
+      "lumensBasis": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/vw435n_sf_1420540723.pdf#page=4",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-mz770",
+    "brand": "Panasonic",
+    "model": "PT-MZ770",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/MZ770series_G2_8.pdf#page=4",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 8000,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "The standard zoom is supplied with PT-MZ770. ET-ELS20 availability is limited to the US, Canada and Europe. Native 16:10 equations only.",
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 1.61,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2",
+      "throwRatio": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2",
+      "lenses": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2"
+    },
+    "lenses": [
+      "panasonic-pt-mz770-standard-zoom",
+      "panasonic-pt-mz770-et-elw21",
+      "panasonic-pt-mz770-et-elw22",
+      "panasonic-pt-mz770-et-elw20",
+      "panasonic-pt-mz770-et-elt22",
+      "panasonic-pt-mz770-et-elt23"
+    ]
+  },
+  {
+    "id": "epson-eb-1980wu",
+    "brand": "Epson",
+    "model": "EB-1980WU",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-1980wu/p/13615",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 4400,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Nominal throw ratio. Confirm the final mounting distance against the installation guide.",
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "throwRange": [
+      1.38,
+      2.28
+    ],
+    "throwRatio": 1.38,
+    "factSources": {
+      "diagonalRange": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "epson-powerlite-1925w",
+    "brand": "Epson",
+    "model": "PowerLite 1925W",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/pl1925/pl1925wsl.pdf#page=4",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Nominal throw ratio. Confirm the final mounting distance against the installation guide.",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.62,
+      2.61
+    ],
+    "throwRatio": 1.62,
+    "factSources": {
+      "diagonalRange": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-lightscene-ev-105",
+    "brand": "Epson",
+    "model": "LightScene EV-105",
+    "checked": "2026-12-29",
+    "url": "https://epson.com/For-Work/Projectors/Digital-Signage/LightScene-EV-105-Accent-Lighting-3LCD-Laser-Projector/p/V11H868120",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 2000,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Nominal throw ratio. Confirm the final mounting distance against the installation guide.",
+    "diagonalRange": [
+      30,
+      133
+    ],
+    "throwRange": [
+      1.38,
+      2.19
+    ],
+    "throwRatio": 1.38,
+    "factSources": {
+      "diagonalRange": "url",
+      "lumens": "https://www.epson.eu/en_EU/products/projector/lighting-and-signage/ev-105/p/22481",
+      "lumensBasis": "https://www.epson.eu/en_EU/products/projector/lighting-and-signage/ev-105/p/22481",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-g7400u",
+    "brand": "Epson",
+    "model": "EB-G7400U",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-g7400u/p/19138",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 5500,
+    "lumensBasis": "ISO 21118",
+    "lifecycle": "discontinued",
+    "notesEn": "Only the catalog zoom configuration is represented. Verify the installed lens against the stated ratio. No lens part number or bundled hardware is inferred.",
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "lenses": [
+      "epson-eb-g7400u-catalog-zoom-1-44-2-33-1"
+    ],
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "factSources": {
+      "diagonalRange": "url",
+      "lenses": "url",
+      "lifecycle": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-g7900u",
+    "brand": "Epson",
+    "model": "EB-G7900U",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-g7900u/p/19135",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "lifecycle": "discontinued",
+    "notesEn": "Only the catalog zoom configuration is represented. Verify the installed lens against the stated ratio. No lens part number or bundled hardware is inferred.",
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "lenses": [
+      "epson-eb-g7900u-catalog-zoom-1-44-2-33-1"
+    ],
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "factSources": {
+      "diagonalRange": "url",
+      "lenses": "url",
+      "lifecycle": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l1505u",
+    "brand": "Epson",
+    "model": "EB-L1505U",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-l1505u/p/19130",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "lifecycle": "discontinued",
+    "notesEn": "Only the catalog zoom configuration is represented. Verify the installed lens against the stated ratio. No lens part number or bundled hardware is inferred.",
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "lenses": [
+      "epson-eb-l1505u-catalog-zoom-1-57-2-56-1"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "factSources": {
+      "diagonalRange": "url",
+      "lenses": "url",
+      "lifecycle": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l1755u",
+    "brand": "Epson",
+    "model": "EB-L1755U",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-l1755u/p/22344",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 15000,
+    "lumensBasis": "ISO 21118",
+    "lifecycle": "discontinued",
+    "notesEn": "Native 16:10 only. Profiles stop at 500 inches for image quality. Use the lens-specific output. ELPLU03 on EB-L1755U has a 91% brightness setting limit.",
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "factSources": {
+      "lifecycle": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "throwRatio": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "lenses": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "lensProfiles": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+    },
+    "lenses": [
+      "epson-eb-l1755u-elplm15",
+      "epson-eb-l1755u-elplu03",
+      "epson-eb-l1755u-elplu03s",
+      "epson-eb-l1755u-elplu04",
+      "epson-eb-l1755u-elplw06",
+      "epson-eb-l1755u-elplw08",
+      "epson-eb-l1755u-elplm10",
+      "epson-eb-l1755u-elplm11",
+      "epson-eb-l1755u-elpll08"
+    ],
+    "lensProfiles": {
+      "epson-eb-l1755u-elplm15": {
+        "lumens": 15000,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplu03": {
+        "lumens": 11800,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplu03s": {
+        "lumens": 12800,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplu04": {
+        "lumens": 14200,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplw06": {
+        "lumens": 14300,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplw08": {
+        "lumens": 14700,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplm10": {
+        "lumens": 14900,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplm11": {
+        "lumens": 14200,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elpll08": {
+        "lumens": 14200,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      }
+    }
+  },
+  {
+    "id": "epson-eb-l1505uh",
+    "brand": "Epson",
+    "model": "EB-L1505UH",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-l1505uh/p/22338",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "lifecycle": "discontinued",
+    "notesEn": "Native 16:10 only. Profiles stop at 500 inches for image quality. Use the lens-specific output.",
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "factSources": {
+      "lifecycle": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "throwRatio": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "lenses": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "lensProfiles": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+    },
+    "lenses": [
+      "epson-eb-l1505uh-elplm15",
+      "epson-eb-l1505uh-elplu03",
+      "epson-eb-l1505uh-elplu03s",
+      "epson-eb-l1505uh-elplu04",
+      "epson-eb-l1505uh-elplw06",
+      "epson-eb-l1505uh-elplw08",
+      "epson-eb-l1505uh-elplm10",
+      "epson-eb-l1505uh-elplm11",
+      "epson-eb-l1505uh-elpll08"
+    ],
+    "lensProfiles": {
+      "epson-eb-l1505uh-elplm15": {
+        "lumens": 12000,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplu03": {
+        "lumens": 10400,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplu03s": {
+        "lumens": 10400,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplu04": {
+        "lumens": 11400,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplw06": {
+        "lumens": 11500,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplw08": {
+        "lumens": 11800,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplm10": {
+        "lumens": 11900,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplm11": {
+        "lumens": 11400,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elpll08": {
+        "lumens": 11400,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      }
+    }
+  },
+  {
+    "id": "panasonic-pt-rs20k",
+    "brand": "Panasonic",
+    "model": "PT-RS20K",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RQ22K_RZ21K_S_12P_ctlg_Eng_PC_2.pdf#page=6",
+    "kind": "projector",
+    "resolution": [
+      1400,
+      1050
+    ],
+    "lumens": 20000,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Native 4:3 only. The ET-D75LE8 profile stops at 600 inches. Mirror lenses using a separate L1 reference are excluded.",
+    "throwRange": [
+      1.8,
+      2.61
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+      "throwRatio": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+      "lenses": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48"
+    },
+    "lenses": [
+      "panasonic-pt-rs20k-et-d75le20",
+      "panasonic-pt-rs20k-et-d75le6",
+      "panasonic-pt-rs20k-et-d75le10",
+      "panasonic-pt-rs20k-et-d75le30",
+      "panasonic-pt-rs20k-et-d75le40",
+      "panasonic-pt-rs20k-et-d75le8",
+      "panasonic-pt-rs20k-et-d75le50"
+    ]
+  }
+]

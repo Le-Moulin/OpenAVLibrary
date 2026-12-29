@@ -355,6 +355,9 @@
       128
     ],
     "weight": 7.6,
+    "powerBasis": "maximum",
+    "averagePower": 50,
+    "notesEn": "Indoor IP30, 500 × 500 mm. Four 250 mm modules of 64 × 64 pixels. Average and maximum power are 200 and 600 W/m² multiplied by 0.25 m². Brightness spans 700 to 1000 cd/m².",
     "power": 150,
     "panelSize": [
       0.5,

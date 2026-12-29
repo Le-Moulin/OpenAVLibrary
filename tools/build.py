@@ -1,6 +1,7 @@
 """Generate the portable OAVL release, without a network or project files."""
 import argparse, hashlib, json
 from pathlib import Path
+import build_projectors_7
 from build_projectors_6 import load_delta, validate_and_merge
 from projector_inventory import batch_stages, validate_batch, check_lenses
 from check_catalog import check, references, source_url, vector, positive, identifiers_ok
@@ -24,8 +25,12 @@ def build(verify):
             rows.extend(full)
             rows.extend(lenses)
         rows, minimal = validate_and_merge(rows, minimal, accessories, load_delta())
+        rows, minimal, charts = build_projectors_7.merge(
+            rows, minimal, accessories, read(source/"optics.json"), build_projectors_7.load_delta())
     except ValueError as error:
         raise SystemExit(str(error)) from error
+    for path in sorted((ROOT/"additions"/"led-2").glob("*.json")):
+        rows.extend(read(path))
     # Keep the 0.1 hardware contract readable by existing applications.
     known={r["id"]:r["kind"] for r in rows}
     for item in accessories:
@@ -38,7 +43,7 @@ def build(verify):
                 or ("weight" in item and not positive(item["weight"]))):
             raise SystemExit("Invalid accessory: "+item["id"])
         known[item["id"]]=item["kind"]
-    errors=check(rows) or references(rows,read(source/"archives.json"),read(source/"optics.json"),accessories)
+    errors=check(rows) or references(rows,read(source/"archives.json"),charts,accessories)
     if errors: raise SystemExit("\n".join(errors))
     def audit(obj):
         if isinstance(obj,dict):
@@ -51,9 +56,10 @@ def build(verify):
     audit(rows+accessories+minimal)
     files={x.name:x.read_bytes() for x in sorted(source.glob("*.json"))}
     files["hardware.json"]=encode(rows)
+    files["optics.json"]=encode(charts)
     frames=encode(accessories)
     manifest={"extensions":{"accessories.json":{"records":len(accessories),"sha256":hashlib.sha256(frames).hexdigest()}},
-        "format":"oavl-1","version":"0.9.0-rc.3","license":"CC0-1.0","records":len(rows),
+        "format":"oavl-1","version":"0.9.0-rc.4","license":"CC0-1.0","records":len(rows),
         "sha256":{k:hashlib.sha256(v).hexdigest() for k,v in files.items()}}
     systems=out/"systems.json"
     modules=read(systems)

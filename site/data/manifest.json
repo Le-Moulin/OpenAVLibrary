@@ -13,18 +13,18 @@
       "sha256": "fbb3b7511beed8cbc80f5b3f9d18f66d2606c0fb1af31069a9f24ba94e61d628"
     },
     "projector-inventory.json": {
-      "records": 77,
-      "sha256": "e8b91fd08d37fad638e53cc31dc8b1c2ab9ddc47b7e683fcf8ce6545e949361e"
+      "records": 88,
+      "sha256": "95aa502691528442dafd6da094a75a29c3565c04d63a2f1d4b0e6cd22a68063f"
     }
   },
   "format": "oavl-1",
-  "version": "0.9.0-rc.3",
+  "version": "0.9.0-rc.4",
   "license": "CC0-1.0",
-  "records": 2576,
+  "records": 2748,
   "sha256": {
     "archives.json": "34cebd6d77b47a375faa035be32004213c5781f8b02fe4ae1c1a15fcdf5ffdb6",
-    "hardware.json": "55a433b8646be640f94aa6359214c10ae7c630f483a1c566c87ed481c51a0493",
-    "optics.json": "3170133e6762d3657a8c51f737d9b4d940825cb1473ec837a4dd05265c0dfd0d",
+    "hardware.json": "c36d9c8f27dc4ef5ac78ef4f6268ef8c057ec2c288d8836ff92dedd4a8699cb1",
+    "optics.json": "ac9bfd0342416fac331e4306adc5dab720c6a8d5444cca7da7bc83354385b1f8",
     "wording.json": "addfebde7a39f56605c097436fdd1a8e03eb58c750efb9a754c746c04835be0b"
   }
 }

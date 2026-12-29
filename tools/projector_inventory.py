@@ -250,4 +250,8 @@ def load_batches(directory):
     by_id = {row["id"]: row for row in full}
     for edge in part("links"):
         by_id[edge["projector"]]["lenses"].append(edge["lens"])
-    return minimal, full + part("projectors"), lenses + part("lenses")
+    seventh = directory / "projectors-7"
+    def appended(key):
+        return json.loads((seventh / (key + ".json")).read_text(encoding="utf-8"))
+    return (minimal + appended("inventory"), full + part("projectors") + appended("projectors"),
+            lenses + part("lenses") + appended("lenses"))

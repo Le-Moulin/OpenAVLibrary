@@ -34033,6 +34033,9 @@
       128
     ],
     "weight": 7.6,
+    "powerBasis": "maximum",
+    "averagePower": 50,
+    "notesEn": "Indoor IP30, 500 × 500 mm. Four 250 mm modules of 64 × 64 pixels. Average and maximum power are 200 and 600 W/m² multiplied by 0.25 m². Brightness spans 700 to 1000 cd/m².",
     "power": 150,
     "panelSize": [
       0.5,
@@ -98570,5 +98573,4144 @@
       "displayTechnology": "url",
       "lightSource": "url"
     }
+  },
+  {
+    "id": "barco-hdx-w12-tldplus-1-5-2-1",
+    "brand": "Barco",
+    "model": "HDX-W12 · TLD+ 1.5–2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/6a3d54e611afab76/original/HDX-W12-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w12-tldplus-0-73-1",
+    "brand": "Barco",
+    "model": "HDX-W12 · TLD+ 0.73:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/6a3d54e611afab76/original/HDX-W12-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      0.73,
+      0.73
+    ],
+    "throwRatio": 0.73,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w12-tldplus-1-2-1",
+    "brand": "Barco",
+    "model": "HDX-W12 · TLD+ 1.2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/6a3d54e611afab76/original/HDX-W12-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w12-tldplus-2-2-8-1",
+    "brand": "Barco",
+    "model": "HDX-W12 · TLD+ 2–2.8:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/6a3d54e611afab76/original/HDX-W12-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      2,
+      2.8
+    ],
+    "throwRatio": 2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w12-tldplus-2-8-4-5-1",
+    "brand": "Barco",
+    "model": "HDX-W12 · TLD+ 2.8–4.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/6a3d54e611afab76/original/HDX-W12-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      2.8,
+      4.5
+    ],
+    "throwRatio": 2.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w12-tldplus-4-5-7-5-1",
+    "brand": "Barco",
+    "model": "HDX-W12 · TLD+ 4.5–7.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/6a3d54e611afab76/original/HDX-W12-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      4.5,
+      7.5
+    ],
+    "throwRatio": 4.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w12-tldplus-7-5-11-5-1",
+    "brand": "Barco",
+    "model": "HDX-W12 · TLD+ 7.5–11.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/6a3d54e611afab76/original/HDX-W12-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      7.5,
+      11.5
+    ],
+    "throwRatio": 7.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w12-tldplus-0-8-1-16-1",
+    "brand": "Barco",
+    "model": "HDX-W12 · TLD+ 0.8–1.16:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/6a3d54e611afab76/original/HDX-W12-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w12-tldplus-1-16-1-5-1",
+    "brand": "Barco",
+    "model": "HDX-W12 · TLD+ 1.16–1.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/6a3d54e611afab76/original/HDX-W12-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.16,
+      1.5
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w18-tldplus-1-5-2-1",
+    "brand": "Barco",
+    "model": "HDX-W18 · TLD+ 1.5–2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/1ea32be5599cc3a4/original/HDX-W18-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w18-tldplus-0-73-1",
+    "brand": "Barco",
+    "model": "HDX-W18 · TLD+ 0.73:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/1ea32be5599cc3a4/original/HDX-W18-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      0.73,
+      0.73
+    ],
+    "throwRatio": 0.73,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w18-tldplus-1-2-1",
+    "brand": "Barco",
+    "model": "HDX-W18 · TLD+ 1.2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/1ea32be5599cc3a4/original/HDX-W18-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w18-tldplus-2-2-8-1",
+    "brand": "Barco",
+    "model": "HDX-W18 · TLD+ 2–2.8:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/1ea32be5599cc3a4/original/HDX-W18-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      2,
+      2.8
+    ],
+    "throwRatio": 2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w18-tldplus-2-8-4-5-1",
+    "brand": "Barco",
+    "model": "HDX-W18 · TLD+ 2.8–4.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/1ea32be5599cc3a4/original/HDX-W18-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      2.8,
+      4.5
+    ],
+    "throwRatio": 2.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w18-tldplus-4-5-7-5-1",
+    "brand": "Barco",
+    "model": "HDX-W18 · TLD+ 4.5–7.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/1ea32be5599cc3a4/original/HDX-W18-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      4.5,
+      7.5
+    ],
+    "throwRatio": 4.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w18-tldplus-7-5-11-5-1",
+    "brand": "Barco",
+    "model": "HDX-W18 · TLD+ 7.5–11.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/1ea32be5599cc3a4/original/HDX-W18-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      7.5,
+      11.5
+    ],
+    "throwRatio": 7.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w18-tldplus-0-8-1-16-1",
+    "brand": "Barco",
+    "model": "HDX-W18 · TLD+ 0.8–1.16:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/1ea32be5599cc3a4/original/HDX-W18-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w18-tldplus-1-16-1-5-1",
+    "brand": "Barco",
+    "model": "HDX-W18 · TLD+ 1.16–1.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/1ea32be5599cc3a4/original/HDX-W18-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      1.16,
+      1.5
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w14-tldplus-1-5-2-1",
+    "brand": "Barco",
+    "model": "RLM-W14 · TLD+ 1.5–2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/581d255e72e03aa2/original/RLM-W14-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w14-tldplus-0-73-1",
+    "brand": "Barco",
+    "model": "RLM-W14 · TLD+ 0.73:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/581d255e72e03aa2/original/RLM-W14-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      0.73,
+      0.73
+    ],
+    "throwRatio": 0.73,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w14-tldplus-1-2-1",
+    "brand": "Barco",
+    "model": "RLM-W14 · TLD+ 1.2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/581d255e72e03aa2/original/RLM-W14-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w14-tldplus-2-2-8-1",
+    "brand": "Barco",
+    "model": "RLM-W14 · TLD+ 2–2.8:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/581d255e72e03aa2/original/RLM-W14-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      2,
+      2.8
+    ],
+    "throwRatio": 2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w14-tldplus-2-8-4-5-1",
+    "brand": "Barco",
+    "model": "RLM-W14 · TLD+ 2.8–4.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/581d255e72e03aa2/original/RLM-W14-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      2.8,
+      4.5
+    ],
+    "throwRatio": 2.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w14-tldplus-4-5-7-5-1",
+    "brand": "Barco",
+    "model": "RLM-W14 · TLD+ 4.5–7.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/581d255e72e03aa2/original/RLM-W14-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      4.5,
+      7.5
+    ],
+    "throwRatio": 4.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w14-tldplus-7-5-11-5-1",
+    "brand": "Barco",
+    "model": "RLM-W14 · TLD+ 7.5–11.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/581d255e72e03aa2/original/RLM-W14-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      7.5,
+      11.5
+    ],
+    "throwRatio": 7.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w14-tldplus-1-16-1-5-1",
+    "brand": "Barco",
+    "model": "RLM-W14 · TLD+ 1.16–1.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/581d255e72e03aa2/original/RLM-W14-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      1.16,
+      1.5
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-flm-hd20-tldplus-1-5-2-1",
+    "brand": "Barco",
+    "model": "FLM-HD20 · TLD+ 1.5–2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/4fca70c27faf61e1/original/FLM-HD20-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-flm-hd20-tldplus-0-73-1",
+    "brand": "Barco",
+    "model": "FLM-HD20 · TLD+ 0.73:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/4fca70c27faf61e1/original/FLM-HD20-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      0.73,
+      0.73
+    ],
+    "throwRatio": 0.73,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-flm-hd20-tldplus-1-2-1",
+    "brand": "Barco",
+    "model": "FLM-HD20 · TLD+ 1.2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/4fca70c27faf61e1/original/FLM-HD20-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-flm-hd20-tldplus-2-2-8-1",
+    "brand": "Barco",
+    "model": "FLM-HD20 · TLD+ 2–2.8:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/4fca70c27faf61e1/original/FLM-HD20-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      2,
+      2.8
+    ],
+    "throwRatio": 2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-flm-hd20-tldplus-2-8-4-5-1",
+    "brand": "Barco",
+    "model": "FLM-HD20 · TLD+ 2.8–4.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/4fca70c27faf61e1/original/FLM-HD20-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      2.8,
+      4.5
+    ],
+    "throwRatio": 2.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-flm-hd20-tldplus-4-5-7-5-1",
+    "brand": "Barco",
+    "model": "FLM-HD20 · TLD+ 4.5–7.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/4fca70c27faf61e1/original/FLM-HD20-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      4.5,
+      7.5
+    ],
+    "throwRatio": 4.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-flm-hd20-tldplus-7-5-11-5-1",
+    "brand": "Barco",
+    "model": "FLM-HD20 · TLD+ 7.5–11.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/4fca70c27faf61e1/original/FLM-HD20-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      7.5,
+      11.5
+    ],
+    "throwRatio": 7.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-flm-hd20-tldplus-1-25-1-6-1",
+    "brand": "Barco",
+    "model": "FLM-HD20 · TLD+ 1.25–1.6:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/4fca70c27faf61e1/original/FLM-HD20-en-Spec-sheet.pdf#page=3",
+    "kind": "lens",
+    "throwRange": [
+      1.25,
+      1.6
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w8-lens-1-45-1-74-1",
+    "brand": "Barco",
+    "model": "RLM-W8 · RLDW 1.45–1.74:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/686d86fd2137c2fc/original/RLM-W8-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.45,
+      1.74
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w8-lens-0-77-1",
+    "brand": "Barco",
+    "model": "RLM-W8 · RLDW 0.77:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/686d86fd2137c2fc/original/RLM-W8-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      0.77,
+      0.77
+    ],
+    "throwRatio": 0.77,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w8-lens-1-16-1",
+    "brand": "Barco",
+    "model": "RLM-W8 · RLDW 1.16:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/686d86fd2137c2fc/original/RLM-W8-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.16,
+      1.16
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w8-lens-1-74-2-17-1",
+    "brand": "Barco",
+    "model": "RLM-W8 · RLDW 1.74–2.17:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/686d86fd2137c2fc/original/RLM-W8-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.74,
+      2.17
+    ],
+    "throwRatio": 1.74,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w8-lens-2-17-2-9-1",
+    "brand": "Barco",
+    "model": "RLM-W8 · RLDW 2.17–2.9:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/686d86fd2137c2fc/original/RLM-W8-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      2.17,
+      2.9
+    ],
+    "throwRatio": 2.17,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w8-lens-2-9-4-34-1",
+    "brand": "Barco",
+    "model": "RLM-W8 · RLDW 2.9–4.34:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/686d86fd2137c2fc/original/RLM-W8-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      2.9,
+      4.34
+    ],
+    "throwRatio": 2.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-rlm-w8-lens-4-34-6-76-1",
+    "brand": "Barco",
+    "model": "RLM-W8 · RLDW 4.34–6.76:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/686d86fd2137c2fc/original/RLM-W8-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      4.34,
+      6.76
+    ],
+    "throwRatio": 4.34,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-clm-r10plus-lens-1-5-2-2-1",
+    "brand": "Barco",
+    "model": "CLM R10+ · Lens 1.5–2.2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/213069de173930ab/original/CLM-R10-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-clm-r10plus-lens-0-85-1",
+    "brand": "Barco",
+    "model": "CLM R10+ · Lens 0.85:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/213069de173930ab/original/CLM-R10-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      0.85,
+      0.85
+    ],
+    "throwRatio": 0.85,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-clm-r10plus-lens-1-2-1-5-1",
+    "brand": "Barco",
+    "model": "CLM R10+ · Lens 1.2–1.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/213069de173930ab/original/CLM-R10-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-clm-r10plus-lens-2-2-4-4-1",
+    "brand": "Barco",
+    "model": "CLM R10+ · Lens 2.2–4.4:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/213069de173930ab/original/CLM-R10-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      2.2,
+      4.4
+    ],
+    "throwRatio": 2.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-clm-r10plus-lens-4-4-7-1",
+    "brand": "Barco",
+    "model": "CLM R10+ · Lens 4.4–7:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/213069de173930ab/original/CLM-R10-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      4.4,
+      7
+    ],
+    "throwRatio": 4.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-hd14k-m-ils-1-8-2-6-1",
+    "brand": "Christie",
+    "model": "HD14K-M · ILS 1.8–2.6:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-hd14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-hd14k-m-ils-0-67-1",
+    "brand": "Christie",
+    "model": "HD14K-M · ILS 0.67:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-hd14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-hd14k-m-ils-1-1-1",
+    "brand": "Christie",
+    "model": "HD14K-M · ILS 1.1:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-hd14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      1.1,
+      1.1
+    ],
+    "throwRatio": 1.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-hd14k-m-ils-1-16-1-49-1",
+    "brand": "Christie",
+    "model": "HD14K-M · ILS 1.16–1.49:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-hd14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-hd14k-m-ils-1-4-1-8-1",
+    "brand": "Christie",
+    "model": "HD14K-M · ILS 1.4–1.8:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-hd14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-hd14k-m-ils-2-6-4-1-1",
+    "brand": "Christie",
+    "model": "HD14K-M · ILS 2.6–4.1:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-hd14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      2.6,
+      4.1
+    ],
+    "throwRatio": 2.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-hd14k-m-ils-4-1-6-9-1",
+    "brand": "Christie",
+    "model": "HD14K-M · ILS 4.1–6.9:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-hd14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      4.1,
+      6.9
+    ],
+    "throwRatio": 4.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-hd14k-m-ils-6-9-10-4-1",
+    "brand": "Christie",
+    "model": "HD14K-M · ILS 6.9–10.4:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-hd14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      6.9,
+      10.4
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-wu14k-m-ils-1-8-2-6-1",
+    "brand": "Christie",
+    "model": "WU14K-M · ILS 1.8–2.6:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-wu14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-wu14k-m-ils-0-67-1",
+    "brand": "Christie",
+    "model": "WU14K-M · ILS 0.67:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-wu14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-wu14k-m-ils-1-1-1",
+    "brand": "Christie",
+    "model": "WU14K-M · ILS 1.1:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-wu14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      1.1,
+      1.1
+    ],
+    "throwRatio": 1.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-wu14k-m-ils-1-16-1-49-1",
+    "brand": "Christie",
+    "model": "WU14K-M · ILS 1.16–1.49:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-wu14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-wu14k-m-ils-1-4-1-8-1",
+    "brand": "Christie",
+    "model": "WU14K-M · ILS 1.4–1.8:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-wu14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-wu14k-m-ils-2-6-4-1-1",
+    "brand": "Christie",
+    "model": "WU14K-M · ILS 2.6–4.1:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-wu14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      2.6,
+      4.1
+    ],
+    "throwRatio": 2.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-wu14k-m-ils-4-1-6-9-1",
+    "brand": "Christie",
+    "model": "WU14K-M · ILS 4.1–6.9:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-wu14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      4.1,
+      6.9
+    ],
+    "throwRatio": 4.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-wu14k-m-ils-6-9-10-4-1",
+    "brand": "Christie",
+    "model": "WU14K-M · ILS 6.9–10.4:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-wu14k-m/",
+    "kind": "lens",
+    "throwRange": [
+      6.9,
+      10.4
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-mirage-wu20k-j-ils-1-8-2-6-1",
+    "brand": "Christie",
+    "model": "Mirage WU20K-J · ILS 1.8–2.6:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-mirage-wu20k-j-ils-0-67-1",
+    "brand": "Christie",
+    "model": "Mirage WU20K-J · ILS 0.67:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-mirage-wu20k-j-ils-1-1-1",
+    "brand": "Christie",
+    "model": "Mirage WU20K-J · ILS 1.1:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      1.1,
+      1.1
+    ],
+    "throwRatio": 1.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-mirage-wu20k-j-ils-1-16-1-49-1",
+    "brand": "Christie",
+    "model": "Mirage WU20K-J · ILS 1.16–1.49:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-mirage-wu20k-j-ils-1-4-1-8-1",
+    "brand": "Christie",
+    "model": "Mirage WU20K-J · ILS 1.4–1.8:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-mirage-wu20k-j-ils-2-6-4-1-1",
+    "brand": "Christie",
+    "model": "Mirage WU20K-J · ILS 2.6–4.1:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      2.6,
+      4.1
+    ],
+    "throwRatio": 2.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-mirage-wu20k-j-ils-4-1-6-9-1",
+    "brand": "Christie",
+    "model": "Mirage WU20K-J · ILS 4.1–6.9:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      4.1,
+      6.9
+    ],
+    "throwRatio": 4.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-mirage-wu20k-j-ils-6-9-10-4-1",
+    "brand": "Christie",
+    "model": "Mirage WU20K-J · ILS 6.9–10.4:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      6.9,
+      10.4
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-wu20k-j-ils-1-8-2-6-1",
+    "brand": "Christie",
+    "model": "Roadster WU20K-J · ILS 1.8–2.6:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-wu20k-j-ils-0-67-1",
+    "brand": "Christie",
+    "model": "Roadster WU20K-J · ILS 0.67:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-wu20k-j-ils-1-1-1",
+    "brand": "Christie",
+    "model": "Roadster WU20K-J · ILS 1.1:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      1.1,
+      1.1
+    ],
+    "throwRatio": 1.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-wu20k-j-ils-1-16-1-49-1",
+    "brand": "Christie",
+    "model": "Roadster WU20K-J · ILS 1.16–1.49:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-wu20k-j-ils-1-4-1-8-1",
+    "brand": "Christie",
+    "model": "Roadster WU20K-J · ILS 1.4–1.8:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-wu20k-j-ils-2-6-4-1-1",
+    "brand": "Christie",
+    "model": "Roadster WU20K-J · ILS 2.6–4.1:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      2.6,
+      4.1
+    ],
+    "throwRatio": 2.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-wu20k-j-ils-4-1-6-9-1",
+    "brand": "Christie",
+    "model": "Roadster WU20K-J · ILS 4.1–6.9:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      4.1,
+      6.9
+    ],
+    "throwRatio": 4.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-wu20k-j-ils-6-9-10-4-1",
+    "brand": "Christie",
+    "model": "Roadster WU20K-J · ILS 6.9–10.4:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-wu20k-j/",
+    "kind": "lens",
+    "throwRange": [
+      6.9,
+      10.4
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-lwu501i-lens-1-5-3-1",
+    "brand": "Christie",
+    "model": "LWU501i · 121-113106-XX 1.5–3:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.5,
+      3
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-lwu501i-lens-0-8-1",
+    "brand": "Christie",
+    "model": "LWU501i · 121-111104-XX 0.8:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-lwu501i-lens-1-2-1-8-1",
+    "brand": "Christie",
+    "model": "LWU501i · 121-112105-XX 1.2–1.8:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.2,
+      1.8
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-lwu501i-lens-2-8-4-9-1",
+    "brand": "Christie",
+    "model": "LWU501i · 121-114107-XX 2.8–4.9:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      2.8,
+      4.9
+    ],
+    "throwRatio": 2.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-lwu501i-lens-4-9-8-3-1",
+    "brand": "Christie",
+    "model": "LWU501i · 121-115108-XX 4.9–8.3:1",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      4.9,
+      8.3
+    ],
+    "throwRatio": 4.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-mz770-standard-zoom",
+    "brand": "Panasonic",
+    "model": "PT-MZ770 · Standard zoom",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 1.61,
+    "diagonalRange": [
+      40,
+      400
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/MZ770series_G2_8.pdf#page=4"
+    }
+  },
+  {
+    "id": "panasonic-pt-mz770-et-elw21",
+    "brand": "Panasonic",
+    "model": "PT-MZ770 · ET-ELW21",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      0.764,
+      0.764
+    ],
+    "throwRatio": 0.764,
+    "diagonalRange": [
+      40,
+      400
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/MZ770series_G2_8.pdf#page=4"
+    }
+  },
+  {
+    "id": "panasonic-pt-mz770-et-elw22",
+    "brand": "Panasonic",
+    "model": "PT-MZ770 · ET-ELW22",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      0.786,
+      0.983
+    ],
+    "throwRatio": 0.786,
+    "diagonalRange": [
+      60,
+      400
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/MZ770series_G2_8.pdf#page=4"
+    }
+  },
+  {
+    "id": "panasonic-pt-mz770-et-elw20",
+    "brand": "Panasonic",
+    "model": "PT-MZ770 · ET-ELW20",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.21,
+      1.66
+    ],
+    "throwRatio": 1.21,
+    "diagonalRange": [
+      40,
+      400
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/MZ770series_G2_8.pdf#page=4"
+    }
+  },
+  {
+    "id": "panasonic-pt-mz770-et-elt22",
+    "brand": "Panasonic",
+    "model": "PT-MZ770 · ET-ELT22",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      2.72,
+      4.48
+    ],
+    "throwRatio": 2.72,
+    "diagonalRange": [
+      40,
+      400
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/MZ770series_G2_8.pdf#page=4"
+    }
+  },
+  {
+    "id": "panasonic-pt-mz770-et-elt23",
+    "brand": "Panasonic",
+    "model": "PT-MZ770 · ET-ELT23",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      4.44,
+      7.12
+    ],
+    "throwRatio": 4.44,
+    "diagonalRange": [
+      40,
+      400
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/MZ770series_G2_8.pdf#page=4"
+    }
+  },
+  {
+    "id": "epson-eb-g7400u-catalog-zoom-1-44-2-33-1",
+    "brand": "Epson",
+    "model": "EB-G7400U · Catalog zoom 1.44–2.33:1",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-g7400u/p/19138",
+    "kind": "lens",
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-g7900u-catalog-zoom-1-44-2-33-1",
+    "brand": "Epson",
+    "model": "EB-G7900U · Catalog zoom 1.44–2.33:1",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-g7900u/p/19135",
+    "kind": "lens",
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l1505u-catalog-zoom-1-57-2-56-1",
+    "brand": "Epson",
+    "model": "EB-L1505U · Catalog zoom 1.57–2.56:1",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-l1505u/p/19130",
+    "kind": "lens",
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l1755u-elplm15",
+    "brand": "Epson",
+    "model": "EB-L1755U · ELPLM15",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1755u-elplu03",
+    "brand": "Epson",
+    "model": "EB-L1755U · ELPLU03",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.48,
+      0.57
+    ],
+    "throwRatio": 0.48,
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1755u-elplu03s",
+    "brand": "Epson",
+    "model": "EB-L1755U · ELPLU03S",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.48,
+      0.57
+    ],
+    "throwRatio": 0.48,
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1755u-elplu04",
+    "brand": "Epson",
+    "model": "EB-L1755U · ELPLU04",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.64,
+      0.77
+    ],
+    "throwRatio": 0.64,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1755u-elplw06",
+    "brand": "Epson",
+    "model": "EB-L1755U · ELPLW06",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      1.19,
+      1.62
+    ],
+    "throwRatio": 1.19,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1755u-elplw08",
+    "brand": "Epson",
+    "model": "EB-L1755U · ELPLW08",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.86,
+      1.21
+    ],
+    "throwRatio": 0.86,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=22"
+    }
+  },
+  {
+    "id": "epson-eb-l1755u-elplm10",
+    "brand": "Epson",
+    "model": "EB-L1755U · ELPLM10",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      2.42,
+      3.71
+    ],
+    "throwRatio": 2.42,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1755u-elplm11",
+    "brand": "Epson",
+    "model": "EB-L1755U · ELPLM11",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      3.54,
+      5.41
+    ],
+    "throwRatio": 3.54,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1755u-elpll08",
+    "brand": "Epson",
+    "model": "EB-L1755U · ELPLL08",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      5.27,
+      7.41
+    ],
+    "throwRatio": 5.27,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1505uh-elplm15",
+    "brand": "Epson",
+    "model": "EB-L1505UH · ELPLM15",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1505uh-elplu03",
+    "brand": "Epson",
+    "model": "EB-L1505UH · ELPLU03",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.48,
+      0.57
+    ],
+    "throwRatio": 0.48,
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1505uh-elplu03s",
+    "brand": "Epson",
+    "model": "EB-L1505UH · ELPLU03S",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.48,
+      0.57
+    ],
+    "throwRatio": 0.48,
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1505uh-elplu04",
+    "brand": "Epson",
+    "model": "EB-L1505UH · ELPLU04",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.64,
+      0.77
+    ],
+    "throwRatio": 0.64,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1505uh-elplw06",
+    "brand": "Epson",
+    "model": "EB-L1505UH · ELPLW06",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      1.19,
+      1.62
+    ],
+    "throwRatio": 1.19,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1505uh-elplw08",
+    "brand": "Epson",
+    "model": "EB-L1505UH · ELPLW08",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.86,
+      1.21
+    ],
+    "throwRatio": 0.86,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=22"
+    }
+  },
+  {
+    "id": "epson-eb-l1505uh-elplm10",
+    "brand": "Epson",
+    "model": "EB-L1505UH · ELPLM10",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      2.42,
+      3.71
+    ],
+    "throwRatio": 2.42,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1505uh-elplm11",
+    "brand": "Epson",
+    "model": "EB-L1505UH · ELPLM11",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      3.54,
+      5.41
+    ],
+    "throwRatio": 3.54,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "epson-eb-l1505uh-elpll08",
+    "brand": "Epson",
+    "model": "EB-L1505UH · ELPLL08",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      5.27,
+      7.41
+    ],
+    "throwRatio": 5.27,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=20"
+    }
+  },
+  {
+    "id": "panasonic-pt-rs20k-et-d75le20",
+    "brand": "Panasonic",
+    "model": "PT-RS20K · ET-D75LE20",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "kind": "lens",
+    "throwRange": [
+      1.8,
+      2.61
+    ],
+    "throwRatio": 1.8,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RQ22K_RZ21K_S_12P_ctlg_Eng_PC_2.pdf#page=6"
+    }
+  },
+  {
+    "id": "panasonic-pt-rs20k-et-d75le6",
+    "brand": "Panasonic",
+    "model": "PT-RS20K · ET-D75LE6",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "kind": "lens",
+    "throwRange": [
+      1.01,
+      1.19
+    ],
+    "throwRatio": 1.01,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RQ22K_RZ21K_S_12P_ctlg_Eng_PC_2.pdf#page=6"
+    }
+  },
+  {
+    "id": "panasonic-pt-rs20k-et-d75le10",
+    "brand": "Panasonic",
+    "model": "PT-RS20K · ET-D75LE10",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "kind": "lens",
+    "throwRange": [
+      1.41,
+      1.81
+    ],
+    "throwRatio": 1.41,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RQ22K_RZ21K_S_12P_ctlg_Eng_PC_2.pdf#page=6"
+    }
+  },
+  {
+    "id": "panasonic-pt-rs20k-et-d75le30",
+    "brand": "Panasonic",
+    "model": "PT-RS20K · ET-D75LE30",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "kind": "lens",
+    "throwRange": [
+      2.6,
+      5.05
+    ],
+    "throwRatio": 2.6,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RQ22K_RZ21K_S_12P_ctlg_Eng_PC_2.pdf#page=6"
+    }
+  },
+  {
+    "id": "panasonic-pt-rs20k-et-d75le40",
+    "brand": "Panasonic",
+    "model": "PT-RS20K · ET-D75LE40",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "kind": "lens",
+    "throwRange": [
+      5,
+      7.99
+    ],
+    "throwRatio": 5,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RQ22K_RZ21K_S_12P_ctlg_Eng_PC_2.pdf#page=6"
+    }
+  },
+  {
+    "id": "panasonic-pt-rs20k-et-d75le8",
+    "brand": "Panasonic",
+    "model": "PT-RS20K · ET-D75LE8",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "kind": "lens",
+    "throwRange": [
+      7.95,
+      14.9
+    ],
+    "throwRatio": 7.95,
+    "diagonalRange": [
+      70,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RQ22K_RZ21K_S_12P_ctlg_Eng_PC_2.pdf#page=6"
+    }
+  },
+  {
+    "id": "panasonic-pt-rs20k-et-d75le50",
+    "brand": "Panasonic",
+    "model": "PT-RS20K · ET-D75LE50",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "kind": "lens",
+    "throwRange": [
+      0.752,
+      0.752
+    ],
+    "throwRatio": 0.752,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RQ22K_RZ21K_S_12P_ctlg_Eng_PC_2.pdf#page=6"
+    }
+  },
+  {
+    "id": "barco-hdx-w12",
+    "brand": "Barco",
+    "model": "HDX-W12",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/6a3d54e611afab76/original/HDX-W12-en-Spec-sheet.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 11000,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-hdx-w12-tldplus-1-5-2-1",
+      "barco-hdx-w12-tldplus-0-73-1",
+      "barco-hdx-w12-tldplus-1-2-1",
+      "barco-hdx-w12-tldplus-2-2-8-1",
+      "barco-hdx-w12-tldplus-2-8-4-5-1",
+      "barco-hdx-w12-tldplus-4-5-7-5-1",
+      "barco-hdx-w12-tldplus-7-5-11-5-1",
+      "barco-hdx-w12-tldplus-0-8-1-16-1",
+      "barco-hdx-w12-tldplus-1-16-1-5-1"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/hdx-w12"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-hdx-w18",
+    "brand": "Barco",
+    "model": "HDX-W18",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/1ea32be5599cc3a4/original/HDX-W18-en-Spec-sheet.pdf#page=3",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 16500,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-hdx-w18-tldplus-1-5-2-1",
+      "barco-hdx-w18-tldplus-0-73-1",
+      "barco-hdx-w18-tldplus-1-2-1",
+      "barco-hdx-w18-tldplus-2-2-8-1",
+      "barco-hdx-w18-tldplus-2-8-4-5-1",
+      "barco-hdx-w18-tldplus-4-5-7-5-1",
+      "barco-hdx-w18-tldplus-7-5-11-5-1",
+      "barco-hdx-w18-tldplus-0-8-1-16-1",
+      "barco-hdx-w18-tldplus-1-16-1-5-1"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/hdx-w18"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-rlm-w14",
+    "brand": "Barco",
+    "model": "RLM-W14",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/581d255e72e03aa2/original/RLM-W14-en-Spec-sheet.pdf#page=3",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 13500,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-rlm-w14-tldplus-1-5-2-1",
+      "barco-rlm-w14-tldplus-0-73-1",
+      "barco-rlm-w14-tldplus-1-2-1",
+      "barco-rlm-w14-tldplus-2-2-8-1",
+      "barco-rlm-w14-tldplus-2-8-4-5-1",
+      "barco-rlm-w14-tldplus-4-5-7-5-1",
+      "barco-rlm-w14-tldplus-7-5-11-5-1",
+      "barco-rlm-w14-tldplus-1-16-1-5-1"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/rlm-w14/documentation"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-flm-hd20",
+    "brand": "Barco",
+    "model": "FLM-HD20",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/4fca70c27faf61e1/original/FLM-HD20-en-Spec-sheet.pdf#page=3",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 19000,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-flm-hd20-tldplus-1-5-2-1",
+      "barco-flm-hd20-tldplus-0-73-1",
+      "barco-flm-hd20-tldplus-1-2-1",
+      "barco-flm-hd20-tldplus-2-2-8-1",
+      "barco-flm-hd20-tldplus-2-8-4-5-1",
+      "barco-flm-hd20-tldplus-4-5-7-5-1",
+      "barco-flm-hd20-tldplus-7-5-11-5-1",
+      "barco-flm-hd20-tldplus-1-25-1-6-1"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/flm-hd20"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-rlm-w8",
+    "brand": "Barco",
+    "model": "RLM-W8",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/686d86fd2137c2fc/original/RLM-W8-en-Spec-sheet.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7300,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-rlm-w8-lens-1-45-1-74-1",
+      "barco-rlm-w8-lens-0-77-1",
+      "barco-rlm-w8-lens-1-16-1",
+      "barco-rlm-w8-lens-1-74-2-17-1",
+      "barco-rlm-w8-lens-2-17-2-9-1",
+      "barco-rlm-w8-lens-2-9-4-34-1",
+      "barco-rlm-w8-lens-4-34-6-76-1"
+    ],
+    "throwRange": [
+      1.45,
+      1.74
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/rlm-w8"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "barco-clm-r10plus",
+    "brand": "Barco",
+    "model": "CLM R10+",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/213069de173930ab/original/CLM-R10-en-Spec-sheet.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1400,
+      1050
+    ],
+    "lumens": 9500,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "barco-clm-r10plus-lens-1-5-2-2-1",
+      "barco-clm-r10plus-lens-0-85-1",
+      "barco-clm-r10plus-lens-1-2-1-5-1",
+      "barco-clm-r10plus-lens-2-2-4-4-1",
+      "barco-clm-r10plus-lens-4-4-7-1"
+    ],
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/clm-r10"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-hd14k-m",
+    "brand": "Christie",
+    "model": "HD14K-M",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-hd14k-m/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 12500,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "christie-hd14k-m-ils-1-8-2-6-1",
+      "christie-hd14k-m-ils-0-67-1",
+      "christie-hd14k-m-ils-1-1-1",
+      "christie-hd14k-m-ils-1-16-1-49-1",
+      "christie-hd14k-m-ils-1-4-1-8-1",
+      "christie-hd14k-m-ils-2-6-4-1-1",
+      "christie-hd14k-m-ils-4-1-6-9-1",
+      "christie-hd14k-m-ils-6-9-10-4-1"
+    ],
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-wu14k-m",
+    "brand": "Christie",
+    "model": "WU14K-M",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-wu14k-m/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 12500,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "christie-wu14k-m-ils-1-8-2-6-1",
+      "christie-wu14k-m-ils-0-67-1",
+      "christie-wu14k-m-ils-1-1-1",
+      "christie-wu14k-m-ils-1-16-1-49-1",
+      "christie-wu14k-m-ils-1-4-1-8-1",
+      "christie-wu14k-m-ils-2-6-4-1-1",
+      "christie-wu14k-m-ils-4-1-6-9-1",
+      "christie-wu14k-m-ils-6-9-10-4-1"
+    ],
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-mirage-wu20k-j",
+    "brand": "Christie",
+    "model": "Mirage WU20K-J",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-wu20k-j/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 18000,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "christie-mirage-wu20k-j-ils-1-8-2-6-1",
+      "christie-mirage-wu20k-j-ils-0-67-1",
+      "christie-mirage-wu20k-j-ils-1-1-1",
+      "christie-mirage-wu20k-j-ils-1-16-1-49-1",
+      "christie-mirage-wu20k-j-ils-1-4-1-8-1",
+      "christie-mirage-wu20k-j-ils-2-6-4-1-1",
+      "christie-mirage-wu20k-j-ils-4-1-6-9-1",
+      "christie-mirage-wu20k-j-ils-6-9-10-4-1"
+    ],
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-roadster-wu20k-j",
+    "brand": "Christie",
+    "model": "Roadster WU20K-J",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-wu20k-j/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 18000,
+    "lumensBasis": "ANSI",
+    "notesEn": "Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "christie-roadster-wu20k-j-ils-1-8-2-6-1",
+      "christie-roadster-wu20k-j-ils-0-67-1",
+      "christie-roadster-wu20k-j-ils-1-1-1",
+      "christie-roadster-wu20k-j-ils-1-16-1-49-1",
+      "christie-roadster-wu20k-j-ils-1-4-1-8-1",
+      "christie-roadster-wu20k-j-ils-2-6-4-1-1",
+      "christie-roadster-wu20k-j-ils-4-1-6-9-1",
+      "christie-roadster-wu20k-j-ils-6-9-10-4-1"
+    ],
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "lenses": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "christie-lwu501i",
+    "brand": "Christie",
+    "model": "LWU501i",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-lwu501i/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "notesEn": "The medium zoom is the standard lens. Nominal catalog ranges only. Select the installed lens and verify the throw distance and available shift before installation.",
+    "lenses": [
+      "christie-lwu501i-lens-1-5-3-1",
+      "christie-lwu501i-lens-0-8-1",
+      "christie-lwu501i-lens-1-2-1-8-1",
+      "christie-lwu501i-lens-2-8-4-9-1",
+      "christie-lwu501i-lens-4-9-8-3-1"
+    ],
+    "throwRange": [
+      1.5,
+      3
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "lenses": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+      "throwRatio": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+      "lifecycle": "url"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "panasonic-pt-mz10kl",
+    "brand": "Panasonic",
+    "model": "PT-MZ10KL",
+    "checked": "2026-12-29",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 10000,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Lens sold separately. ET-EMU100 excluded because its installation and firmware requirements are specific.",
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "lenses": [
+      "panasonic-et-ems600-mz16k-series",
+      "panasonic-et-emw200-mz16k-series",
+      "panasonic-et-emw300-mz16k-series",
+      "panasonic-et-emw400-mz16k-series",
+      "panasonic-et-emw500-mz16k-series",
+      "panasonic-et-emt700-mz16k-series",
+      "panasonic-et-emt800"
+    ],
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "throwRatio": 1.35,
+    "factSources": {
+      "diagonalRange": "url",
+      "lenses": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/mz16k/options/"
+  },
+  {
+    "id": "panasonic-pt-vw435n",
+    "brand": "Panasonic",
+    "model": "PT-VW435N",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/vw435n_sf_1420540723.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4300,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Normal lamp power. Nominal zoom range.",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.18,
+      1.9
+    ],
+    "throwRatio": 1.18,
+    "factSources": {
+      "diagonalRange": "url",
+      "lumens": "url",
+      "lumensBasis": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/vw435n_sf_1420540723.pdf#page=4",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-mz770",
+    "brand": "Panasonic",
+    "model": "PT-MZ770",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/MZ770series_G2_8.pdf#page=4",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 8000,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "The standard zoom is supplied with PT-MZ770. ET-ELS20 availability is limited to the US, Canada and Europe. Native 16:10 equations only.",
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 1.61,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2",
+      "throwRatio": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2",
+      "lenses": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=2"
+    },
+    "lenses": [
+      "panasonic-pt-mz770-standard-zoom",
+      "panasonic-pt-mz770-et-elw21",
+      "panasonic-pt-mz770-et-elw22",
+      "panasonic-pt-mz770-et-elw20",
+      "panasonic-pt-mz770-et-elt22",
+      "panasonic-pt-mz770-et-elt23"
+    ]
+  },
+  {
+    "id": "epson-eb-1980wu",
+    "brand": "Epson",
+    "model": "EB-1980WU",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-1980wu/p/13615",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 4400,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Nominal throw ratio. Confirm the final mounting distance against the installation guide.",
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "throwRange": [
+      1.38,
+      2.28
+    ],
+    "throwRatio": 1.38,
+    "factSources": {
+      "diagonalRange": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "lifecycle": "discontinued"
+  },
+  {
+    "id": "epson-powerlite-1925w",
+    "brand": "Epson",
+    "model": "PowerLite 1925W",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/pl1925/pl1925wsl.pdf#page=4",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Nominal throw ratio. Confirm the final mounting distance against the installation guide.",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.62,
+      2.61
+    ],
+    "throwRatio": 1.62,
+    "factSources": {
+      "diagonalRange": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-lightscene-ev-105",
+    "brand": "Epson",
+    "model": "LightScene EV-105",
+    "checked": "2026-12-29",
+    "url": "https://epson.com/For-Work/Projectors/Digital-Signage/LightScene-EV-105-Accent-Lighting-3LCD-Laser-Projector/p/V11H868120",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 2000,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Nominal throw ratio. Confirm the final mounting distance against the installation guide.",
+    "diagonalRange": [
+      30,
+      133
+    ],
+    "throwRange": [
+      1.38,
+      2.19
+    ],
+    "throwRatio": 1.38,
+    "factSources": {
+      "diagonalRange": "url",
+      "lumens": "https://www.epson.eu/en_EU/products/projector/lighting-and-signage/ev-105/p/22481",
+      "lumensBasis": "https://www.epson.eu/en_EU/products/projector/lighting-and-signage/ev-105/p/22481",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-g7400u",
+    "brand": "Epson",
+    "model": "EB-G7400U",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-g7400u/p/19138",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 5500,
+    "lumensBasis": "ISO 21118",
+    "lifecycle": "discontinued",
+    "notesEn": "Only the catalog zoom configuration is represented. Verify the installed lens against the stated ratio. No lens part number or bundled hardware is inferred.",
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "lenses": [
+      "epson-eb-g7400u-catalog-zoom-1-44-2-33-1"
+    ],
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "factSources": {
+      "diagonalRange": "url",
+      "lenses": "url",
+      "lifecycle": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-g7900u",
+    "brand": "Epson",
+    "model": "EB-G7900U",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-g7900u/p/19135",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "lifecycle": "discontinued",
+    "notesEn": "Only the catalog zoom configuration is represented. Verify the installed lens against the stated ratio. No lens part number or bundled hardware is inferred.",
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "lenses": [
+      "epson-eb-g7900u-catalog-zoom-1-44-2-33-1"
+    ],
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "factSources": {
+      "diagonalRange": "url",
+      "lenses": "url",
+      "lifecycle": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l1505u",
+    "brand": "Epson",
+    "model": "EB-L1505U",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-l1505u/p/19130",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "lifecycle": "discontinued",
+    "notesEn": "Only the catalog zoom configuration is represented. Verify the installed lens against the stated ratio. No lens part number or bundled hardware is inferred.",
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "lenses": [
+      "epson-eb-l1505u-catalog-zoom-1-57-2-56-1"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "factSources": {
+      "diagonalRange": "url",
+      "lenses": "url",
+      "lifecycle": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l1755u",
+    "brand": "Epson",
+    "model": "EB-L1755U",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-l1755u/p/22344",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 15000,
+    "lumensBasis": "ISO 21118",
+    "lifecycle": "discontinued",
+    "notesEn": "Native 16:10 only. Profiles stop at 500 inches for image quality. Use the lens-specific output. ELPLU03 on EB-L1755U has a 91% brightness setting limit.",
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "factSources": {
+      "lifecycle": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "throwRatio": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "lenses": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "lensProfiles": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+    },
+    "lenses": [
+      "epson-eb-l1755u-elplm15",
+      "epson-eb-l1755u-elplu03",
+      "epson-eb-l1755u-elplu03s",
+      "epson-eb-l1755u-elplu04",
+      "epson-eb-l1755u-elplw06",
+      "epson-eb-l1755u-elplw08",
+      "epson-eb-l1755u-elplm10",
+      "epson-eb-l1755u-elplm11",
+      "epson-eb-l1755u-elpll08"
+    ],
+    "lensProfiles": {
+      "epson-eb-l1755u-elplm15": {
+        "lumens": 15000,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplu03": {
+        "lumens": 11800,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplu03s": {
+        "lumens": 12800,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplu04": {
+        "lumens": 14200,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplw06": {
+        "lumens": 14300,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplw08": {
+        "lumens": 14700,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplm10": {
+        "lumens": 14900,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elplm11": {
+        "lumens": 14200,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1755u-elpll08": {
+        "lumens": 14200,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      }
+    }
+  },
+  {
+    "id": "epson-eb-l1505uh",
+    "brand": "Epson",
+    "model": "EB-L1505UH",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-l1505uh/p/22338",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "lifecycle": "discontinued",
+    "notesEn": "Native 16:10 only. Profiles stop at 500 inches for image quality. Use the lens-specific output.",
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "factSources": {
+      "lifecycle": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "throwRatio": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "lenses": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+      "lensProfiles": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+    },
+    "lenses": [
+      "epson-eb-l1505uh-elplm15",
+      "epson-eb-l1505uh-elplu03",
+      "epson-eb-l1505uh-elplu03s",
+      "epson-eb-l1505uh-elplu04",
+      "epson-eb-l1505uh-elplw06",
+      "epson-eb-l1505uh-elplw08",
+      "epson-eb-l1505uh-elplm10",
+      "epson-eb-l1505uh-elplm11",
+      "epson-eb-l1505uh-elpll08"
+    ],
+    "lensProfiles": {
+      "epson-eb-l1505uh-elplm15": {
+        "lumens": 12000,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplu03": {
+        "lumens": 10400,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplu03s": {
+        "lumens": 10400,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplu04": {
+        "lumens": 11400,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplw06": {
+        "lumens": 11500,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplw08": {
+        "lumens": 11800,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplm10": {
+        "lumens": 11900,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elplm11": {
+        "lumens": 11400,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      },
+      "epson-eb-l1505uh-elpll08": {
+        "lumens": 11400,
+        "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=7"
+      }
+    }
+  },
+  {
+    "id": "panasonic-pt-rs20k",
+    "brand": "Panasonic",
+    "model": "PT-RS20K",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT_RQ22K_RZ21K_S_12P_ctlg_Eng_PC_2.pdf#page=6",
+    "kind": "projector",
+    "resolution": [
+      1400,
+      1050
+    ],
+    "lumens": 20000,
+    "lumensBasis": "ISO 21118",
+    "notesEn": "Native 4:3 only. The ET-D75LE8 profile stops at 600 inches. Mirror lenses using a separate L1 reference are excluded.",
+    "throwRange": [
+      1.8,
+      2.61
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+      "throwRatio": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+      "lenses": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48"
+    },
+    "lenses": [
+      "panasonic-pt-rs20k-et-d75le20",
+      "panasonic-pt-rs20k-et-d75le6",
+      "panasonic-pt-rs20k-et-d75le10",
+      "panasonic-pt-rs20k-et-d75le30",
+      "panasonic-pt-rs20k-et-d75le40",
+      "panasonic-pt-rs20k-et-d75le8",
+      "panasonic-pt-rs20k-et-d75le50"
+    ]
+  },
+  {
+    "id": "absen-pl2-5-pro-v10-500-500-mm-7680-hz",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL2.5 Pro V10 · 500 × 500 mm · 7680 Hz",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=3",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "resolution": [
+      200,
+      200
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 170,
+    "averagePower": 57.5,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.088
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=3",
+    "weight": 8.8,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "Absen North America, V20221215, p. 3. Published power tolerance ±15%. Average and maximum cabinet power calculated from 230 and 680 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl2-5-pro-v10-500-500-mm-3840-hz",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL2.5 Pro V10 · 500 × 500 mm · 3840 Hz",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "resolution": [
+      200,
+      200
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 170,
+    "averagePower": 57.5,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.088
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=4",
+    "refreshRate": 3840,
+    "scanRatio": "1/20",
+    "notesEn": "Absen North America, V20221215, p. 4. Published power tolerance ±15%. Pages 4 and 5 give different weights for the same scan and refresh settings. Confirm the build before using a mass figure. Average and maximum cabinet power calculated from 230 and 680 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl3-9-pro-v10-500-500-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL3.9 Pro V10 · 500 × 500 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=8",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      128
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 4500,
+    "power": 170,
+    "averagePower": 57.5,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      0.5,
+      0.088
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=8",
+    "weight": 8.4,
+    "refreshRate": 3840,
+    "scanRatio": "1/8",
+    "notesEn": "Absen North America, V20221201, p. 8. Published power tolerance ±15%. Average and maximum cabinet power calculated from 230 and 680 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl3-9-pro-xl-v10-500-1000-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL3.9 Pro XL V10 · 500 × 1000 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=9",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 4500,
+    "power": 340,
+    "averagePower": 115,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      1.0,
+      0.088
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=9",
+    "weight": 13.7,
+    "refreshRate": 3840,
+    "scanRatio": "1/8",
+    "notesEn": "Absen North America, V20221201, p. 9. Published power tolerance ±15%. Average and maximum cabinet power calculated from 230 and 680 W/m² over 0.5 m²."
+  },
+  {
+    "id": "absen-pl2-5-pro-v2-500-500-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL2.5 Pro V2 · 500 × 500 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=3",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "resolution": [
+      200,
+      200
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 170,
+    "averagePower": 57.5,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=3",
+    "weight": 7.8,
+    "refreshRate": 7680,
+    "scanRatio": "1/20",
+    "notesEn": "Absen North America, V20241206, p. 3. Published power tolerance ±15%. Average and maximum cabinet power calculated from 230 and 680 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl2-9-pro-v2-500-500-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL2.9 Pro V2 · 500 × 500 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=9",
+    "checked": "2026-12-29",
+    "pitch": 2.97,
+    "resolution": [
+      168,
+      168
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 3000,
+    "power": 152.5,
+    "averagePower": 51,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=9",
+    "weight": 8,
+    "refreshRate": 7680,
+    "scanRatio": "1/14",
+    "notesEn": "Absen North America, V20240914, p. 9. Published power tolerance ±15%. Average and maximum cabinet power calculated from 204 and 610 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl3-9-pro-v2-500-500-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL3.9 Pro V2 · 500 × 500 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=14",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      128
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 4500,
+    "power": 200,
+    "averagePower": 66.75,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=14",
+    "weight": 8,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "Absen North America, V20240517, p. 14. Published power tolerance ±15%. Average and maximum cabinet power calculated from 267 and 800 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl2-9-pro-v2-500-1000-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL2.9 Pro V2 · 500 × 1000 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=8",
+    "checked": "2026-12-29",
+    "pitch": 2.97,
+    "resolution": [
+      168,
+      336
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 3000,
+    "power": 305,
+    "averagePower": 102,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      1.0,
+      0.078
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=8",
+    "weight": 13,
+    "refreshRate": 7680,
+    "scanRatio": "1/14",
+    "notesEn": "Absen North America, V20240914, p. 8. Published power tolerance ±15%. Average and maximum cabinet power calculated from 204 and 610 W/m² over 0.5 m²."
+  },
+  {
+    "id": "absen-pl3-9-pro-v2-500-1000-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL3.9 Pro V2 · 500 × 1000 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=15",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 4500,
+    "power": 400,
+    "averagePower": 133.5,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      1.0,
+      0.078
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=15",
+    "weight": 13,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "Absen North America, V20240517, p. 15. Published power tolerance ±15%. Average and maximum cabinet power calculated from 267 and 800 W/m² over 0.5 m²."
+  },
+  {
+    "id": "infiled-il-rss-orgx3-91mk2-esp-aav1-0",
+    "kind": "led",
+    "brand": "INFiLED",
+    "model": "IL-RSS-ORGX3.91mk2 ESP-AAV1.0",
+    "url": "https://www.infiled.com/products-infiled/il-rss-orgx3-9-mk2/",
+    "checked": "2026-12-29",
+    "pitch": 3.91,
+    "resolution": [
+      128,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 5000,
+    "power": 300,
+    "averagePower": 100,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "weight": 13.5,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "GXmk2 ESP-AAV1.0. Power is per panel. Cabinet depth is not specified."
+  },
+  {
+    "id": "infiled-il-rss-irdb1-95mk2-vss-env1-0",
+    "kind": "led",
+    "brand": "INFiLED",
+    "model": "IL-RSS-IRDB1.95mk2 VSS-ENV1.0",
+    "url": "https://www.infiled.com/products-infiled/il-rss-irdb1-95mk2-vss_/",
+    "checked": "2026-12-29",
+    "pitch": 1.95,
+    "resolution": [
+      256,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1200,
+    "power": 165,
+    "averagePower": 55,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "weight": 8.7,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "Studio series APAC version VSS-ENV1.0. Power is per panel. Cabinet depth is not specified."
+  },
+  {
+    "id": "phocea-media-gemini-p1-9-indoor-500-500-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P1.9 Indoor · 500 × 500 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 1.953125,
+    "resolution": [
+      256,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1000,
+    "power": 150,
+    "averagePower": 50,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "nitsRange": [
+      700,
+      1000
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=6",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 7.6,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 6. IP30. Resolution derived from a 2 × 2 array of 250 mm square modules with 128 × 128 pixels each. The listed brightness is the upper end of the published range. The nominal 1.9 mm pitch is represented by 250/128 mm for layout. Average and maximum cabinet power calculated from 200 and 600 W/m² over 0.25 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p2-6-indoor-500-500-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P2.6 Indoor · 500 × 500 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 2.6,
+    "resolution": [
+      192,
+      192
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1000,
+    "power": 150,
+    "averagePower": 50,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "nitsRange": [
+      700,
+      1000
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=6",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 7.6,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 6. IP30. Resolution derived from a 2 × 2 array of 250 mm square modules with 96 × 96 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 200 and 600 W/m² over 0.25 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p2-976-outdoor-500-500-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P2.976 Outdoor · 500 × 500 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 2.976,
+    "resolution": [
+      168,
+      168
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 3500,
+    "power": 187.5,
+    "averagePower": 75,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      3000,
+      3500
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 8,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 2 array of 250 mm square modules with 84 × 84 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.25 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p2-976-outdoor-500-1000-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P2.976 Outdoor · 500 × 1000 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 2.976,
+    "resolution": [
+      168,
+      336
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 3500,
+    "power": 375,
+    "averagePower": 150,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      3000,
+      3500
+    ],
+    "size": [
+      0.5,
+      1.0,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 12.9,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 4 array of 250 mm square modules with 84 × 84 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.5 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p3-9-outdoor-500-500-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P3.9 Outdoor · 500 × 500 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      128
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 5500,
+    "power": 187.5,
+    "averagePower": 75,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      4000,
+      5500
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 8,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 2 array of 250 mm square modules with 64 × 64 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.25 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p3-9-outdoor-500-1000-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P3.9 Outdoor · 500 × 1000 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 5500,
+    "power": 375,
+    "averagePower": 150,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      4000,
+      5500
+    ],
+    "size": [
+      0.5,
+      1.0,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 12.9,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 4 array of 250 mm square modules with 64 × 64 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.5 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p4-8-outdoor-500-500-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P4.8 Outdoor · 500 × 500 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 4.8,
+    "resolution": [
+      104,
+      104
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 5500,
+    "power": 187.5,
+    "averagePower": 75,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      4000,
+      5500
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 8,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 2 array of 250 mm square modules with 52 × 52 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.25 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p4-8-outdoor-500-1000-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P4.8 Outdoor · 500 × 1000 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 4.8,
+    "resolution": [
+      104,
+      208
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 5500,
+    "power": 375,
+    "averagePower": 150,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      4000,
+      5500
+    ],
+    "size": [
+      0.5,
+      1.0,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 12.9,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 4 array of 250 mm square modules with 52 × 52 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.5 m²."
+  },
+  {
+    "id": "roe-visual-diamond-dm2-6",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Diamond DM2.6",
+    "url": "https://www.roevisual.com/uploads/assets/uploads/diamond-brochure-jun.-30-2023-duplicate-duplicate.pdf#page=5",
+    "checked": "2026-12-29",
+    "pitch": 2.6,
+    "resolution": [
+      192,
+      192
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 180,
+    "averagePower": 90,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.08
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/assets/uploads/diamond-brochure-jun.-30-2023-duplicate-duplicate.pdf#page=5",
+    "weight": 5.76,
+    "refreshRate": 3840,
+    "scanRatio": "1/16",
+    "notesEn": "Diamond Series, June 2023, p. 5. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-diamond-dm3-9",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Diamond DM3.9",
+    "url": "https://www.roevisual.com/uploads/assets/uploads/diamond-brochure-jun.-30-2023-duplicate-duplicate.pdf#page=5",
+    "checked": "2026-12-29",
+    "pitch": 3.906,
+    "resolution": [
+      128,
+      128
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 150,
+    "averagePower": 80,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.08
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/assets/uploads/diamond-brochure-jun.-30-2023-duplicate-duplicate.pdf#page=5",
+    "weight": 5.76,
+    "refreshRate": 3840,
+    "scanRatio": "1/16",
+    "notesEn": "Diamond Series, June 2023, p. 5. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-black-marble-bm5-pc-matte",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Black Marble BM5-PC-Matte",
+    "url": "https://www.roevisual.com/en/products/black-marble-bm5",
+    "checked": "2026-12-29",
+    "pitch": 5.7692,
+    "resolution": [
+      104,
+      104
+    ],
+    "panelSize": [
+      0.6,
+      0.6
+    ],
+    "nits": 2000,
+    "power": 270,
+    "averagePower": 135,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.6,
+      0.6,
+      0.103
+    ],
+    "geometrySource": "https://www.roevisual.com/en/products/black-marble-bm5",
+    "weight": 13.5,
+    "refreshRate": 3840,
+    "scanRatio": "1/4",
+    "notesEn": "Floor panel. Use the specified surface finish. No structural loading is inferred from panel weight. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-black-marble-bm5-glass",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Black Marble BM5-Glass",
+    "url": "https://www.roevisual.com/en/products/black-marble-bm5",
+    "checked": "2026-12-29",
+    "pitch": 5.7692,
+    "resolution": [
+      104,
+      104
+    ],
+    "panelSize": [
+      0.6,
+      0.6
+    ],
+    "nits": 800,
+    "power": 270,
+    "averagePower": 135,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.6,
+      0.6,
+      0.11
+    ],
+    "geometrySource": "https://www.roevisual.com/en/products/black-marble-bm5",
+    "weight": 18.3,
+    "refreshRate": 3840,
+    "scanRatio": "1/4",
+    "notesEn": "Floor panel. Use the specified surface finish. No structural loading is inferred from panel weight. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-ruby-rb1-5f",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Ruby RB1.5F",
+    "url": "https://www.roevisual.com/ruby",
+    "checked": "2026-12-29",
+    "pitch": 1.56,
+    "resolution": [
+      320,
+      320
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 140,
+    "averagePower": 70,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.073
+    ],
+    "geometrySource": "https://www.roevisual.com/ruby",
+    "weight": 8.16,
+    "refreshRate": 7680,
+    "scanRatio": "1/10",
+    "notesEn": "F version. Values follow the online comparison table. Earlier sheets list different electrical ratings. Verify the panel revision before power planning. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-ruby-rb1-9f",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Ruby RB1.9F",
+    "url": "https://www.roevisual.com/ruby",
+    "checked": "2026-12-29",
+    "pitch": 1.95,
+    "resolution": [
+      256,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 140,
+    "averagePower": 70,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.073
+    ],
+    "geometrySource": "https://www.roevisual.com/ruby",
+    "weight": 8.3,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "F version. Values follow the online comparison table. Earlier sheets list different electrical ratings. Verify the panel revision before power planning. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-topaz-1-9",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Topaz 1.9",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Topaz/topaz-series-brochure-mar-14-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 1.95,
+    "resolution": [
+      256,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 160,
+    "averagePower": 80,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.073
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Topaz/topaz-series-brochure-mar-14-2024.pdf#page=6",
+    "weight": 8.3,
+    "refreshRate": 7680,
+    "scanRatio": "1/16",
+    "notesEn": "Flat common-anode tile, March 2024, p. 6. Excludes TP-C. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-v8",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish V8",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 8.928571,
+    "resolution": [
+      112,
+      56
+    ],
+    "panelSize": [
+      1.0,
+      0.5
+    ],
+    "nits": 2500,
+    "power": 320,
+    "averagePower": 160,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      1.0,
+      0.5,
+      0.1007
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "weight": 6.5,
+    "refreshRate": 6576,
+    "scanRatio": "1/4",
+    "notesEn": "December 2022 specification. Nominal 8.9 mm pitch represented by 1000/112 mm for layout. Depth includes the power box. Panel body alone is 35 mm. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-v8s",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish V8S",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 8.928571,
+    "resolution": [
+      112,
+      112
+    ],
+    "panelSize": [
+      1.0,
+      1.0
+    ],
+    "nits": 3500,
+    "power": 440,
+    "averagePower": 220,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      1.0,
+      1.0,
+      0.067
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "weight": 9.4,
+    "refreshRate": 3840,
+    "scanRatio": "1/4",
+    "notesEn": "December 2022 specification. Nominal 8.9 mm pitch represented by 1000/112 mm for layout. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-v8t",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish V8T",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 8.928571,
+    "resolution": [
+      112,
+      112
+    ],
+    "panelSize": [
+      1.0,
+      1.0
+    ],
+    "nits": 4000,
+    "power": 480,
+    "averagePower": 240,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      1.0,
+      1.0,
+      0.095
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "weight": 18,
+    "refreshRate": 3840,
+    "scanRatio": "1/4",
+    "notesEn": "December 2022 specification. Nominal 8.9 mm pitch represented by 1000/112 mm for layout. Full panel only. Check the revision for weight as another sheet lists 16.5 kg. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-st-v4st",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish ST V4ST",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20ST/vanish-st-brochure-june-18_-2025.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 4.62963,
+    "resolution": [
+      216,
+      216
+    ],
+    "panelSize": [
+      1.0,
+      1.0
+    ],
+    "nits": 5000,
+    "power": 700,
+    "averagePower": 350,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      1.0,
+      1.0,
+      0.116
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20ST/vanish-st-brochure-june-18_-2025.pdf#page=6",
+    "weight": 27.5,
+    "refreshRate": 7680,
+    "notesEn": "June 2025, p. 6. Nominal 4.6 mm pitch represented by 1000/216 mm. Depth excludes the support frame. Weight excludes the ladder. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-air-rental-indoor",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish Air Rental Indoor",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20Air%20Rental/vanish-air-rental-brochure-preview-mar_-12_-2026.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 6.94,
+    "resolution": [
+      144,
+      144
+    ],
+    "panelSize": [
+      1.0,
+      1.0
+    ],
+    "nits": 4000,
+    "power": 650,
+    "averagePower": 325,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      1.0,
+      1.0,
+      0.079
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20Air%20Rental/vanish-air-rental-brochure-preview-mar_-12_-2026.pdf#page=6",
+    "weight": 8.5,
+    "refreshRate": 7680,
+    "scanRatio": "1/6",
+    "notesEn": "March 2026, p. 6. Values use the power row explicitly labelled in watts. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-air-rental-outdoor",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish Air Rental Outdoor",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20Air%20Rental/vanish-air-rental-brochure-preview-mar_-12_-2026.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 6.94,
+    "resolution": [
+      144,
+      144
+    ],
+    "panelSize": [
+      1.0,
+      1.0
+    ],
+    "nits": 4000,
+    "power": 650,
+    "averagePower": 325,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      1.0,
+      1.0,
+      0.079
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20Air%20Rental/vanish-air-rental-brochure-preview-mar_-12_-2026.pdf#page=6",
+    "weight": 11.8,
+    "refreshRate": 7680,
+    "scanRatio": "1/6",
+    "notesEn": "March 2026, p. 6. Values use the power row explicitly labelled in watts. Brightness is the calibrated maximum. Power is per panel."
   }
 ]
