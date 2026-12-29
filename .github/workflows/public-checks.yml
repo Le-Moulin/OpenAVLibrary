@@ -15,3 +15,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 tools/verify-public.py
+      - run: python3 tools/verify-public.py --urllib-default

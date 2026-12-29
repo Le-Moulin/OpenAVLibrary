@@ -22,7 +22,7 @@ DOMAINS = {
 DOMAINS.update({
     "Appotronics": ("appotronics.com", "appotronicsusa.com"),
     "BenQ": ("benq.com",),
-    "Epson": DOMAINS["Epson"] + ("epson.co.uk", "epson.co.kr"),
+    "Epson": DOMAINS["Epson"] + ("epson.co.uk", "epson.co.kr", "epson.eu"),
     "Fujifilm": ("fujifilm.com",),
     "Optoma": ("optoma.co.uk", "optoma.com", "optoma.com.cn"),
     "Ricoh": ("ricoh.co.jp",),

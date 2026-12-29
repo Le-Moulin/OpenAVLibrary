@@ -1,5 +1,5 @@
 import {matchesProjector,technicalLine,technologyControls} from './projector-filters.mjs'
-import {photoTools,gallery,savedPhotos,showPhotos,localPhoto} from './product-photos.mjs'
+import {photoTools,hasPreview,gallery,savedPhotos,showPhotos,localPhoto} from './product-photos.mjs'
 import {controlReference} from './control-reference.mjs'
 import {assistantButton,ask} from './assistant.mjs'
 import {openEquipment} from './equipment-picker.mjs'
@@ -194,6 +194,10 @@ function projectorFilters(){
     '<label class="only-photos"><input type="checkbox" name="calcOnly" id="has-optics">'+l('calculable')+'</label>'+
     '<label class="only-photos"><input type="checkbox" name="photos">'+l('withPhotos')+'</label>'+
     '<button type="reset" class="quiet-link">'+l('clearFilters')+'</button>'
+  if(!filterForm.dataset.lang&&new URLSearchParams(location.search).get('photos')==='1'){
+    filterForm.elements.photos.checked=true
+    $('#projector-filters').open=true
+  }
   for(const [k,v] of Object.entries(previous)){
     const el=filterForm.elements[k]
     if(el.type==='checkbox')el.checked=true
@@ -255,7 +259,7 @@ function equipmentTable(items){
       const tech=technicalLine(row,lang)
       const photo=gallery(row)
       const picture=photo&&row.kind==='projector'?'<a class="gallery-link" target="_blank" rel="noopener noreferrer" href="'+clean(photo)+'" title="'+l('projectorPhotos')+'" aria-label="'+l('projectorPhotos')+' · '+clean(row.model)+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m5 18 5-4 3 2 4-5 4 5"/></svg></a>':''
-      return '<tr><td>'+clean(row.brand)+'</td><td>'+localPhoto(row,photoKeys.has(row.id))+internal('detail',row.id,row.model,'model')+picture+(tech?'<small class="tech">'+clean(tech)+'</small>':'')+(row.inventoryOnly?'<small class="identity-tag">'+l('basicRecord')+'</small>':'')+(row.resolution?'<small class="mobile-raster'+(family==='all'?' show-raster':'')+'">'+clean(outputs(row).map(r=>[r.join('×'),row.kind==='projector'&&raster(r).name].filter(Boolean).join(' ')).join(' / '))+'</small>':'')+'</td>'+
+      return '<tr><td>'+clean(row.brand)+'</td><td>'+localPhoto(row,photoKeys.has(row.id),lang)+internal('detail',row.id,row.model,'model')+picture+(tech?'<small class="tech">'+clean(tech)+'</small>':'')+(row.inventoryOnly?'<small class="identity-tag">'+l('basicRecord')+'</small>':'')+(row.resolution?'<small class="mobile-raster'+(family==='all'?' show-raster':'')+'">'+clean(outputs(row).map(r=>[r.join('×'),row.kind==='projector'&&raster(r).name].filter(Boolean).join(' ')).join(' / '))+'</small>':'')+'</td>'+
         cols.map((k,i)=>'<td class="v'+i+'">'+cell(row,k)+'</td>').join('')+
         '<td class="ref">'+(source?'<a rel="noopener noreferrer" target="_blank" title="'+clean(short+' · '+row.checked)+'" href="'+clean(source)+'" aria-label="'+clean(l('reference')+' '+nameOf(row))+'">'+clean(row.checked)+' <span>↗</span></a>':'—')+'</td></tr>'
     }).join('')+'</tbody></table>'
@@ -280,7 +284,7 @@ function renderResults() {
   $('#inventory-title').textContent=state.family==='all'?l('total'):labelFor(state.family)
   const filtered = rows.filter((item) => {
     if(active&&(item.kind!=='projector'||!matchesProjector(item,options,byId)))return false
-    if(options.photos&&!gallery(item)&&!photoKeys.has(item.id))return false
+    if(options.photos&&!hasPreview(item,photoKeys))return false
     if(options.calcOnly&&item.inventoryOnly)return false
     if($('#has-model').checked && !hasPlanningModel(item))return false
     if($('#has-external-model').checked && !item.modelFiles?.length)return false
@@ -307,7 +311,7 @@ function renderResults() {
   $('#results').innerHTML = loadStatus === 'loadError' ? empty('loadError', true) : loadStatus !== 'ready' ? '' :
     !filtered.length ? empty('noResults') :
       equipmentTable(filtered.slice(0,state.limit))
-  if(photoKeys.size)showPhotos($("#results"))
+  showPhotos($("#results"))
 }
 
 function archiveLink(url) {

@@ -134,7 +134,7 @@ function zoom(item){
   return '<span class="track" aria-label="Zoom '+pct(item.zoomPosition)+'" title="Zoom '+pct(item.zoomPosition)+'"><i style="left:'+Math.max(0,Math.min(100,item.zoomPosition*100))+'%"></i></span>'
 }
 function identity(item){
-  return localPhoto(item.body,item.photo)+esc(item.projectorName)+'<small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small>'+
+  return localPhoto(item.body,item.photo,lang)+esc(item.projectorName)+'<small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small>'+
    (gallery(item.body)?'<a class="quiet-link maker" target="_blank" rel="noopener noreferrer" href="'+esc(gallery(item.body))+'">'+shared('projectorPhotos',lang)+' ↗</a>':'')
 }
 function comparison(items){
@@ -274,7 +274,7 @@ function start(db){
   function row(item,index){
     const selected=choices.some(i=>key(i)===key(item))
     const action=selected?labels.remove:labels.add
-    return '<div class="data"><div>'+calculator(item,esc(item.projectorName))+'<small>'+esc(technicalLine(byId.get(item.projectorId),lang))+'</small><small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small></div>'+
+    return '<div class="data"><div>'+localPhoto(byId.get(item.projectorId),db.photos.has(item.projectorId),lang)+calculator(item,esc(item.projectorName))+'<small>'+esc(technicalLine(byId.get(item.projectorId),lang))+'</small><small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small></div>'+
       '<div>'+range(item.distanceRange,'m')+zoom(item)+'</div><div>'+(item.resolution?.join(' × ')||'—')+
       '<small>'+labels.shift+' · '+(item.shift==='fit'?'✓':labels.unknown)+'</small></div><div><strong>'+fmt(item.lux,'lx')+
       '</strong><small>'+fmt(item.publishedFlux,'lm')+'</small></div><button class="chip" data-item="'+index+'" aria-pressed="'+selected+'" title="'+action+
@@ -342,8 +342,9 @@ function start(db){
     $('output').hidden=false
     $('share').disabled=false
     showCompare(options)
-    if(db.photos.size)showPhotos($('compare'))
+    showPhotos($('compare'))
     showResults(results)
+    showPhotos($('rows'))
     const params=new URL(results.searchUrl).searchParams
     for(const k of ['sourceType','matrixType'])if(fields[k].value)params.set(k,fields[k].value)
     for(const choice of choices)params.append('pick',key(choice))

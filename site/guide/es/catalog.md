@@ -15,6 +15,8 @@ Filtra por fuente de luz, matriz, resolución de salida, formato, flujo y peso. 
 
 El icono de foto abre la página del fabricante, a veces común a una serie. Tu foto se guarda en este navegador y aparece en el catálogo y en la comparativa. Puedes quitarla en la ficha.
 
+[Ver modelos con foto](./index.html?photos=1). Las fotos públicas con créditos se cargan desde Wikimedia, que recibe tu dirección IP. Tu foto local tiene prioridad.
+
 ## Lee la ficha {#record}
 
 Selecciona **Con datos de proyección** para ocultar las fichas parciales. Admiten correcciones y enlazan al fabricante. No intervienen en el cálculo. Un modelo descatalogado puede seguir en alquiler.

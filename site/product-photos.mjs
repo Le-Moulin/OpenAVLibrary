@@ -1,8 +1,10 @@
-// Local photographs stay in the user's browser. No network or catalogue writes.
+// Local photographs stay in the user's browser. Public images use separately reviewed hosts.
+import {photoMarkup,loadPublicPhotos,publicPhotos} from './public-photos.mjs'
 import {photoPages} from './manufacturer-photos.mjs'
 import {localString} from './locale.mjs'
 import {t} from './i18n.js'
 
+export const hasPreview=(item,keys)=>keys.has(item.id)||Object.hasOwn(publicPhotos,item.id)
 export const gallery=item=>item?.photoPage||photoPages[item?.id]||null
 let database
 function db(){
@@ -28,6 +30,7 @@ export async function savedPhotos(){
  try{return new Set(await command('getAllKeys'))}catch{return new Set()}
 }
 export async function showPhotos(parent=document){
+ loadPublicPhotos(parent)
  for(const photo of parent.querySelectorAll('img[data-local-photo]')){
   if(photo.dataset.bound)continue
   photo.dataset.bound='1'
@@ -40,7 +43,8 @@ export async function showPhotos(parent=document){
   }catch{photo.hidden=true}
  }
 }
-export function localPhoto(item,hasPhoto){
+export function localPhoto(item,hasPhoto,lang='en'){
+ if(!hasPhoto)return photoMarkup(item,lang)
  return hasPhoto&&/^[a-z0-9-]+$/.test(item.id)?'<img data-local-photo="'+item.id+'" class="local-product" alt="">':''
 }
 export function photoTools(container,item,lang,keys){
@@ -58,7 +62,12 @@ export function photoTools(container,item,lang,keys){
  const refresh=()=>{
    const has=keys.has(item.id)
    box.replaceChildren()
-   box.hidden=remove.hidden=!has
+   remove.hidden=!has
+   box.hidden=!has&&!Object.hasOwn(publicPhotos,item.id)
+   if(!has&&!box.hidden){
+     box.innerHTML=photoMarkup(item,lang,true)
+     loadPublicPhotos(box)
+   }
    if(has){
      const img=document.createElement('img')
      img.alt=item.brand+' '+item.model

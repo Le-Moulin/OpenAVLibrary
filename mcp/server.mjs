@@ -158,7 +158,7 @@ function asToolResult(data) {
 /** Accepts one decoded MCP request. Returns a JSON-RPC response, or undefined for a notification. */
 export function createMcpHandler({
   hardware, optics, systems = [], inventory = [], pjlink, accessories = [], catalogue = createCatalogTools({ hardware, optics, accessories, inventory, pjlink }),
-  requireInitialization = true, version = '0.8.1-dev'
+  requireInitialization = true, version = '0.8.1'
 }) {
   const source = catalogue.resources
   const draftSource = {...source,hardware:source.hardware.concat(source.inventory || [])}

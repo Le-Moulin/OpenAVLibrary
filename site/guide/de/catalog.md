@@ -15,6 +15,8 @@ Die Filter kombinieren Lichtquelle, Bildchip, Ausgabeauflösung, Format, Lichtst
 
 Das Fotosymbol öffnet die Herstellerseite, teilweise für eine ganze Serie. Eigene Fotos bleiben in diesem Browser und erscheinen im Katalog und im Vergleich. Im Eintrag können Sie das Foto entfernen.
 
+[Modelle mit Foto anzeigen](./index.html?photos=1). Öffentliche Bilder mit Quellenangabe werden von Wikimedia geladen. Dabei wird Ihre IP-Adresse übertragen. Ihr lokales Foto hat Vorrang.
+
 ## Eintrag lesen {#record}
 
 Mit **Mit Projektionsdaten** lassen sich Teilprofile ausblenden. Sie enthalten einen Herstellerlink und können ergänzt werden. Für Berechnungen sind sie gesperrt. Eingestellte Modelle können im Verleih bleiben.

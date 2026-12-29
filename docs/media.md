@@ -48,6 +48,17 @@ Link directly to the official product page when rights are unknown. No hotlink p
 
 Before publishing, verify exact model, variant, face, ownership, licence, credit and permission for each of storage, display, modification and redistribution. Preserve a rights record and review withdrawals. A future media manifest should identify the revision, SHA-256, source, pixel dimensions, transformations, attribution and permitted uses. Store approved files separately on portable object storage such as R2 or S3. Keep restricted originals and grants private. Ship only redistributable assets in optional offline packs with attribution. Never include third-party media under the catalogue's blanket CC0 declaration.
 
+## Public previews
+
+The [preview registry](../site/public-photos.mjs) is distinct from the CC0 catalogue and the [manufacturer links](../site/manufacturer-photos.mjs). Only reviewed photographs may be displayed. Record the exact model, author, source, permission or licence, and approved image URLs. Do not treat a product page, a shared series photograph or a social preview as a grant. Do not bypass framing or access restrictions.
+
+The browser requests Wikimedia thumbnails directly with anonymous CORS and no referrer. The host still receives the visitor's network address. Both thumbnail hosts belong to Wikimedia. A failed request switches once to the other host. If neither works the preview is hidden. A personal image overrides the public version in the same browser. No pixels are copied into data releases, PDF exports or MCP responses.
+
+- Epson EB-U04 [front](https://commons.wikimedia.org/wiki/File:Epson_EB-U04-5357.jpg) and [three-quarter view](https://commons.wikimedia.org/wiki/File:Epson_EB-U04-5358.jpg) © Raimond Spekking / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons.
+- [Epson EX3280](https://commons.wikimedia.org/wiki/File:Epson_EX3280_Projector.jpg) © TaurusEmerald / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons.
+
+For a new manufacturer, verify written display permission and the allowed origin, check the exact variant, anonymous CORS, dimensions, redirects and attribution. Record any expiry or removal instructions. Mirroring requires separate copy and transformation rights where applicable. A withdrawn image must be removed from both URL choices and any cache under our control. Test the direct display, local override, recovery and missing-image cases before deployment.
+
 ## Field photographs
 
 Planned, with no public upload enabled yet. A field photo should explain something a studio shot cannot show, such as a fitted optic, connector clearance, rack depth or the scale of a cabinet. Keep a separate optional gallery per product and revision. Never substitute a field shot for a measured elevation or evidence of safe installation.
