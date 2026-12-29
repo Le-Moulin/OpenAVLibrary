@@ -32,3 +32,11 @@ Si la fuente original no responde, abre la copia con fecha cuando esté disponib
 ## Descarga los datos {#export}
 
 La descarga **JSON** de la barra lateral contiene la tabla principal de equipos. Los [accesorios](./data/accessories.json) y los [gráficos ópticos](./data/optics.json) tienen archivos separados. El [manifiesto de la versión](./data/manifest.json) registra la versión, el número de registros y las sumas de comprobación. Consulta [Datos y formatos](#data) para reutilizar los datos por identificador y [Contribuir](#contribute) para proponer correcciones con una fuente pública.
+
+## Descargar una ficha técnica {#sheet}
+
+Abre una referencia y elige **Ficha PDF**. El documento A4 contiene la versión del catálogo, la fecha de verificación, las especificaciones, los esquemas y los enlaces a las fuentes. Para un [objetivo intercambiable](#models/fitted), elígelo en la vista 3D. Vuelve al volumen del cuerpo para exportarlo sin objetivo.
+
+**Más formatos** ofrece el esquema SVG para maquetación, un CSV UTF-8 de campos y valores para hojas de cálculo y un JSON con el equipo, los identificadores relacionados, las fuentes y los datos ópticos disponibles. Los archivos se generan en el navegador. Los [lotes PDF por idioma](https://github.com/Le-Moulin/OpenAVLibrary/releases) muestran los proyectores de objetivo intercambiable sin el objetivo.
+
+Las medidas están en milímetros. Cada vista tiene su propia escala. Si falta la profundidad, solo se muestra la vista frontal. Sin dimensiones físicas del proyector u objetivo, el gráfico ilustra la distancia nominal para una imagen de 4 m de ancho. Verifica tu caso en la [calculadora](#calculator) y consulta los planos del fabricante para el montaje.

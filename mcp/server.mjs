@@ -107,7 +107,7 @@ function asToolResult(data) {
 /** Accepts one decoded MCP request. Returns a JSON-RPC response, or undefined for a notification. */
 export function createMcpHandler({
   hardware, optics, accessories = [], catalogue = createCatalogTools({ hardware, optics, accessories }),
-  requireInitialization = true, version = '0.4.0'
+  requireInitialization = true, version = '0.5.0'
 }) {
   const implementations = new Map([
     ['search_catalog', catalogue.search],

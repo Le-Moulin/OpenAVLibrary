@@ -1,0 +1,57 @@
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {exportData,pdfSheet,sheetPages,svgPlan,recordCSV,recordJSON} from '../site/sheet.mjs'
+import {measure} from '../site/vector.mjs'
+import {languages} from '../site/locale.mjs'
+import {fittedLenses} from '../site/planning.mjs'
+const read=name=>JSON.parse(readFileSync(new URL('../site/data/'+name+'.json',import.meta.url)))
+const rows=read('hardware').concat(read('accessories'))
+const db=new Map(rows.map(r=>[r.id,r]))
+const charts=read('optics'),archives=read('archives'),wording=read('wording'),version=read('manifest').version
+const make=(item,lang,lens)=>exportData(item,rows,charts,archives,lang,wording,lens,version)
+test('every equipment sheet fits A4, with all four languages and all fitted options',()=>{
+  for(const item of rows){
+    for(const [lang,lens] of [...languages.map(l=>[l]),...fittedLenses(item).map(id=>['en',db.get(id)])]){
+      const data=make(item,lang,lens)
+      const pages=sheetPages(data)
+      for(const page of pages){
+        for(const op of page){
+          assert.ok(op.x>=0&&op.y>=0&&op.x<595&&op.y<842,item.id)
+          if(op.type==='text'){
+            assert.ok(op.size>=7&&op.x+measure(op.value,op.size,op.bold)<=565,item.id+' '+op.value)
+            assert.doesNotMatch(op.value,/\b(NaN|undefined|Infinity)\b/)
+          }
+          if(op.type==='line')assert.ok(op.x2>=0&&op.x2<=595&&op.y2>=0&&op.y2<=842,item.id)
+        }
+      }
+      assert.ok(pages.flat().some(o=>o.href===item.url),item.id)
+    }
+  }
+})
+test('selected installation, linked sources and cross-reference offsets',()=>{
+  const item=db.get('epson-eb-pu2213b')
+  const d=make(item,'fr',db.get('epson-elplu03s'))
+  const raw=Buffer.from(pdfSheet(d)).toString('latin1')
+  assert.match(raw,/^%PDF-1.4/)
+  assert.match(raw,/552 mm/)
+  assert.match(raw,/11 300 lm/)
+  assert.match(raw,/web.archive.org/)
+  const offset=Number(raw.match(/startxref\n(\d+)/)[1])
+  assert.equal(raw.slice(offset,offset+4),'xref')
+  raw.slice(offset).split('\n').slice(3,3+Number(raw.slice(offset).split('\n')[1].split(' ')[1])-1)
+    .forEach((row,i)=>assert.ok(raw.slice(Number(row.slice(0,10))).startsWith(i+1+' 0 obj')))
+  assert.equal(JSON.parse(recordJSON(d)).fittedLens.id,'epson-elplu03s')
+  assert.match(svgPlan(d),/ELPLU03S/)
+  assert.equal(make(item,'en',db.get('epson-elplm15-pq')).lens,undefined)
+})
+test('missing dimensions, partial drawings and safe spreadsheet cells',()=>{
+  const lens=make(db.get('epson-elplu03s'),'fr')
+  assert.match(svgPlan(lens),/Cotes physiques absentes/)
+  const partial=make(rows.find(r=>r.panelSize&&!r.size),'en')
+  assert.match(svgPlan(partial),/Depth unknown/)
+  partial.item={...partial.item,model:'=1+1',notes:'one "quote"'}
+  assert.ok(recordCSV(partial).includes('"\'=1+1"'))
+  assert.ok(recordCSV(partial).includes('"one ""quote"""'))
+  assert.equal(JSON.parse(recordJSON(partial)).equipment.model,'=1+1')
+})

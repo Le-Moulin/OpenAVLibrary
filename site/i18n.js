@@ -1,6 +1,9 @@
 import {localString} from './locale.mjs'
 
 export const labels = {
+  pdfSheet:['Fiche PDF','PDF sheet','Ficha PDF','PDF-Datenblatt'],
+  otherExports:['Autres exports','More exports','Más formatos','Weitere Formate'],
+  planSVG:['Schéma SVG','SVG diagram','Esquema SVG','SVG-Zeichnung'],
   navigation: ['Navigation principale', 'Main navigation', 'Navegación principal', 'Hauptnavigation'],
   siteDescription: ['Catalogue de matériel audiovisuel ouvert, compatibilités optiques, accessoires d’accroche et calculateur de projection.', 'Open audiovisual equipment, lens compatibility, rigging accessories and a projection calculator.', 'Catálogo abierto de equipos audiovisuales, compatibilidad de ópticas, accesorios de montaje y calculadora de proyección.', 'Offener Katalog für AV-Geräte, kompatible Objektive, Montagezubehör und Projektionsrechner.'],
   elevation: ['Élévation', 'Elevation', 'Alzado', 'Aufriss'], planView: ['Vue en plan', 'Plan view', 'Planta', 'Grundriss'],

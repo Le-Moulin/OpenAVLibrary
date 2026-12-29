@@ -32,3 +32,11 @@ Falls die Originalquelle ausfällt, öffnen Sie den datierten Archivlink, sofern
 ## Daten herunterladen {#export}
 
 Der Download **JSON** in der Seitenleiste enthält die Haupttabelle der Geräte. [Zubehör](./data/accessories.json) und [optische Diagramme](./data/optics.json) stehen in separaten Dateien. Das [Versionsmanifest](./data/manifest.json) enthält den Datenstand, die Anzahl der Einträge und Prüfsummen. Unter [Daten und Formate](#data) erfahren Sie, wie Sie Einträge anhand ihrer Kennung weiterverwenden. Unter [Mitwirken](#contribute) können Sie Korrekturen mit einer öffentlichen Quelle vorschlagen.
+
+## Datenblatt herunterladen {#sheet}
+
+Öffnen Sie einen Eintrag und wählen Sie **PDF-Datenblatt**. Die A4-Datei enthält Katalogversion, Prüfdatum, technische Daten, Skizzen und verlinkte Quellen. Wählen Sie ein [Wechselobjektiv](#models/fitted) zuerst in der 3D-Ansicht aus. Wechseln Sie zur Gehäusehülle, um nur das Gehäuse zu exportieren.
+
+**Weitere Formate** bietet eine SVG-Zeichnung, eine UTF-8-CSV mit Feldern und Werten für Tabellen sowie JSON mit Gerätedaten, zugehörigen IDs, Quellen und verfügbaren optischen Daten. Der Browser erzeugt die Dateien lokal. Die [PDF-Pakete je Sprache](https://github.com/Le-Moulin/OpenAVLibrary/releases) zeigen Wechselobjektivprojektoren ohne Objektiv.
+
+Alle Maße sind in Millimetern angegeben. Die Ansichten haben unterschiedliche Maßstäbe. Fehlt die Tiefe, erscheint nur die Vorderansicht. Fehlen die Geräteabmessungen, zeigt die Skizze den nominalen Projektionsabstand für 4 m Bildbreite. Prüfen Sie die tatsächliche Aufstellung im [Rechner](#calculator) und den Einbau anhand der Herstellerzeichnungen.

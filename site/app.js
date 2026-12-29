@@ -1,9 +1,10 @@
+import {detailFields,dimensions} from './record.mjs'
 import {hasPlanningModel} from './planning.mjs'
 import {ledWall} from './led-wall.mjs'
 import {snapshot} from './archives.mjs'
-let archiveIndex={}
+let archiveIndex={},catalogVersion=''
 import {raster,outputs,outputTerms,projectedPixels} from './pixels.mjs'
-import {localPreferences,apiRoot,languages,mountLanguage,withLanguage} from './locale.mjs'
+import {localString,localPreferences,apiRoot,languages,mountLanguage,withLanguage} from './locale.mjs'
 import { envelopeFor, mountEnvelope } from './envelope.mjs'
 import { equipmentTerm,t } from './i18n.js'
 import { evaluate, chartFor, solveZoom, pivotProjection } from './optics.mjs'
@@ -48,30 +49,11 @@ const internal = (kind, id, label, klass = 'text-link') =>
 const metric = (name, value) => '<div><dt>' + l(name) + '</dt><dd>' +
   (value === undefined || value === null || value === '' ? '<span class="unknown">' + l('unlisted') + '</span>' : clean(value)) + '</dd></div>'
 const specs = (entries) => '<dl class="specs">' + entries.map(([name, value]) => metric(name, value)).join('') + '</dl>'
-function dimensions(pair, label=true){
-  if(!pair)return null
-  return [label&&raster(pair)?.name,pair.join(' × ')+' px'].filter(Boolean).join(' · ')
-}
 const pixelLink=()=>'<a class="quiet-link" href="./docs.html?lang='+lang+'#calculator/pixels">'+l('pixelHelp')+' ↗</a>'
-function pixelSpecs(item){
-  const r=raster(item.resolution)
-  if(!r)return []
-  return [
-    [item.kind==='led'?'panelRaster':'resolution', dimensions(item.resolution,item.kind!=='led')],
-    ['pixelAspect',r.aspect],['pixelCount',n(r.pixels)+' · '+unit(r.pixels/1e6,'MP')],
-    ...outputs(item).slice(1).map(pair=>['alternate',dimensions(pair)]),
-    ...(item.kind==='projector'?[['matrixResolution',dimensions(item.matrixResolution)]]:[]),
-    ...(item.processingResolution?[['processing',dimensions(item.processingResolution)]]:[]),
-    ...(item.inputModes||[]).map(m=>['signal',dimensions(m.resolution)+' · '+unit(m.maxHz,'Hz')])
-  ]
-}
 const nameOf = (item) => item.brand + ' ' + item.model
 const labelFor = (id) => id === 'all' || familyList.includes(id) ? l(id) : id
 const marketHref = (row) => './market.html?lang=' + lang + (row ? '&id=' + encodeURIComponent(row.id) : '')
 const term = (value) => equipmentTerm(value,lang)
-const section = (value) => typeof value === 'string' ? term(value) : vec(value, 'mm', 1000)
-const localized = (value) => wording[lang]?.[value] ?? (lang !== 'fr' ? wording.en?.[value] : undefined) ?? value
-const voltage = (value) => Array.isArray(value) ? range(value, 'V') : finite(value) ? unit(value, 'V') : value
 const nominalFlux = (flux, basis) => finite(flux) ? unit(flux, 'lm') + (basis ? ' ' + term(basis) : '') : null
 
 function parseRoute() {
@@ -106,10 +88,11 @@ async function load() {
   loadStatus = 'loading'
   render()
   try {
-    const [responses, textData, savedSources] = await Promise.all([
+    const [responses, textData, savedSources, manifest] = await Promise.all([
       Promise.all(['hardware', 'optics', 'accessories'].map((file) => fetch('./data/' + file + '.json'))),
       fetch('./data/wording.json').then((r) => r.ok ? r.json() : {}).catch(() => ({})),
-      fetch('./data/archives.json').then(r=>r.ok?r.json():{}).catch(()=>({}))
+      fetch('./data/archives.json').then(r=>r.ok?r.json():{}).catch(()=>({})),
+      fetch('./data/manifest.json').then(r=>r.ok?r.json():{}).catch(()=>({}))
     ])
     if (responses.some((response) => !response.ok)) throw new Error('HTTP')
     const [hardware, optics, accessories] = await Promise.all(responses.map((response) => response.json()))
@@ -117,6 +100,7 @@ async function load() {
     rows = hardware.concat(accessories).filter((x) => x?.id && x?.brand && x?.model && familyList.includes(x.kind))
     charts = optics
     archiveIndex = savedSources||{}
+    catalogVersion = manifest?.version||''
     wording = textData
     byId = new Map(rows.map((item) => [item.id, item]))
     brands = [...new Set(rows.map((item) => item.brand))].sort(collators.en.compare)
@@ -267,12 +251,6 @@ function formatFixed(value) {
   return Array.isArray(value) ? vec(value, '%', 100) : finite(value) ? unit(value * 100, '%') : value
 }
 
-const dimensionBases = {
-  'overall with feet, lens excluded': 'dimensionsWithFeetNoLens',
-  'overall with feet': 'dimensionsWithFeet',
-  'body only': 'dimensionsBody',
-}
-
 let releaseEnvelope
 
 function renderDetail() {
@@ -286,34 +264,7 @@ function renderDetail() {
     return
   }
   const envelope = envelopeFor(item)
-  const main = item.kind === 'projector' ? [
-    ['flux', nominalFlux(item.lumens, item.lumensBasis)], ...pixelSpecs(item),
-    ['lightSource', term(item.lightSource)], ['displayTechnology', term(item.displayTechnology)], ['inputVoltage', voltage(item.inputVoltage)],
-    ...(!item.lenses?.length ? [['throwRange', range(item.throwRange)], ['throwDistance', range(item.throwDistance, 'm')],
-      ['diagonalRange', range(item.diagonalRange, l('inches'))]] : [])
-  ] : item.kind === 'lens' ? [
-    ['throwRange', range(item.throwRange)], ['throwDistance', range(item.throwDistance, 'm')],
-    ['diagonalRange', range(item.diagonalRange, l('inches'))], ['opticalZoom', unit(item.opticalZoom, '×')],
-  ] : item.kind === 'led' ? [
-    ...pixelSpecs(item), ['pitch', unit(item.pitch, 'mm')], ['nits', unit(item.nits, 'cd/m²')],
-    ['refreshRate', unit(item.refreshRate, 'Hz')], ['viewingAngle', vec(item.viewingAngle, '°')],
-    ['environment', term(item.environment)], ['inputVoltage', voltage(item.inputVoltage)]
-  ] : item.kind === 'truss' ? [['section', section(item.section)], ['tubeDiameter', unit(item.tubeDiameter * 1000, 'mm')]] : []
-  const isOptic = item.kind === 'lens' || (item.kind === 'projector' && !item.lenses?.length)
-  if (isOptic) main.push(['shiftH', range(item.shiftRange?.slice(0, 2), '%', 100)], ['shiftV', range(item.shiftRange?.slice(2, 4), '%', 100)])
-  if (isOptic && item.fixedShift !== undefined) main.push(['fixedShift', formatFixed(item.fixedShift)])
-  if (item.kind === 'projector' && item.opticalZoom) main.push(['opticalZoom', unit(item.opticalZoom, '×')])
-  if (item.kind === 'projector' || item.kind === 'led') {
-    const powerLabel=item.powerBasis==='typical'?'typicalPower':item.powerBasis==='maximum'||item.averagePower?'peakPower':'power'
-    main.push([powerLabel, unit(item.power, 'W')])
-  }
-  if (item.averagePower) main.push(['averagePower',unit(item.averagePower,'W')])
-  if (item.scanRatio) main.push(['scanRatio',item.scanRatio])
-  const other = [
-    ['size', vec(item.size, 'mm', 1000)], ...(item.kind === 'led' ? [['panelSize', vec(item.panelSize, 'mm', 1000)]] : []),
-    ['weight', unit(item.weight, 'kg')],
-    ...(item.dimensionBasis ? [['dimensionBasis', dimensionBases[item.dimensionBasis] ? l(dimensionBases[item.dimensionBasis]) : localized(item.dimensionBasis)]] : [])
-  ]
+  const {main,other}=detailFields(item,lang,wording)
   const attachments=item.kind==='accessory'?item.compatibleProjectors.map(id=>byId.get(id)).filter(Boolean):rows.filter(a=>a.compatibleProjectors?.includes(item.id))
   const frameInfo=(attachments.length||item.kind==='accessory')?'<div class="panel"><h2>'+l(item.kind==='accessory'?'bodyList':'accessory')+'</h2>'+
     attachments.map(a=>'<div class="link-row">'+internal('detail',a.id,nameOf(a))+'<span>'+clean(a.accessoryType?l(a.accessoryType):'')+'</span></div>').join('')+
@@ -336,7 +287,10 @@ function renderDetail() {
   target.innerHTML = '<div class="inner-page">' + back +
     '<div class="page-heading"><div class="detail-header">' + '<div><div class="eyebrow">' +
     clean(item.brand) + ' · ' + (item.accessoryType?l(item.accessoryType):labelFor(item.kind)) + '</div><h1>' + clean(item.model) + '</h1></div></div>' +
-    '<div class="actions">' + (item.kind === 'projector' || item.kind === 'lens' ? internal('calculator', item.id, l('useCalculator') + ' ↗', 'button') : '') +
+    '<div class="actions"><button type="button" class="button" data-export="pdf">'+l('pdfSheet')+' ↓</button>'+
+    '<select class="asset-export" aria-label="'+l('otherExports')+'"><option value="">'+l('otherExports')+'</option>'+
+    '<option value="svg">'+l('planSVG')+'</option><option value="csv">CSV</option><option value="json">JSON</option></select>' +
+    (item.kind === 'projector' || item.kind === 'lens' ? internal('calculator', item.id, l('useCalculator') + ' ↗', 'button outline') : '') +
     (item.kind==='led'?'<a class="button outline" download="'+clean(item.id)+'-wall.json" href="data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(ledWall(item),null,2))+'">LED Wall Configurator ↓</a>':'')+
     '<a href="' + marketHref(item) + '" class="button outline">' + l('seePrices') + '</a>' +
     internal('contribute', item.id, l('correction'), 'button outline') + '</div></div><div class="columns"><div>' +
@@ -348,6 +302,30 @@ function renderDetail() {
       ['shiftSource', item.shiftSource], ['chartSource', chart?.source], ['cadSource', item.cadUrl],['matchingSource',item.compatibilitySource]]) +
     '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + (envelope ? '<div data-envelope></div>' : '') + frameInfo + compatibility +
     '</div></div></div>'
+  const pdf=target.querySelector('[data-export]')
+  const formats=target.querySelector('.asset-export')
+  const download=async format=>{
+    const picker=target.querySelector('.volume-lens select')
+    const selected=picker&&!picker.disabled?byId.get(picker.value):undefined
+    const language=lang
+    pdf.disabled=formats.disabled=true
+    try{
+      const {downloadSheet,exportData}=await import('./sheet.mjs')
+      downloadSheet(format,exportData(item,rows,charts,archiveIndex,language,wording,selected,catalogVersion))
+    }catch(error){
+      console.error(error)
+      const alert=document.createElement('span')
+      alert.setAttribute('role','alert')
+      alert.textContent=localString(['Échec du téléchargement. Réessayez.','Download failed. Try again.','Error de descarga. Vuelve a intentarlo.','Download fehlgeschlagen. Erneut versuchen.'],language)
+      formats.after(alert)
+      setTimeout(()=>alert.remove(),5000)
+    }finally{
+      pdf.disabled=formats.disabled=false
+      formats.value=''
+    }
+  }
+  pdf.onclick=()=>download('pdf')
+  formats.onchange=()=>{if(formats.value)download(formats.value)}
   if (envelope) releaseEnvelope = mountEnvelope(target.querySelector('[data-envelope]'), envelope, lang, item, byId)
 }
 

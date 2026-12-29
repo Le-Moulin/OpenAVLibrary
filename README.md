@@ -10,7 +10,7 @@ The site remembers the language and market you select in your browser. A languag
 
 Browse [related open-source projects and technical references](docs/resources.md) for multi-projector blending, LED layouts, fixture definitions, scene exchange and 3D validation.
 
-[Export a projector and lens library for Blend Calc](docs/blend-calc.md) · [Compare hosting options](docs/hosting.md) · [Source checks and price updates](docs/maintenance.md)
+[Export a projector and lens library for Blend Calc](docs/blend-calc.md) · [Equipment sheets](https://le-moulin.github.io/OpenAVLibrary/docs.html#catalog/sheet) · [Compare hosting options](docs/hosting.md) · [Source checks and price updates](docs/maintenance.md)
 
 ## Download the data
 

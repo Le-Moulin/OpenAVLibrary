@@ -216,3 +216,4 @@ kbd{position:absolute;right:12px;top:10px;border:1px solid var(--line);color:#72
 #calc-results .calc-readings:nth-child(2) dd{font-size:14px;letter-spacing:0}
 #calc-results .quiet-link,.panel>.quiet-link{display:inline-block;margin:7px 0;font-size:13px}
 .mobile-raster.show-raster{display:block}
+.actions .asset-export{width:auto;max-width:100%;font-size:13px;font-weight:500;min-height:36px;padding:7px 9px;border:1px solid #cbd4df;color:#233f61;border-radius:4px;background:white}

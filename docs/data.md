@@ -38,3 +38,9 @@ if (fittedLenses(body).includes(lens)) {
 Check `hasPlanningModel(item)` before offering a mesh. Missing geometry returns null. The mesh contains vertex coordinates in metres and a display tuple `dimensions` in millimetres. An interchangeable lens uses the measured pair protrusion, with the lens in nominal position. Its GLB root records both IDs and references. Child markers identify the centre at the housing and the lens front. These markers cannot establish an optical nodal point.
 
 LED sections preserve cabinet extents. Rear frames are illustrative. Trusses use the nominal section, length and main chord diameter. Modelled diagonals use `braceDiameter` where supplied, otherwise an illustrative fraction. Connector details and diagonal layout require separate manufacturer drawings. [Viewer guide](https://le-moulin.github.io/OpenAVLibrary/docs.html#models/fitted)
+
+## Equipment sheet exports
+
+Run `node tools/export-sheets.mjs en /tmp/oavl-sheets-en` with a new directory to generate the English A4 sheets. Other locale codes are `fr`, `de` and `es`. The [browser export](https://le-moulin.github.io/OpenAVLibrary/docs.html#catalog/sheet) also supports choosing a fitted lens and exporting SVG, CSV or JSON. All diagrams are generated from catalogue dimensions. No manufacturer files are embedded.
+
+The [record formatter](../site/record.mjs) supplies both the detail view and document fields. The [vector writer](../site/vector.mjs) uses the standard PDF Helvetica fonts and Windows-1252 encoding. Review font coverage before adding another writing system. The SVG is a labelled presentation graphic with independent view scales. Use GLB for metre-scale geometry.
