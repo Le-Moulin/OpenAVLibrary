@@ -1,0 +1,1610 @@
+{
+  "epson-eb-l890e": {
+    "wide": [
+      2.96,
+      -3.57
+    ],
+    "tele": [
+      4.77,
+      -3.51
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=20"
+  },
+  "epson-eb-l895e": {
+    "wide": [
+      2.96,
+      -3.57
+    ],
+    "tele": [
+      4.77,
+      -3.51
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=20"
+  },
+  "epson-eb-l690e": {
+    "wide": [
+      2.96,
+      -3.57
+    ],
+    "tele": [
+      4.77,
+      -3.51
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=20"
+  },
+  "epson-eb-l890u": {
+    "wide": [
+      2.96,
+      -3.57
+    ],
+    "tele": [
+      4.77,
+      -3.51
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=20"
+  },
+  "epson-eb-l895u": {
+    "wide": [
+      2.96,
+      -3.57
+    ],
+    "tele": [
+      4.77,
+      -3.51
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=20"
+  },
+  "epson-eb-l790u": {
+    "wide": [
+      2.96,
+      -3.57
+    ],
+    "tele": [
+      4.77,
+      -3.51
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=20"
+  },
+  "epson-eb-l690u": {
+    "wide": [
+      2.96,
+      -3.57
+    ],
+    "tele": [
+      4.77,
+      -3.51
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=20"
+  },
+  "epson-eb-l790se": {
+    "wide": [
+      1.74,
+      -2.77
+    ],
+    "tele": [
+      2.98,
+      -4.28
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=21"
+  },
+  "epson-eb-l795se": {
+    "wide": [
+      1.74,
+      -2.77
+    ],
+    "tele": [
+      2.98,
+      -4.28
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=21"
+  },
+  "epson-eb-l790su": {
+    "wide": [
+      1.74,
+      -2.77
+    ],
+    "tele": [
+      2.98,
+      -4.28
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=21"
+  },
+  "epson-eb-l690su": {
+    "wide": [
+      1.74,
+      -2.77
+    ],
+    "tele": [
+      2.98,
+      -4.28
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=21"
+  },
+  "epson-eb-l695su": {
+    "wide": [
+      1.74,
+      -2.77
+    ],
+    "tele": [
+      2.98,
+      -4.28
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=21"
+  },
+  "epson-eb-l690se": {
+    "wide": [
+      1.12,
+      -3.81
+    ],
+    "tele": [
+      1.57,
+      -3.18
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=21"
+  },
+  "epson-eb-l695se": {
+    "wide": [
+      1.12,
+      -3.81
+    ],
+    "tele": [
+      1.57,
+      -3.18
+    ],
+    "source": "https://files.support.epson.com/pdf/pleb690e_/pleb690e_specifications_eb-l890e_en_rev01.pdf#page=21"
+  },
+  "epson-elplm15": {
+    "wide": [
+      3.45,
+      -8.18
+    ],
+    "tele": [
+      5.57,
+      -8.02
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplx02s": {
+    "wide": [
+      0.77,
+      -3.4
+    ],
+    "tele": [
+      0.77,
+      -3.4
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplx02ws": {
+    "wide": [
+      0.77,
+      -3.4
+    ],
+    "tele": [
+      0.77,
+      -3.4
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplx02": {
+    "wide": [
+      0.77,
+      -3.4
+    ],
+    "tele": [
+      0.77,
+      -3.4
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplx02w": {
+    "wide": [
+      0.77,
+      -3.4
+    ],
+    "tele": [
+      0.77,
+      -3.4
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplu03": {
+    "wide": [
+      1.05,
+      -3.49
+    ],
+    "tele": [
+      1.26,
+      -3.28
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplu03s": {
+    "wide": [
+      1.05,
+      -3.49
+    ],
+    "tele": [
+      1.26,
+      -3.28
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplu04": {
+    "wide": [
+      1.42,
+      -5.65
+    ],
+    "tele": [
+      1.71,
+      -5.52
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplw05": {
+    "wide": [
+      1.7,
+      -7.86
+    ],
+    "tele": [
+      2.35,
+      -5.8
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplw08": {
+    "wide": [
+      1.88,
+      -3.92
+    ],
+    "tele": [
+      2.64,
+      -5.1
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplw06": {
+    "wide": [
+      2.61,
+      -7.51
+    ],
+    "tele": [
+      3.55,
+      -6.99
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplm08": {
+    "wide": [
+      2.31,
+      -5.1
+    ],
+    "tele": [
+      3.7,
+      -4.54
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplm09": {
+    "wide": [
+      3.45,
+      -8.18
+    ],
+    "tele": [
+      5.57,
+      -8.02
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplm10": {
+    "wide": [
+      5.33,
+      -13.21
+    ],
+    "tele": [
+      8.1,
+      -13.08
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elplm11": {
+    "wide": [
+      7.81,
+      -23.86
+    ],
+    "tele": [
+      11.83,
+      -23.55
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-elpll08": {
+    "wide": [
+      11.59,
+      -31.52
+    ],
+    "tele": [
+      16.21,
+      -31.81
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
+    "bodies": [
+      "epson-eb-pu2220b",
+      "epson-eb-pu2120w",
+      "epson-eb-pu2216b",
+      "epson-eb-pu2116w",
+      "epson-eb-pu2213b",
+      "epson-eb-pu2113w"
+    ]
+  },
+  "epson-eb-l735u": {
+    "wide": [
+      2.95848,
+      -3.5728
+    ],
+    "tele": [
+      4.7743,
+      -3.5078
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_ebl735useries_v104_en.pdf#page=26"
+  },
+  "epson-eb-l730u": {
+    "wide": [
+      2.95848,
+      -3.5728
+    ],
+    "tele": [
+      4.7743,
+      -3.5078
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_ebl735useries_v104_en.pdf#page=26"
+  },
+  "epson-eb-l720u": {
+    "wide": [
+      2.95848,
+      -3.5728
+    ],
+    "tele": [
+      4.7743,
+      -3.5078
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_ebl735useries_v104_en.pdf#page=26"
+  },
+  "epson-eb-l635su": {
+    "wide": [
+      1.76148,
+      -3.00768
+    ],
+    "tele": [
+      2.378,
+      -4.06037
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_ebl735useries_v104_en.pdf#page=26"
+  },
+  "epson-eb-l630su": {
+    "wide": [
+      1.76148,
+      -3.00768
+    ],
+    "tele": [
+      2.378,
+      -4.06037
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_ebl735useries_v104_en.pdf#page=26"
+  },
+  "epson-eb-l630u": {
+    "wide": [
+      2.95848,
+      -3.5728
+    ],
+    "tele": [
+      4.7743,
+      -3.5078
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_ebl735useries_v104_en.pdf#page=26"
+  },
+  "epson-eb-l530u": {
+    "wide": [
+      2.95848,
+      -3.5728
+    ],
+    "tele": [
+      4.7743,
+      -3.5078
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_ebl735useries_v104_en.pdf#page=26"
+  },
+  "epson-eb-l520u": {
+    "wide": [
+      2.95848,
+      -3.5728
+    ],
+    "tele": [
+      4.7743,
+      -3.5078
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_ebl735useries_v104_en.pdf#page=26"
+  },
+  "epson-eb-l615u": {
+    "wide": [
+      2.95848,
+      -3.5728
+    ],
+    "tele": [
+      4.7743,
+      -3.5078
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/L61x_L51x_L4xxSpecsheet_JA.pdf#page=19"
+  },
+  "epson-eb-l610u": {
+    "wide": [
+      2.95848,
+      -3.5728
+    ],
+    "tele": [
+      4.7743,
+      -3.5078
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/L61x_L51x_L4xxSpecsheet_JA.pdf#page=19"
+  },
+  "epson-eb-l510u": {
+    "wide": [
+      2.95848,
+      -3.5728
+    ],
+    "tele": [
+      4.7743,
+      -3.5078
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/L61x_L51x_L4xxSpecsheet_JA.pdf#page=19"
+  },
+  "epson-eb-l400u": {
+    "wide": [
+      2.95848,
+      -3.5728
+    ],
+    "tele": [
+      4.7743,
+      -3.5078
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/L61x_L51x_L4xxSpecsheet_JA.pdf#page=19"
+  },
+  "epson-eb-l210sw": {
+    "wide": [
+      1.0837,
+      -3.6624
+    ],
+    "tele": [
+      1.463,
+      -3.6624
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/Specifications_EB-L210SW_JA_Rev1.0.pdf#page=18"
+  },
+  "epson-eb-l210w": {
+    "wide": [
+      3.0376,
+      -2.6928
+    ],
+    "tele": [
+      4.883,
+      -2.9478
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/Specifications_JA_EB-L260F_Rev1.0.pdf#page=17"
+  },
+  "epson-eb-810e": {
+    "wide": [
+      0.37435,
+      -2.13581
+    ],
+    "tele": [
+      0.50538,
+      -2.13581
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/Specifications_EB810E_EB815E_Rev01_JA.pdf#page=17",
+    "aspect": [
+      16,
+      9
+    ]
+  },
+  "epson-eb-815e": {
+    "wide": [
+      0.37435,
+      -2.13581
+    ],
+    "tele": [
+      0.50538,
+      -2.13581
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/Specifications_EB810E_EB815E_Rev01_JA.pdf#page=17",
+    "aspect": [
+      16,
+      9
+    ]
+  },
+  "epson-eb-800f": {
+    "wide": [
+      0.6332,
+      -2.0027
+    ],
+    "tele": [
+      0.85482,
+      -2.0027
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/Specification_EB805Fseries_JA_r100.pdf#page=7",
+    "aspect": [
+      16,
+      9
+    ]
+  },
+  "epson-eb-805f": {
+    "wide": [
+      0.6332,
+      -2.0027
+    ],
+    "tele": [
+      0.85482,
+      -2.0027
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/Specification_EB805Fseries_JA_r100.pdf#page=7",
+    "aspect": [
+      16,
+      9
+    ]
+  },
+  "epson-eb-l260f": {
+    "wide": [
+      2.9314,
+      -2.8612
+    ],
+    "tele": [
+      4.712,
+      -2.9508
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/Specifications_JA_EB-L260F_Rev1.0.pdf#page=17",
+    "aspect": [
+      16,
+      9
+    ]
+  },
+  "epson-elplx02-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      0.77,
+      -3.41
+    ],
+    "tele": [
+      0.77,
+      -3.41
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplu03-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      1.04,
+      -3.47
+    ],
+    "tele": [
+      1.25,
+      -3.28
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplu03s-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      1.04,
+      -3.47
+    ],
+    "tele": [
+      1.25,
+      -3.28
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplu04-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      1.4,
+      -5.23
+    ],
+    "tele": [
+      1.69,
+      -5.3
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplw05-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      1.69,
+      -7.87
+    ],
+    "tele": [
+      2.34,
+      -5.81
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplw08-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      1.87,
+      -3.98
+    ],
+    "tele": [
+      2.63,
+      -5.13
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplw06-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      2.6,
+      -7.47
+    ],
+    "tele": [
+      3.53,
+      -6.97
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplm08-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      2.3,
+      -5.1
+    ],
+    "tele": [
+      3.68,
+      -4.54
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplm09-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      3.43,
+      -8.09
+    ],
+    "tele": [
+      5.54,
+      -8.0
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplm15-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      3.43,
+      -8.09
+    ],
+    "tele": [
+      5.54,
+      -8.0
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplm10-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      5.29,
+      -13.19
+    ],
+    "tele": [
+      8.05,
+      -13.07
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplm11-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      7.76,
+      -23.84
+    ],
+    "tele": [
+      11.75,
+      -23.54
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elpll08-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      11.53,
+      -32.22
+    ],
+    "tele": [
+      16.1,
+      -31.78
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplx02w-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      0.77,
+      -3.41
+    ],
+    "tele": [
+      0.77,
+      -3.41
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplx02s-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      0.77,
+      -3.41
+    ],
+    "tele": [
+      0.77,
+      -3.41
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-elplx02ws-pq": {
+    "aspect": [
+      16,
+      9
+    ],
+    "wide": [
+      0.77,
+      -3.41
+    ],
+    "tele": [
+      0.77,
+      -3.41
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf#page=25",
+    "bodies": [
+      "epson-eb-pq2008w",
+      "epson-eb-pq2010w",
+      "epson-eb-pq2216w",
+      "epson-eb-pq2008b",
+      "epson-eb-pq2010b",
+      "epson-eb-pq2216b",
+      "epson-eb-pq2213b",
+      "epson-eb-pq2220b"
+    ]
+  },
+  "epson-eb-760w": {
+    "wide": [
+      0.65352,
+      -5.24359
+    ],
+    "tele": [
+      0.88225,
+      -5.24359
+    ],
+    "source": "https://download3.ebz.epson.net/dsc/f/03/00/14/39/53/0db0252113b46e45f2f0a7fa0a386bbdb356e22b/Specifications_EB-770Fi_EN_Rev1.0.pdf#page=8"
+  },
+  "epson-eb-760wi": {
+    "wide": [
+      0.65352,
+      -5.24359
+    ],
+    "tele": [
+      0.88225,
+      -5.24359
+    ],
+    "source": "https://download3.ebz.epson.net/dsc/f/03/00/14/39/53/0db0252113b46e45f2f0a7fa0a386bbdb356e22b/Specifications_EB-770Fi_EN_Rev1.0.pdf#page=8"
+  },
+  "epson-eb-770f": {
+    "wide": [
+      0.63069,
+      -5.30074
+    ],
+    "tele": [
+      0.85143,
+      -5.30074
+    ],
+    "source": "https://download3.ebz.epson.net/dsc/f/03/00/14/39/53/0db0252113b46e45f2f0a7fa0a386bbdb356e22b/Specifications_EB-770Fi_EN_Rev1.0.pdf#page=7",
+    "aspect": [
+      16,
+      9
+    ]
+  },
+  "epson-eb-770fi": {
+    "wide": [
+      0.63069,
+      -5.30074
+    ],
+    "tele": [
+      0.85143,
+      -5.30074
+    ],
+    "source": "https://download3.ebz.epson.net/dsc/f/03/00/14/39/53/0db0252113b46e45f2f0a7fa0a386bbdb356e22b/Specifications_EB-770Fi_EN_Rev1.0.pdf#page=7",
+    "aspect": [
+      16,
+      9
+    ]
+  },
+  "epson-eb-775f": {
+    "wide": [
+      0.63069,
+      -5.30074
+    ],
+    "tele": [
+      0.85143,
+      -5.30074
+    ],
+    "source": "https://download3.ebz.epson.net/dsc/f/03/00/14/39/53/0db0252113b46e45f2f0a7fa0a386bbdb356e22b/Specifications_EB-770Fi_EN_Rev1.0.pdf#page=7",
+    "aspect": [
+      16,
+      9
+    ]
+  },
+  "epson-elplm15h-xq": {
+    "wide": [
+      3.43,
+      -8.09
+    ],
+    "tele": [
+      5.54,
+      -8.0
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplx04h-xq": {
+    "wide": [
+      0.87,
+      -1.83
+    ],
+    "tele": [
+      1.09,
+      -1.83
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplu06h-xq": {
+    "wide": [
+      0.87,
+      -1.83
+    ],
+    "tele": [
+      1.09,
+      -1.83
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplu07h-xq": {
+    "wide": [
+      1.04,
+      -3.17
+    ],
+    "tele": [
+      1.41,
+      -3.57
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplu04h-xq": {
+    "wide": [
+      1.4,
+      -4.33
+    ],
+    "tele": [
+      1.96,
+      -4.18
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplw08h-xq": {
+    "wide": [
+      1.87,
+      -3.98
+    ],
+    "tele": [
+      2.63,
+      -5.13
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplw06h-xq": {
+    "wide": [
+      2.6,
+      -7.47
+    ],
+    "tele": [
+      3.53,
+      -6.97
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplm10h-xq": {
+    "wide": [
+      5.29,
+      -13.19
+    ],
+    "tele": [
+      8.05,
+      -13.07
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplm11h-xq": {
+    "wide": [
+      7.76,
+      -23.84
+    ],
+    "tele": [
+      11.75,
+      -23.54
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elpll08-xq": {
+    "wide": [
+      11.53,
+      -32.22
+    ],
+    "tele": [
+      16.1,
+      -31.78
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elpll11h-xq": {
+    "wide": [
+      14.97,
+      60.57
+    ],
+    "tele": [
+      23.84,
+      60.78
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplx02s-xq": {
+    "wide": [
+      0.77,
+      -3.41
+    ],
+    "tele": [
+      0.77,
+      -3.41
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplx02ws-xq": {
+    "wide": [
+      0.77,
+      -3.41
+    ],
+    "tele": [
+      0.77,
+      -3.41
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplx02-xq": {
+    "wide": [
+      0.77,
+      -3.41
+    ],
+    "tele": [
+      0.77,
+      -3.41
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplx02w-xq": {
+    "wide": [
+      0.77,
+      -3.41
+    ],
+    "tele": [
+      0.77,
+      -3.41
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplu03s-xq": {
+    "wide": [
+      1.04,
+      -3.47
+    ],
+    "tele": [
+      1.25,
+      -3.28
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=24",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplu04-xq": {
+    "wide": [
+      1.41,
+      -5.23
+    ],
+    "tele": [
+      1.69,
+      -5.3
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=24",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplw08-xq": {
+    "wide": [
+      1.87,
+      -3.98
+    ],
+    "tele": [
+      2.63,
+      -5.13
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplw06-xq": {
+    "wide": [
+      2.6,
+      -7.47
+    ],
+    "tele": [
+      3.53,
+      -6.97
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplm15-xq": {
+    "wide": [
+      3.43,
+      -8.09
+    ],
+    "tele": [
+      5.54,
+      -8.0
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplm10-xq": {
+    "wide": [
+      5.29,
+      -13.19
+    ],
+    "tele": [
+      8.05,
+      -13.07
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "epson-elplm11-xq": {
+    "wide": [
+      7.76,
+      -23.84
+    ],
+    "tele": [
+      11.75,
+      -23.54
+    ],
+    "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
+    "aspect": [
+      16,
+      9
+    ],
+    "bodies": [
+      "epson-eb-xq2030b",
+      "epson-eb-xq2030b-120v"
+    ]
+  },
+  "panasonic-et-dle020": {
+    "wide": [
+      0.619252,
+      -2.66
+    ],
+    "tele": [
+      0.663448,
+      -2.79
+    ],
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle020_spec_en.pdf#page=7",
+    "aspect": [
+      16,
+      10
+    ],
+    "bodies": [
+      "panasonic-pt-rz990l"
+    ]
+  },
+  "panasonic-et-dle170": {
+    "wide": [
+      3.79,
+      -7.46
+    ],
+    "tele": [
+      5.29,
+      -7.25
+    ],
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT-RZ990G_STB_01%28sec%29_4.pdf#page=14",
+    "aspect": [
+      16,
+      10
+    ],
+    "bodies": [
+      "panasonic-pt-rz990l"
+    ]
+  }
+}

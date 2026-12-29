@@ -1,0 +1,52 @@
+.envelope {
+  --volume-ink: #263547;
+  --volume-line: #d3dae2;
+  --volume-cobalt: #174ca5;
+  color: var(--volume-ink);
+  overflow-wrap: anywhere;
+}
+.envelope canvas {
+  display:block;
+  width:100%;
+  height:clamp(210px, 24vw, 270px);
+  margin:12px 0 8px;
+  border:1px solid var(--volume-line);
+  border-radius:3px;
+  background-color:#f1f3f5;
+  background-image:radial-gradient(#d2d9e3 1px, transparent 1px);
+  background-size:16px 16px;
+  cursor:grab;
+  touch-action:none;
+}
+.envelope canvas:focus-visible {outline:2px solid var(--volume-cobalt);outline-offset:3px}
+.envelope canvas.rotating {cursor:grabbing}
+.volume-dims {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  border-block:1px solid var(--volume-line);
+  gap:10px;
+  padding:8px 0;
+  margin:12px 0;
+}
+.volume-dims dt {font-size:12px}
+.volume-dims dd {
+  margin:1px 0 0;
+  font:650 13px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+.volume-controls {display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.volume-controls .button {white-space:normal;text-align:center;border-radius:3px}
+.volume-controls [data-download-volume] {background:var(--volume-cobalt);border-color:var(--volume-cobalt);color:white}
+.volume-controls [data-download-volume]:hover {background:#123d83;border-color:#123d83}
+.volume-references {margin:8px 0}
+.volume-references summary {font-weight:650;font-size:13px;cursor:pointer}
+.volume-references p {margin:6px 0}
+.volume-point::before {
+  content:"";
+  display:inline-block;
+  width:7px;
+  height:7px;
+  margin-right:6px;
+  background:#475569;
+  border-radius:50%;
+}
+.volume-point.lens::before {background:#2057bb}

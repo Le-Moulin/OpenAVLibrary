@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#192025">
+  <meta name="description" content="Un catalogue audiovisuel ouvert. Recherchez des projecteurs, optiques, dalles LED et structures, puis calculez le recul de projection.">
+  <title>Open AV Library</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-text="skip"></a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="wordmark" href="#catalog" aria-label="Open AV Library"><span class="mark" aria-hidden="true"></span><span>Open AV <strong>Library</strong></span></a>
+      <nav id="navigation" aria-label="Navigation principale">
+        <a href="#catalog" data-nav="catalog" data-text="catalog"></a>
+        <a href="#calculator" data-nav="calculator" data-text="calculator"></a>
+        <a href="./market.html" id="market-link" data-text="market"></a>
+      </nav>
+      <div class="top-actions">
+        <button type="button" class="lang" id="language" aria-label="English">EN</button>
+        <a class="button small outline contribute-nav" href="#contribute"><span aria-hidden="true">+</span> <span data-text="contribute"></span></a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section id="catalog-page" aria-labelledby="inventory-title">
+      <aside class="rail">
+        <h2 data-text="families"></h2>
+        <div id="families" role="group" data-label="families"></div>
+        <label class="brand-select"><span data-text="brand"></span><select id="brand"></select></label>
+        <fieldset><legend data-text="docs"></legend>
+          <label><input id="has-size" type="checkbox"><span data-text="hasSize"></span></label>
+          <label><input id="has-cad" type="checkbox"><span data-text="hasCad"></span></label>
+        </fieldset>
+        <div class="rail-meta"><a href="./data/manifest.json">OAVL 0.1.0</a><a href="./data/hardware.json" download>JSON ↓</a></div>
+      </aside>
+      <section class="library">
+        <div class="tools"><label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><span class="sr" data-text="search"></span><input id="query" type="search" autocomplete="off" data-placeholder="searchHint"><kbd>/</kbd></label>
+        <select id="mobile-family" data-label="families"></select></div>
+        <div class="results-head"><h1 id="inventory-title"></h1><span id="results-count" role="status"></span>
+          <label><span class="sr" data-text="order"></span><select id="order"></select></label>
+        </div>
+        <div id="results"></div>
+        <button class="button outline more" id="more" hidden type="button" data-text="more"></button>
+      </section>
+    </section>
+    <section id="detail-page" hidden></section>
+    <section id="calculator-page" hidden></section>
+    <section id="contribute-page" hidden></section>
+  </main>
+  <footer class="wrap footer">
+    <a href="./data/manifest.json">Open AV Library · 0.1.0</a>
+    <a class="quiet-link" href="https://github.com/Le-Moulin/OpenAVLibrary" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

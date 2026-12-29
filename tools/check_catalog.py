@@ -1,0 +1,257 @@
+"""Non-network checks for hardware submissions. SPDX-License-Identifier: Apache-2.0"""
+from collections import Counter
+from datetime import date, datetime
+import json
+from math import isfinite
+from pathlib import Path
+import re
+import sys
+from urllib.parse import unquote, urlparse
+
+
+def number(value):
+    return type(value) in (float, int) and abs(value) < 1e15 and isfinite(value)
+
+
+def positive(value):
+    return number(value) and value > 0
+
+
+def text(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def vector(value, n, valid=positive):
+    return isinstance(value, list) and len(value) == n and all(valid(i) for i in value)
+
+
+def pixels(value):
+    return vector(value, 2, lambda x: type(x) is int and 0 < x <= 1_000_000)
+
+
+def ids(value):
+    return (isinstance(value, list) and all(text(x) for x in value)
+            and len(value) == len(set(value)))
+
+
+def source_url(value):
+    if not text(value) or any(c.isspace() for c in value) or "\\" in value:
+        return False
+    try:
+        link = urlparse(value)
+        return link.scheme == "https" and bool(link.hostname) and link.username is None
+    except ValueError:
+        return False
+
+
+def shift_edge(data, limits):
+    edge = data.get("shiftAtLimit")
+    return (vector(edge, 2, number) and vector(limits, 4, number)
+            and limits[0] <= 0 <= limits[1] and limits[2] <= edge[0] <= 0 <= edge[1] <= limits[3]
+            and source_url(data.get("shiftSource")))
+
+
+def shape_fields(row, need):
+    for field in ("geometrySource", "cadUrl"):
+        if field in row:
+            need(source_url(row[field]), f"invalid {field}")
+    if "shiftAtLimit" in row or "shiftSource" in row:
+        need(shift_edge(row, row.get("shiftRange")), "invalid vertical travel or missing source")
+    if "shiftConvention" in row:
+        need(row["shiftConvention"] in ("half", "full"), "unknown shift convention")
+    if "shiftMode" in row:
+        need(row["shiftMode"] in ("manual", "motorized", "locked", "none"), "unknown shift mode")
+    if "shiftEnvelope" in row:
+        need(row["shiftEnvelope"] in ("rectangle", "diamond"), "unknown shift envelope")
+    if "anchorPoints" in row:
+        anchors = row["anchorPoints"]
+        valid = isinstance(anchors, list) and len(anchors) <= 128 and all(
+            isinstance(p, dict) and text(p.get("name")) and vector(p.get("position"), 3, number)
+            for p in anchors)
+        need(valid and ids([p["name"] for p in anchors]), "invalid or duplicate anchor")
+    if "geometryProfile" in row:
+        profile, size = row["geometryProfile"], row.get("size")
+        kind = row.get("kind")
+        need(isinstance(profile, dict) and bool(profile), "invalid geometryProfile")
+        need(vector(size, 3) and source_url(row.get("geometrySource")), "missing envelope or drawing source")
+        if isinstance(profile, dict) and vector(size, 3):
+            for key, value in profile.items():
+                if key == "body":
+                    need(kind == "projector" and value in (
+                        "installation", "compact", "touring", "ust", "cylinder"), "unknown body")
+                elif key == "lensCenter":
+                    need(kind == "projector" and vector(value, 2, number)
+                         and all(2 * abs(pos) <= axis for pos, axis in zip(value, size)), "invalid lensCenter")
+                elif key in ("lensLength", "lensDiameter", "estimatedLensDiameter"):
+                    need(kind == "projector" and positive(value), f"invalid {key}")
+                elif key in ("footHeight", "frameDepth", "radius"):
+                    limit = {"footHeight": size[1], "frameDepth": size[2], "radius": min(size) / 2}[key]
+                    need(number(value) and 0 <= value <= limit, f"invalid {key}")
+                else:
+                    need(False, f"unrecognised shape field {key}")
+    if "lensProfiles" in row:
+        profiles, lenses = row["lensProfiles"], row.get("lenses", [])
+        valid = (row.get("kind") == "projector" and isinstance(profiles, dict)
+                 and bool(profiles) and ids(lenses))
+        need(valid, "invalid lensProfiles or lens list")
+        if valid:
+            for lens, spec in profiles.items():
+                need(lens in lenses, f"profile for incompatible lens {lens}")
+                if not isinstance(spec, dict):
+                    need(False, f"invalid profile for {lens}")
+                    continue
+                need(source_url(spec.get("source")), f"missing profile source for {lens}")
+                values = {k: v for k, v in spec.items() if k not in ("source", "shiftAtLimit", "shiftSource")}
+                need(values and values.keys() <= {"lensLength", "lensDiameter", "lumens", "weight"}
+                     and all(positive(v) for v in values.values()), f"invalid optical data for {lens}")
+
+
+def check(rows):
+    if not isinstance(rows, list) or not rows:
+        return ["Expected a non-empty array of hardware"]
+    by_id, errors = {}, []
+    for index, row in enumerate(rows):
+        if not isinstance(row, dict):
+            errors.append(f"row {index} must be an object")
+            continue
+        key = row.get("id", "")
+        if not text(key) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", key) or key in by_id:
+            errors.append(f"row {index} invalid or duplicate id {key!r}")
+            continue
+        by_id[key] = row
+
+        def need(ok, what):
+            if not ok:
+                errors.append(f"{key} — {what}")
+
+        kind = row.get("kind")
+        need(kind in ("projector","lens","led","truss","camera","light","base"), "unknown kind")
+        need(all(text(row.get(k)) for k in ("brand", "model")), "missing product name")
+        try:
+            need(source_url(row.get("url")), "invalid source")
+            date.fromisoformat(row.get("checked", ""))
+        except (ValueError,TypeError):
+            need(False, "invalid URL or date")
+        for field in ("power","weight","nits","lumens","pitch","throwRatio","massPerMeter",
+                      "declaredLoad","refreshRate","tubeDiameter","aperture","sensorWidth"):
+            if field in row:
+                need(positive(row[field]), f"invalid {field}")
+        for field in ("size","nodalOffset","lensFold","fixedShift","viewingAngle"):
+            if field in row:
+                valid = positive if field in ("size","viewingAngle") else number
+                n = 2 if field in ("fixedShift","viewingAngle") else 3
+                need(vector(row[field], n, valid), f"invalid {field}")
+        for field in ("throwDistance","diagonalRange"):
+            if field in row:
+                v = row[field]
+                need(vector(v,2) and v[0] <= v[1], f"invalid {field}")
+        if "shiftRange" in row:
+            v = row["shiftRange"]
+            need(vector(v,4,number) and v[0] <= v[1] and v[2] <= v[3], "invalid H/V shift limits")
+        if kind in ("projector","led"):
+            need(pixels(row.get("resolution")), "invalid resolution")
+        if "matrixResolution" in row:
+            need(pixels(row["matrixResolution"]), "invalid matrix resolution")
+        if "resolutionModes" in row:
+            v = row["resolutionModes"]
+            need(isinstance(v,list) and all(pixels(m) for m in v), "invalid alternate resolutions")
+        if kind in ("projector","lens"):
+            z, ratio = row.get("throwRange"), row.get("throwRatio")
+            need(vector(z,2) and positive(ratio) and z[0] <= ratio <= z[1], "invalid zoom or initial ratio")
+        if kind == "projector":
+            need(positive(row.get("lumens")) and text(row.get("lumensBasis")), "missing flux or basis")
+        if "lenses" in row:
+            need(kind == "projector" and ids(row["lenses"]), "invalid lens references")
+        shape_fields(row, need)
+        if kind == "led":
+            panel, pitch, res = row.get("panelSize"), row.get("pitch"), row.get("resolution")
+            need(positive(row.get("nits")), "missing LED luminance")
+            need(positive(pitch) and vector(panel,2), "missing LED pitch or panel dimensions")
+            if vector(panel,2) and positive(pitch) and pixels(res):
+                for size, px in zip(panel,res):
+                    need(abs(1000*size/px-pitch) <= .025, "LED size, pitch and pixels disagree")
+    for key, row in by_id.items():
+        lenses = row.get("lenses", [])
+        if not lenses or not ids(lenses):
+            continue
+        for lens in lenses:
+            target = by_id.get(lens,{})
+            profiles = row.get("lensProfiles")
+            pair = profiles.get(lens) if isinstance(profiles, dict) else None
+            if (isinstance(pair, dict) and ("shiftAtLimit" in pair or "shiftSource" in pair)
+                    and not shift_edge(pair, target.get("shiftRange", row.get("shiftRange")))):
+                errors.append(f"{key} — invalid vertical travel or missing source for {lens}")
+            if target.get("kind") != "lens" or target.get("brand") != row.get("brand"):
+                errors.append(f"{key} — invalid lens {lens}")
+        if row.get("throwRange") != by_id.get(lenses[0],{}).get("throwRange"):
+            errors.append(f"{key} — zoom range differs from first lens")
+    return errors
+
+
+def references(rows, archives, optics):
+    """Verify provenance links and throw tables without contacting a publisher."""
+    if not isinstance(archives, dict) or not isinstance(optics, dict):
+        return ["Expected archive and optics maps"]
+    parts = {r["id"]: r for r in rows if isinstance(r, dict) and text(r.get("id"))}
+    published = {r[k].split("#")[0] for r in parts.values()
+                 for k in ("url", "source", "geometrySource") if source_url(r.get(k))}
+    errors = []
+    for source, record in archives.items():
+        try:
+            snapshot = record["archive"]
+            stamp, target = re.fullmatch(
+                r"https://web\.archive\.org/web/([0-9]{14})/(https://.+)", snapshot
+            ).groups()
+            captured = datetime.strptime(stamp, "%Y%m%d%H%M%S").date()
+            if (source in published and source_url(snapshot) and unquote(target) == unquote(source)
+                    and captured.isoformat() == record["captured"]
+                    and captured <= date.fromisoformat(record["verified"])):
+                continue
+        except (AttributeError, TypeError, ValueError, KeyError):
+            pass
+        errors.append(f"{source} — invalid archive target or date")
+    for key, chart in optics.items():
+        kind = parts.get(key, {}).get("kind")
+        if (kind not in ("lens", "projector") or not isinstance(chart, dict)
+                or not source_url(chart.get("source"))
+                or not all(vector(chart.get(limit), 2, number) and chart[limit][0] > 0
+                           for limit in ("wide", "tele"))):
+            errors.append(f"{key} — invalid throw chart")
+            continue
+        bodies = chart.get("bodies")
+        if kind == "lens":
+            if not (bodies and ids(bodies) and all(
+                    parts.get(b, {}).get("kind") == "projector"
+                    and ids(parts[b].get("lenses")) and key in parts[b]["lenses"]
+                    for b in bodies)):
+                errors.append(f"{key} — incompatible or missing chart bodies")
+        elif "bodies" in chart or parts[key].get("lenses"):
+            errors.append(f"{key} — chart must identify a built-in lens or explicit pairs")
+        aspect = chart.get("aspect", [16,10])
+        targets = bodies if kind == "lens" and ids(bodies) else [key]
+        if not pixels(aspect):
+            errors.append(f"{key} — invalid aspect ratio")
+            continue
+        x, y = aspect
+        for target in targets:
+            res = parts.get(target, {}).get("resolution")
+            if not pixels(res) or res[0]*y != res[1]*x:
+                errors.append(f"{key} — chart aspect differs from {target}")
+    return errors
+
+
+if __name__ == "__main__":
+    path = Path(__file__).resolve().parents[1] / "catalog" / "hardware.json"
+    records = json.loads(path.read_text(encoding="utf-8"))
+    archives = json.loads(path.with_name("archives.json").read_text(encoding="utf-8"))
+    optics = json.loads(path.with_name("optics.json").read_text(encoding="utf-8"))
+    problems = check(records)
+    if not problems:
+        problems += references(records, archives, optics)
+    if problems:
+        sys.exit("\n".join(problems))
+    print(len(records), "entries", dict(Counter(r["kind"] for r in records)))
+    print(len(archives), "archived sources,", len(optics), "throw charts")
+    print(sum(len(r.get("lensProfiles", {})) for r in records), "lens pair profiles,",
+          sum("geometrySource" in r for r in records), "dimensional references,",
+          sum("cadUrl" in r for r in records), "CAD source links")

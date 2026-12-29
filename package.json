@@ -1,0 +1,10 @@
+{
+  "name": "@le-moulin/open-av-library",
+  "version": "0.1.0",
+  "description": "Portable open audiovisual equipment data and lookup helpers",
+  "license": "(CC0-1.0 AND Apache-2.0)",
+  "type": "module",
+  "exports": {".": "./index.mjs", "./data/*": "./site/data/*", "./optics": "./site/optics.mjs", "./geometry": "./site/envelope.mjs"},
+  "files": ["index.mjs", "site/data", "site/envelope.mjs", "site/optics.mjs", "site/volume.css", "licenses", "NOTICE"],
+  "scripts": {"test": "node --test tools/catalog.test.mjs"}
+}

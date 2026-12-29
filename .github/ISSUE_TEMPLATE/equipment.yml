@@ -1,0 +1,27 @@
+name: Equipment record
+description: Suggest a new hardware profile or a correction. Les propositions en français sont bienvenues.
+title: "[Catalog] "
+body:
+  - type: input
+    attributes:
+      label: Manufacturer and exact model
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Manufacturer references
+      description: Link to public specifications or dimension drawings. Give the document revision and page. Do not upload proprietary drawings.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Measurements and assumptions
+      description: State the units and reference points. For a projector include the lens, aspect and output mode. For an LED cabinet include native pixels and physical size.
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Permission
+      options:
+        - label: I can contribute the data I supply under CC0-1.0.
+          required: true

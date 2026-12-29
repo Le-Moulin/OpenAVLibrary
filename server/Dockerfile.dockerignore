@@ -1,0 +1,7 @@
+**
+!site/
+!site/**
+!server/
+!server/market.py
+!server/oal.py
+site/**/.*

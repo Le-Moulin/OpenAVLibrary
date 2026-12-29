@@ -1,0 +1,14 @@
+Open AV Library (OAVL) · Le Moulin Computer Club
+The initial catalog of 678 records, the optical tables, the bilingual catalog
+notes and the archive index originate in the CC0 equipment catalog from
+MappingCraft maintained by Le Moulin Computer Club. See catalog/ and additions/.
+All factual data contributions are dedicated under CC0-1.0.
+The site, SDK, server and tools are distributed under Apache-2.0.
+The offline validator and its baseline tests are adapted from the Apache-2.0
+MappingCraft contribution tools, copyright Le Moulin Computer Club and
+MappingCraft contributors. This distribution adds an independent build step.
+See licenses/ for both texts. Product names and trademarks identify equipment.
+Links are references. No manufacturer drawing, brochure, commercial listing,
+third-party model or customer scene is included under these licenses.
+Private submissions, market observations and provider feeds are outside the
+open technical dataset and have no implicit redistribution license.

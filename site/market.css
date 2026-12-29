@@ -1,0 +1,26 @@
+.prices{padding:32px 0 56px;max-width:1090px}
+.intro h1{font-size:25px;letter-spacing:-.03em;font-weight:600;line-height:1.2;margin-bottom:26px}
+.grid-market{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+.grid-market>section{min-width:0}
+.choose,.pair{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px}
+.prices label{font-size:13px;font-weight:500;display:grid;gap:5px;min-width:0}
+.prices select,.prices input:not([type=checkbox]){background:white;color:var(--ink);padding:9px 10px;min-height:39px;font-size:14px;font-weight:400;width:100%;min-width:0}
+#item{margin-top:12px;padding:0;height:269px}
+#item option{padding:8px 11px;border-bottom:1px solid #e8ebee}
+#item option:checked{background:var(--pale);color:var(--violet-dark)}
+.indices{padding:20px 0 16px}
+.prices h2{font-size:18px;font-weight:600;letter-spacing:-.02em;margin-bottom:6px;line-height:1.3}
+.prices p{font-size:13px;color:var(--soft)}
+.indices article{display:grid;grid-template-columns:1fr auto;padding-top:12px;gap:5px}
+.indices article small{grid-column:1/-1;color:var(--soft)}
+.indices b{font-size:16px;color:var(--violet-dark)}
+.prices summary{cursor:pointer;font-size:13px;font-weight:500;color:var(--violet-dark)}
+.prices details p{margin-top:10px}
+.submission{border-left:1px solid var(--line);padding-left:36px}
+.submission form{display:grid;gap:13px;margin-top:18px}
+.prices label.pledge{grid-template-columns:auto 1fr;align-items:start;gap:8px;font-weight:400}
+.pledge input{accent-color:var(--violet);width:15px;height:15px;margin:2px 0}
+#submit:disabled{opacity:.55}
+#response a{color:var(--violet);display:block;text-decoration:underline}
+#rule{margin-bottom:-10px}
+@media(max-width:780px){.grid-market{grid-template-columns:1fr;gap:22px}.prices{padding-block:22px 40px}.intro h1{margin-bottom:16px;font-size:21px}.pair,.choose{grid-template-columns:1fr 1fr}.prices input,.prices select{font-size:16px!important}.submission{padding:18px 0;border-left:0;border-top:1px solid var(--line)}#item{height:154px}}
