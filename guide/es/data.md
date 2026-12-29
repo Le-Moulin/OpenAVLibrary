@@ -10,11 +10,11 @@ Los productos libres y propietarios pueden usar los datos técnicos bajo CC0. Al
 
 ## Probar una importación local {#offline}
 
-Guarda [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/f59e06dc6763ab7a76d39a19bfa3b29c89437063/examples/import_catalog.py) en el directorio actual del terminal. El ejemplo usa Python 3.11 o posterior sin dependencias. Verifica el archivo y lee solo el manifiesto y el catálogo principal. El resultado esperado es la versión 0.8.0 con 1231 fichas.
+Guarda [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/f59e06dc6763ab7a76d39a19bfa3b29c89437063/examples/import_catalog.py) en el directorio actual del terminal. El ejemplo usa Python 3.11 o posterior sin dependencias. Verifica el archivo y lee solo el manifiesto y el catálogo principal. El resultado esperado es la versión 0.8.1 con 1233 fichas.
 
 ~~~sh
-curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.8.0/OpenAVLibrary-0.8.0-data.zip -o data.zip
-python3 import_catalog.py data.zip 3ef9d0fa24d487f6bc122a33f55e105445b7431624f52312c82376a34fd64239
+curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.8.1/OpenAVLibrary-0.8.1-data.zip -o data.zip
+python3 import_catalog.py data.zip 00e827627f948280ab8faaec38b7fdea8f30a5dc70e3d4312daf77525f75acb6
 ~~~
 
 ## Actualizar un proyecto existente {#upgrade}
@@ -25,7 +25,7 @@ Guarda el ID sin cambios y la versión junto con el proyecto. Separa las medidas
 
 Distribuye una versión verificada con la aplicación. El ejemplo Python consulta primero la caché local, después Cloudflare y GitHub Releases. Ambas fuentes deben coincidir con la misma huella. No cambies de versión en caso de fallo. Los servicios públicos no garantizan la disponibilidad.
 
-[Python](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/examples/fetch_catalog.py) · [Cloudflare ZIP](https://data.openavlibrary.org/releases/0.8.0/data.zip) · [GitHub ZIP](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.8.0/OpenAVLibrary-0.8.0-data.zip) · [SHA-256](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/upstream/releases.json)
+[Python](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/examples/fetch_catalog.py) · [Cloudflare ZIP](https://data.openavlibrary.org/releases/0.8.1/data.zip) · [GitHub ZIP](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.8.1/OpenAVLibrary-0.8.1-data.zip) · [SHA-256](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/upstream/releases.json)
 
 ## Archivos de la versión {#files}
 

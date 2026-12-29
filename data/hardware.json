@@ -13,7 +13,15 @@
       }
     },
     "lumens": 20000,
-    "lumensBasis": "ANSI",
+    "lumensBasis": "ISO/IEC 21118:2020 / ANSI",
+    "fluxReference": {
+      "lensId": "panasonic-et-d3les20",
+      "mode": "Normal",
+      "voltage": [
+        200,
+        240
+      ]
+    },
     "power": 1490,
     "weight": 35,
     "resolution": [
@@ -63,8 +71,8 @@
       70,
       1000
     ],
-    "notes": "20 000 lm avec l’ET-D3LES20 sous 200–240 V. Le flux, la diagonale et le décentrement dépendent de l’objectif.",
-    "notesEn": "20,000 lm with the ET-D3LES20 at 200–240 V. Output, diagonal and shift limits depend on the lens.",
+    "notes": "20 000 lm (ISO/IEC 21118:2020 et ANSI) avec l’ET-D3LES20 en mode Normal sous 200–240 V. Le flux, la diagonale et le décentrement dépendent de l’objectif.",
+    "notesEn": "20,000 lm (ISO/IEC 21118:2020 and ANSI) with the ET-D3LES20 in Normal mode at 200–240 V. Output, diagonal and shift limits depend on the lens.",
     "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RQ25K%20Series_cad_1.pdf",
     "geometryProfile": {
       "body": "touring",
@@ -37941,6 +37949,103 @@
       "size": "url"
     },
     "notesEn": "The fixed 0.25:1 ratio gives a nominal estimate. For installation, use Christie’s 130–150 inch table and measure from the center of the front foot. With image width W in cm, the distance limits in cm are 0.253 × W − 0.2434 and 0.253 × W + 0.0740, subject to ±5% lens variation. Dimensions exclude feet. Maximum draw is specified at 110 V with ±15% tolerance."
+  },
+  {
+    "id": "epson-eb-u04",
+    "kind": "projector",
+    "brand": "Epson",
+    "model": "EB-U04",
+    "url": "https://www.epson.eu/en_EU/products/projector/portable/epson-eb-u04/p/17775",
+    "source": "https://www.epson.com.au/d/pub/epson/techtips/eb-s31_x31_x36_w32_u32_s130_x130_w130_u130_ug.pdf#page=155",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lumens": 3000,
+    "lumensBasis": "ISO 21118:2012",
+    "throwRange": [
+      1.38,
+      1.68
+    ],
+    "throwRatio": 1.38,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "3LCD",
+    "opticalZoom": 1.2,
+    "weight": 2.6,
+    "size": [
+      0.297,
+      0.077,
+      0.244
+    ],
+    "geometrySource": "https://www.epson.com.au/d/pub/epson/techtips/eb-s31_x31_x36_w32_u32_s130_x130_w130_u130_ug.pdf#page=155",
+    "lifecycle": "discontinued",
+    "notesEn": "White output in normal mode. Dimensions exclude raised sections. Mass is approximate. Epson Europe lists this variant as discontinued.",
+    "factSources": {
+      "resolution": "source",
+      "matrixResolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "opticalZoom": "url",
+      "weight": "https://www.epson.com.au/d/pub/epson/techtips/eb-s31_x31_x36_w32_u32_s130_x130_w130_u130_ug.pdf#page=156",
+      "size": "source",
+      "lifecycle": "url"
+    }
+  },
+  {
+    "id": "epson-ex3280",
+    "kind": "projector",
+    "brand": "Epson",
+    "model": "EX3280",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59120/source/specifications/reference/ex3280_vs260/spex_general_ex3280_vs260.html",
+    "source": "https://files.support.epson.com/docid/cpd5/cpd59120/source/setup/reference/projection_distance_ex3280_vs260.html",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ],
+    "matrixResolution": [
+      1024,
+      768
+    ],
+    "lumens": 3600,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.45,
+      1.45
+    ],
+    "throwRatio": 1.45,
+    "lightSource": "Lamp",
+    "displayTechnology": "3LCD",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "notesEn": "Approximate full-raster ratio from the 4:3 distance table at 100 inches (116 inches / 80 inches). Fixed optical focal length. Digital zoom is excluded.",
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd59120/source/specifications/reference/ex3280_vs260/spex_lamp_ex3280_vs260.html",
+      "displayTechnology": "https://epson.com/For-Work/Projectors/Portable/EX3280-3LCD-XGA-Projector/p/V11H975020",
+      "diagonalRange": "url"
+    }
   },
   {
     "id": "panasonic-pt-lmz460",

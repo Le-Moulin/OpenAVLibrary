@@ -15,6 +15,8 @@ Filter by light source, imaging technology, output resolution, format, light out
 
 The image icon opens the manufacturer’s page, sometimes shared by a series. Your own photo stays in this browser and appears in the catalogue and comparison. Remove it on the record.
 
+[View models with photos](./index.html?photos=1). Credited public photos load from Wikimedia, which receives your IP address. Your local photo takes precedence.
+
 ## Read the record {#record}
 
 Choose **With projection data** to hide partial projector records. A partial record links to the manufacturer and accepts corrections. It cannot be used for a projection. A discontinued model may still be rented.

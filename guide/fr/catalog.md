@@ -15,6 +15,8 @@ Les filtres de projection combinent source lumineuse, technologie de matrice, d�
 
 L’icône photo ouvre la page du fabricant, parfois commune à une série. Votre propre photo reste dans ce navigateur et apparaît dans le catalogue et le comparatif. Retirez-la depuis la fiche.
 
+[Afficher les modèles avec aperçu](./index.html?photos=1). Les photos publiques créditées sont chargées depuis Wikimedia, qui reçoit votre adresse IP. Votre photo locale reste prioritaire.
+
 ## Lire une fiche {#record}
 
 Cochez **Avec données de projection** pour masquer les fiches partielles. Une fiche partielle renvoie vers le fabricant et peut être complétée. Elle est exclue des calculs. Un modèle arrêté peut rester disponible en location.

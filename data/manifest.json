@@ -18,12 +18,12 @@
     }
   },
   "format": "oavl-1",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "license": "CC0-1.0",
-  "records": 1231,
+  "records": 1233,
   "sha256": {
     "archives.json": "34cebd6d77b47a375faa035be32004213c5781f8b02fe4ae1c1a15fcdf5ffdb6",
-    "hardware.json": "4c3dadde751ade6689041a28878d3ea564e74c4d0f95f33306cbbffeaab6fa4a",
+    "hardware.json": "c815db167f0026e61c1277ef272e333f0904d94480b7f9f68642f4029a797c3b",
     "optics.json": "10a8360ee9fa3d8fb20dfcdbe0d2d5fedc1f4a3a37dfe6e69e8435cd52a26929",
     "wording.json": "1d90cb40ff18d494f6855a34a4f5a687a56a02b490c825c8ee43b8350f890598"
   }

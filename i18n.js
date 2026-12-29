@@ -1,7 +1,7 @@
 import {localString} from './locale.mjs'
 
 export const labels = {
-  withPhotos:['Photos disponibles','Photos available','Fotos disponibles','Mit Fotos'],
+  withPhotos:['Avec aperçu photo','Photo preview','Con foto visible','Mit Fotovorschau'],
   calculable:['Avec données de projection','With projection data','Con datos de proyección','Mit Projektionsdaten'],
   basicRecord:['Fiche partielle','Partial record','Ficha parcial','Teilprofil'],
   saleStatus:['Commercialisation','Market status','Estado comercial','Verkaufsstatus'],
