@@ -42,12 +42,20 @@ export function rectify(source,points,w,h){
   }
   return out
 }
+// Preview changes are provisional until the user applies the yellow outline.
+export function previewState(corners,proposal,compareApplied,picking){
+  const draft=!!proposal&&!compareApplied
+  return {draft,points:draft?proposal:corners,pending:!!proposal||picking}
+}
+export function pngName(productId,revision,view){
+  const stem=[productId||'panel',revision,view].filter(Boolean).join('-').replace(/[^a-zA-Z0-9._-]+/g,'_').replace(/^\.+/,'')
+  return stem+'.png'
+}
 export function sidecar({productId,revision,view,author,sourceUrl,status,license,notes,source,corners,ratio,longSide,zones=[]}){
   if(!productId?.trim()||!['front','rear','other'].includes(view)||!['unknown','own','licensed','permission'].includes(status))throw RangeError('record')
   if(sourceUrl&&!/^https?:\/\//i.test(sourceUrl))throw RangeError('url')
   if(!zones.every(({x,y,width,height})=>[x,y,width,height].every(Number.isFinite)&&x>=0&&y>=0&&width>0&&height>0&&x+width<=1+1e-12&&y+height<=1+1e-12))throw RangeError('zones')
   const [width,height]=dimensions(...ratio,longSide)
-  const stem=[productId,revision,view].filter(Boolean).join('-').replace(/[^a-zA-Z0-9._-]+/g,'_').replace(/^\.+/,'')
   return {schema:'oavl.media.v1',productId:productId.trim(),revision,view,author,sourceUrl,rights:{status,license,notes},publicationApproved:false,
-    source:{width:source.width,height:source.height},corners,outputToSource:homography(corners),ratio,output:{file:stem+'.png',width,height},zones}
+    source:{width:source.width,height:source.height},corners,outputToSource:homography(corners),ratio,output:{file:pngName(productId,revision,view),width,height},zones}
 }
