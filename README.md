@@ -1,6 +1,6 @@
 # Open AV Library
 
-[HTTP API](docs/api.md) · [MCP, remote and offline](docs/mcp.md) · [Projector frames and enclosures](docs/accessories.md) · [Moderation](edge/review.md)
+[Handbook](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=en) · [French handbook](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=fr) · [HTTP API](docs/api.md) · [MCP, remote and offline](docs/mcp.md) · [Projector frames and enclosures](docs/accessories.md) · [Moderation](edge/review.md) · [Edit the handbook](docs/handbook.md)
 
 [Catalog in English](https://le-moulin.github.io/OpenAVLibrary/?lang=en) · [Catalog in French](https://le-moulin.github.io/OpenAVLibrary/?lang=fr) · [Data contract](docs/data.md) · [Contribution guide](CONTRIBUTING.md) · [Contribution and price service](server/README.md)
 

@@ -14,12 +14,13 @@ code{display:block;padding:12px;background:#f4f6f9;overflow-wrap:anywhere;font-s
 li{padding-block:5px}
 ul{padding-inline-start:18px}
 </style>
-<script type="module">import {localPreferences} from './locale.mjs';const {lang}=localPreferences();document.documentElement.lang=lang;for(const e of document.querySelectorAll('[data-fr]'))if(lang==='fr')e.textContent=e.dataset.fr</script>
+<script type="module" src="./api.js"></script>
 </head>
 <body>
-<header class="top"><div class="wrap top-inner"><a class="wordmark" href="./"><span class="mark"></span>Open AV Library</a><nav><a href="./">Catalogue</a><a href="./#calculator" data-fr="Calculateur">Calculator</a><a href="./api.html" aria-current="page">API &amp; MCP</a></nav></div></header>
+<header class="top"><div class="wrap top-inner"><a class="wordmark" href="./"><span class="mark"></span>Open AV Library</a><nav><a href="./">Catalogue</a><a href="./#calculator" data-fr="Calculateur">Calculator</a><a href="./api.html" aria-current="page">API &amp; MCP</a><a href="./docs.html#api">Documentation</a></nav></div></header>
 <main>
 <h1>API &amp; MCP</h1>
+<p><a href="./docs.html#api" data-fr="Guide HTTP">HTTP guide</a> · <a href="./docs.html#mcp" data-fr="Guide MCP">MCP guide</a></p>
 <p data-fr="Lecture publique sans clé. Pour une intégration intensive, téléchargez les données ou utilisez le serveur local.">Public reads without a key. For bulk integration, download the data or run the local server.</p>
 <h2>HTTP · JSON</h2><p><a href="./openapi.json">OpenAPI 3.1</a></p>
 <code>https://oavl.moulin-club.workers.dev/v1</code>

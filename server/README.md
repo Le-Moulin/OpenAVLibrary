@@ -6,7 +6,7 @@ The service requires Python 3.11+ and SQLite, with no additional runtime depende
 python3 server/oal.py serve
 ```
 
-Open [the local site](http://127.0.0.1:8080/). The database defaults to `server/.private/`. Pass `--db /private/path/market.sqlite3` **before** the subcommand to use the same path for serving and moderation. To serve another public directory, use `serve --site`. The catalog is loaded from `site/data/hardware.json`.
+Open [the local site](http://127.0.0.1:8080/). The database defaults to `server/.private/`. Pass `--db /private/path/market.sqlite3` **before** the subcommand to use the same path for serving and moderation. To serve another public directory, put `--site /path/to/site` before `serve`. The catalog is loaded from `site/data/hardware.json`.
 
 ## Moderation
 

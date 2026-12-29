@@ -1,0 +1,32 @@
+# Catalogue matériel
+
+Utilisez le [catalogue](./index.html#catalog) pour identifier une variante précise, repérer le matériel compatible et consulter les plans et fiches qui documentent chaque référence.
+
+## Trouver une référence {#search}
+
+1. Appuyez sur `/` pour placer le curseur dans la recherche. Saisissez `Epson PU2213B` pour trouver le châssis, ou `ELPLU03S` pour l’optique. La recherche ignore la casse, les accents, les tirets et les tirets bas des références. Tous les termes doivent correspondre.
+2. Sélectionnez une famille et, sur ordinateur, une marque pour réduire les résultats. Si aucune marque n’est sélectionnée, la première saisie dans un champ vide lance la recherche sur **Tout**. Resélectionnez une famille pour limiter la recherche.
+3. Cochez **Dimensions disponibles** ou **Lien CAO** dans le panneau latéral sur ordinateur si vous cherchez des cotes ou un fichier constructeur. Décochez ces filtres pour rechercher une optique ou une référence peu renseignée sur le plan physique.
+4. Ouvrez la fiche en choisissant le nom du modèle. La colonne **Source** mène à la référence associée à la ligne. La section **Sources** de la fiche donne accès au plan coté, aux données optiques et à la documentation des compatibilités lorsqu’ils sont disponibles.
+
+Dans la famille Vidéoprojecteurs, choisissez **Flux décroissant** pour trier les châssis selon leur flux nominal. Utilisez **Afficher la suite** pour voir les résultats suivants. Pour partager une variante précise, transmettez l’adresse de sa fiche, par exemple [Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b).
+
+## Lire une fiche {#record}
+
+| Champ | À vérifier |
+| --- | --- |
+| Modèle, notes et puissance | Confirmez le suffixe, l’alimentation et le mode de fonctionnement documentés. Des noms proches peuvent désigner des variantes distinctes. |
+| Sources et date de contrôle | Ouvrez le plan ou la spécification citée pour la variante choisie. La date indique quand la source a été contrôlée. |
+| Dimensions et construction | Vérifiez la base des cotes et de la masse avant d’ajouter une optique, une cage ou le dégagement pour les connecteurs. |
+| Optiques et projecteurs compatibles | Suivez les liens vers l’autre élément du couple. Retrouvez le flux et le décentrement documentés pour le couple dans le calculateur. |
+| Tiret ou **Non renseigné** | La valeur est inconnue. Une compatibilité absente reste à documenter. |
+
+## Du châssis à une présélection {#shortlist}
+
+1. Ouvrez [EB-PU2213B](./index.html#detail/epson-eb-pu2213b). Le châssis est donné pour 13 000 lm. Dans **Optiques pour ce projecteur**, trouvez l’**ELPLU03S** et ses 11 300 lm documentés pour ce couple.
+2. Ouvrez la fiche de l’optique et choisissez **Utiliser dans le calculateur**, puis sélectionnez EB-PU2213B parmi les projecteurs compatibles. À 15,40 m de largeur et 7,70 m de recul, contrôlez le recul, la netteté et le décentrement avec [l’exemple guidé](#calculator/epson-example).
+3. Revenez sur la fiche du projecteur et ouvrez les accessoires liés. Comparez la [cage Epson ELPMB59](./index.html#detail/epson-elpmb59) et le [caisson extérieur Tempest Cyclone 55.200.L](./index.html#detail/tempest-cyclone-55-200-l). Consultez la source de compatibilité et les notes pour l’optique, le sens de pose et la configuration exacts. La section [Cages et caissons](#models/accessories) détaille les éléments à reporter sur le plan.
+
+## Emporter les données {#export}
+
+Dans le panneau latéral du catalogue, le bouton **JSON** télécharge la table principale du matériel. Les [accessoires](./data/accessories.json) et les [courbes optiques](./data/optics.json) sont dans des fichiers distincts. Le [manifeste](./data/manifest.json) donne la version, les effectifs et les sommes de contrôle. Consultez [Données et formats](#data) pour exploiter les identifiants et [Contribuer](#contribute) pour proposer une correction issue d’une source publique.

@@ -21,6 +21,7 @@ DEFAULT_SITE = ROOT.parent / "site"
 DEFAULT_DB = ROOT / ".private" / "market.sqlite3"
 BODY_LIMIT = 4096
 MIME = {
+    ".md": "text/markdown; charset=utf-8",
     ".html": "text/html; charset=utf-8",
     ".css": "text/css; charset=utf-8",
     ".js": "text/javascript; charset=utf-8",
