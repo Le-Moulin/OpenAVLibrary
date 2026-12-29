@@ -19,14 +19,22 @@ const range = (pair,unit) => pair ? pair.map(n=>num.format(unit==='%' ? n*100 : 
 const input = new URLSearchParams(location.search)
 const form = $('criteria')
 const fields = form.elements
+const filterKeys=['brand','sourceType','matrixType','projectorId','lensId','minLux','minPixels']
+const activeFilters=()=>filterKeys.filter(k=>fields[k].value).length
 const labels = {
+  compare:t('Comparatif','Comparison','Comparativa','Vergleich'),
+  filters:t('Filtres','Filters','Filtros','Filter'),
+  manual:t('Ajout manuel','Add manually','Añadir manualmente','Manuell hinzufügen'),
+  clearFilters:t('Effacer les filtres','Clear filters','Borrar filtros','Filter löschen'),
+  projected:t('Image projetée','Projected image','Imagen proyectada','Projiziertes Bild'),
+  setup:t('Choisir un projecteur','Choose a projector','Elegir proyector','Projektor wählen'),
   width:t('Largeur','Width','Ancho','Breite'), distance:t('Recul','Throw','Distancia','Abstand'),
   efficiency:t('Flux utile','Light output','Flujo útil','Lichtanteil'), orientation:t('Orientation','Orientation','Orientación','Ausrichtung'),
   brand:t('Marque','Brand','Marca','Marke'), projectorId:t('Projecteur','Projector','Proyector','Projektor'),
   lensId:t('Optique','Lens','Óptica','Objektiv'), builtin:t('Optique intégrée','Built-in lens','Óptica integrada','Fest verbaut'),
   supplied:t('Optique fournie','Supplied lens','Óptica incluida','Mitgeliefertes Objektiv'),
   resolution:t('Définition','Resolution','Resolución','Auflösung'), lux:t('Éclairement','Illuminance','Iluminancia','Beleuchtungsstärke'),
-  minLux:'Min. lx', minPixels:t('Largeur min. (px)','Min. width (px)','Ancho mín. (px)','Min. Breite (px)'),
+  minLux:t('Éclairement min. (lx)','Min. light (lx)','Luz mín. (lx)','Min. Licht (lx)'), minPixels:t('Largeur min. (px)','Min. width (px)','Ancho mín. (px)','Min. Breite (px)'),
   zoom:'Zoom', shift:t('Décentrement','Lens shift','Desplazamiento','Lens-Shift'),
   x:'Shift X',y:'Shift Y', any:t('Tous','All','Todos','Alle'),
   remove:t('Retirer','Remove','Quitar','Entfernen'), add:t('Comparer','Compare','Comparar','Vergleichen'),
@@ -66,21 +74,19 @@ function fill(el,rows,empty) {
   for(const row of rows)el.add(new Option(name(row),row.id))
 }
 function renderForm(projectors,lenses) {
-  form.innerHTML='<div class="line"><h2>'+t('Image cible','Target image','Imagen objetivo','Zielbild')+'</h2><button type="reset" class="quiet-link">'+labels.reset+'</button></div>'+
+  form.innerHTML='<div class="line"><h2 id="target">'+t('Image cible','Target image','Imagen objetivo','Zielbild')+'</h2><button type="reset" class="quiet-link">'+labels.reset+'</button></div>'+
     '<div class="fields">'+number('width',6,0)+number('distance',12,0)+number('efficiency',100,0,100)+
     '<label>'+labels.orientation+'<select name="orientation"><option value="landscape">'+t('Paysage','Landscape','Horizontal','Querformat')+'</option><option value="portrait">'+t('Portrait','Portrait','Vertical','Hochformat')+'</option></select></label>'+
-    number('x',0)+number('y',0)+'</div><p>'+
-    t('Shift en % de l’image entière, en plus du décalage fixe. Recul mesuré sur l’axe optique.',
-      'Shift is a percentage of the full image, relative to the fixed offset. Measure throw along the optical axis.',
-      'Desplazamiento en % de la imagen completa, adicional al desfase fijo. Distancia sobre el eje óptico.',
-      'Shift in % des gesamten Bildes zusätzlich zum festen Versatz. Abstand entlang der optischen Achse.')+'</p>'+
-    '<details><summary>'+t('Filtres','Filters','Filtros','Filter')+'</summary><div class="fields filters">'+
-    select('brand')+technologyControls(lang)+select('projectorId')+select('lensId')+number('minLux','',0)+number('minPixels','',0)+'</div></details>'+
+    number('x',0)+number('y',0)+'</div>'+
+    '<details id="filters"><summary>'+labels.filters+'</summary><div class="fields filters">'+
+    select('brand')+technologyControls(lang)+select('projectorId')+select('lensId')+number('minLux','',0)+number('minPixels','',0)+'</div>'+
+    '<button type="button" class="quiet-link" id="clear-filters">'+labels.clearFilters+'</button></details>'+
     '<label class="check"><input type="checkbox" name="includeUnknown">'+t('Inclure les données partielles','Include incomplete data','Incluir datos parciales','Unvollständige Daten einbeziehen')+'</label>'+
-    '<p>'+t('Les lux sont des moyennes estimées avec le flux publié pour le couple. Un flux de boîtier seul ne suffit pas.',
-    'Average lux uses published setup output. Projector-only lumens are never substituted for missing lens data.',
-    'Los lux medios se estiman con el flujo del conjunto, nunca solo con el del proyector de óptica intercambiable.',
-    'Mittlere Luxwerte basieren auf dem Lichtstrom der Kombination. Reine Gehäusewerte reichen nicht aus.')+'</p>'
+    '<details class="help"><summary>'+t('Recul, shift et lux','Throw, shift and lux','Distancia, desplazamiento y lux','Abstand, Shift und Lux')+'</summary><p>'+
+    t('Mesurez le recul sur l’axe optique. Le shift est un pourcentage du cadre entier, en plus du décalage fixe. Les lux moyens exigent un flux publié pour l’ensemble projecteur et optique.',
+      'Measure throw along the optical axis. Shift is a percentage of the full image in addition to the fixed offset. Average lux requires a published output for the projector and lens together.',
+      'Mide la distancia sobre el eje óptico. El desplazamiento se suma al desfase fijo y se expresa en % de imagen completa. Los lux medios requieren el flujo publicado del conjunto.',
+      'Abstand entlang der optischen Achse messen. Shift in % des gesamten Bildes zusätzlich zum festen Versatz. Mittlere Luxwerte erfordern Lichtstromangaben zur Kombination.')+'</p></details>'
   fields.brand.add(new Option(labels.any,''))
   for(const brand of [...new Set(projectors.map(p=>p.brand))].sort())fields.brand.add(new Option(brand,brand))
   for(const id of [...Object.keys(unitFields),'orientation','brand','sourceType','matrixType','projectorId','lensId','minLux','minPixels']) {
@@ -102,7 +108,7 @@ function renderForm(projectors,lenses) {
     }
   }
   fields.includeUnknown.checked=['1','true'].includes(input.get('includeUnknown'))
-  form.querySelector('details').open=innerWidth>1000||['brand','sourceType','matrixType','projectorId','lensId','minLux','minPixels'].some(k=>fields[k].value)
+  $('filters').open=innerWidth>1000
 }
 function warnLink(){
   $('warning').textContent=t('Certaines références du lien sont inconnues ou incompatibles et ont été écartées.',
@@ -120,7 +126,8 @@ function read() {
 }
 function calculator(item,text){
   const href=withLanguage('./'+new URL(item.calculatorUrl).hash,lang,location.href)
-  return '<a class="quiet-link" href="'+esc(href)+'">'+text+' ↗</a>'
+  const title=labels.open+' · '+item.projectorName+' · '+opticName(item)
+  return '<a class="quiet-link" aria-label="'+esc(title)+'" href="'+esc(href)+'">'+text+' <span aria-hidden="true">↗</span></a>'
 }
 function status(item){
   if(item.status==='fit')return '<span class="ok">'+labels.fit+'</span>'
@@ -132,33 +139,36 @@ function status(item){
 function zoom(item){
   if(item.fixedZoom)return t('Fixe','Fixed','Fijo','Fest')
   if(item.zoom!=='fit'||!Number.isFinite(item.zoomPosition))return labels[item.zoom]||'—'
-  return '<span class="track" aria-label="Zoom '+pct(item.zoomPosition)+'" title="Zoom '+pct(item.zoomPosition)+'"><i style="left:'+Math.max(0,Math.min(100,item.zoomPosition*100))+'%"></i></span>'
+  return '<span class="track" role="img" aria-label="Zoom '+pct(item.zoomPosition)+'" title="Zoom '+pct(item.zoomPosition)+'"><i style="left:'+Math.max(0,Math.min(100,item.zoomPosition*100))+'%"></i></span>'
+}
+function opticName(item){
+  return item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin)
 }
 function identity(item){
-  return localPhoto(item.body,item.photo,lang)+esc(item.projectorName)+'<small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small>'
+  return localPhoto(item.body,item.photo,lang)+esc(item.projectorName)+'<small>'+esc(opticName(item))+'</small>'
 }
 function comparison(items){
   const shiftLimits=(i,axis)=>range(i[axis],'%')+(i.interpolated?' *':'')
   const rows=[
     [t('Diagnostic','Result','Resultado','Ergebnis'),status],
-    [shared('lightSource',lang),i=>esc(equipmentTerm(i.lightSource,lang)||'—')],
-    [shared('imager',lang),i=>esc(equipmentTerm(i.displayTechnology,lang)||'—')],
-    [shared('matrixResolution',lang),i=>esc(i.matrixResolution?.join(' × ')||'—')],
     [labels.lux,i=>fmt(i.lux,'lx')],
     [t('Flux publié','Rated output','Flujo publicado','Lichtstrom'),i=>fmt(i.publishedFlux,'lm')],
     [labels.distance,i=>range(i.distanceRange,'m')],
     ['Zoom',i=>i.zoom==='fit'&&!i.fixedZoom?pct(i.zoomPosition):zoom(i)],
-    [labels.resolution,i=>i.resolution?.join(' × ')||'—'],
+    [labels.projected,i=>i.resolution?.join(' × ')||'—'],
     [t('Hauteur','Height','Altura','Höhe'),i=>fmt(i.height,'m')],
     ['Shift X',i=>shiftLimits(i,'shiftHorizontal')],['Shift Y',i=>shiftLimits(i,'shiftVertical')],
     [t('Décalage fixe X / Y','Fixed offset X / Y','Desfase fijo X / Y','Fester Versatz X / Y'),i=>i.fixedShift?.map(pct).join(' / ')||'—'],
+    [shared('lightSource',lang),i=>esc(equipmentTerm(i.lightSource,lang)||'—')],
+    [shared('imager',lang),i=>esc(equipmentTerm(i.displayTechnology,lang)||'—')],
+    [shared('matrixResolution',lang),i=>esc(i.matrixResolution?.join(' × ')||'—')],
     [t('Puissance','Power','Potencia','Leistung'),i=>fmt(i.power,'W')],
     ['',i=>calculator(i,labels.open)]
   ]
-  return '<div class="scroll" tabindex="0"><table><thead><tr><th scope="col">'+labels.projectorId+'</th>'+
-    items.map((i,n)=>'<th scope="col">'+identity(i)+'<button class="quiet-link" data-remove="'+n+'">'+labels.remove+'</button></th>').join('')+
+  return '<div class="scroll" tabindex="0" role="region" aria-labelledby="comparison-title"><table class="pairs-'+items.length+'" aria-labelledby="comparison-title"><thead><tr><th scope="col">'+labels.projectorId+'</th>'+
+    items.map((i,n)=>'<th scope="col">'+identity(i)+'<button class="quiet-link" aria-label="'+esc(labels.remove+' · '+i.projectorName+' · '+opticName(i))+'" data-remove="'+n+'">'+labels.remove+'</button></th>').join('')+
     '</tr></thead><tbody>'+rows.map(([label,render])=>'<tr><th scope="row">'+label+'</th>'+items.map(i=>'<td>'+render(i)+'</td>').join('')+'</tr>').join('')+
-    '</tbody></table></div><p>'+t('Plages de shift à la position demandée sur l’autre axe. — donnée indisponible.',
+    '</tbody></table></div><p>'+t('Shift selon l’autre axe. — valeur inconnue.',
       'Shift limits at the requested position on the other axis. — unavailable.',
       'Límites de desplazamiento según la posición solicitada en el otro eje. — sin datos.',
       'Shift-Grenzen bei der gewählten Position auf der anderen Achse. — keine Angabe.')+
@@ -194,8 +204,14 @@ function start(db){
     openEquipment({key,items,lensBodies,partner,calc,lang,l:k=>shared(k,lang),n:num.format,clean:esc,choose})
   }
   form.onclick=e=>{
+    if(e.target.id==='clear-filters'){
+      for(const field of filterKeys)fields[field].value=''
+      $('filters').querySelector('summary').focus()
+      form.oninput()
+      return
+    }
     const {choose,clear}=e.target.dataset
-    if(clear){fields[clear].value='';form.oninput()}
+    if(clear){fields[clear].value='';form.oninput();form.querySelector('[data-choose="'+clear+'"]').focus()}
     if(!choose)return
     const calc={body:fields.projectorId.value,lens:fields.lensId.value}
     const selected=byId.get(calc.body)
@@ -204,16 +220,23 @@ function start(db){
       const items=projectors.filter(p=>matchesTech(p,fields.sourceType.value,fields.matrixType.value)&&(!fields.brand.value||p.brand===fields.brand.value)&&(!calc.lens||p.lenses?.includes(calc.lens)))
       pick('body',items,calc,done,byId.get(calc.lens))
     }else{
-      const brand=fields.brand.value
       const available=selected?lenses.filter(l=>selected.lenses?.includes(l.id)):
-        lenses.filter(l=>!brand||lensBodies.get(l.id).some(p=>p.brand===brand))
+        lenses.filter(l=>lensBodies.get(l.id).some(matchesFilters))
       pick('lens',available,calc,done,selected)
     }
   }
+  function matchesFilters(p){
+    return (!fields.brand.value||p.brand===fields.brand.value)&&matchesTech(p,fields.sourceType.value,fields.matrixType.value)
+  }
   let results
+  const manual=document.createElement('details')
+  manual.className='manual'
+  manual.innerHTML='<summary>'+labels.manual+'</summary>'
+  manual.open=innerWidth>1000
   const picker=document.createElement('div')
   picker.className='choice'
-  picker.innerHTML='<button type="button" class="choose" id="body">'+labels.projectorId+'</button><select id="lens" aria-label="'+labels.lensId+'"></select><button class="button" id="add">'+t('Ajouter','Add','Añadir','Hinzufügen')+'</button>'
+  manual.append(picker)
+  picker.innerHTML='<button type="button" class="choose" aria-haspopup="dialog" id="body">'+labels.setup+'</button><select id="lens" aria-label="'+labels.lensId+'"></select><button class="button" id="add">'+t('Ajouter','Add','Añadir','Hinzufügen')+'</button>'
   const body=picker.querySelector('#body'), lens=picker.querySelector('select')
   const add=picker.querySelector('#add')
   body.onclick=()=>pick('body',projectors,{body:body.value},id=>{
@@ -235,12 +258,13 @@ function start(db){
   function revealComparison(){
     const table=$('compare').querySelector('.scroll')
     table.focus({preventScroll:true})
-    table.scrollLeft=table.scrollWidth
+    table.scrollLeft=choices.length===2?0:table.scrollWidth
     $('compare').scrollIntoView({block:'start'})
   }
   add.onclick=()=>{
     toggle({projectorId:body.value,lensId:lens.value||null})
     if(choices.length>=2)revealComparison()
+    else body.focus()
   }
   function toggle(item){
     const idx=choices.findIndex(i=>key(i)===key(item))
@@ -248,10 +272,13 @@ function start(db){
     else if(choices.length<4)choices.push({projectorId:item.projectorId,lensId:item.lensId})
     render()
   }
+  let updatePan
+  window.addEventListener('resize',()=>updatePan?.())
   function showCompare(o){
+    updatePan=null
     const compare=$('compare')
-    const title=t('Comparatif','Comparison','Comparativa','Vergleich')
-    compare.innerHTML='<div class="line"><h2>'+title+' · '+choices.length+'/4</h2>'+
+    const title=labels.compare
+    compare.innerHTML='<div class="line"><h2 id="comparison-title" aria-live="polite" tabindex="-1">'+title+' · '+choices.length+'/4</h2>'+
       (choices.length?'<button class="quiet-link" id="clear">'+t('Tout retirer','Clear all','Quitar todo','Alle entfernen')+'</button>':'')+'</div>'
     if(choices.length>=2)compare.insertAdjacentHTML('beforeend',comparison(compareSetups(db,{...o,choices}).items.map(specs)))
     else{
@@ -259,31 +286,51 @@ function start(db){
         const {projectorId,lensId}=choices[0]
         compare.insertAdjacentHTML('beforeend','<strong>'+esc(name(byId.get(projectorId)))+' · '+esc(lensId?name(byId.get(lensId)):(byId.get(projectorId)?.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</strong>')
       }
-      compare.insertAdjacentHTML('beforeend','<p>'+t('Choisissez 2 à 4 configurations dans les résultats, ou ajoutez-les ici, même hors plage.',
-        'Pick 2–4 setups from the results or add them here, even outside the target range.',
-        'Elige de 2 a 4 equipos en los resultados o añádelos aquí, incluso fuera del rango.',
-        '2 bis 4 Kombinationen aus den Ergebnissen wählen oder hier hinzufügen, auch außerhalb des Bereichs.')+'</p>')
+      compare.insertAdjacentHTML('beforeend','<p>'+t('Utilisez + pour comparer 2 à 4 configurations.',
+        'Use + to compare 2–4 setups.','Pulsa + para comparar de 2 a 4 equipos.',
+        'Mit + zwei bis vier Kombinationen vergleichen.')+'</p>')
     }
-    if(choices.length<4)compare.append(picker)
+    if(choices.length<4)compare.append(manual)
+    if(choices.length>2){
+      const scroller=compare.querySelector('.scroll')
+      const controls=document.createElement('div')
+      controls.className='pan'
+      controls.innerHTML='<button class="button outline" aria-label="'+t('Colonnes précédentes','Previous columns','Columnas anteriores','Vorherige Spalten')+'">←</button><button class="button outline" aria-label="'+t('Colonnes suivantes','Next columns','Columnas siguientes','Nächste Spalten')+'">→</button>'
+      const [prev,next]=controls.children
+      const update=()=>{
+        controls.hidden=scroller.scrollWidth<=scroller.clientWidth+1
+        prev.disabled=scroller.scrollLeft<1
+        next.disabled=scroller.scrollLeft>=scroller.scrollWidth-scroller.clientWidth-1
+      }
+      const step=()=>scroller.querySelector('td').offsetWidth
+      prev.onclick=()=>scroller.scrollBy(-step(),0)
+      next.onclick=()=>scroller.scrollBy(step(),0)
+      scroller.onscroll=updatePan=update
+      compare.querySelector('.line').append(controls)
+      update()
+    }
     refreshAdd()
   }
   $('compare').onclick=e=>{
-    if(e.target.id==='clear'){choices.length=0;render()}
-    if(e.target.dataset.remove!=null)toggle(choices[Number(e.target.dataset.remove)])
+    if(e.target.id==='clear'||e.target.dataset.remove!=null){
+      if(e.target.id==='clear'){choices.length=0;render()}
+      else toggle(choices[Number(e.target.dataset.remove)])
+      $('comparison-title').focus({preventScroll:true})
+    }
   }
   function row(item,index){
     const selected=choices.some(i=>key(i)===key(item))
     const action=selected?labels.remove:labels.add
-    return '<div class="data"><div>'+localPhoto(byId.get(item.projectorId),db.photos.has(item.projectorId),lang)+calculator(item,esc(item.projectorName))+'<small>'+esc(technicalLine(byId.get(item.projectorId),lang))+'</small><small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small></div>'+
+    return '<div class="data"><div>'+localPhoto(byId.get(item.projectorId),db.photos.has(item.projectorId),lang)+calculator(item,esc(item.projectorName))+'<small>'+esc(technicalLine(byId.get(item.projectorId),lang))+'</small><small>'+esc(opticName(item))+'</small></div>'+
       '<div>'+range(item.distanceRange,'m')+zoom(item)+'</div><div>'+(item.resolution?.join(' × ')||'—')+
       '<small>'+labels.shift+' · '+(item.shift==='fit'?'✓':labels.unknown)+'</small></div><div><strong>'+fmt(item.lux,'lx')+
       '</strong><small>'+fmt(item.publishedFlux,'lm')+'</small></div><button class="chip" data-item="'+index+'" aria-pressed="'+selected+'" title="'+action+
-      '" aria-label="'+action+' · '+esc(item.projectorName)+' '+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'" '+(!selected&&choices.length===4?'disabled':'')+'>'+(selected?'✓':'+')+'</button>'+
+      '" aria-label="'+action+' · '+esc(item.projectorName)+' '+esc(opticName(item))+'" '+(!selected&&choices.length===4?'disabled':'')+'>'+(selected?'✓':'+')+'</button>'+
       (item.status==='unknown'?'<div class="reason">'+status(item)+'</div>':'')+
       (item.fixedShift?'<div class="reason">'+t('Décalage fixe','Fixed offset','Desfase fijo','Fester Versatz')+' · '+item.fixedShift.map(pct).join(' / ')+'</div>':'')+'</div>'
   }
   function showResults({total,items,nextOffset}){
-    $('count').textContent=total+' '+t('configurations','setups','configuraciones','Kombinationen')
+    $('count').textContent=total+' '+(total===1?t('configuration','setup','configuración','Kombination'):t('configurations','setups','configuraciones','Kombinationen'))
     const prev=t('Précédent','Previous','Anterior','Zurück'), next=t('Suivant','Next','Siguiente','Weiter')
     $('pages').innerHTML=total>limit?'<button class="button outline" aria-label="'+prev+'" data-page="-1" '+(!offset?'disabled':'')+'>←</button>'+
       (offset+1)+'–'+(offset+items.length)+' / '+total+'<button class="button outline" aria-label="'+next+'" data-page="1" '+(!nextOffset?'disabled':'')+'>→</button>':''
@@ -317,12 +364,24 @@ function start(db){
     for(const id of ['projectorId','lensId']){
       const button=form.querySelector('[data-choose="'+id+'"]')
       const row=byId.get(fields[id].value)
+      button.setAttribute('aria-haspopup','dialog')
       button.textContent=row?name(row):labels.any
       button.setAttribute('aria-label',labels[id]+' · '+button.textContent)
       button.nextElementSibling.hidden=!row
       button.disabled=id==='lensId'&&!!fields.projectorId.value&&!byId.get(fields.projectorId.value).lenses?.length
     }
+    const n=activeFilters()
+    $('filters').querySelector('summary').textContent=labels.filters+(n?' · '+n:'')
+    $('clear-filters').hidden=!n
     const options=read()
+    for(const id of ['width','distance','x','y','efficiency','minLux','minPixels']){
+      const el=fields[id]
+      const invalid=!el.validity.valid||(['width','distance'].includes(id)&&(options[id]<=0||options[id]>=100000))||
+        (['x','y'].includes(id)&&Math.abs(options[id])>=1000)
+      el.setAttribute('aria-invalid',String(invalid))
+      if(invalid)el.setAttribute('aria-describedby','warning')
+      else el.removeAttribute('aria-describedby')
+    }
     try{
       if(!form.checkValidity())throw new RangeError()
       const source=fields.sourceType.value,matrix=fields.matrixType.value
@@ -335,8 +394,14 @@ function start(db){
       if(!(error instanceof RangeError))throw error
       $('output').hidden=true
       $('share').disabled=true
-      $('warning').textContent=t('Vérifiez les dimensions, le flux et les filtres.','Check dimensions, light output and filters.',
-        'Comprueba las dimensiones, el flujo y los filtros.','Maße, Lichtanteil und Filter prüfen.')
+      const invalid=form.querySelector('[aria-invalid=true]')
+      const hint={
+        width:'0 < m < 100 000',distance:'0 < m < 100 000',efficiency:'0 – 100 %',
+        x:'−100 000 < % < 100 000',y:'−100 000 < % < 100 000',minLux:'≥ 0 lx',
+        minPixels:t('Entier positif ou nul','Whole number ≥ 0','Entero ≥ 0','Ganze Zahl ≥ 0')
+      }
+      $('warning').textContent=invalid ? labels[invalid.name]+' · '+hint[invalid.name] : labels.outside
+      if(invalid?.closest('details'))invalid.closest('details').open=true
       return
     }
     $('output').hidden=false
@@ -354,10 +419,9 @@ function start(db){
   }
   photoToggle($('photo-toggle'),lang,render)
   form.oninput=e=>{
-    if(e?.target===fields.brand&&fields.brand.value){
-      const matches=p=>p.brand===fields.brand.value
-      if(fields.projectorId.value&&!matches(byId.get(fields.projectorId.value)))fields.projectorId.value=''
-      if(fields.lensId.value&&!lensBodies.get(fields.lensId.value).some(matches))fields.lensId.value=''
+    if([fields.brand,fields.sourceType,fields.matrixType].includes(e?.target)){
+      if(fields.projectorId.value&&!matchesFilters(byId.get(fields.projectorId.value)))fields.projectorId.value=''
+      if(fields.lensId.value&&!lensBodies.get(fields.lensId.value).some(matchesFilters))fields.lensId.value=''
     }
     offset=0
     $('warning').textContent=''

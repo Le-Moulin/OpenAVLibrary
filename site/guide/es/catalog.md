@@ -19,6 +19,8 @@ Las fotos aparecen en el catálogo y en el comparador. «Serie» identifica una 
 
 ## Lee la ficha {#record}
 
+Usa **Calcular** junto al objetivo o proyector compatible para abrir la calculadora con ambos modelos.
+
 Selecciona **Con datos de proyección** para ocultar las fichas parciales. Admiten correcciones y enlazan al fabricante. No intervienen en el cálculo. Un modelo descatalogado puede seguir en alquiler.
 
 Abre **PJLink** para consultar las funciones y sus fuentes. La ausencia de sección indica que falta la revisión. El sitio no envía comandos.

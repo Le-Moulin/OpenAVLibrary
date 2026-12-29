@@ -14,6 +14,13 @@ const assets={},manifest={}
 const types={mjs:'text/javascript',js:'text/javascript',css:'text/css',html:'text/html',json:'application/json',md:'text/markdown',txt:'text/plain'}
 const tracked=execFileSync('git',['ls-files','-z','--','.'],{cwd:root,encoding:'utf8'}).split('\0')
 for(const f of tracked){
+  if(/^commons\/[A-Za-z0-9_-]+\.jpg$/.test(f)){
+    const bytes=readFileSync(new URL(f,root))
+    const hash=createHash('sha256').update(bytes).digest('hex').slice(0,32)
+    manifest['/'+f]={hash,size:bytes.length}
+    assets[hash]={body:bytes.toString('base64'),encoding:'base64',type:'image/jpeg'}
+    continue
+  }
   const ext=extname(f).slice(1)
   if(!types[ext]||!/^([\w-]+\/)*[\w-]+\.[a-z]+$/.test(f))continue
   const body=read(f)

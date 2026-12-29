@@ -16,11 +16,13 @@ test('only exact projector IDs get credited previews, and local takes priority',
    assert.doesNotMatch(localPhoto({id},true,'fr'),/wikimedia/)
  }
 })
-test('image failure tries the approved alternative once, then hides only the preview',()=>{
+test('local failure tries both Wikimedia hosts, then hides only the preview',()=>{
  const id='epson-eb-u04',img={},box={dataset:{photoId:id,view:'0'},querySelector:()=>img}
  const parent={querySelectorAll:()=>[box]}
  loadPublicPhotos(parent)
  const urls=publicPhotos[id][0].urls
+ assert.equal(img.src,publicPhotos[id][0].local)
+ img.onerror()
  assert.equal(img.src,urls[0])
  img.onerror()
  assert.equal(img.src,urls[1])

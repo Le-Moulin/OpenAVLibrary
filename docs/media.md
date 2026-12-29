@@ -50,7 +50,7 @@ For any future hosted collection, record separate rights for storage, display, t
 
 ## Public previews
 
-The catalogue, comparison and equipment pages request images directly from manufacturer sites, their CDNs or Wikimedia. The host sees the visitor's network address. Requests omit the referrer. External photos can be disabled in the catalogue or comparator for this browser. A personal picture takes precedence. A series label indicates a shared illustration.
+The catalogue, comparison and equipment pages use [licensed site thumbnails](../site/commons/credits.txt) first. These remain available when external requests are off. When enabled, external requests load manufacturer previews and provide a Wikimedia fallback. The host sees the visitor's network address. Requests omit the referrer. External photos can be disabled in the catalogue or comparator for this browser. A personal picture takes precedence. A series label indicates a shared illustration.
 
 Check the model, variant, publisher, origin allowlist and both renditions before adding a URL. An alternative URL may share the same provider. If both fail, the product stays visible. The monthly HEAD report identifies URLs for manual browser review. It never replaces images automatically.
 
@@ -58,7 +58,7 @@ Check the model, variant, publisher, origin allowlist and both renditions before
 
 Maintainers can preview a change with `node tools/withdraw-photo.mjs record panasonic-pt-rq25k`. Use `image URL` to cover all linked variants and fallbacks or `host NAME` for a publisher. Append `--apply` after review, run `node --test tools/official-photos.test.mjs`, publish both site copies, purge the registry cache and verify in a fresh browser. Keep exclusions on refresh. Existing browser caches are outside our control.
 
-- Epson EB-U04 [front](https://commons.wikimedia.org/wiki/File:Epson_EB-U04-5357.jpg) and [three-quarter view](https://commons.wikimedia.org/wiki/File:Epson_EB-U04-5358.jpg) © Raimond Spekking / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons.
+- Epson EB-U04 [front](https://commons.wikimedia.org/wiki/File:Epson_EB-U04-5357.jpg) and [three-quarter view](https://commons.wikimedia.org/wiki/File:Epson_EB-U04-5358.jpg), [rear](https://commons.wikimedia.org/wiki/File:Epson_EB-U04-5362.jpg) and [top](https://commons.wikimedia.org/wiki/File:Epson_EB-U04-5363.jpg) © Raimond Spekking / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons.
 - [Epson EX3280](https://commons.wikimedia.org/wiki/File:Epson_EX3280_Projector.jpg) © TaurusEmerald / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) via Wikimedia Commons.
 
 ## Field photographs

@@ -46,7 +46,7 @@ export function portal(request,env){
     return has(id)?asset(request,env,'/index.html',p,id):error()
   }
   const route=aliases.get(p)
-  if(!route&&!/^\/[a-zA-Z0-9._/-]+\.(js|mjs|css|html|json|txt|md)$/.test(p))return error()
+  if(!route&&!/^\/commons\/[A-Za-z0-9_-]+\.jpg$/.test(p)&&!/^\/[a-zA-Z0-9._/-]+\.(js|mjs|css|html|json|txt|md)$/.test(p))return error()
   const canonical=route?p:[...aliases].find(([,v])=>v===p)?.[0]
   return asset(request,env,route||p,canonical)
 }

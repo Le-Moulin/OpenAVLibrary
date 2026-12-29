@@ -8,7 +8,7 @@ const uri=source=>'data:text/javascript;base64,'+Buffer.from(source).toString('b
 const {portal}=await import(uri(modules['portal.mjs'].replace('./published.mjs',uri(modules['published.mjs']))))
 const env={ASSETS:{fetch:async r=>{
   const file=assets[manifest[new URL(r.url).pathname]?.hash]
-  return file?new Response(file.body,{headers:{'Content-Type':file.type}}):new Response(null,{status:404})
+  return file?new Response(file.encoding==='base64'?Buffer.from(file.body,'base64'):file.body,{headers:{'Content-Type':file.type}}):new Response(null,{status:404})
 }}}
 const request=(href,method='GET')=>portal(new Request('https://'+href,{method}),env)
 test('every equipment shortcut has a public canonical page',async()=>{
@@ -33,4 +33,16 @@ test('closed redirects and known assets only',async()=>{
  assert.equal((await request('data.openavlibrary.org/v1/hardware.json')).headers.get('Access-Control-Allow-Origin'),'*')
  assert.equal((await request('data.openavlibrary.org/v1/app.js')).status,404)
  assert.equal((await request('openavlibrary.org/equipment/unknown')).status,404)
+})
+test('licensed thumbnails keep their recorded bytes and image type on the portal',async()=>{
+ const {publicPhotos}=await import('../site/public-photos.mjs')
+ const {createHash}=await import('node:crypto')
+ const credits=await (await request('openavlibrary.org/commons/credits.txt')).text()
+ for(const photo of Object.values(publicPhotos).flat()){
+  const response=await request('openavlibrary.org'+photo.local.slice(1))
+  assert.equal(response.headers.get('Content-Type'),'image/jpeg')
+  const hash=createHash('sha256').update(new Uint8Array(await response.arrayBuffer())).digest('hex')
+  assert.ok(credits.includes(photo.source+'\nSHA-256 '+hash))
+  assert.ok(credits.includes(photo.author))
+ }
 })

@@ -7,14 +7,14 @@
 <script type="module" src="./find.js"></script></head>
 <body>
 <header class="top" data-section="toolbox"></header>
-<main class="wrap finder">
+<main class="wrap finder" aria-labelledby="title">
 <div class="line"><h1 id="title"></h1><button class="photo-toggle" type="button" id="photo-toggle"></button><button class="button outline" id="share" disabled></button></div>
 <p role="alert" id="warning"></p>
 <div class="workspace">
-<form id="criteria"></form>
+<form id="criteria" aria-labelledby="target"></form>
 <div id="output" hidden>
-<section id="compare"></section>
-<section id="results" tabindex="-1">
+<section id="compare" aria-labelledby="comparison-title"></section>
+<section id="results" tabindex="-1" aria-labelledby="count">
 <div class="line"><h2 id="count" aria-live="polite"></h2><div id="pages"></div></div>
 <div id="rows"></div>
 </section>
