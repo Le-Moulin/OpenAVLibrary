@@ -2,8 +2,9 @@
 .directory section{scroll-margin-top:16px}
 .directory h1{font-size:clamp(26px,3vw,32px);letter-spacing:-.035em;margin-bottom:22px}
 .directory h2{font-size:22px;letter-spacing:-.025em}
-#utilities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#utilities{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .tool{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:11px;overflow:hidden;--accent:#175ad0;--bg:#edf4ff}
+.tool.finder{--accent:#5d4397;--bg:#f4efff}
 .tool.rack{--accent:#066c60;--bg:#e7f6f2}
 .tool.market{--accent:#925118;--bg:#fff3e4}
 .tool .art{position:relative;display:grid;place-items:center;height:162px;background-color:var(--bg);background-image:radial-gradient(#41577420 .75px,transparent 1px);background-size:14px 14px}
@@ -29,6 +30,7 @@
 .entry a:hover{text-decoration:underline}
 .directory .actions{margin-top:12px;display:flex;gap:10px 20px;align-items:center;flex-wrap:wrap}
 #help{margin-bottom:8px;font-size:18px}
+@media(max-width:1050px){#utilities{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){
  #utilities{gap:10px}
  .tool .copy{padding:15px}

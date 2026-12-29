@@ -16,10 +16,10 @@ async function readCatalogFile(name, optional = false) {
 }
 
 async function serve() {
-  const [hardware, optics, accessories] = await Promise.all([
-    readCatalogFile('hardware'), readCatalogFile('optics'), readCatalogFile('accessories', true)
+  const [hardware, optics, accessories, systems] = await Promise.all([
+    readCatalogFile('hardware'), readCatalogFile('optics'), readCatalogFile('accessories', true), readCatalogFile('systems', true)
   ])
-  const handle = createMcpHandler({ hardware, optics, accessories })
+  const handle = createMcpHandler({ hardware, optics, accessories, systems })
   const input = createInterface({ input: process.stdin, crlfDelay: Infinity })
   for await (const line of input) {
     if (!line.trim()) continue

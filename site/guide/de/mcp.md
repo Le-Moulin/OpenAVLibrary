@@ -40,6 +40,13 @@ Der Server lädt `hardware.json`, `optics.json` und gegebenenfalls `accessories.
 | `get_equipment` | `id`. Liefert den vollständigen Eintrag mit Datum und URI. |
 | `get_compatibility` | `id`, optional `limit` und `offset`. Liefert dokumentierte Kombinationen mit Quellen. |
 | `calculate_projection` | `projectorId`, `distance`, `width`, optional `lensId`, `x`, `y`, `efficiency`, `orientation`. Geben Sie bei Wechselobjektiven `lensId` an. |
+| `find_projection_setups` | Passende Kombinationen suchen `width, distance · minLux, minPixels, x, y, orientation, efficiency, includeUnknown, brand, projectorId, lensId, limit (1–20), offset → searchUrl` |
+| `compare_projection_setups` | 2–4 Kombinationen vergleichen `width, distance, choices[{projectorId, lensId?}] · x, y, orientation, efficiency → comparisonUrl` |
+| `prepare_equipment_proposal` | Entwurf zur Prüfung ohne Versand. Nur öffentliche Daten. `sourceUrl, notes, (id / manufacturer + model + category), lang? → reviewUrl` |
+| `prepare_panel_photo` | Lokalen Zuschnitt ohne Bildübertragung vorbereiten. `id, view · widthMm + heightMm, corners → studioUrl` |
+| `calculate_led_wall` | Abmessungen, Pixel, Modulmasse und Leistung. `id, columns, rows` |
+| `prepare_equipment_list` | Stückzahlen und optionale eigene Stückpreise. `lines[{id, quantity, unitPrice?}], currency` |
+| `check_signal_route` | Buchsenfunktion prüfen. Signalformat separat prüfen. `fromId, toId, fromPort, toPort` |
 
 Die Suche berücksichtigt alle normalisierten Wörter. `brand` muss dem vollständigen normalisierten Herstellernamen entsprechen. Eine Seite enthält standardmäßig 20 und höchstens 100 Einträge. Wiederholen Sie für die Folgeseite dieselben Parameter und setzen Sie `offset` auf `nextOffset`. Nutzen Sie die genaue Gerätekennung aus der Suche.
 

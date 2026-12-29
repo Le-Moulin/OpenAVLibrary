@@ -164,10 +164,12 @@ def validate(body, catalog, today):
         category = body.get("category")
         if not isinstance(category, str) or category not in CATEGORIES:
             raise MarketError("Unknown equipment category.")
+        prefix = re.match(r"Correction [(]([a-z0-9-]{1,127})[)]\. ", str(body.get("notes", "")))
+        original = catalog.model_for(prefix[1], body.get("manufacturer")) if prefix else None
         return dict(
             type=kind, category=category,
             manufacturer=short_text(body, "manufacturer", max_length=80),
-            model=short_text(body, "model", max_length=100),
+            model=original if original and original == body.get("model") else short_text(body, "model", max_length=100),
             sourceUrl=source_url(body.get("sourceUrl", ""), required=True, equipment=True),
             notes=short_text(body, "notes", max_length=240, optional=True),
         )
@@ -215,6 +217,11 @@ class Catalog:
         self._version = None
         self._ids = frozenset()
 
+    def model_for(self, identifier, brand):
+        self.ids()
+        item = self._models.get(identifier)
+        return item[1] if item and item[0] == brand else None
+
     def ids(self):
         with self._lock:
             try:
@@ -228,6 +235,7 @@ class Catalog:
                     if extra.is_file():
                         items = items + json.loads(extra.read_text(encoding="utf-8"))
                     self._ids = frozenset(item["id"] for item in items if isinstance(item, dict))
+                    self._models = {item["id"]: (item.get("brand"), item.get("model")) for item in items if isinstance(item, dict)}
                     self._version = version
             except (OSError, ValueError, TypeError, KeyError):
                 if self._version is None:

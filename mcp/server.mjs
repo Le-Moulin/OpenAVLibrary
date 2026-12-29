@@ -1,4 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
+import { findSetups, compareSetups } from '../site/finder.mjs'
+import { prepareProposal } from '../site/proposal.mjs'
+import { preparePanel } from '../site/photo-handoff.mjs'
+import { wallSummary, billOfMaterials, signalCheck } from './planning.mjs'
 import { card, cardHtml } from './projection-card.mjs'
 import {
   accessoryTypes, createCatalogTools, equipmentKinds, idPattern, isObject, resourceBase, ToolError
@@ -52,6 +56,37 @@ const tools = [
     }, ['projectorId', 'distance', 'width'])
 ]
 
+const {width,distance,x,y,orientation,efficiency} = tools[3].inputSchema.properties
+const setup = {width,distance,x,y,orientation,efficiency}
+const textField = maxLength=>({type:'string',minLength:1,maxLength})
+const count = maximum=>({type:'integer',minimum:1,maximum})
+const list = (properties,required,minItems,maxItems)=>({
+  type:'array',minItems,maxItems,items:{type:'object',properties,required,additionalProperties:false}
+})
+tools.push(
+  tool('find_projection_setups','Find projection setups',
+    'Search documented projector and lens combinations for a displayed width and throw in metres. Shift uses full-frame fractions. Return searchUrl and selected calculatorUrl links. Uncertain results are opt-in. Prefer 5 results.',
+    {...setup, brand:textField(120),projectorId:id,lensId:id,minLux:{type:'number',minimum:0},minPixels:{type:'integer',minimum:0,description:'Minimum horizontal pixels after rotation.'},includeUnknown:{type:'boolean',default:false},limit:{...count(20),default:5},offset:pagination.offset},['width','distance']),
+  tool('compare_projection_setups','Compare projection setups',
+    'Compare two to four distinct setups on the same screen. Keep outside and unknown results visible. Share comparisonUrl for interactive adjustments.',
+    {...setup,choices:list({projectorId:id,lensId:id},['projectorId'],2,4)},['width','distance','choices']),
+  tool('prepare_equipment_proposal','Prepare an equipment draft',
+    'Draft only. For a correction supply an existing id. For a new model supply manufacturer, model and category. Provide a public manufacturer source and short factual notes. Never include personal or confidential material. Return reviewUrl to the user. Nothing has been submitted.',
+    {id,manufacturer:textField(80),model:textField(100),category:{type:'string',enum:equipmentKinds},sourceUrl:textField(1024),notes:textField(240),lang:{type:'string',enum:['en','fr','de','es']}},['sourceUrl','notes']),
+  tool('prepare_panel_photo','Prepare a local front or rear panel crop',
+    'Build a studioUrl only. The user selects a local photo in OAVL. Supply verified face width and height in mm together or omit both. Optional corners are normalized x,y from top left clockwise, eight comma-separated decimals without spaces. No image, upload, download or permission grant.',
+    {id,view:{type:'string',enum:['front','rear','other']},widthMm:positive,heightMm:positive,corners:textField(519)},['id','view']),
+  tool('calculate_led_wall','Calculate a flat LED wall',
+    'Use a cabinet ID to calculate array dimensions, resolution, mass and documented electrical power. Does not size rigging or circuits.',
+    {id,columns:count(50),rows:count(20)},['id','columns','rows']),
+  tool('prepare_equipment_list','Build a bill of materials',
+    'List quantities and documented unit mass. Optional prices in a single currency are user inputs, never catalogue prices. Missing costs and mass stay unknown. Do not send sensitive purchase terms.',
+    {lines:list({id,quantity:count(10000),unitPrice:{type:'number',minimum:0,maximum:100000000}},['id','quantity'],1,40),currency:textField(3)},['lines']),
+  tool('check_signal_route','Check socket roles',
+    'With no arguments list devices in the systems extension. Supply fromId and toId for socket lists, then fromPort and toPort for a preliminary connection check. Never claim signal compatibility from sockets alone.',
+    {fromId:id,toId:id,fromPort:id,toPort:id})
+)
+
 tools.find(def => def.name === 'calculate_projection')._meta = {
   ui: { resourceUri: card.uri }, 'openai/outputTemplate': card.uri
 }
@@ -71,6 +106,15 @@ const resourceTemplates = [{
 }]
 
 function invalidValue(value, rules) {
+  if (rules.type === 'boolean') return typeof value !== 'boolean'
+  if (rules.type === 'array') {
+    if (!Array.isArray(value) || value.length < rules.minItems || value.length > rules.maxItems) return true
+    for (const row of value) {
+      if (!isObject(row)) return true
+      validateArguments(row, rules.items)
+    }
+    return false
+  }
   if (rules.type === 'string') {
     return typeof value !== 'string' ||
       (rules.minLength !== undefined && value.length < rules.minLength) ||
@@ -113,14 +157,22 @@ function asToolResult(data) {
 
 /** Accepts one decoded MCP request. Returns a JSON-RPC response, or undefined for a notification. */
 export function createMcpHandler({
-  hardware, optics, accessories = [], catalogue = createCatalogTools({ hardware, optics, accessories }),
+  hardware, optics, systems = [], accessories = [], catalogue = createCatalogTools({ hardware, optics, accessories }),
   requireInitialization = true, version = '0.7.0'
 }) {
+  const source = catalogue.resources
   const implementations = new Map([
     ['search_catalog', catalogue.search],
     ['get_equipment', catalogue.equipment],
     ['get_compatibility', catalogue.compatibility],
-    ['calculate_projection', catalogue.projection]
+    ['calculate_projection', catalogue.projection],
+    ['find_projection_setups', args=>findSetups(source,{limit:5,...args})],
+    ['compare_projection_setups', args=>compareSetups(source,args)],
+    ['prepare_equipment_proposal', args=>prepareProposal(source,args)],
+    ['prepare_panel_photo', args=>preparePanel(source,args)],
+    ['calculate_led_wall', args=>wallSummary(catalogue,args)],
+    ['prepare_equipment_list', args=>billOfMaterials(catalogue,args)],
+    ['check_signal_route', args=>signalCheck(systems,args)]
   ])
   let initialized = false
   let ready = !requireInitialization
@@ -153,7 +205,7 @@ export function createMcpHandler({
       validateArguments(args, definition.inputSchema)
       return asToolResult(implementations.get(params.name)(args))
     } catch (error) {
-      if (!(error instanceof ToolError)) throw error
+      if (!(error instanceof ToolError || error instanceof RangeError || error instanceof TypeError)) throw error
       return { isError: true, content: [{ type: 'text', text: error.message }] }
     }
   }

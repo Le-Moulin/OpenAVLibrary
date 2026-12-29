@@ -111,10 +111,14 @@ function validate(body, now, tools) {
   if (body.type === 'equipment') {
     checkFields(body, ['type', 'manufacturer', 'model', 'category', 'sourceUrl', 'notes'])
     if (!categories.includes(body.category)) throw new ReviewError('Invalid equipment category.')
+    const correction=typeof body.notes==='string' && /^Correction [(]([a-z0-9-]{1,127})[)]\. /.exec(body.notes)
+    const original=correction && tools.item(correction[1])
+    // Exact public identifiers can look like telephone numbers. No free text is exempt.
+    const known=original && original.model && body.model===original.model && original.brand===body.manufacturer
     return {
       type: body.type,
       manufacturer: shortText(body, 'manufacturer', 80),
-      model: shortText(body, 'model', 100),
+      model: known ? original.model : shortText(body, 'model', 100),
       category: body.category,
       sourceUrl: sourceUrl(body.sourceUrl, true, true),
       notes: shortText(body, 'notes', 240, true)

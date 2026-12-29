@@ -35,7 +35,7 @@ test('negotiates MCP and follows the initialization lifecycle', () => {
   assert.equal(handle(request(3, 'tools/list')).error.code, -32002)
   assert.equal(handle(initialized), undefined)
   const { tools } = handle(request(4, 'tools/list')).result
-  assert.deepEqual(tools.map(tool => tool.name), ['search_catalog', 'get_equipment', 'get_compatibility', 'calculate_projection'])
+  assert.deepEqual(tools.map(tool => tool.name), ['search_catalog', 'get_equipment', 'get_compatibility', 'calculate_projection', 'find_projection_setups', 'compare_projection_setups', 'prepare_equipment_proposal', 'prepare_panel_photo', 'calculate_led_wall', 'prepare_equipment_list', 'check_signal_route'])
   assert(tools.every(tool => tool.annotations.readOnlyHint && !tool.annotations.openWorldHint))
   assert.equal(handle(initialize('2025-11-25')).error.code, -32600)
   assert.equal(createMcpHandler(data)(initialize('1900-01-01')).result.protocolVersion, '2025-11-25')
@@ -167,7 +167,7 @@ test('runs the stdio process from another working directory and writes only MCP 
   const lines = output.stdout.trim().split('\n').map(line => JSON.parse(line))
   assert.deepEqual(lines.map(line => line.id), [1, 'tools', 'read', undefined])
   assert.equal(lines[0].result.serverInfo.name, 'open-av-library')
-  assert.equal(lines[1].result.tools.length, 4)
+  assert.equal(lines[1].result.tools.length, 11)
   assert.equal(JSON.parse(lines[2].result.contents[0].text).id, 'epson-eb-pu2213b')
   assert.equal(lines[3].error.code, -32700)
 })

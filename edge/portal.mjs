@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
 import {items,version,files} from './published.mjs'
 const main='https://openavlibrary.org'
-const shortcuts=new Set(['calculator','docs','prices','contribute','api','tools','rack','media','projects'])
-const aliases=new Map([['/','/index.html'],['/calculator','/index.html'],['/contribute','/index.html'],['/prices','/market.html'],['/api','/api.html'],['/docs','/docs.html'],['/tools','/tools.html'],['/projects','/tools.html'],['/rack','/rack.html'],['/media','/media.html']])
+const shortcuts=new Set(['find','calculator','docs','prices','contribute','api','tools','rack','media','projects'])
+const aliases=new Map([['/','/index.html'],['/find','/find.html'],['/calculator','/index.html'],['/contribute','/index.html'],['/prices','/market.html'],['/api','/api.html'],['/docs','/docs.html'],['/tools','/tools.html'],['/projects','/tools.html'],['/rack','/rack.html'],['/media','/media.html']])
 const has=id=>Object.hasOwn(items,id)
 function target(id){
   if(shortcuts.has(id))return '/'+id

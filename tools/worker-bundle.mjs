@@ -3,11 +3,11 @@
 import {readFileSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 const read=path=>readFileSync(new URL('../'+path,import.meta.url),'utf8')
-const files=Object.fromEntries(['index.mjs','mcp/server.mjs','mcp/projection-card.mjs','mcp/catalog.mjs','site/optics.mjs','site/pixels.mjs',
+const files=Object.fromEntries(['index.mjs','mcp/server.mjs','mcp/projection-card.mjs','mcp/planning.mjs','site/finder.mjs','site/proposal.mjs','site/photo-handoff.mjs','site/media.mjs','site/patch.mjs','site/systems.mjs','site/led-wall.mjs','mcp/catalog.mjs','site/optics.mjs','site/pixels.mjs',
   'edge/api.mjs','edge/worker.mjs','edge/review.mjs'].map(k=>[k,read(k)]))
 const manifest=JSON.parse(read('site/data/manifest.json'))
 const data={version:manifest.version}
-for(const name of ['hardware','optics','accessories']){
+for(const name of ['hardware','optics','accessories','systems']){
   const path=name+'.json'
   const raw=read('site/data/'+path)
   const expected=manifest.sha256[path]??manifest.extensions[path].sha256

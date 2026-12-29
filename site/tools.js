@@ -34,6 +34,9 @@ card('projection','./#calculator',
  t('Calculateur de projection','Projection calculator','Calculadora de proyección','Projektionsrechner'),
  t('Choisissez une optique et vérifiez le recul et le décentrement disponibles.','Choose a lens and check throw distance and available shift.','Elige una óptica y comprueba la distancia y el desplazamiento disponible.','Objektiv auswählen, Abstand und verfügbaren Lens-Shift prüfen.'),
  t('Calculer le recul','Calculate throw','Calcular la distancia','Abstand berechnen'))
+card('finder','./find.html',shared('finder',lang),
+ t('Indiquez le recul et la largeur d’image, puis comparez jusqu’à quatre configurations.','Enter throw and image width to compare up to four setups.','Introduce la distancia y el ancho para comparar hasta cuatro configuraciones.','Abstand und Bildbreite eingeben und bis zu vier Kombinationen vergleichen.'),
+ t('Trouver et comparer','Find and compare','Buscar y comparar','Suchen und vergleichen'))
 card('rack','./rack.html',shared('systems',lang),
  t('Assemblez un rack, reliez les prises et exportez votre liste de câbles.','Assemble a rack, connect sockets and export a cable list.','Monta un rack, conecta las tomas y exporta la lista de cables.','Rack bestücken, Buchsen verbinden und Kabelliste exportieren.'),
  t('Configurer un rack','Build a rack','Configurar un rack','Rack planen'),t('Prototype','Prototype','Prototipo','Prototyp'))

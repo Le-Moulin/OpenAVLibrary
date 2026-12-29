@@ -151,3 +151,4 @@ body:has(.equipment-picker[open]) {overflow:hidden}
 @media(max-width:370px) {
   .calc-find {grid-column:1/-1;grid-row:2}
 }
+#alternatives:not([hidden]){display:inline-block;margin-top:12px}

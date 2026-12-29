@@ -29,7 +29,7 @@ test('closed redirects and known assets only',async()=>{
  }
  assert.equal((await request('oavl.org/docs','POST')).status,405)
  assert.equal((await request('www.oavl.org/docs?lang=fr&country=CA&redirect=https://example.com')).headers.get('Location'),'https://openavlibrary.org/docs?lang=fr&country=CA')
- for(const route of ['','calculator','tools','projects','prices','api','contribute','media','docs','rack','sitemap.xml','robots.txt'])assert.equal((await request('openavlibrary.org/'+route)).status,200)
+ for(const route of ['','find','calculator','tools','projects','prices','api','contribute','media','docs','rack','sitemap.xml','robots.txt'])assert.equal((await request('openavlibrary.org/'+route)).status,200)
  assert.equal((await request('data.openavlibrary.org/v1/hardware.json')).headers.get('Access-Control-Allow-Origin'),'*')
  assert.equal((await request('data.openavlibrary.org/v1/app.js')).status,404)
  assert.equal((await request('openavlibrary.org/equipment/unknown')).status,404)

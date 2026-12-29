@@ -166,3 +166,17 @@ test('the published index applies country, age, publication time and expiry', as
   assert.equal((await call('/api/prices?id=missing&country=FR')).status, 404)
   assert.deepEqual(await prune(env), { submissions: 0, indices: 1 })
 })
+
+test('existing public part numbers may resemble phone numbers, free text stays protected',async t=>{
+  const {env}=fixtures(t)
+  const model='Lens 118-131106'
+  const catalog={item:key=>key===id?{id,brand:'Example',model}:undefined}
+  async function send(changes){
+    const body={...equipment,model,notes:'Correction ('+id+'). Dimensions',...changes}
+    return review(new Request('https://service.example/api/contributions',{method:'POST',body:JSON.stringify(body),headers:{'Content-Type':'application/json'}}),env,catalog)
+  }
+  assert.equal((await send({})).status,202)
+  assert.equal((await send({notes:'New item'})).status,400)
+  assert.equal((await send({model:'Lens 118-131100'})).status,400)
+  assert.equal((await send({notes:'Correction ('+id+'). 118-131106'})).status,400)
+})

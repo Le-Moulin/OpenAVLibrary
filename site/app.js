@@ -472,7 +472,7 @@ function renderCalculator() {
       '<div class="calc-layout"><form id="calc-form" class="calc-card">' +
       '<section class="calc-section"><div class="calc-section-head"><h2>' + l('calcEquipment') + '</h2>' +
       calcChoice('by', [['body','startBody'],['lens','startLens']], calc.by, 'calcEquipment') + '</div><div class="calc-pair">' +
-      (calc.by === 'lens' ? chooseLens + chooseBody : chooseBody + chooseLens) + picker + '</div></section>' +
+      (calc.by === 'lens' ? chooseLens + chooseBody : chooseBody + chooseLens) + picker + '</div><a id="alternatives" class="quiet-link" hidden>'+l('alternatives')+' →</a></section>' +
       '<section class="calc-section"><div class="calc-section-head"><h2>' + l('calcGeometry') + '</h2></div>' +
       calcChoice('orientation', [['landscape','calcLandscape','landscape'],['portrait','calcPortrait','portrait']], calc.orientation, 'calcOrientation') +
       '<p id="calc-pivot-note" class="calc-hint" hidden>' + l('calcPivotHelp') + '</p>' +
@@ -544,6 +544,13 @@ function renderCalculatorOutput(refreshZoom = false) {
   const result = evaluate(body, lens, charts, options)
   const share = $('#calc-share')
   share.hidden = !result
+  const alternatives=$('#alternatives')
+  alternatives.hidden=!result
+  if(result){
+    const params=new URLSearchParams({lang,width:options.width,distance:options.distance,x:options.x,y:options.y,
+      efficiency:options.efficiency,orientation:options.orientation,pick:body.id+':'+(lens?.id||'')})
+    alternatives.href='./find.html?'+params
+  }
   setCalcText(share.querySelector('span'), l('copyCalc'))
   if (result) {
     const params = new URLSearchParams()

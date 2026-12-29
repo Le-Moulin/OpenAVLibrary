@@ -40,6 +40,13 @@ The server loads `hardware.json`, `optics.json` and, when present, `accessories.
 | `get_equipment` | `id`. Returns the full dated record and its URI. |
 | `get_compatibility` | `id`, optional `limit`, `offset`. Returns documented matches and their sources. |
 | `calculate_projection` | `projectorId`, `distance`, `width`, optional `lensId`, `x`, `y`, `efficiency`, `orientation`. Supply `lensId` for interchangeable optics. |
+| `find_projection_setups` | Find setups for a screen `width, distance · minLux, minPixels, x, y, orientation, efficiency, includeUnknown, brand, projectorId, lensId, limit (1–20), offset → searchUrl` |
+| `compare_projection_setups` | Compare 2–4 combinations `width, distance, choices[{projectorId, lensId?}] · x, y, orientation, efficiency → comparisonUrl` |
+| `prepare_equipment_proposal` | Create a review link. No submission. Use public facts only. `sourceUrl, notes, (id / manufacturer + model + category), lang? → reviewUrl` |
+| `prepare_panel_photo` | Prepare a local crop without sending an image. `id, view · widthMm + heightMm, corners → studioUrl` |
+| `calculate_led_wall` | Flat wall dimensions, pixels, cabinet mass and power. `id, columns, rows` |
+| `prepare_equipment_list` | Quantities and optional user-supplied unit prices. `lines[{id, quantity, unitPrice?}], currency` |
+| `check_signal_route` | Check socket roles. Signal formats require separate review. `fromId, toId, fromPort, toPort` |
 
 Search matches all normalized words. `brand` matches the entire normalized manufacturer name. Pages default to 20 items with a maximum of 100. Repeat the same arguments with `offset` set to `nextOffset` to continue. Target equipment by the exact ID returned from search.
 
