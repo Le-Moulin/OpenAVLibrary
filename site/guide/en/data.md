@@ -22,6 +22,7 @@ Keep a copy of the manifest with your imported files. For an exact snapshot, pin
 | `id`, `kind`, `brand`, `model` | Stable identity, family, manufacturer and commercial variant. A model label alone can cover several versions. |
 | `url`, `checked`, `geometrySource`, `cadUrl` | Public reference, ISO date of review, and optional drawing and external CAD links. |
 | `size`, `weight`, `power` | XYZ dimensions in m, mass in kg, power in W. Y is up. Straight truss spans the X axis. Read `dimensionBasis` when available. |
+| `powerBasis`, `averagePower`, `scanRatio` | Power basis where documented. LED average power is in W per cabinet and accompanies maximum power. Scan ratio is a fraction such as 1/8. |
 | `resolution`, `matrixResolution` | Output raster and physical matrix, width and height in pixels. |
 | `resolutionModes` | Documented output rasters. The list can include the primary raster. |
 | `processingResolution` | Internal video processing raster. |

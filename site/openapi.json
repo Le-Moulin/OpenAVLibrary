@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Open AV Library",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "description": "Public read-only catalogue. Metric distances, full-frame fractional shift, no keys. Use static snapshots for bulk reads."
   },
   "servers": [
@@ -742,6 +742,23 @@
           },
           "weight": {
             "type": "number"
+          },
+          "power": {
+            "type": "number"
+          },
+          "powerBasis": {
+            "type": "string",
+            "enum": [
+              "maximum",
+              "typical"
+            ]
+          },
+          "averagePower": {
+            "type": "number"
+          },
+          "scanRatio": {
+            "type": "string",
+            "pattern": "^1/[1-9][0-9]*$"
           },
           "lumens": {
             "type": "number"

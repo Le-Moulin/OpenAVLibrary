@@ -22,6 +22,7 @@ Guarda una copia del manifiesto con los archivos importados. Para reproducir la 
 | `id`, `kind`, `brand`, `model` | Identificador estable, familia, fabricante y variante comercial. La denominación de un modelo puede abarcar varias versiones. |
 | `url`, `checked`, `geometrySource`, `cadUrl` | Referencia pública, fecha de comprobación en formato ISO y enlaces opcionales al plano y el CAD externo. |
 | `size`, `weight`, `power` | Dimensiones XYZ en m, masa en kg, potencia en W. Y apunta hacia arriba. Los trusses rectos siguen el eje X. Consulta `dimensionBasis` si está disponible. |
+| `powerBasis`, `averagePower`, `scanRatio` | Tipo de potencia si se conoce. La media LED se expresa en W por panel junto al máximo. La relación de barrido es una fracción como 1/8. |
 | `resolution`, `matrixResolution` | Resolución de salida y matriz física, ancho y alto en píxeles. |
 | `resolutionModes` | Resoluciones de salida documentadas. La lista puede incluir la resolución principal. |
 | `processingResolution` | Resolución de procesamiento interno de vídeo. |

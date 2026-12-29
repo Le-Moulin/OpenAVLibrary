@@ -44,6 +44,16 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn("luminance"," ".join(check([tile])))
         self.assertEqual(check([dict(tile,nits=800)]),[])
 
+    def test_cabinet_power_scan_and_axes(self):
+        item=dict(kind="led", id="panel", brand="Example", model="Wall", panelSize=[.5,1],
+                  size=[.5,1,.08], pitch=2.5,resolution=[200,400], nits=1500,
+                  power=250, powerBasis="maximum", averagePower=125, scanRatio="1/16",
+                  checked="2026-01-11",url=URL)
+        self.assertEqual(check([item]), [])
+        for bad in [dict(averagePower=260),dict(powerBasis="typical"),dict(scanRatio=["1/16"]),
+                    dict(scanRatio="1/0"),dict(size=[.5,.08,1])]:
+            self.assertTrue(check([dict(item,**bad)]),bad)
+
     def test_archive_has_same_original_and_known_capture_date(self):
         source = "https://example.org/drawing.pdf"
         row = dict(archive="https://web.archive.org/web/20250123113000/"+source,

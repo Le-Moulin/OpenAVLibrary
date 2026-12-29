@@ -9910,7 +9910,7 @@
     "brand": "ROE Visual",
     "model": "BP2V2",
     "url": "https://www.roevisual.com/uploads/files/Product%20File/Black%20Pearl/bp2v2-brochure-en-feb.-3-2024.pdf#page=6",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "pitch": 2.84,
     "nits": 1500,
     "resolution": [
@@ -9928,7 +9928,16 @@
       0.5,
       0.09
     ],
-    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Black%20Pearl/bp2v2-brochure-en-feb.-3-2024.pdf#page=6"
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Black%20Pearl/bp2v2-brochure-en-feb.-3-2024.pdf#page=6",
+    "averagePower": 95,
+    "scanRatio": "1/8",
+    "refreshRate": 7680,
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "environment": "indoor",
+    "powerBasis": "maximum"
   },
   {
     "id": "roe-visual-cb3-mkii",
@@ -30108,6 +30117,706 @@
     "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 70% and output at 20,000 lm."
   },
   {
+    "id": "absen-k1-5-v3-1250-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K1.5 V3 · 1250 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 1.56,
+    "nits": 700,
+    "resolution": [
+      800,
+      160
+    ],
+    "weight": 7.9,
+    "panelSize": [
+      1.25,
+      0.25
+    ],
+    "size": [
+      1.25,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k1-5-v3-750-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K1.5 V3 · 750 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 1.56,
+    "nits": 700,
+    "resolution": [
+      480,
+      160
+    ],
+    "weight": 4.6,
+    "panelSize": [
+      0.75,
+      0.25
+    ],
+    "size": [
+      0.75,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k1-8-v3-high-brightness-1000-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K1.8 V3 High brightness · 1000 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 1.89,
+    "nits": 3000,
+    "resolution": [
+      528,
+      132
+    ],
+    "weight": 6.2,
+    "panelSize": [
+      1,
+      0.25
+    ],
+    "size": [
+      1,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k1-8-v3-high-brightness-1250-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K1.8 V3 High brightness · 1250 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 1.89,
+    "nits": 3000,
+    "resolution": [
+      660,
+      132
+    ],
+    "weight": 7.9,
+    "panelSize": [
+      1.25,
+      0.25
+    ],
+    "size": [
+      1.25,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k1-8-v3-high-brightness-750-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K1.8 V3 High brightness · 750 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 1.89,
+    "nits": 3000,
+    "resolution": [
+      396,
+      132
+    ],
+    "weight": 4.6,
+    "panelSize": [
+      0.75,
+      0.25
+    ],
+    "size": [
+      0.75,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k1-8-v3-normal-1250-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K1.8 V3 Normal · 1250 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 1.89,
+    "nits": 700,
+    "resolution": [
+      660,
+      132
+    ],
+    "weight": 7.9,
+    "panelSize": [
+      1.25,
+      0.25
+    ],
+    "size": [
+      1.25,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k1-8-v3-normal-750-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K1.8 V3 Normal · 750 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 1.89,
+    "nits": 700,
+    "resolution": [
+      396,
+      132
+    ],
+    "weight": 4.6,
+    "panelSize": [
+      0.75,
+      0.25
+    ],
+    "size": [
+      0.75,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k1-8c-v3-500-750-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K1.8C V3 · 500 × 750 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=28",
+    "checked": "2026-12-29",
+    "pitch": 1.894,
+    "nits": 700,
+    "resolution": [
+      264,
+      396
+    ],
+    "weight": 9,
+    "panelSize": [
+      0.5,
+      0.75
+    ],
+    "size": [
+      0.5,
+      0.75,
+      0.08
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=28",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k2-5-v3-high-brightness-1250-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K2.5 V3 High brightness · 1250 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "nits": 3000,
+    "resolution": [
+      500,
+      100
+    ],
+    "weight": 7.9,
+    "panelSize": [
+      1.25,
+      0.25
+    ],
+    "size": [
+      1.25,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k2-5-v3-high-brightness-750-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K2.5 V3 High brightness · 750 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "nits": 3000,
+    "resolution": [
+      300,
+      100
+    ],
+    "weight": 4.6,
+    "panelSize": [
+      0.75,
+      0.25
+    ],
+    "size": [
+      0.75,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k2-5-v3-normal-1000-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K2.5 V3 Normal · 1000 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "nits": 700,
+    "resolution": [
+      400,
+      100
+    ],
+    "weight": 6.2,
+    "panelSize": [
+      1,
+      0.25
+    ],
+    "size": [
+      1,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k2-5-v3-normal-1250-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K2.5 V3 Normal · 1250 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "nits": 700,
+    "resolution": [
+      500,
+      100
+    ],
+    "weight": 7.9,
+    "panelSize": [
+      1.25,
+      0.25
+    ],
+    "size": [
+      1.25,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k2-5-v3-normal-750-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K2.5 V3 Normal · 750 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "nits": 700,
+    "resolution": [
+      300,
+      100
+    ],
+    "weight": 4.6,
+    "panelSize": [
+      0.75,
+      0.25
+    ],
+    "size": [
+      0.75,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k2-5c-v3-500-500-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K2.5C V3 · 500 × 500 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=28",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "nits": 700,
+    "resolution": [
+      200,
+      200
+    ],
+    "weight": 6,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.08
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=28",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k2-5c-v3-500-750-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K2.5C V3 · 500 × 750 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=28",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "nits": 700,
+    "resolution": [
+      200,
+      300
+    ],
+    "weight": 9,
+    "panelSize": [
+      0.5,
+      0.75
+    ],
+    "size": [
+      0.5,
+      0.75,
+      0.08
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=28",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k3-9-v3-high-brightness-1250-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K3.9 V3 High brightness · 1250 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "nits": 3000,
+    "resolution": [
+      320,
+      64
+    ],
+    "weight": 7.9,
+    "panelSize": [
+      1.25,
+      0.25
+    ],
+    "size": [
+      1.25,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k3-9-v3-high-brightness-750-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K3.9 V3 High brightness · 750 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "nits": 3000,
+    "resolution": [
+      192,
+      64
+    ],
+    "weight": 4.6,
+    "panelSize": [
+      0.75,
+      0.25
+    ],
+    "size": [
+      0.75,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k3-9-v3-normal-1000-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K3.9 V3 Normal · 1000 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "nits": 700,
+    "resolution": [
+      256,
+      64
+    ],
+    "weight": 6.2,
+    "panelSize": [
+      1,
+      0.25
+    ],
+    "size": [
+      1,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k3-9-v3-normal-1250-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K3.9 V3 Normal · 1250 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "nits": 700,
+    "resolution": [
+      320,
+      64
+    ],
+    "weight": 7.9,
+    "panelSize": [
+      1.25,
+      0.25
+    ],
+    "size": [
+      1.25,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "absen-k3-9-v3-normal-750-250-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "K3.9 V3 Normal · 750 × 250 mm",
+    "url": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "nits": 700,
+    "resolution": [
+      192,
+      64
+    ],
+    "weight": 4.6,
+    "panelSize": [
+      0.75,
+      0.25
+    ],
+    "size": [
+      0.75,
+      0.25,
+      0.0395
+    ],
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.absen.com/wp-content/uploads/2025/06/K-V3-Series-Product-Brochure-V1.6-20240709-K-V3-Series-Product-Brochure-V1.6-20240709.pdf#page=27",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
     "id": "panasonic-pt-rz990l",
     "kind": "projector",
     "brand": "Panasonic",
@@ -30404,5 +31113,369 @@
     "environment": "indoor",
     "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=6",
     "notes": "Variante intérieure IP30. Résolution calculée à partir des modules de 250 × 250 mm et 64 × 64 px. Luminance publiée de 700 à 1 000 cd/m². Puissance maximale calculée à partir de 600 W/m²."
+  },
+  {
+    "id": "benq-lh650",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "LH650",
+    "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=14",
+    "source": "https://www.benq.com/en-us/projector/business/lh650/spec.html",
+    "checked": "2026-12-29",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRatio": 1.325,
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwModel": "normal",
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "power": 191,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 2.9,
+    "size": [
+      0.3035,
+      0.1124,
+      0.2247
+    ],
+    "notes": "Zoom intégré 1,3×. Rapport initial au milieu de la plage. Consommation typique de 191 W à 220 V ou 200 W à 100 V. Masse à ± 100 g.",
+    "notesEn": "Built-in 1.3× zoom. Starting ratio at midrange. Typical consumption of 191 W at 220 V or 200 W at 100 V. Mass tolerance ±100 g.",
+    "opticalZoom": 1.3,
+    "geometrySource": "https://www.benq.com/en-us/projector/business/lh650/spec.html",
+    "powerBasis": "typical"
+  },
+  {
+    "id": "benq-lw650",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "LW650",
+    "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=14",
+    "source": "https://www.benq.com/en-in/business/projector/lw650/specifications.html",
+    "checked": "2026-12-29",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRatio": 1.39,
+    "throwRange": [
+      1.21,
+      1.57
+    ],
+    "throwModel": "normal",
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "power": 191,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 2.9,
+    "size": [
+      0.3035,
+      0.1124,
+      0.2247
+    ],
+    "notes": "Zoom intégré 1,3×. Rapport initial au milieu de la plage. Consommation typique de 191 W à 220 V ou 200 W à 100 V. Masse à ± 100 g.",
+    "notesEn": "Built-in 1.3× zoom. Starting ratio at midrange. Typical consumption of 191 W at 220 V or 200 W at 100 V. Mass tolerance ±100 g.",
+    "opticalZoom": 1.3,
+    "geometrySource": "https://www.benq.com/en-in/business/projector/lw650/specifications.html",
+    "powerBasis": "typical"
+  },
+  {
+    "id": "benq-lh856ust",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "LH856UST",
+    "url": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LH856UST/UM_EN_230915095213.pdf#page=53",
+    "source": "https://www.benq.com/en-us/business/projector/lh856ust/specifications.html",
+    "checked": "2026-12-29",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRatio": 0.33,
+    "throwRange": [
+      0.33,
+      0.33
+    ],
+    "throwModel": "ust",
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "power": 200,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 6.5,
+    "size": [
+      0.3172,
+      0.208,
+      0.3764
+    ],
+    "notes": "Plan coté p. 21 retenu, la fiche web inverse hauteur et profondeur. 200 W maximum, 170 W typiques à 110 V. Masse nominale indiquée sans objectif dans le manuel. Vérifier la masse équipée. Confirmer le recul sur le plan de pose.",
+    "geometrySource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LH856UST/UM_EN_230915095213.pdf#page=21",
+    "notesEn": "Dimensions follow the drawing on page 21. The product page reverses height and depth. Maximum 200 W, typical 170 W at 110 V. The manual qualifies the nominal mass as excluding the lens. Verify installed mass and the throw datum.",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "benq-lw855ust",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "LW855UST",
+    "url": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LH856UST/UM_EN_230915095213.pdf#page=53",
+    "source": "https://www.benq.com/en-us/business/projector/lw855ust/specifications.html",
+    "checked": "2026-12-29",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRatio": 0.35,
+    "throwRange": [
+      0.35,
+      0.35
+    ],
+    "throwModel": "ust",
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "power": 200,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 6.5,
+    "size": [
+      0.3172,
+      0.208,
+      0.3764
+    ],
+    "notes": "Plan coté p. 21 retenu, la fiche web inverse hauteur et profondeur. 200 W maximum, 170 W typiques à 110 V. Masse nominale indiquée sans objectif dans le manuel. Vérifier la masse équipée. Confirmer le recul sur le plan de pose.",
+    "geometrySource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LH856UST/UM_EN_230915095213.pdf#page=21",
+    "notesEn": "Dimensions follow the drawing on page 21. The product page reverses height and depth. Maximum 200 W, typical 170 W at 110 V. The manual qualifies the nominal mass as excluding the lens. Verify installed mass and the throw datum.",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-rb1-2",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Ruby RB1.2",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Ruby/ruby-1.2-1.5and2.3-brochure-en-jan.-30-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 1.25,
+    "nits": 800,
+    "resolution": [
+      400,
+      400
+    ],
+    "weight": 8.24,
+    "power": 210,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.073
+    ],
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Ruby/ruby-1.2-1.5and2.3-brochure-en-jan.-30-2024.pdf#page=6",
+    "averagePower": 105,
+    "scanRatio": "1/20",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-rb1-5",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Ruby RB1.5",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Ruby/ruby-1.2-1.5and2.3-brochure-en-jan.-30-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 1.56,
+    "nits": 800,
+    "resolution": [
+      320,
+      320
+    ],
+    "weight": 8.16,
+    "power": 210,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.073
+    ],
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Ruby/ruby-1.2-1.5and2.3-brochure-en-jan.-30-2024.pdf#page=6",
+    "averagePower": 105,
+    "scanRatio": "1/16",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-gp2-6",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Graphite GP2.6",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 2.604,
+    "nits": 1500,
+    "resolution": [
+      192,
+      384
+    ],
+    "weight": 9,
+    "power": 320,
+    "panelSize": [
+      0.5,
+      1
+    ],
+    "size": [
+      0.5,
+      1,
+      0.08
+    ],
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "averagePower": 160,
+    "scanRatio": "1/16",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-gp2-6-4-in-1",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Graphite GP2.6 (4 in 1)",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 2.604,
+    "nits": 1500,
+    "resolution": [
+      192,
+      384
+    ],
+    "weight": 8.6,
+    "power": 250,
+    "panelSize": [
+      0.5,
+      1
+    ],
+    "size": [
+      0.5,
+      1,
+      0.08
+    ],
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "averagePower": 125,
+    "scanRatio": "1/16",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-gp3-1",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Graphite GP3.1",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 3.125,
+    "nits": 1500,
+    "resolution": [
+      160,
+      320
+    ],
+    "weight": 9,
+    "power": 320,
+    "panelSize": [
+      0.5,
+      1
+    ],
+    "size": [
+      0.5,
+      1,
+      0.08
+    ],
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "averagePower": 160,
+    "scanRatio": "1/16",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-gp3-9",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Graphite GP3.9",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 3.91,
+    "nits": 1500,
+    "resolution": [
+      128,
+      256
+    ],
+    "weight": 9,
+    "power": 320,
+    "panelSize": [
+      0.5,
+      1
+    ],
+    "size": [
+      0.5,
+      1,
+      0.08
+    ],
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "averagePower": 160,
+    "scanRatio": "1/16",
+    "powerBasis": "maximum"
   }
 ]

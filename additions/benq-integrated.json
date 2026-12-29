@@ -1,0 +1,156 @@
+[
+  {
+    "id": "benq-lh650",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "LH650",
+    "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=14",
+    "source": "https://www.benq.com/en-us/projector/business/lh650/spec.html",
+    "checked": "2026-12-29",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRatio": 1.325,
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwModel": "normal",
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "power": 191,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 2.9,
+    "size": [
+      0.3035,
+      0.1124,
+      0.2247
+    ],
+    "notes": "Zoom intégré 1,3×. Rapport initial au milieu de la plage. Consommation typique de 191 W à 220 V ou 200 W à 100 V. Masse à ± 100 g.",
+    "notesEn": "Built-in 1.3× zoom. Starting ratio at midrange. Typical consumption of 191 W at 220 V or 200 W at 100 V. Mass tolerance ±100 g.",
+    "opticalZoom": 1.3,
+    "geometrySource": "https://www.benq.com/en-us/projector/business/lh650/spec.html",
+    "powerBasis": "typical"
+  },
+  {
+    "id": "benq-lw650",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "LW650",
+    "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=14",
+    "source": "https://www.benq.com/en-in/business/projector/lw650/specifications.html",
+    "checked": "2026-12-29",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRatio": 1.39,
+    "throwRange": [
+      1.21,
+      1.57
+    ],
+    "throwModel": "normal",
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "power": 191,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 2.9,
+    "size": [
+      0.3035,
+      0.1124,
+      0.2247
+    ],
+    "notes": "Zoom intégré 1,3×. Rapport initial au milieu de la plage. Consommation typique de 191 W à 220 V ou 200 W à 100 V. Masse à ± 100 g.",
+    "notesEn": "Built-in 1.3× zoom. Starting ratio at midrange. Typical consumption of 191 W at 220 V or 200 W at 100 V. Mass tolerance ±100 g.",
+    "opticalZoom": 1.3,
+    "geometrySource": "https://www.benq.com/en-in/business/projector/lw650/specifications.html",
+    "powerBasis": "typical"
+  },
+  {
+    "id": "benq-lh856ust",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "LH856UST",
+    "url": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LH856UST/UM_EN_230915095213.pdf#page=53",
+    "source": "https://www.benq.com/en-us/business/projector/lh856ust/specifications.html",
+    "checked": "2026-12-29",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRatio": 0.33,
+    "throwRange": [
+      0.33,
+      0.33
+    ],
+    "throwModel": "ust",
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "power": 200,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 6.5,
+    "size": [
+      0.3172,
+      0.208,
+      0.3764
+    ],
+    "notes": "Plan coté p. 21 retenu, la fiche web inverse hauteur et profondeur. 200 W maximum, 170 W typiques à 110 V. Masse nominale indiquée sans objectif dans le manuel. Vérifier la masse équipée. Confirmer le recul sur le plan de pose.",
+    "geometrySource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LH856UST/UM_EN_230915095213.pdf#page=21",
+    "notesEn": "Dimensions follow the drawing on page 21. The product page reverses height and depth. Maximum 200 W, typical 170 W at 110 V. The manual qualifies the nominal mass as excluding the lens. Verify installed mass and the throw datum.",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "benq-lw855ust",
+    "kind": "projector",
+    "brand": "BenQ",
+    "model": "LW855UST",
+    "url": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LH856UST/UM_EN_230915095213.pdf#page=53",
+    "source": "https://www.benq.com/en-us/business/projector/lw855ust/specifications.html",
+    "checked": "2026-12-29",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRatio": 0.35,
+    "throwRange": [
+      0.35,
+      0.35
+    ],
+    "throwModel": "ust",
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "power": 200,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 6.5,
+    "size": [
+      0.3172,
+      0.208,
+      0.3764
+    ],
+    "notes": "Plan coté p. 21 retenu, la fiche web inverse hauteur et profondeur. 200 W maximum, 170 W typiques à 110 V. Masse nominale indiquée sans objectif dans le manuel. Vérifier la masse équipée. Confirmer le recul sur le plan de pose.",
+    "geometrySource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LH856UST/UM_EN_230915095213.pdf#page=21",
+    "notesEn": "Dimensions follow the drawing on page 21. The product page reverses height and depth. Maximum 200 W, typical 170 W at 110 V. The manual qualifies the nominal mass as excluding the lens. Verify installed mass and the throw datum.",
+    "powerBasis": "maximum"
+  }
+]

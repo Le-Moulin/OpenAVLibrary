@@ -82,7 +82,7 @@ export function blendLibrary(rows, { charts = {}, rasterMode = 'output' } = {}) 
     ].filter(Boolean).join('\n')
     projectors.push({
       id: `oavl-${body.id}`, brand: body.brand, model: body.model, nativeWidth, nativeHeight,
-      lumens: body.lumens, lensSeriesId: seriesId, unverified: !(body.checked && source(body)), notes,
+      lumens: body.lumens, lensSeriesId: seriesId, unverified: true, notes,
     })
     lensSeries.push({ id: seriesId, brand: body.brand, name: `${body.model} compatible optics`, lenses: optics })
   }

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "roe-visual-rb1-2",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Ruby RB1.2",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Ruby/ruby-1.2-1.5and2.3-brochure-en-jan.-30-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 1.25,
+    "nits": 800,
+    "resolution": [
+      400,
+      400
+    ],
+    "weight": 8.24,
+    "power": 210,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.073
+    ],
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Ruby/ruby-1.2-1.5and2.3-brochure-en-jan.-30-2024.pdf#page=6",
+    "averagePower": 105,
+    "scanRatio": "1/20",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-rb1-5",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Ruby RB1.5",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Ruby/ruby-1.2-1.5and2.3-brochure-en-jan.-30-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 1.56,
+    "nits": 800,
+    "resolution": [
+      320,
+      320
+    ],
+    "weight": 8.16,
+    "power": 210,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.073
+    ],
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Ruby/ruby-1.2-1.5and2.3-brochure-en-jan.-30-2024.pdf#page=6",
+    "averagePower": 105,
+    "scanRatio": "1/16",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-gp2-6",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Graphite GP2.6",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 2.604,
+    "nits": 1500,
+    "resolution": [
+      192,
+      384
+    ],
+    "weight": 9,
+    "power": 320,
+    "panelSize": [
+      0.5,
+      1
+    ],
+    "size": [
+      0.5,
+      1,
+      0.08
+    ],
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "averagePower": 160,
+    "scanRatio": "1/16",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-gp2-6-4-in-1",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Graphite GP2.6 (4 in 1)",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 2.604,
+    "nits": 1500,
+    "resolution": [
+      192,
+      384
+    ],
+    "weight": 8.6,
+    "power": 250,
+    "panelSize": [
+      0.5,
+      1
+    ],
+    "size": [
+      0.5,
+      1,
+      0.08
+    ],
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "averagePower": 125,
+    "scanRatio": "1/16",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-gp3-1",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Graphite GP3.1",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 3.125,
+    "nits": 1500,
+    "resolution": [
+      160,
+      320
+    ],
+    "weight": 9,
+    "power": 320,
+    "panelSize": [
+      0.5,
+      1
+    ],
+    "size": [
+      0.5,
+      1,
+      0.08
+    ],
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "averagePower": 160,
+    "scanRatio": "1/16",
+    "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-gp3-9",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Graphite GP3.9",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 3.91,
+    "nits": 1500,
+    "resolution": [
+      128,
+      256
+    ],
+    "weight": 9,
+    "power": 320,
+    "panelSize": [
+      0.5,
+      1
+    ],
+    "size": [
+      0.5,
+      1,
+      0.08
+    ],
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Graphite/graphite-brochure-jan-26-2024.pdf#page=6",
+    "averagePower": 160,
+    "scanRatio": "1/16",
+    "powerBasis": "maximum"
+  }
+]

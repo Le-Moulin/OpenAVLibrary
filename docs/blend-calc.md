@@ -16,6 +16,8 @@ Run the command from an OAVL checkout with Node.js 22 or later. It reads `site/d
 
 ## Equipment fields and estimates
 
+Starting with OAVL 0.3.1, the export leaves every projector marked unverified in Blend Calc. A source date alone cannot confirm settings in another application. Check the raster, lens, shift and light output before marking a model verified.
+
 Each projector has a dedicated lens series. The series includes only its OAVL pairings, or the integrated optic if the projector has a built-in lens. The notes retain source URLs, dates, and optical limits from OAVL where available.
 
 | Field | What the export contains |

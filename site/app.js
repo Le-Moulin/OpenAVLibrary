@@ -300,7 +300,13 @@ function renderDetail() {
   const isOptic = item.kind === 'lens' || (item.kind === 'projector' && !item.lenses?.length)
   if (isOptic) main.push(['shiftH', range(item.shiftRange?.slice(0, 2), '%', 100)], ['shiftV', range(item.shiftRange?.slice(2, 4), '%', 100)])
   if (isOptic && item.fixedShift !== undefined) main.push(['fixedShift', formatFixed(item.fixedShift)])
-  if (item.kind === 'projector' || item.kind === 'led') main.push(['power', unit(item.power, 'W')])
+  if (item.kind === 'projector' && item.opticalZoom) main.push(['opticalZoom', unit(item.opticalZoom, '×')])
+  if (item.kind === 'projector' || item.kind === 'led') {
+    const powerLabel=item.powerBasis==='typical'?'typicalPower':item.powerBasis==='maximum'||item.averagePower?'peakPower':'power'
+    main.push([powerLabel, unit(item.power, 'W')])
+  }
+  if (item.averagePower) main.push(['averagePower',unit(item.averagePower,'W')])
+  if (item.scanRatio) main.push(['scanRatio',item.scanRatio])
   const other = [
     ['size', vec(item.size, 'mm', 1000)], ...(item.kind === 'led' ? [['panelSize', vec(item.panelSize, 'mm', 1000)]] : []),
     ['weight', unit(item.weight, 'kg')],

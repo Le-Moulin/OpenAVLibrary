@@ -148,6 +148,14 @@ def check(rows):
         if "shiftRange" in row:
             v = row["shiftRange"]
             need(vector(v,4,number) and v[0] <= v[1] and v[2] <= v[3], "invalid H/V shift limits")
+        if "powerBasis" in row:
+            need(positive(row.get("power")) and row["powerBasis"] in ("typical","maximum"), "invalid power basis")
+        if "averagePower" in row:
+            need(kind=="led" and positive(row.get("power")) and positive(row["averagePower"])
+                 and row["averagePower"]<=row["power"] and row.get("powerBasis")=="maximum",
+                 "expected average and maximum cabinet power in W")
+        if "scanRatio" in row:
+            need(kind=="led" and text(row["scanRatio"]) and re.fullmatch(r"1/[1-9][0-9]*",row["scanRatio"]), "invalid scan ratio")
         if kind in ("projector","led"):
             need(pixels(row.get("resolution")), "invalid resolution")
         if "matrixResolution" in row:
@@ -175,6 +183,8 @@ def check(rows):
             panel, pitch, res = row.get("panelSize"), row.get("pitch"), row.get("resolution")
             need(positive(row.get("nits")), "missing LED luminance")
             need(positive(pitch) and vector(panel,2), "missing LED pitch or panel dimensions")
+            if vector(row.get("size"),3) and vector(panel,2):
+                need(row["size"][:2]==panel, "cabinet dimensions disagree with panel size")
             if vector(panel,2) and positive(pitch) and pixels(res):
                 for size, px in zip(panel,res):
                     need(abs(1000*size/px-pitch) <= .025, "LED size, pitch and pixels disagree")

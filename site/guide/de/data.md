@@ -22,6 +22,7 @@ Legen Sie eine Kopie des Manifests zu den importierten Dateien. Fixieren Sie fü
 | `id`, `kind`, `brand`, `model` | Stabile Kennung, Gerätegruppe, Hersteller und Handelsvariante. Eine Modellbezeichnung kann mehrere Varianten umfassen. |
 | `url`, `checked`, `geometrySource`, `cadUrl` | Öffentliche Quelle, Prüfdatum im ISO-Format und optionale Links zu Maßzeichnung und externen CAD-Daten. |
 | `size`, `weight`, `power` | XYZ-Abmessungen in m, Masse in kg, Leistung in W. Y zeigt nach oben. Gerade Traversen verlaufen entlang X. Beachten Sie, falls vorhanden, `dimensionBasis`. |
+| `powerBasis`, `averagePower`, `scanRatio` | Art der Leistungsangabe, sofern bekannt. Bei LED steht der Mittelwert in W pro Modul neben dem Höchstwert. Das Scanverhältnis ist ein Bruch wie 1/8. |
 | `resolution`, `matrixResolution` | Ausgaberaster und physische Matrix in Pixeln, jeweils Breite und Höhe. |
 | `resolutionModes` | Dokumentierte Ausgaberaster. Das primäre Raster kann enthalten sein. |
 | `processingResolution` | Raster der internen Videoverarbeitung. |

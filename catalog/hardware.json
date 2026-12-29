@@ -9910,7 +9910,7 @@
     "brand": "ROE Visual",
     "model": "BP2V2",
     "url": "https://www.roevisual.com/uploads/files/Product%20File/Black%20Pearl/bp2v2-brochure-en-feb.-3-2024.pdf#page=6",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "pitch": 2.84,
     "nits": 1500,
     "resolution": [
@@ -9928,7 +9928,16 @@
       0.5,
       0.09
     ],
-    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Black%20Pearl/bp2v2-brochure-en-feb.-3-2024.pdf#page=6"
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Black%20Pearl/bp2v2-brochure-en-feb.-3-2024.pdf#page=6",
+    "averagePower": 95,
+    "scanRatio": "1/8",
+    "refreshRate": 7680,
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "environment": "indoor",
+    "powerBasis": "maximum"
   },
   {
     "id": "roe-visual-cb3-mkii",
