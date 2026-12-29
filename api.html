@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API &amp; MCP · Open AV Library</title>
+<link rel="stylesheet" href="./style.css">
+<style>
+main{max-width:920px;margin:auto;padding:36px 20px}
+h1{font-size:25px;letter-spacing:-.03em}
+h2{font-size:16px;margin:26px 0 9px}
+p{margin:8px 0;color:var(--soft)}
+main a{color:var(--violet-dark);text-decoration:underline;text-underline-offset:3px}
+code{display:block;padding:12px;background:#f4f6f9;overflow-wrap:anywhere;font-size:13px}
+li{padding-block:5px}
+ul{padding-inline-start:18px}
+</style>
+<script type="module">import {localPreferences} from './locale.mjs';const {lang}=localPreferences();document.documentElement.lang=lang;for(const e of document.querySelectorAll('[data-fr]'))if(lang==='fr')e.textContent=e.dataset.fr</script>
+</head>
+<body>
+<header class="top"><div class="wrap top-inner"><a class="wordmark" href="./"><span class="mark"></span>Open AV Library</a><nav><a href="./">Catalogue</a><a href="./#calculator" data-fr="Calculateur">Calculator</a><a href="./api.html" aria-current="page">API &amp; MCP</a></nav></div></header>
+<main>
+<h1>API &amp; MCP</h1>
+<p data-fr="Lecture publique sans clé. Pour une intégration intensive, téléchargez les données ou utilisez le serveur local.">Public reads without a key. For bulk integration, download the data or run the local server.</p>
+<h2>HTTP · JSON</h2>
+<code>https://oavl.moulin-club.workers.dev/v1</code>
+<ul>
+<li><a href="https://oavl.moulin-club.workers.dev/v1/equipment?kind=projector&amp;brand=Epson&amp;limit=5" data-fr="Rechercher des projecteurs">Search for projectors</a></li>
+<li><a href="https://oavl.moulin-club.workers.dev/v1/equipment/epson-elpmb59/compatibility" data-fr="Lister les châssis compatibles avec une cage">List compatible projectors for a frame</a></li>
+<li><a href="https://oavl.moulin-club.workers.dev/v1/projection?projectorId=epson-eb-pu2213b&amp;lensId=epson-elplu03s&amp;width=15.4&amp;distance=7.7" data-fr="Vérifier une projection à 7,70 m">Check a projection at 7.70 m</a></li>
+</ul>
+<h2>MCP · Streamable HTTP</h2>
+<code>https://oavl.moulin-club.workers.dev/mcp</code>
+<p data-fr="Dans un client MCP, ajouter un serveur HTTP distant avec cette URL. Aucun compte requis.">Add this URL as a remote HTTP server in an MCP client. No account required.</p>
+<p><a href="https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/mcp.md" data-fr="Installation locale et outils">Local setup and tools</a></p>
+<h2 data-fr="Cache et limites">Cache and limits</h2>
+<p data-fr="Par minute et par IP, jusqu’à 60 lectures HTTP et 30 messages MCP par site Cloudflare. Sur erreur 429, respecter Retry-After. Les volumes complets sont disponibles en JSON.">Per minute and IP, up to 60 HTTP reads and 30 MCP messages per Cloudflare location. On 429, follow Retry-After. Full datasets are available as JSON.</p>
+<p><a href="./data/manifest.json" data-fr="Manifeste">Manifest</a> · <a href="./data/hardware.json" data-fr="Matériel">Equipment</a> · <a href="./data/accessories.json" data-fr="Accessoires">Accessories</a> · <a href="./data/optics.json" data-fr="Formules">Optics</a> · <a href="https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/api.md">API docs</a></p>
+</main></body></html>

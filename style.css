@@ -197,3 +197,6 @@ kbd{position:absolute;right:12px;top:10px;border:1px solid var(--line);color:#72
 }
 
 .focus-limit a{color:#8e421c}.focus-limit{margin-bottom:8px}
+
+.api-access{display:block;margin:28px 0 -12px}
+@media(max-width:1040px){.api-access{display:none}}

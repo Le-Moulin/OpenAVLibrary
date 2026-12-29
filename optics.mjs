@@ -3,9 +3,12 @@ const positiveRange = (x) => validPair(x) && x[0] > 0 && x[1] >= x[0]
 const shiftRange = (x) => Array.isArray(x) && x.length === 4 && x.every(Number.isFinite) &&
   x[1] >= x[0] && x[3] >= x[2]
 const inside = (value, range) => value >= range[0] - 1e-6 && value <= range[1] + 1e-6
+const compatible = (body, lens) => body && (lens ? body.lenses?.includes(lens.id) : !body.lenses?.length)
+const widthScale = (aspect, orientation) => orientation === 'portrait' ? aspect : 1
+const rotate = ([x, y]) => [y, -x]
 
 export function chartFor(body, lens, charts) {
-  if (!body || (lens ? !body.lenses?.includes(lens.id) : body.lenses?.length)) return
+  if (!compatible(body, lens)) return
   const chart = (lens ? body.lensProfiles?.[lens.id]?.throwChart : body.throwChart) ?? charts[(lens || body).id]
   if (!chart || !validPair(chart.wide) || !validPair(chart.tele) || chart.wide[0] <= 0 ||
       chart.tele[0] < chart.wide[0] || (chart.bodies && !chart.bodies.includes(body.id))) return
@@ -14,75 +17,130 @@ export function chartFor(body, lens, charts) {
       body.resolution[0] * aspect[1] === body.resolution[1] * aspect[0]) return chart
 }
 
-function shiftProfile(body, lens, pair, x, y) {
-  const limits = [pair?.shiftRange, lens?.shiftRange, lens ? undefined : body.shiftRange].find(shiftRange)
-  const mode = pair?.shiftMode ?? lens?.shiftMode ?? (lens ? undefined : body.shiftMode)
-  if (mode === 'locked' || mode === 'none') return { status: x === 0 && y === 0 ? 'fit' : 'outside', limits: [0, 0, 0, 0] }
-  if (!limits) return { status: 'unknown' }
-  const ends = pair?.shiftAtLimit ?? lens?.shiftAtLimit ?? (lens ? undefined : body.shiftAtLimit)
-  const [left, right, bottom, top] = limits
-  const ratio = (value, min, max) => value === 0 ? 0 : max > 0 && value > 0 ? value / max :
-    min < 0 && value < 0 ? value / min : Infinity
-  const h = ratio(x, left, right)
-  let vertical = [bottom, top]
-  const envelope = pair?.shiftEnvelope ?? lens?.shiftEnvelope ?? (lens ? undefined : body.shiftEnvelope)
-  const knownCombined = validPair(ends) || envelope === 'diamond' || envelope === 'rectangle'
-  if (validPair(ends) && h <= 1) {
-    vertical = [bottom + h * (ends[0] - bottom), top + h * (ends[1] - top)]
-  } else if (envelope === 'diamond' && h <= 1) {
-    vertical = [bottom * (1 - h), top * (1 - h)]
+function envelopeSlice(polygon, axis, at) {
+  const values = []
+  for (let i = 0; i < polygon.length; i++) {
+    const a = polygon[i], b = polygon[(i + 1) % polygon.length]
+    if (!inside(at, [Math.min(a[axis], b[axis]), Math.max(a[axis], b[axis])])) continue
+    const cross = 1 - axis
+    if (a[axis] === b[axis]) values.push(a[cross], b[cross])
+    else values.push(a[cross] + (b[cross] - a[cross]) * (at - a[axis]) / (b[axis] - a[axis]))
   }
-  const outside = !inside(x, [left, right]) || !inside(y, vertical)
+  return values.length ? [Math.min(...values), Math.max(...values)] : undefined
+}
+
+function shiftProfile(body, lens, pair, x, y, orientation) {
+  const mode = pair?.shiftMode ?? lens?.shiftMode ?? (lens ? undefined : body.shiftMode)
+  const locked = mode === 'locked' || mode === 'none'
+  const native = locked ? [0, 0, 0, 0] : [pair?.shiftRange, lens?.shiftRange, lens ? undefined : body.shiftRange].find(shiftRange)
+  if (!native) return { status: 'unknown' }
+  const ends = pair?.shiftAtLimit ?? lens?.shiftAtLimit ?? (lens ? undefined : body.shiftAtLimit)
+  const envelope = pair?.shiftEnvelope ?? lens?.shiftEnvelope ?? (lens ? undefined : body.shiftEnvelope)
+  const [left, right, bottom, top] = native
+  const edge = validPair(ends) ? ends : envelope === 'diamond' ? [0, 0] :
+    locked || envelope === 'rectangle' ? [bottom, top] : undefined
+  let polygon = edge ? [[left, edge[0]], [0, bottom], [right, edge[0]], [right, edge[1]], [0, top], [left, edge[1]]] : undefined
+  const portrait = orientation === 'portrait'
+  if (portrait) polygon = polygon?.map(rotate)
+  const limits = portrait ? [bottom, top, -right, -left] : native
+  const horizontal = polygon ? envelopeSlice(polygon, 1, y) : limits.slice(0, 2)
+  const vertical = polygon ? envelopeSlice(polygon, 0, x) : limits.slice(2)
+  const valid = Number.isFinite(x) && Number.isFinite(y)
+  const outside = valid && (!inside(x, limits.slice(0, 2)) || !inside(y, limits.slice(2)) || !vertical || !inside(y, vertical))
   return {
-    status: outside ? 'outside' : !knownCombined && x !== 0 && y !== 0 ? 'unknown' : 'fit',
-    limits, vertical, ends: validPair(ends) ? ends : envelope==='diamond' ? [0,0] : envelope==='rectangle' ? [bottom,top] : undefined, interpolated: validPair(ends) && h > 0
+    status: !valid ? 'unknown' : outside ? 'outside' : !polygon && x !== 0 && y !== 0 ? 'unknown' : 'fit',
+    limits, horizontal, vertical, polygon, ends: portrait ? undefined : edge, locked,
+    interpolated: validPair(ends) && (portrait ? y !== 0 : x !== 0)
   }
 }
 
-/** Optical distance is measured along the nominal axis. Shift input is a fraction of the full image. */
-export function evaluate(body, lens, charts, { distance, width, x = 0, y = 0, efficiency = 1 }) {
-  if (!body || (lens ? !body.lenses?.includes(lens.id) : body.lenses?.length)) return null
+function projectionModel(body, lens, charts, orientation, width) {
+  if (!compatible(body, lens)) return null
   const optic = lens || body
   const pair = lens ? body.lensProfiles?.[lens.id] : undefined
   const resolution = body.resolution
   const aspect = validPair(resolution) && resolution.every((n) => n > 0) ? resolution[1] / resolution[0] : undefined
-  const inchesPerMetre = aspect ? Math.hypot(1, aspect) / .0254 : undefined
+  const nativeScale = widthScale(aspect, orientation)
+  const inchesPerMetre = Math.hypot(1, aspect) / .0254 / nativeScale
   const diagonal = width > 0 && inchesPerMetre ? width * inchesPerMetre : undefined
   const diagonalLimits = [pair?.diagonalRange, optic.diagonalRange, body.diagonalRange].find(positiveRange)
   const distanceLimits = [pair?.throwDistance, optic.throwDistance, lens ? undefined : body.throwDistance].find(positiveRange)
   const ratio = [pair?.throwRange, optic.throwRange].find(positiveRange)
-  const dimOK = Number.isFinite(width) && width > 0 && Number.isFinite(distance) && distance > 0
   let chart = chartFor(body, lens, charts)
-  const fromChart = (rule, diag) => (rule[0] * diag + rule[1]) / 100
-  const fromDistance = (rule) => (distance * 100 - rule[1]) / rule[0] / inchesPerMetre
-  if (chart && diagonal && (fromChart(chart.wide, diagonal) <= 0 || fromChart(chart.tele, diagonal) < fromChart(chart.wide, diagonal))) chart = undefined
-  let distanceRange, widthRange
-  if (diagonal && chart) distanceRange = [fromChart(chart.wide, diagonal), fromChart(chart.tele, diagonal)]
-  else if (width > 0 && ratio) distanceRange = ratio.map((r) => width * r)
-  if (distanceRange && distanceLimits) distanceRange = [Math.max(distanceRange[0], distanceLimits[0]), Math.min(distanceRange[1], distanceLimits[1])]
-  if (distance > 0 && chart && inchesPerMetre) widthRange = [fromDistance(chart.tele), fromDistance(chart.wide)]
-  else if (distance > 0 && ratio) widthRange = [distance / ratio[1], distance / ratio[0]]
-  if (widthRange) widthRange = [
-    Math.max(0, widthRange[0], diagonalLimits && inchesPerMetre ? diagonalLimits[0] / inchesPerMetre : 0),
-    Math.min(widthRange[1], diagonalLimits && inchesPerMetre ? diagonalLimits[1] / inchesPerMetre : Infinity)
-  ]
+  const alongWidth = (rule, w) => rule[0] * w + rule[1]
+  function rulesFor(chart) {
+    if (chart && inchesPerMetre) return [chart.wide, chart.tele].map(([m, b]) => [m * inchesPerMetre / 100, b / 100])
+    if (ratio && nativeScale) return ratio.map((r) => [r / nativeScale, 0])
+  }
+  let rules = rulesFor(chart)
+  if (chart && diagonal && (alongWidth(rules[0], width) <= 0 || alongWidth(rules[1], width) < alongWidth(rules[0], width))) {
+    chart = undefined
+    rules = rulesFor(chart)
+  }
+  return { optic, pair, aspect, nativeScale, diagonal, diagonalLimits, distanceLimits, inchesPerMetre, ratio, chart, rules }
+}
+
+/** Solve against the same wide and tele equations used by evaluate. Zoom is 0–1 from wide to tele. */
+export function solveZoom(body, lens, charts, { lock, width, distance, zoom, orientation = 'landscape' }) {
+  // A fixed distance is independent of the previous image width.
+  const model = projectionModel(body, lens, charts, orientation, lock === 'distance' ? undefined : width)
+  if (!model?.rules || !inside(zoom, [0, 1])) return null
+  const [[wideSlope, wideIntercept], [teleSlope, teleIntercept]] = model.rules
+  const slope = wideSlope + zoom * (teleSlope - wideSlope)
+  const intercept = wideIntercept + zoom * (teleIntercept - wideIntercept)
+  if (lock === 'width' && width > 0) return { distance: width * slope + intercept }
+  if (lock === 'distance' && distance > intercept) return { width: (distance - intercept) / slope }
+  return null
+}
+
+/** Optical distance is measured along the nominal axis. Shift input is a fraction of the full displayed image. */
+export function evaluate(body, lens, charts, { distance, width, x = 0, y = 0, efficiency = 1, orientation = 'landscape' }) {
+  const model = projectionModel(body, lens, charts, orientation, width)
+  if (!model) return null
+  const { optic, pair, aspect, nativeScale, diagonal, diagonalLimits, distanceLimits, inchesPerMetre, ratio, chart, rules } = model
+  const dimOK = Number.isFinite(width) && width > 0 && Number.isFinite(distance) && distance > 0
+  const rawDistance = rules && width > 0 ? rules.map(([m, b]) => m * width + b) : undefined
+  const distanceRange = rawDistance && distanceLimits
+    ? [Math.max(rawDistance[0], distanceLimits[0]), Math.min(rawDistance[1], distanceLimits[1])] : rawDistance
+  const widthRange = rules && distance > 0 ? rules.slice().reverse().map(([m, b]) => (distance - b) / m) : undefined
+  if (widthRange) {
+    widthRange[0] = Math.max(0, widthRange[0], diagonalLimits && inchesPerMetre ? diagonalLimits[0] / inchesPerMetre : 0)
+    widthRange[1] = Math.min(widthRange[1], diagonalLimits && inchesPerMetre ? diagonalLimits[1] / inchesPerMetre : Infinity)
+  }
   const invalidDistance = distanceLimits && distance > 0 && !inside(distance, distanceLimits)
   const invalidWidth = diagonalLimits && diagonal && !inside(diagonal, diagonalLimits)
   const zoom = !dimOK ? 'dimensions' : invalidDistance ? 'distance' : invalidWidth ? 'diagonal' : !distanceRange ? 'unknown' :
-    inside(distance, distanceRange) ? 'fit' :
-    distance < distanceRange[0] ? 'near' : 'far'
-  const shift = shiftProfile(body, lens, pair, x, y)
-  const fixedShift = pair?.fixedShift ?? optic.fixedShift ?? (lens ? undefined : body.fixedShift)
+    inside(distance, distanceRange) ? 'fit' : distance < distanceRange[0] ? 'near' : 'far'
+  const zoomSpan = rawDistance ? rawDistance[1] - rawDistance[0] : undefined
+  const zoomPosition = zoomSpan > 1e-7 && dimOK ? (distance - rawDistance[0]) / zoomSpan : undefined
+  const fixedZoom = rules && rules[0][0] === rules[1][0] && rules[0][1] === rules[1][1]
+  const shift = shiftProfile(body, lens, pair, x, y, orientation)
+  const nativeFixedShift = pair?.fixedShift ?? optic.fixedShift ?? (lens ? undefined : body.fixedShift)
+  const fixedShift = orientation === 'portrait' && validPair(nativeFixedShift) ? rotate(nativeFixedShift) : nativeFixedShift
   const publishedFlux = pair?.lumens ?? (lens ? undefined : body.lumens)
   const referenceFlux = lens && !Number.isFinite(publishedFlux) ? body.lumens : undefined
-  const height = width > 0 && aspect ? width * aspect : undefined
+  const height = width > 0 && aspect ? width * (orientation === 'portrait' ? 1 / aspect : aspect) : undefined
+  const resolution = validPair(body.resolution) && orientation === 'portrait' ? body.resolution.slice().reverse() : body.resolution
   const area = height ? width * height : undefined
   const lux = area && Number.isFinite(publishedFlux) && Number.isFinite(efficiency) ? publishedFlux * efficiency / area : undefined
   return {
-    chart, mechanical: !!distanceLimits, ratio, distanceRange, widthRange,
-    zoom, shift, fixedShift, height, area, diagonal, publishedFlux, referenceFlux, lux,
+    chart, mechanical: !!distanceLimits, ratio, distanceRange, widthRange, distanceLimits, diagonalLimits,
+    zoom, zoomPosition, fixedZoom, shift, fixedShift, height, area, diagonal, resolution, publishedFlux, referenceFlux, lux,
+    effectiveRatio: dimOK && nativeScale ? distance / (width / nativeScale) : undefined,
     power: pair?.power ?? body.power,
     specification: pair?.source ?? optic.source ?? optic.url,
     shiftSource: pair?.shiftSource ?? optic.shiftSource
+  }
+}
+
+/** Quarter-turn of the displayed raster, preserving image area and offset in the device axes. */
+export function pivotProjection({ width, x, y, orientation }, resolution, target) {
+  if (orientation === target) return { width, x, y, orientation }
+  const aspect = validPair(resolution) && resolution[0] > 0 && resolution[1] > 0 ? resolution[1] / resolution[0] : undefined
+  return {
+    width: aspect ? width * (target === 'portrait' ? aspect : 1 / aspect) : width,
+    x: target === 'portrait' ? y : -y,
+    y: target === 'portrait' ? -x : x,
+    orientation: target
   }
 }
