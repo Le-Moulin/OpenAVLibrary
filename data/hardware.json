@@ -559,7 +559,28 @@
       ]
     ],
     "notes": "Flux ANSI et puissance maximale à pleine alimentation. Les courses indiquées sont celles que recommande le manuel pour le châssis. Vérifier la course combinée selon l’objectif et le zoom. Flux enregistré en 4K. En WQ, la fiche annonce 30 000 lm ANSI.",
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13652"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13652",
+    "processingResolution": [
+      5120,
+      3200
+    ],
+    "inputModes": [
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 120
+      },
+      {
+        "resolution": [
+          2560,
+          1600
+        ],
+        "maxHz": 240
+      }
+    ],
+    "inputSource": "https://assets.barco.com/m/37f29bfd27e195ad/original/UDX-4K32-en-Spec-sheet.pdf#page=2"
   },
   {
     "id": "christie-m-4k25-rgb",
@@ -1188,7 +1209,24 @@
         "shiftSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12"
       }
     },
-    "cadUrl": "https://ftp.epson.com/drivers/cad_files/ha63_outline_02.dxf"
+    "cadUrl": "https://ftp.epson.com/drivers/cad_files/ha63_outline_02.dxf",
+    "inputSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=19",
+    "inputModes": [
+      {
+        "resolution": [
+          3840,
+          2160
+        ],
+        "maxHz": 60
+      },
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 60
+      }
+    ]
   },
   {
     "id": "epson-eb-pu2120w",
@@ -1421,7 +1459,24 @@
         "shiftSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12"
       }
     },
-    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/system_use.htm#EB-PU2120W"
+    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/system_use.htm#EB-PU2120W",
+    "inputSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=19",
+    "inputModes": [
+      {
+        "resolution": [
+          3840,
+          2160
+        ],
+        "maxHz": 60
+      },
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 60
+      }
+    ]
   },
   {
     "id": "epson-eb-pu2216b",
@@ -1654,7 +1709,24 @@
         "shiftSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12"
       }
     },
-    "cadUrl": "https://ftp.epson.com/drivers/cad_files/ha63_outline_02.dxf"
+    "cadUrl": "https://ftp.epson.com/drivers/cad_files/ha63_outline_02.dxf",
+    "inputSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=19",
+    "inputModes": [
+      {
+        "resolution": [
+          3840,
+          2160
+        ],
+        "maxHz": 60
+      },
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 60
+      }
+    ]
   },
   {
     "id": "epson-eb-pu2116w",
@@ -1887,7 +1959,24 @@
         "shiftSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12"
       }
     },
-    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/system_use.htm#EB-PU2120W"
+    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/system_use.htm#EB-PU2120W",
+    "inputSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=19",
+    "inputModes": [
+      {
+        "resolution": [
+          3840,
+          2160
+        ],
+        "maxHz": 60
+      },
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 60
+      }
+    ]
   },
   {
     "id": "epson-eb-pu2213b",
@@ -2120,7 +2209,24 @@
         "shiftSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12"
       }
     },
-    "cadUrl": "https://ftp.epson.com/drivers/cad_files/ha63_outline_02.dxf"
+    "cadUrl": "https://ftp.epson.com/drivers/cad_files/ha63_outline_02.dxf",
+    "inputSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=19",
+    "inputModes": [
+      {
+        "resolution": [
+          3840,
+          2160
+        ],
+        "maxHz": 60
+      },
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 60
+      }
+    ]
   },
   {
     "id": "epson-eb-pu2113w",
@@ -2353,7 +2459,24 @@
         "shiftSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12"
       }
     },
-    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/system_use.htm#EB-PU2120W"
+    "cadUrl": "https://www.epson.jp/products/bizprojector/setup/system_use.htm#EB-PU2120W",
+    "inputSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=19",
+    "inputModes": [
+      {
+        "resolution": [
+          3840,
+          2160
+        ],
+        "maxHz": 60
+      },
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 60
+      }
+    ]
   },
   {
     "id": "epson-eb-pu2010b",
@@ -7416,7 +7539,11 @@
         1600
       ]
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13652"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13652",
+    "processingResolution": [
+      5120,
+      3200
+    ]
   },
   {
     "id": "barco-udx-4k40-flex",
@@ -7494,7 +7621,28 @@
         1600
       ]
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13652"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13652",
+    "processingResolution": [
+      5120,
+      3200
+    ],
+    "inputModes": [
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 120
+      },
+      {
+        "resolution": [
+          2560,
+          1600
+        ],
+        "maxHz": 240
+      }
+    ],
+    "inputSource": "https://assets.barco.com/m/668cf02f3a6c9d9b/original/UDX-4K40-FLEX-en-Spec-sheet.pdf#page=2"
   },
   {
     "id": "barco-udx-w22",
@@ -7844,7 +7992,35 @@
         1600
       ]
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13651"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13651",
+    "processingResolution": [
+      5120,
+      3200
+    ],
+    "inputModes": [
+      {
+        "resolution": [
+          3840,
+          2400
+        ],
+        "maxHz": 120
+      },
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 120
+      },
+      {
+        "resolution": [
+          2560,
+          1600
+        ],
+        "maxHz": 240
+      }
+    ],
+    "inputSource": "https://assets.barco.com/m/39d408ffad0a2b6c/original/UDM-4K22-en-Spec-sheet.pdf#page=3"
   },
   {
     "id": "barco-udm-w22",
@@ -19355,7 +19531,35 @@
       2560,
       1600
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13652"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13652",
+    "processingResolution": [
+      5120,
+      3200
+    ],
+    "inputModes": [
+      {
+        "resolution": [
+          3840,
+          2400
+        ],
+        "maxHz": 120
+      },
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 120
+      },
+      {
+        "resolution": [
+          2560,
+          1600
+        ],
+        "maxHz": 240
+      }
+    ],
+    "inputSource": "https://assets.barco.com/asset/72b04d8c-3a6b-491d-b8dd-bd7a27a672f5/UDX-4K28-en-Spec-sheet.pdf#page=2"
   },
   {
     "id": "barco-udx-u32",
@@ -19637,7 +19841,35 @@
       2560,
       1600
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13651"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13651",
+    "processingResolution": [
+      5120,
+      3200
+    ],
+    "inputModes": [
+      {
+        "resolution": [
+          3840,
+          2400
+        ],
+        "maxHz": 120
+      },
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 120
+      },
+      {
+        "resolution": [
+          2560,
+          1600
+        ],
+        "maxHz": 240
+      }
+    ],
+    "inputSource": "https://assets.barco.com/asset/b5a36438-902b-4590-a7be-6e78eedc4fc3/UDM-4K15-en-Spec-sheet.pdf#page=2"
   },
   {
     "id": "barco-udm-4k30",
@@ -19715,7 +19947,35 @@
       2560,
       1600
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13651"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13651",
+    "processingResolution": [
+      5120,
+      3200
+    ],
+    "inputModes": [
+      {
+        "resolution": [
+          3840,
+          2400
+        ],
+        "maxHz": 120
+      },
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 120
+      },
+      {
+        "resolution": [
+          2560,
+          1600
+        ],
+        "maxHz": 240
+      }
+    ],
+    "inputSource": "https://assets.barco.com/m/70b36f2004d2c0c0/original/UDM-4K30-en-Spec-sheet.pdf#page=3"
   },
   {
     "id": "barco-udm-w15",

@@ -23,6 +23,9 @@ Conservez le manifeste avec les fichiers importés. Pour figer un instantané, �
 | `url`, `checked`, `geometrySource`, `cadUrl` | Référence publique, date ISO de vérification et liens éventuels vers le plan ou une CAO externe. |
 | `size`, `weight`, `power` | Dimensions XYZ en m, masse en kg et puissance en W. Y est vertical. Une poutre droite s’étend suivant X. Consultez `dimensionBasis` si présent. |
 | `resolution`, `matrixResolution` | Image affichée et matrice physique, largeur et hauteur en pixels. |
+| `resolutionModes` | Modes de sortie documentés, dont le mode principal peut faire partie. |
+| `processingResolution` | Définition interne du traitement vidéo. |
+| `inputModes`, `inputSource` | Sélection de signaux acceptés avec dimensions `resolution` et fréquence maximale documentée `maxHz`. [Lire les définitions](#calculator/pixels). |
 | `panelSize`, `pitch` | Largeur et hauteur du module LED en m, pas de pixel en mm. |
 | `lenses`, `lensProfiles`, `lumens` | Identifiants d’optiques compatibles, données sourcées par optique et flux lumineux en lm. Le flux du châssis et celui du couple documenté sont distincts. |
 | `throwRange`, `throwDistance`, `diagonalRange` | Rapport du recul optique à la largeur d’image, plage de recul en m et plage de diagonale en pouces. |

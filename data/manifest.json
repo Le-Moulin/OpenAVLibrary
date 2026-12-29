@@ -6,12 +6,12 @@
     }
   },
   "format": "oavl-1",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "license": "CC0-1.0",
   "records": 686,
   "sha256": {
     "archives.json": "ea70594949d8af8521765612bf48aa7a38cc5aadbe648d02a65aba574d2c21fb",
-    "hardware.json": "79b0a71f8e9312522a077386241b4da5f4c82e9531396930b02d46c9e2246650",
+    "hardware.json": "69467c84a5a9aea76821568d9dc2ce72b77139c5a6cd6eebe37cabf79f97f95a",
     "optics.json": "18e263ec02cc08c93b20aded01d4988cffb7cad33279b27752e9cb32c1d5493b",
     "wording.json": "1d90cb40ff18d494f6855a34a4f5a687a56a02b490c825c8ee43b8350f890598"
   }

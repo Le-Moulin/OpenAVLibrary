@@ -32,3 +32,25 @@ The shaded shift diagram shows the combined travel where it is documented. When 
 Average illuminance assumes a uniform beam and a flat, perpendicular image. Surface reflectance, ambient light, tilted projection and overlap require separate checks. With an undocumented pair flux, the calculator can show chassis output for reference and leaves the lux result blank.
 
 Select **Copy link** to share the pair, width, distance, orientation, lock, shifts and output setting. If clipboard access is blocked, copy the updated URL from the address bar. Return to the [catalogue](#catalog) to compare other documented combinations.
+
+## Resolution, pixel density and pitch {#pixels}
+
+Start with the displayed pixel dimensions when preparing content. To configure the media server, check the signals accepted by the projector and the entire video path. The term “4K” alone tells you neither the file height nor the available frame rates.
+
+| Common name | Pixels W × H | Megapixels |
+| --- | --- | --- |
+| WXGA (one variant) | 1280 × 800 | 1.024 |
+| Full HD / FHD | 1920 × 1080 | 2.074 |
+| WUXGA | 1920 × 1200 | 2.304 |
+| WQXGA | 2560 × 1600 | 4.096 |
+| 4K UHD | 3840 × 2160 | 8.294 |
+| 4K 16:10 / WQUXGA | 3840 × 2400 | 9.216 |
+| DCI 4K | 4096 × 2160 | 8.847 |
+
+These names describe raster dimensions. Compare the numbers when a manufacturer uses a different label. Centring an unscaled 3840 × 2160 UHD image inside a 3840 × 2400 frame leaves 120 unused rows above and below.
+
+On the [Barco UDM-4K22](./index.html#detail/barco-udm-4k22), distinguish the physical 2560 × 1600 chip, the 3840 × 2400 output mode and the 5120 × 3200 processing grid. The [Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b) accepts a UHD input and has a WUXGA panel. Check port, colour depth and chroma subsampling in the manufacturer's table. Records include selected timings only.
+
+[Try both Barco modes](./index.html#calculator/barco-udm-4k22?lens=barco-tldplus-1-5-2-1&width=8&distance=14). Divide projected width in millimetres by horizontal pixels. At 8 m, pitch changes from **2.08 mm** at 3840 pixels to **3.125 mm** at 2560 pixels. Density drops from 480 to 320 px/m. Portrait swaps the axes. These estimates assume a flat image perpendicular to the beam. Optics, pixel shifting and focus also affect perceived detail.
+
+For an LED wall, multiply the cabinet raster by the column and row counts. With 10 × 6 [BP2V2 cabinets](./index.html#detail/roe-visual-bp2v2) at 176 × 176 pixels each, prepare a **1760 × 1056 pixel** canvas for 5 × 3 m. The published 2.84 mm pitch is rounded. Configure the processor using actual cabinet pixel counts.
