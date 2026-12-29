@@ -10,7 +10,8 @@ class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, *args):
         return None
 
-allowed = {"i8.amplience.net", "image.benq.com", "www.christiedigital.com",
+allowed = {"artixium.com", "www.digitalprojection.com", "asset.fujifilm.com",
+           "www.phocealight.fr", "theatrixx.com", "i8.amplience.net", "image.benq.com", "www.christiedigital.com",
            "docs.connect.panasonic.com", "www.viewsonic.com", "region-resource.optoma.com"}
 opener = build_opener(NoRedirect)
 def check(url):

@@ -6,6 +6,20 @@
     "urls": []
   },
   "records": {
+    "artixium-beryl-p3-91-500-500-mm": {
+      "source": "https://artixium.com/en/led-display/rental/beryl",
+      "urls": [
+        "https://artixium.com/wp-content/uploads/2026/09/beryl-hero-768x664.webp"
+      ],
+      "series": true
+    },
+    "artixium-beryl-p4-81-500-500-mm": {
+      "source": "https://artixium.com/en/led-display/rental/beryl",
+      "urls": [
+        "https://artixium.com/wp-content/uploads/2026/09/beryl-hero-768x664.webp"
+      ],
+      "series": true
+    },
     "benq-lh860st": {
       "source": "https://www.benq.com/en-us/projector/house-mapping/lh860st.html",
       "urls": [
@@ -534,6 +548,60 @@
       "source": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one/",
       "urls": [
         "https://www.christiedigital.com/globalassets/.catalog/products/images/christie-solaria-one/_0028_solariaone_lowrightfront.png"
+      ],
+      "series": true
+    },
+    "digital-projection-e-vision-4000-4k-uhd": {
+      "source": "https://www.digitalprojection.com/en/projectors/e-vision-4000-4k-uhd/",
+      "urls": [
+        "https://www.digitalprojection.com/wp-content/uploads/2022/07/e-vision-4000-4K-UHD-1.jpg"
+      ]
+    },
+    "digital-projection-e-vision-7010-wu": {
+      "source": "https://www.digitalprojection.com/en/projectors/e-vision-7010-wu/",
+      "urls": [
+        "https://www.digitalprojection.com/wp-content/uploads/2024/02/e-vision-7010-WU-2.jpg"
+      ]
+    },
+    "digital-projection-m-vision-27000-wu": {
+      "source": "https://www.digitalprojection.com/en/projectors/m-vision-27000-wu/",
+      "urls": [
+        "https://www.digitalprojection.com/wp-content/uploads/2023/05/DIGITAL-PROJECTION-M-VISION-PROJECTOR-FRONT-LEFT-SIDE-1.jpg"
+      ],
+      "series": true
+    },
+    "digital-projection-m-vision-30000-wu": {
+      "source": "https://www.digitalprojection.com/en/projectors/m-vision-30000-wu/",
+      "urls": [
+        "https://www.digitalprojection.com/wp-content/uploads/2023/05/DIGITAL-PROJECTION-M-VISION-PROJECTOR-FRONT-LEFT-SIDE-1.jpg"
+      ],
+      "series": true
+    },
+    "digital-projection-titan-laser-33000-4k-uhd": {
+      "source": "https://www.digitalprojection.com/en/projectors/titan-laser-wuxga-4k-uhd/",
+      "urls": [
+        "https://www.digitalprojection.com/wp-content/uploads/2022/07/titan-laser-projector-1.jpg"
+      ],
+      "series": true
+    },
+    "digital-projection-titan-laser-37000-wu": {
+      "source": "https://www.digitalprojection.com/en/projectors/titan-laser-wuxga-4k-uhd/",
+      "urls": [
+        "https://www.digitalprojection.com/wp-content/uploads/2022/07/titan-laser-projector-1.jpg"
+      ],
+      "series": true
+    },
+    "digital-projection-titan-laser-41000-4k-uhd": {
+      "source": "https://www.digitalprojection.com/en/projectors/titan-laser-wuxga-4k/",
+      "urls": [
+        "https://www.digitalprojection.com/wp-content/uploads/2023/05/DIGITAL-PROJECTION-TITAN-LASER-47000-41000-PROJECTOR-FRONT-LEFT-SIDE-1.jpg"
+      ],
+      "series": true
+    },
+    "digital-projection-titan-laser-47000-wu": {
+      "source": "https://www.digitalprojection.com/en/projectors/titan-laser-wuxga-4k/",
+      "urls": [
+        "https://www.digitalprojection.com/wp-content/uploads/2023/05/DIGITAL-PROJECTION-TITAN-LASER-47000-41000-PROJECTOR-FRONT-LEFT-SIDE-1.jpg"
       ],
       "series": true
     },
@@ -1643,6 +1711,12 @@
         "https://i8.amplience.net/i/epsonemear/elpmb90-front"
       ]
     },
+    "fujifilm-fp-z8000": {
+      "source": "https://www.fujifilm.com/uk/en/business/optical-devices/projector/fp-z8000",
+      "urls": [
+        "https://asset.fujifilm.com/www/uk/files/2021-03/de7aa0577405cef1f2af8a582cb93720/thumb_fpz8000_01.png"
+      ]
+    },
     "optoma-azh500": {
       "source": "https://au.optoma.com/product/azh500",
       "urls": [
@@ -2336,6 +2410,27 @@
       "source": "https://docs.connect.panasonic.com/projector/products/vw360/",
       "urls": [
         "https://docs.connect.panasonic.com/projector/shared/img/prodimg/img_prod_vw360.jpg"
+      ],
+      "series": true
+    },
+    "phocea-media-gemini-p3-9-indoor-500-500-mm": {
+      "source": "https://www.phocealight.fr/produit/pack-ecran-gamme-gemini/",
+      "urls": [
+        "https://www.phocealight.fr/wp-content/uploads/2024/04/Dalle-Gemini-Logo-site-300x300.png"
+      ],
+      "series": true
+    },
+    "theatrixx-xvnm-2-6-in": {
+      "source": "https://theatrixx.com/en/product/xvision-nomad-2-6-indoor-tpep/",
+      "urls": [
+        "https://theatrixx.com/wp-content/uploads/2022/03/TN_Nomad-2.6.png"
+      ],
+      "series": true
+    },
+    "theatrixx-xvnm-2-6-out": {
+      "source": "https://theatrixx.com/en/product/xvision-nomad-2-6-indoor-tpep-copy/",
+      "urls": [
+        "https://theatrixx.com/wp-content/uploads/2022/03/TN_Nomad-2.6.png"
       ],
       "series": true
     },
