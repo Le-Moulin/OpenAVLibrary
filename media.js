@@ -1,0 +1,287 @@
+// SPDX-License-Identifier: Apache-2.0
+import {localPreferences,localString,mountLanguage,withLanguage} from './locale.mjs'
+import {demoImage,demoCorners} from './media-demo.mjs'
+import {words} from './media-text.mjs'
+import {dimensions,fullFrame,rectify,sidecar} from './media.mjs'
+
+const $=id=>document.getElementById(id)
+const form=document.querySelector('form')
+const downloads=form.querySelectorAll('button[type=submit]')
+let {lang}=localPreferences()
+const t=key=>localString(words[key],lang)
+let source=null,corners=fullFrame(),zones=[],request=0,generation=0
+const handles=[]
+function translate(){
+  document.documentElement.lang=lang
+  document.title=t('title')+' · Open AV Library'
+  for(const node of document.querySelectorAll('[data-i]'))node.textContent=t(node.dataset.i)
+  for(const link of document.querySelectorAll('header a'))link.href=withLanguage(link.href,lang,location.href)
+  handles.forEach((b,i)=>b.setAttribute('aria-label',t('corner')+' '+(i+1)))
+  listZones()
+  schedule()
+}
+$('productId').value=new URLSearchParams(location.search).get('id')||''
+mountLanguage($('language'),lang,(next,url)=>{
+  lang=next
+  history.replaceState(null,'',url)
+  translate()
+})
+function coords(event,element){
+  const box=element.getBoundingClientRect()
+  return [clamp((event.clientX-box.left)/box.width),clamp((event.clientY-box.top)/box.height)]
+}
+const clamp=v=>Math.max(0,Math.min(1,v))
+function schedule(){
+  if(!source)return
+  cancelAnimationFrame(request)
+  request=requestAnimationFrame(render)
+}
+function updateCorners(){
+  corners.forEach(([x,y],i)=>{
+    handles[i].style.left=x*100+'%'
+    handles[i].style.top=y*100+'%'
+  })
+  $('mask').setAttribute('d','M0 0H1V1H0Z M'+corners.join(' L')+'Z')
+  $('outline').setAttribute('points',corners.join(' '))
+  schedule()
+}
+// The inset samples original pixels even when the displayed photo is reduced.
+function magnify(i){
+  const [x,y]=corners[i],loupe=$('loupe')
+  const ctx=loupe.getContext('2d')
+  loupe.hidden=false
+  loupe.style.left=x>.5?'0':'auto'
+  loupe.style.right=x>.5?'auto':'0'
+  const step=Math.max(2,Math.min(8,Math.round(4*$('frame').clientWidth/source.width)))
+  const size=Math.ceil(160/step)
+  const ox=x*source.width-size/2,oy=y*source.height-size/2
+  const patch=document.createElement('canvas')
+  patch.width=patch.height=size
+  patch.getContext('2d').putImageData(source,-Math.round(ox),-Math.round(oy),Math.round(ox),Math.round(oy),size,size)
+  ctx.imageSmoothingEnabled=false
+  ctx.fillStyle='#192027'
+  ctx.fillRect(0,0,160,160)
+  ctx.drawImage(patch,0,0,160,160)
+  ctx.fillStyle='#74e6d3'
+  ctx.fillRect(79,0,2,160)
+  ctx.fillRect(0,79,160,2)
+}
+for(let i=0;i<4;i++){
+  const handle=document.createElement('button')
+  handle.className='corner'
+  handle.textContent=i+1
+  $('frame').append(handle)
+  handles.push(handle)
+  handle.onpointerdown=e=>{
+    if(!e.isPrimary||e.button!==0)return
+    handle.setPointerCapture(e.pointerId)
+    magnify(i)
+  }
+  handle.onlostpointercapture=handle.onblur=()=>{$('loupe').hidden=true}
+  handle.onpointermove=e=>{
+    if(!handle.hasPointerCapture(e.pointerId))return
+    corners[i]=coords(e,$('frame'))
+    updateCorners()
+    magnify(i)
+  }
+  handle.onkeydown=e=>{
+    const delta={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key]
+    if(!Array.isArray(delta))return
+    e.preventDefault()
+    const [x,y]=corners[i],step=e.shiftKey?10:1
+    corners[i]=[clamp(x+step*delta[0]/source.width),clamp(y+step*delta[1]/source.height)]
+    updateCorners()
+    magnify(i)
+  }
+}
+$('reset').onclick=()=>{corners=fullFrame();updateCorners()}
+$('choose').onclick=$('empty').onclick=()=>$('file').click()
+$('file').onchange=e=>{
+  load(e.target.files[0])
+  e.target.value=''
+}
+window.addEventListener('dragover',e=>e.preventDefault())
+window.addEventListener('drop',e=>e.preventDefault())
+$('drop').ondragover=()=>$('drop').classList.add('over')
+$('drop').ondragleave=()=>$('drop').classList.remove('over')
+$('drop').ondrop=e=>{
+  $('drop').classList.remove('over')
+  load(e.dataTransfer.files[0])
+}
+let synthetic=false,identity=null
+$('demo').onclick=()=>load(demoImage(),true)
+async function load(file,demo=false){
+  if(!file)return
+  const serial=++generation
+  let bitmap
+  try{
+    if(!demo&&!['image/png','image/jpeg','image/webp'].includes(file.type))throw Error()
+    bitmap=await createImageBitmap(file,{imageOrientation:'from-image'})
+    if(serial!==generation)return
+    const {width:w,height:h}=bitmap
+    if(w*h>24000000||Math.max(w,h)>16384)throw Error()
+    const canvas=document.createElement('canvas')
+    canvas.width=w;canvas.height=h
+    const ctx=canvas.getContext('2d')
+    ctx.drawImage(bitmap,0,0)
+    const pixels=ctx.getImageData(0,0,w,h)
+    canvas.width=0
+    const photo=$('photo'),scale=Math.min(1,1800/Math.max(w,h))
+    photo.width=Math.max(1,Math.round(w*scale))
+    photo.height=Math.max(1,Math.round(h*scale))
+    photo.getContext('2d').drawImage(bitmap,0,0,photo.width,photo.height)
+    const replacing=!!source
+    source=pixels
+    $('size').textContent=w+' × '+h+' px'
+    $('width').value=demo?482.6:w
+    $('height').value=demo?88.9:h
+    if(demo!==synthetic){
+      const ids=['productId','revision','view']
+      if(demo)identity=ids.map(id=>$(id).value)
+      const values=demo?['synthetic-demo-2u','','front']:identity
+      ids.forEach((id,index)=>{
+        $(id).value=values[index]
+        $(id).disabled=demo
+      })
+    }
+    synthetic=demo
+    $('demo').hidden=true
+    $('example').hidden=!demo
+    if(replacing){
+      for(const id of ['sourceUrl','author','license','notes'])$(id).value=''
+      $('status').value='unknown'
+    }
+    $('fileError').textContent=''
+    $('message').textContent=''
+    $('reset').disabled=false
+    $('empty').hidden=true
+    $('frame').hidden=false
+    corners=demo?demoCorners():fullFrame()
+    zones=[]
+    listZones()
+    updateCorners()
+  }catch{
+    if(serial===generation)$('fileError').textContent=t('failed')
+  }finally{bitmap?.close()}
+}
+const ratio=()=>[$('width').valueAsNumber,$('height').valueAsNumber]
+const longSide=()=>Number($('resolution').value)
+for(const button of document.querySelectorAll('.rack button')){
+  button.onclick=()=>{
+    $('width').value=482.6
+    $('height').value=(44.45*parseInt(button.textContent,10)).toFixed(2)
+    schedule()
+  }
+}
+for(const id of ['width','height','resolution'])$(id).oninput=schedule
+function draw(canvas,width,height){
+  const data=rectify(source,corners,width,height)
+  canvas.width=width;canvas.height=height
+  canvas.getContext('2d').putImageData(new ImageData(data,width,height),0,0)
+}
+function render(){
+  const aspect=source.width/source.height
+  $('frame').style.width=Math.min($('drop').clientWidth-48,Math.min(560,innerHeight*.55)*aspect)+'px'
+  try{
+    const [w,h]=dimensions(...ratio(),longSide())
+    const width=Math.max(1,Math.min($('output').parentElement.clientWidth-28,320*w/h))
+    $('output').style.width=width+'px'
+    const scale=Math.min(1,width*1.6/w)
+    draw($('preview'),Math.max(1,Math.round(w*scale)),Math.max(1,Math.round(h*scale)))
+    $('pixels').textContent=w+' × '+h+' px'
+    $('placeholder').hidden=true
+    $('output').hidden=false
+    $('error').textContent=''
+    downloads.forEach(b=>b.disabled=false)
+  }catch{
+    $('error').textContent=t('invalid')
+    $('pixels').textContent=''
+    $('output').hidden=true
+    $('placeholder').hidden=false
+    downloads.forEach(b=>b.disabled=true)
+  }
+}
+window.addEventListener('resize',schedule)
+function area({x,y,width,height},label){
+  const box=document.createElement('span')
+  box.className='area'
+  box.textContent=label
+  Object.assign(box.style,{left:x*100+'%',top:y*100+'%',width:width*100+'%',height:height*100+'%'})
+  $('output').append(box)
+  return box
+}
+function listZones(){
+  $('zoneList').replaceChildren()
+  $('output').querySelectorAll('.area').forEach(el=>el.remove())
+  zones.forEach((zone,i)=>{
+    area(zone,i+1)
+    const row=document.createElement('div')
+    row.textContent=i+1
+    for(const [field,key] of [['label','zone'],['portId','port']]){
+      const input=document.createElement('input')
+      input.placeholder=t(key)
+      input.setAttribute('aria-label',t(key)+' '+(i+1))
+      input.value=zone[field]||''
+      input.oninput=()=>{zone[field]=input.value.trim()||undefined}
+      row.append(input)
+    }
+    const remove=document.createElement('button')
+    remove.className='chip'
+    remove.textContent='×'
+    remove.setAttribute('aria-label',t('remove')+' '+(i+1))
+    remove.onclick=()=>{zones.splice(i,1);listZones()}
+    row.append(remove)
+    $('zoneList').append(row)
+  })
+}
+let start,temp
+const output=$('output')
+output.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0)return
+  output.setPointerCapture(e.pointerId)
+  start=coords(e,output)
+}
+function rectangle(e){
+  const [a,b]=start,[c,d]=coords(e,output)
+  return {x:Math.min(a,c),y:Math.min(b,d),width:Math.abs(c-a),height:Math.abs(d-b)}
+}
+output.onpointermove=e=>{
+  if(!start||!output.hasPointerCapture(e.pointerId))return
+  temp?.remove()
+  temp=area(rectangle(e),zones.length+1)
+}
+output.onpointerup=e=>{
+  if(!start||!output.hasPointerCapture(e.pointerId))return
+  const zone=rectangle(e)
+  if(zone.width*output.clientWidth>=3&&zone.height*output.clientHeight>=3)zones.push(zone)
+  listZones()
+}
+output.onlostpointercapture=()=>{start=null;temp?.remove()}
+function download(blob,name){
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(blob)
+  a.download=name
+  a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+}
+form.onsubmit=async e=>{
+  e.preventDefault()
+  if(!source)return
+  $('message').textContent=''
+  try{
+    const fields=Object.fromEntries([...form.querySelectorAll('input,select')].map(el=>[el.id,el.value.trim()]))
+    const record=sidecar({...fields,source,corners,ratio:ratio(),longSide:longSide(),zones})
+    if(synthetic)record.synthetic=true
+    const {file,width,height}=record.output
+    if(e.submitter?.value==='json'){
+      download(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}),file.replace(/\.png$/,'.json'))
+    }else{
+      const canvas=document.createElement('canvas')
+      draw(canvas,width,height)
+      const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'))
+      if(!blob)throw Error()
+      download(blob,file)
+    }
+  }catch{$('message').textContent=t('saveError')}
+}
+translate()

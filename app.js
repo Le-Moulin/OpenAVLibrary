@@ -205,7 +205,7 @@ function renderResults() {
     if (!q.length) return true
     const hay = norm([item.brand, item.model, item.id, labelFor(item.kind), item.displayTechnology, term(item.displayTechnology), item.lightSource,
       term(item.lightSource), item.environment, term(item.environment), item.accessoryType, item.accessoryType && l(item.accessoryType),
-      item.compatibleProjectors?.join(' '), outputTerms(item), ...(item.tags ?? [])].join(' '))
+      item.compatibleProjectors?.join(' '),...(item.identifiers||[]).map(c=>c.value), outputTerms(item), ...(item.tags ?? [])].join(' '))
     const standards = ['wuxga','wqxga','wxga','uxga','fhd','uhd','1080p','2160p','4k','wquxga']
     const words=outputTerms(item).toLowerCase().split(' ')
     if(q.some(term=>(standards.includes(term)||/^\d+x\d+$/.test(term))&&!words.includes(term)))return false
@@ -301,13 +301,16 @@ function renderDetail() {
     '<option value="svg">'+l('planSVG')+'</option><option value="csv">CSV</option><option value="json">JSON</option></select>' +
     (item.kind === 'projector' || item.kind === 'lens' ? internal('calculator', item.id, l('useCalculator') + ' ↗', 'button outline') : '') +
     (item.kind==='led'?'<a class="button outline" download="'+clean(item.id)+'-wall.json" href="data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(ledWall(item),null,2))+'">LED Wall Configurator ↓</a>':'')+
+    (/^panasonic-pt-r(q25|q18|z24|z17)k$/.test(item.id)?'<a class="button outline" href="./rack.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('systems')+'</a>':'')+
+    '<a class="button outline" href="./media.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('studio')+'</a>'+
     '<a href="' + marketHref(item) + '" class="button outline">' + l('seePrices') + '</a>' +
     internal('contribute', item.id, l('correction'), 'button outline') + '</div></div><div class="columns"><div>' +
+    (item.identifiers?.length?'<div class="panel"><h2>'+l('identity')+'</h2>'+item.identifiers.map(c=>'<div class="link-row"><span>'+clean(c.type.toUpperCase()+' · '+c.issuer+' · '+c.market)+'</span>'+external(c.source,c.value)+'</div>').join('')+'</div>':'')+
     (main.length ? '<div class="panel"><h2>' + l('specs') + '</h2>' + specs(main) + (item.inputModes?'<p class="notes">'+l('inputHint')+'</p>':'')+(item.resolution?pixelLink():'') + '</div>' : '') +
     '<div class="panel"><h2>' + l('physical') + '</h2>' + specs(other) + '</div>' +
     (notes ? '<div class="panel"><h2>' + l(notesTitle) + '</h2><p class="notes" lang="' + notesLang + '">' + clean(notes) + '</p></div>' : '') +
     '</div><div><div class="panel"><h2>' + l('sources') + '</h2>' +
-    sourceList([['product', item.url], ['signalSource',item.inputSource], ['specSource', item.source], ['geomSource', item.geometrySource],
+    sourceList([['product', item.url],['makerPhotos',item.photoPage], ['signalSource',item.inputSource], ['specSource', item.source], ['geomSource', item.geometrySource],
       ['shiftSource', item.shiftSource], ['chartSource', chart?.source], [item.cadScope==='assembly'?'mountedPlan':'cadSource',item.modelFiles?.some(f=>f.url===item.cadUrl)?null:item.cadUrl],['mountedPlan',item.mountSource],['matchingSource',item.compatibilitySource]]) +
     '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + (envelope ? '<div data-envelope></div>' : '') + files + installs + frameInfo + compatibility +
     '</div></div></div>'

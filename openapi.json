@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Open AV Library",
-    "version": "0.6.0",
+    "version": "0.7.0",
     "description": "Public read-only catalogue. Metric distances, full-frame fractional shift, no keys. Use static snapshots for bulk reads."
   },
   "servers": [
@@ -725,6 +725,43 @@
           },
           "model": {
             "type": "string"
+          },
+          "identifiers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "mpn",
+                    "sku",
+                    "gtin"
+                  ]
+                },
+                "value": {
+                  "type": "string"
+                },
+                "issuer": {
+                  "type": "string"
+                },
+                "market": {
+                  "type": "string"
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "checked": {
+                  "type": "string",
+                  "format": "date"
+                }
+              }
+            }
+          },
+          "photoPage": {
+            "type": "string",
+            "format": "uri"
           },
           "modelFiles": {
             "type": "array",

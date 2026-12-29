@@ -92,7 +92,26 @@
     "weight": 13.5,
     "geometrySource": "https://www.exactsolutions.de/products/evo-frame/",
     "notes": "Cadre EVO E10, référence européenne V12H996B59. Cotes et masse de l’EVO E10 complet selon EXACT solutions.",
-    "notesEn": "EVO E10 frame, European part number V12H996B59. Dimensions and weight for the complete EVO E10 as listed by EXACT solutions."
+    "notesEn": "EVO E10 frame, European part number V12H996B59. Dimensions and weight for the complete EVO E10 as listed by EXACT solutions.",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H996B59",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/stacking-frame---elpmb59---eb-pu2200-series-%28evo%29/p/28202",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946669663",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/stacking-frame---elpmb59---eb-pu2200-series-%28evo%29/p/28202",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/stacking-frame---elpmb59---eb-pu2200-series-%28evo%29/p/28202"
   },
   {
     "id": "epson-elpmb84",
@@ -123,7 +142,26 @@
     "weight": 9.3,
     "geometrySource": "https://epson.ca/Accessories/Projector-Accessories/ELPMB84-Projector-Stacking-Frame-%E2%80%93-Beta-Model-%28695-mm-Wide%29/p/V12H006AW0",
     "notes": "Cadre modulaire en acier, référence V12H006AW0. La masse de 9,3 kg est donnée sans les pieds.",
-    "notesEn": "Modular steel frame, part number V12H006AW0. The stated 9.3 kg weight excludes the feet."
+    "notesEn": "Modular steel frame, part number V12H006AW0. The stated 9.3 kg weight excludes the feet.",
+    "identifiers": [
+      {
+        "type": "mpn",
+        "value": "V12H006AW0",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/stacking-frame---elpmb84---eb-pu2200-series/p/41704",
+        "checked": "2026-12-29"
+      },
+      {
+        "type": "gtin",
+        "value": "8715946725802",
+        "issuer": "Epson",
+        "market": "FR",
+        "source": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/stacking-frame---elpmb84---eb-pu2200-series/p/41704",
+        "checked": "2026-12-29"
+      }
+    ],
+    "photoPage": "https://www.epson.fr/fr_FR/produits/accessoires/accessoires-de-projection/stacking-frame---elpmb84---eb-pu2200-series/p/41704"
   },
   {
     "id": "epson-elpmb90",

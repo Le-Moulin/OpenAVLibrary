@@ -2,16 +2,20 @@
   "extensions": {
     "accessories.json": {
       "records": 8,
-      "sha256": "e60ff1274690563b252aff00b9f9f3e877152a36d7103c40f3f1a63c71a3501b"
+      "sha256": "221ee817b996568a8f221b7908d88d73d471a8bf05e3607210f434b51299da53"
+    },
+    "systems.json": {
+      "records": 7,
+      "sha256": "91c63ac5e12454e3aa815536947dfbdd056b779f1240f0ee1432cd6dd786cf27"
     }
   },
   "format": "oavl-1",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "license": "CC0-1.0",
   "records": 789,
   "sha256": {
     "archives.json": "34cebd6d77b47a375faa035be32004213c5781f8b02fe4ae1c1a15fcdf5ffdb6",
-    "hardware.json": "27bb34fde443ce1e860e0f2c67d4da0a4f4a06b1c71563a6639299a1be4df5ef",
+    "hardware.json": "739df5203678f48d1db82c315733c90a66acbb8664681fc2a2aa2c584f81395c",
     "optics.json": "10a8360ee9fa3d8fb20dfcdbe0d2d5fedc1f4a3a37dfe6e69e8435cd52a26929",
     "wording.json": "1d90cb40ff18d494f6855a34a4f5a687a56a02b490c825c8ee43b8350f890598"
   }

@@ -9,6 +9,7 @@ Use the published UTF-8 JSON files for an offline catalogue, bulk import or repe
 | [manifest.json](./data/manifest.json) | Format `oavl-1`, release version, license, main hardware count and SHA-256 digests. |
 | [hardware.json](./data/hardware.json) | Array of projectors, lenses, LED panels, trusses and bases. |
 | [accessories.json](./data/accessories.json) | Extension array for frames and enclosures. `compatibleProjectors` references hardware IDs. |
+| [systems.json](./data/systems.json) | Dimensions, rack occupancy, sockets and sources. |
 | [optics.json](./data/optics.json) | Manufacturer throw charts keyed by lens or fixed-lens projector ID, with sources and applicable bodies. |
 | [archives.json](./data/archives.json) | Archived source URLs and separate capture and verification dates. |
 | [wording.json](./data/wording.json) | Translations for catalogue notes and labels. |

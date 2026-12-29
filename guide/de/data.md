@@ -9,6 +9,7 @@ Die veröffentlichten UTF-8-JSON-Dateien eignen sich für Offline-Kataloge, Samm
 | [manifest.json](./data/manifest.json) | Format `oavl-1`, Version, Lizenz, Anzahl der Geräte in der Haupttabelle und SHA-256-Prüfsummen. |
 | [hardware.json](./data/hardware.json) | Array mit Projektoren, Objektiven, LED-Panels, Traversensegmenten und Bodenplatten. |
 | [accessories.json](./data/accessories.json) | Erweiterungsarray für Rahmen und Gehäuse. `compatibleProjectors` verweist auf Gerätekennungen. |
+| [systems.json](./data/systems.json) | Maße, Rackbelegung, Buchsen und Quellen. |
 | [optics.json](./data/optics.json) | Herstellerdiagramme zum Projektionsabstand je Objektivkennung bzw. je Projektor mit festem Objektiv, mit Quellen und den passenden Projektoren. |
 | [archives.json](./data/archives.json) | Archivierte Quellen-URLs mit getrennten Archivierungs- und Prüfzeitpunkten. |
 | [wording.json](./data/wording.json) | Übersetzungen für Hinweise und Bezeichnungen im Katalog. |

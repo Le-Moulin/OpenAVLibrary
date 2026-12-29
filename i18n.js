@@ -1,6 +1,11 @@
 import {localString} from './locale.mjs'
 
 export const labels = {
+  identity:['Identifiants','Identifiers','Identificadores','Kennungen'],
+  makerPhotos:['Photos du fabricant','Manufacturer photos','Fotos del fabricante','Herstellerfotos'],
+  studio:['Atelier photo','Photo studio','Taller fotográfico','Fotowerkstatt'],
+  systems:['Racks et connexions','Racks and connections','Racks y conexiones','Racks und Anschlüsse'],
+  mediaSource:['Page produit et photos','Product page and photos','Ficha y fotos','Produktseite und Fotos'],
   viewRecord:['Voir la fiche','View record','Ver ficha','Zum Produkt'],
   newTab:['nouvel onglet','new tab','pestaña nueva','neuer Tab'],
   source3D:['Fichier 3D externe','External 3D file','Archivo 3D externo','Externe 3D-Datei'],

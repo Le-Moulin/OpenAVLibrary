@@ -40,3 +40,7 @@ Abre una referencia y elige **Ficha PDF**. El documento A4 contiene la versión 
 **Más formatos** ofrece el esquema SVG para maquetación, un CSV UTF-8 de campos y valores para hojas de cálculo y un JSON con el equipo, los identificadores relacionados, las fuentes y los datos ópticos disponibles. Los archivos se generan en el navegador. Los [lotes PDF por idioma](https://github.com/Le-Moulin/OpenAVLibrary/releases) muestran los proyectores de objetivo intercambiable sin el objetivo.
 
 Las medidas están en milímetros. Cada vista tiene su propia escala. Si falta la profundidad, solo se muestra la vista frontal. Si faltan las medidas del objetivo suelto, el gráfico compara los [montajes documentados](#models/external) o ilustra la distancia nominal para una imagen de 4 m de ancho. Verifica tu caso en la [calculadora](#calculator) y consulta los planos del fabricante para el montaje.
+
+## De la referencia al cableado {#workshops}
+
+Busca por referencia del fabricante (MPN), GTIN o SKU del vendedor. Comprueba mercado y variante. En el [rack](./rack.html?lang=es), conecta dos tomas y verifica el formato de señal. JSON permite reabrir el proyecto. CSV enumera las conexiones. El [taller fotográfico](./media.html?lang=es) rectifica localmente un panel plano a partir de sus cuatro esquinas. Guarda el PNG y el JSON de las zonas.
