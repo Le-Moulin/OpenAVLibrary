@@ -21,7 +21,7 @@ export function controlReference(data,id,lang,escape){
  if(!profile)return ''
  const source=data.sources[profile.source]
  const l=key=>localString(labels[key],lang)
- const page=n=>n?'<a class="quiet-link" href="'+escape(source.url)+'#page='+n+'" target="_blank" rel="noopener noreferrer">p. '+n+' ↗</a>':''
+ const page=n=>n?'<a class="quiet-link" href="'+escape(source.url)+(source.url.endsWith('.html')?'':'#page='+n)+'" target="_blank" rel="noopener noreferrer">p. '+n+' ↗</a>':''
  return '<details class="panel control-ref"><summary>PJLink · '+l('level')+' '+profile.class+'</summary>'+
  '<p class="notes">'+escape(source.revision)+' · '+page(profile.classPage)+(profile.manualFirmwareFrom?' · '+l('scope')+' '+escape(profile.manualFirmwareFrom):'')+'</p>'+
  '<dl class="specs">'+Object.entries(profile.capabilities).map(([field,fact])=>
