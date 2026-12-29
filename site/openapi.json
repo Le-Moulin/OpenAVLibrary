@@ -11,7 +11,7 @@
     }
   ],
   "externalDocs": {
-    "url": "https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/api.md"
+    "url": "https://le-moulin.github.io/OpenAVLibrary/docs.html#api"
   },
   "paths": {
     "/v1": {
@@ -579,6 +579,12 @@
                     "optics": {
                       "type": "object",
                       "properties": {
+                        "pixelModes": {
+                          "type": "array",
+                          "items": {
+                            "$ref": "#/components/schemas/PixelMode"
+                          }
+                        },
                         "zoom": {
                           "type": "string"
                         },
@@ -659,6 +665,44 @@
   },
   "components": {
     "schemas": {
+      "PixelMode": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "aspect": {
+            "type": "string"
+          },
+          "resolution": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "pixels": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "ppm": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "mm": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        }
+      },
       "Equipment": {
         "type": "object",
         "properties": {

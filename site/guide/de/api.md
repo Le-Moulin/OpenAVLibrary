@@ -36,6 +36,8 @@ curl -fsS -A 'oavl-integration-example/1.0' \
 
 Das Beispiel ergibt 9,625 m Bildhöhe, sowohl für `optics.zoom` als auch für `optics.shift.status` den Wert `fit` und bei den dokumentierten 11.300 lm etwa 76 lx. Prüfen Sie Zoom und Verschiebung getrennt. `unknown` steht für fehlende Grenzwerte. `optics.lux` kann fehlen, wenn nur der Referenzlichtstrom des Gehäuses vorliegt. Die mittlere Beleuchtungsstärke wird für die volle Bildfläche ohne Berücksichtigung von Reflexionsgrad und Gleichmäßigkeit berechnet. [Projektionsrechner](./index.html#calculator)
 
+`optics.pixelModes` enthält alle Ausgabemodi. `resolution` berücksichtigt die gewählte Ausrichtung. `pixels` gibt die Gesamtzahl an, `ppm` die horizontale Pixeldichte pro Meter und `mm` die Millimeter pro Pixel. Der optionale Formatname bezieht sich auf das Querformat. Optik und Beleuchtungsstärke werden für den Hauptmodus berechnet. [Ausgabemodi und Eingangssignale vergleichen](#calculator/pixels)
+
 ## Antworten und Limits {#responses}
 
 | Status | Bedeutung |

@@ -1,8 +1,8 @@
 # Open AV Library
 
-[Handbook](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=en) · [French](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=fr) · [Spanish](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=es) · [German](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=de) · [HTTP API](docs/api.md) · [MCP, remote and offline](docs/mcp.md) · [Projector frames and enclosures](docs/accessories.md) · [Moderation](edge/review.md) · [Edit the handbook](docs/handbook.md)
+[Handbook](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=en) · [French](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=fr) · [Spanish](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=es) · [German](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=de) · [HTTP API](https://le-moulin.github.io/OpenAVLibrary/docs.html#api) · [MCP, remote and offline](https://le-moulin.github.io/OpenAVLibrary/docs.html#mcp) · [Projector frames and enclosures](docs/accessories.md) · [Moderation](edge/review.md)
 
-[Catalog in English](https://le-moulin.github.io/OpenAVLibrary/?lang=en) · [French](https://le-moulin.github.io/OpenAVLibrary/?lang=fr) · [Spanish](https://le-moulin.github.io/OpenAVLibrary/?lang=es) · [German](https://le-moulin.github.io/OpenAVLibrary/?lang=de) · [Data contract](docs/data.md) · [Contribution guide](CONTRIBUTING.md) · [Contribution and price service](server/README.md)
+[Catalog in English](https://le-moulin.github.io/OpenAVLibrary/?lang=en) · [French](https://le-moulin.github.io/OpenAVLibrary/?lang=fr) · [Spanish](https://le-moulin.github.io/OpenAVLibrary/?lang=es) · [German](https://le-moulin.github.io/OpenAVLibrary/?lang=de) · [Fields and units](https://le-moulin.github.io/OpenAVLibrary/docs.html#data/fields) · [Contribution guide](CONTRIBUTING.md) · [Contribution and price service](server/README.md)
 
 An open equipment catalog for projection and live events. Look up projectors, lenses, LED panels, truss, bases, frames and enclosures. Compare documented matches and explore projection geometry. The technical catalog and calculator run from a local checkout without an account or a vendor API.
 
@@ -41,6 +41,10 @@ To run the site and API together, stop the static server and use the following c
 ```sh
 python3 server/oal.py serve
 ```
+
+## Developer references
+
+[Changing equipment fields](docs/data.md) · [API implementation](docs/api.md) · [Embedding MCP](docs/mcp.md#embedding) · [Documentation workflow](docs/handbook.md)
 
 ## Verify a checkout
 

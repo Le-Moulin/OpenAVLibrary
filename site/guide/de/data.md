@@ -61,4 +61,4 @@ JS
 
 ## Daten aus den Quellen neu erstellen {#rebuild}
 
-Bearbeiten Sie die Quelldaten in `catalog/` und `additions/`. Führen Sie im Stammverzeichnis `python3 tools/build.py` aus, prüfen Sie die neuen Dateien unter `site/data/` und führen Sie `python3 tools/build.py --check` aus. Der Build prüft öffentliche Eingaben und Quellenreferenzen offline. Speichern Sie Preisbeobachtungen und private Beiträge außerhalb des technischen Datenbestands. [Ablauf für Beiträge](#contribute) · [Datenformat im Repository](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/data.md)
+Bearbeiten Sie die Quelldaten in `catalog/` und `additions/`. Führen Sie im Stammverzeichnis `python3 tools/build.py` aus, prüfen Sie die neuen Dateien unter `site/data/` und führen Sie `python3 tools/build.py --check` aus. Der Build prüft öffentliche Eingaben und Quellenreferenzen offline. Speichern Sie Preisbeobachtungen und private Beiträge außerhalb des technischen Datenbestands. [Ablauf für Beiträge](#contribute) · [Ein Feld im Repository ändern](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/data.md#changing-a-field)

@@ -19,7 +19,7 @@ const get=(operationId,summary,parameters,schema)=>({get:{operationId,summary,pa
 }}})
 const api={openapi:'3.1.0',info:{title:'Open AV Library',version,description:'Public read-only catalogue. Metric distances, full-frame fractional shift, no keys. Use static snapshots for bulk reads.'},
  servers:[{url:'https://oavl.moulin-club.workers.dev'}],
- externalDocs:{url:'https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/api.md'},
+ externalDocs:{url:'https://le-moulin.github.io/OpenAVLibrary/docs.html#api'},
  paths:{
   '/v1':get('catalogInfo','Read version and coverage',[],object({name:string,version:string,counts:object({}),total:{type:'integer'},bulk:string})),
   '/v1/equipment':get('searchEquipment','Search equipment',[
@@ -33,9 +33,12 @@ const api={openapi:'3.1.0',info:{title:'Open AV Library',version,description:'Pu
    param('width',positive,true,'Projected image width (m)'),param('distance',positive,true,'Optical throw (m)'),
    param('x',{type:'number'},false,'Horizontal shift fraction'),param('y',{type:'number'},false,'Vertical shift fraction'),
    param('efficiency',{type:'number',minimum:0,maximum:1,default:1}),param('orientation',{type:'string',enum:['landscape','portrait']})],
-   object({projector:ref('Equipment'),lens:ref('Equipment'),input:object({}),optics:object({zoom:string,lux:{type:'number'},height:{type:'number'},shift:object({status:string})})}))
+   object({projector:ref('Equipment'),lens:ref('Equipment'),input:object({}),optics:object({pixelModes:{type:'array',items:ref('PixelMode')},zoom:string,lux:{type:'number'},height:{type:'number'},shift:object({status:string})})}))
  },
  components:{schemas:{
+  PixelMode:object({name:string,aliases:{type:'array',items:string},aspect:string,
+    resolution:{type:'array',minItems:2,maxItems:2,items:{type:'integer',minimum:1}},
+    pixels:{type:'integer',minimum:1},ppm:{type:'number',exclusiveMinimum:0},mm:{type:'number',exclusiveMinimum:0}}),
   Equipment:object({id:string,kind,brand:string,model:string,url:{type:'string',format:'uri'},checked:{type:'string',format:'date'},size:{type:'array',items:{type:'number'}},weight:{type:'number'},lumens:{type:'number'},lenses:{type:'array',items:string},compatibleProjectors:{type:'array',items:string}}),
   Pair:object({equipment:ref('Equipment'),relationship:string,source:string}),Error:object({error:string})
  }}}

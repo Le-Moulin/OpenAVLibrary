@@ -36,6 +36,8 @@ curl -fsS -A 'oavl-integration-example/1.0' \
 
 El ejemplo da una altura de imagen de 9,625 m, `fit` tanto en `optics.zoom` como en `optics.shift.status`, y unos 76 lx a partir de los 11 300 lm documentados. Comprueba el zoom y el desplazamiento por separado. `unknown` indica que faltan restricciones. `optics.lux` puede faltar cuando solo se dispone de un flujo de referencia del cuerpo. La iluminancia media estimada supone que se usa toda la imagen y deja fuera la reflectancia y la uniformidad de la pantalla. [Calculadora de proyección](./index.html#calculator)
 
+`optics.pixelModes` enumera los modos de salida. `resolution` respeta la orientación elegida. `pixels` indica el total, `ppm` la densidad horizontal en píxeles por metro y `mm` los milímetros por píxel. El nombre opcional del formato usa las dimensiones horizontales. Las estimaciones ópticas y de luz usan el modo principal. [Comparar modos de salida y señales de entrada](#calculator/pixels)
+
 ## Respuestas y límites {#responses}
 
 | Estado | Significado |

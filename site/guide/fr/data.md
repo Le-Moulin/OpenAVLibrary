@@ -61,4 +61,4 @@ JS
 
 ## Reconstruire depuis les sources {#rebuild}
 
-Modifiez les entrées dans `catalog/` et `additions/`. Depuis la racine du dépôt, lancez `python3 tools/build.py`, relisez les fichiers régénérés dans `site/data/`, puis lancez `python3 tools/build.py --check`. Le script valide hors ligne les données publiques et leurs références. Gardez les observations commerciales et les propositions privées hors du catalogue technique. [Procédure de contribution](#contribute) · [Contrat de données du dépôt](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/data.md)
+Modifiez les entrées dans `catalog/` et `additions/`. Depuis la racine du dépôt, lancez `python3 tools/build.py`, relisez les fichiers régénérés dans `site/data/`, puis lancez `python3 tools/build.py --check`. Le script valide hors ligne les données publiques et leurs références. Gardez les observations commerciales et les propositions privées hors du catalogue technique. [Procédure de contribution](#contribute) · [Modifier un champ dans le dépôt](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/data.md#changing-a-field)

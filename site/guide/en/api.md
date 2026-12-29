@@ -36,6 +36,8 @@ curl -fsS -A 'oavl-integration-example/1.0' \
 
 The example gives a 9.625 m image height, `optics.zoom` and `optics.shift.status` both `fit`, and about 76 lx from the documented 11,300 lm. Treat zoom and shift as separate checks. An `unknown` result indicates missing constraints. `optics.lux` may be absent when only the chassis reference flux is available. The average lux estimate assumes the entire frame and does not model screen reflectance or uniformity. [Projection calculator](./index.html#calculator)
 
+`optics.pixelModes` lists each output mode. Read `resolution` in the selected orientation, `pixels` for the total, `ppm` for horizontal pixels per metre and `mm` for millimetres per pixel. The optional format name uses landscape dimensions. Optical and light estimates use the primary mode. [Compare output and input modes](#calculator/pixels)
+
 ## Responses and limits {#responses}
 
 | Status | Meaning |

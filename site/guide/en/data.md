@@ -61,4 +61,4 @@ JS
 
 ## Rebuild from source {#rebuild}
 
-Edit the inputs in `catalog/` and `additions/`. Run `python3 tools/build.py` from the repository root, review the regenerated `site/data/` files and run `python3 tools/build.py --check`. The build validates the public inputs and references offline. Keep commercial observations and private submissions out of the technical snapshot. [Contribution workflow](#contribute) · [Data contract in the repository](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/data.md)
+Edit the inputs in `catalog/` and `additions/`. Run `python3 tools/build.py` from the repository root, review the regenerated `site/data/` files and run `python3 tools/build.py --check`. The build validates the public inputs and references offline. Keep commercial observations and private submissions out of the technical snapshot. [Contribution workflow](#contribute) · [Changing a field in the repository](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/data.md#changing-a-field)

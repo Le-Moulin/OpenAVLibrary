@@ -61,4 +61,4 @@ JS
 
 ## Genera los archivos a partir de las fuentes {#rebuild}
 
-Edita los archivos de origen en `catalog/` y `additions/`. Ejecuta `python3 tools/build.py` en la raíz del repositorio, revisa los archivos regenerados en `site/data/` y ejecuta `python3 tools/build.py --check`. El proceso valida sin conexión los datos y las referencias públicas. Guarda las observaciones comerciales y las propuestas privadas fuera de la versión técnica. [Proceso de contribución](#contribute) · [Contrato de datos del repositorio](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/data.md)
+Edita los archivos de origen en `catalog/` y `additions/`. Ejecuta `python3 tools/build.py` en la raíz del repositorio, revisa los archivos regenerados en `site/data/` y ejecuta `python3 tools/build.py --check`. El proceso valida sin conexión los datos y las referencias públicas. Guarda las observaciones comerciales y las propuestas privadas fuera de la versión técnica. [Proceso de contribución](#contribute) · [Modificar un campo en el repositorio](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/data.md#changing-a-field)

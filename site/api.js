@@ -11,10 +11,9 @@ const labels={
   remoteSetup:['Dans un client MCP, ajouter un serveur HTTP distant avec cette URL. Aucun compte requis.','Add this URL as a remote HTTP server in an MCP client. No account required.','Añade esta URL como servidor HTTP remoto en un cliente MCP. No se requiere cuenta.','Diese URL in einem MCP-Client als entfernten HTTP-Server hinzufügen. Ein Konto ist nicht erforderlich.'],
   localSetup:['Installation locale et outils','Local setup and tools','Instalación local y herramientas','Lokale Einrichtung und Werkzeuge'],
   limits:['Cache et limites','Cache and limits','Caché y límites','Cache und Limits'],
-  rate:['Par minute et par IP, jusqu’à 60 lectures HTTP et 30 messages MCP par site Cloudflare. Sur erreur 429, respecter Retry-After. Les volumes complets sont disponibles en JSON.','Per minute and IP, up to 60 HTTP reads and 30 MCP messages per Cloudflare location. On 429, follow Retry-After. Full datasets are available as JSON.','Hasta 60 lecturas HTTP y 30 mensajes MCP por minuto, IP y ubicación de Cloudflare. Si recibes un 429, espera el tiempo indicado en Retry-After. Los datos completos están disponibles en JSON.','Je Minute, IP-Adresse und Cloudflare-Standort sind bis zu 60 HTTP-Lesezugriffe und 30 MCP-Nachrichten möglich. Bei Fehler 429 die Wartezeit in Retry-After beachten. Die vollständigen Daten stehen als JSON bereit.'],
   manifest:['Manifeste','Manifest','Manifiesto','Manifest'],
   formulas:['Formules','Optics','Óptica','Optik'],
-  apiDocs:['Documentation API','API docs','Documentación de la API','API-Dokumentation']
+  downloads:['Guide des données','Data guide','Guía de datos','Datenleitfaden']
 }
 
 function render(lang){

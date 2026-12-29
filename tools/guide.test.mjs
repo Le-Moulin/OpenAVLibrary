@@ -60,3 +60,49 @@ test('first lesson matches the shipping optics engine',()=>{
   assert.ok(model(3.5).widthRange[1]<8)
   assert.ok(model(5).widthRange[0]>8)
 })
+
+test('all translations reproduce the English code examples by section',()=>{
+  const snippets=page=>page.sections.map(s=>s.blocks.filter(b=>b.type==='code'))
+  for(const [lang,book] of Object.entries(books)){
+    for(const key of chapters)assert.deepEqual(snippets(book[key]),snippets(books.en[key]),
+      lang+'/'+key+' — align the code fences and run node tools/sync-examples.mjs')
+  }
+})
+
+test('localized route and tool tables agree with OpenAPI and tools/list',async()=>{
+  const {createMcpHandler}=await import('../mcp/server.mjs')
+  const call=createMcpHandler({hardware:data('hardware'),optics:data('optics'),accessories:data('accessories'),requireInitialization:false})
+  const tools=call({jsonrpc:'2.0',id:1,method:'tools/list'}).result.tools
+  const contract=JSON.parse(read('openapi.json'))
+  const names=(chapter,id)=>{
+    const section=chapter.sections.find(s=>s.id===id)
+    const rows=section.blocks.find(b=>b.type==='table').value
+    return rows.slice(1).map(row=>row[0].replaceAll('`','')).sort()
+  }
+  for(const [lang,book] of Object.entries(books)){
+    assert.deepEqual(names(book.api,'routes'),Object.keys(contract.paths).sort(),lang+' HTTP routes')
+    assert.deepEqual(names(book.mcp,'tools'),tools.map(t=>t.name).sort(),lang+' MCP tools')
+  }
+})
+
+test('repository and API shortcuts resolve to handbook sections in every language',()=>{
+  const docs=['README.md','CONTRIBUTING.md','server/README.md','edge/review.md',
+    ...readdirSync(new URL('../docs/',root)).filter(f=>f.endsWith('.md')).map(f=>'docs/'+f)]
+  function check(href,source){
+    const u=new URL(href,'https://le-moulin.github.io/OpenAVLibrary/')
+    if(u.origin!=='https://le-moulin.github.io'||u.pathname!=='/OpenAVLibrary/docs.html')return
+    const [key,id='']=u.hash.slice(1).split('/')
+    for(const [lang,book] of Object.entries(books)){
+      assert.ok(book[key||'start']?.sections.some(s=>s.id===id),source+' '+lang+' '+href)
+    }
+  }
+  for(const path of docs){
+    const file=new URL('../'+path,root)
+    for(const [,link] of readFileSync(file,'utf8').matchAll(/\]\(([^\s)]+)\)/g)){
+      if(link.startsWith('http'))check(link,path)
+      else assert.ok(existsSync(new URL(link,file)),path+' '+link)
+    }
+  }
+  for(const [,href] of read('api.html').matchAll(/href="([^"]+)"/g))check(href,'api.html')
+  check(JSON.parse(read('openapi.json')).externalDocs.url,'openapi.json')
+})
