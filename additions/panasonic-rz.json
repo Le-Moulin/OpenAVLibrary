@@ -118,7 +118,16 @@
         0.0155
       ]
     },
-    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement."
+    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement.",
+    "modelFiles": [
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-RZ990",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/199065"
+      }
+    ],
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/194821"
   },
   {
     "id": "panasonic-pt-rz790l",
@@ -239,7 +248,16 @@
         0.0155
       ]
     },
-    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement."
+    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement.",
+    "modelFiles": [
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-RZ990",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/199065"
+      }
+    ],
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/194821"
   },
   {
     "id": "panasonic-pt-rz690l",
@@ -360,7 +378,16 @@
         0.0155
       ]
     },
-    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement."
+    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement.",
+    "modelFiles": [
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-RZ990",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/199065"
+      }
+    ],
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/194821"
   },
   {
     "id": "panasonic-et-dle035",
@@ -388,7 +415,15 @@
     ],
     "weight": 1.3,
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/dle035/spec/",
-    "notes": "Focale et axe fixes. En WUXGA 16:10, la distance L1 se mesure du miroir à l’écran. Vérifier les distances au châssis et le décalage vertical dans le tableau constructeur."
+    "notes": "Focale et axe fixes. En WUXGA 16:10, la distance L1 se mesure du miroir à l’écran. Vérifier les distances au châssis et le décalage vertical dans le tableau constructeur.",
+    "modelFiles": [
+      {
+        "format": "Revit",
+        "scope": "assembly",
+        "label": "PT-RZ990 + ET-DLE035",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/199064"
+      }
+    ]
   },
   {
     "id": "panasonic-et-dle055",

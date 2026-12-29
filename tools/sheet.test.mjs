@@ -46,7 +46,7 @@ test('selected installation, linked sources and cross-reference offsets',()=>{
   assert.equal(make(item,'en',db.get('epson-elplm15-pq')).lens,undefined)
 })
 test('missing dimensions, partial drawings and safe spreadsheet cells',()=>{
-  const lens=make(db.get('epson-elplu03s'),'fr')
+  const lens=make(db.get('norxe-n4'),'fr')
   assert.match(svgPlan(lens),/Cotes physiques absentes/)
   const partial=make(rows.find(r=>r.panelSize&&!r.size),'en')
   assert.match(svgPlan(partial),/Depth unknown/)
@@ -54,4 +54,16 @@ test('missing dimensions, partial drawings and safe spreadsheet cells',()=>{
   assert.ok(recordCSV(partial).includes('"\'=1+1"'))
   assert.ok(recordCSV(partial).includes('"one ""quote"""'))
   assert.equal(JSON.parse(recordJSON(partial)).equipment.model,'=1+1')
+})
+
+test('mounted-only diagrams and exports name the host chassis and keep the original drawing link',()=>{
+  const d=make(db.get('benq-ls1st4'),'fr')
+  const view=svgPlan(d)
+  assert.match(view,/LU9800/)
+  assert.match(view,/872,5 mm/)
+  assert.match(view,/285,2 mm/)
+  assert.match(view,/démonté inconnue/)
+  assert.equal(JSON.parse(recordJSON(d)).mountedCases[0].totalMm,872.5)
+  assert.match(recordCSV(d),/mountedCases.0.extensionMm/)
+  assert.match(Buffer.from(pdfSheet(d)).toString('latin1'),/LU9800_IG_EN_230414192456.pdf#page=20/)
 })

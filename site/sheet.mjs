@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 import {t} from './i18n.js'
 import {localString} from './locale.mjs'
-import {detailFields} from './record.mjs'
+import {detailFields,mountedCases} from './record.mjs'
 import {snapshot} from './archives.mjs'
 import {fittedLenses} from './planning.mjs'
 import {plain,measure,wrap,encodePDF,svg} from './vector.mjs'
@@ -48,11 +48,28 @@ function pen(ops){
   }
   return {line,rect,label}
 }
-function diagram(ops,item,fit,lang){
+function diagram(ops,item,fit,lang,cases){
   const {line,rect,label}=pen(ops),tr=k=>make(lang,k)
   const num=new Intl.NumberFormat(lang,{maximumFractionDigits:3,useGrouping:false}).format
   const size=item.size||item.panelSize
   rect(34,128,527,199,paper)
+  if(!size&&cases.length){
+    label(48,148,tr('mountedDims').toUpperCase(),9,blue,true,225)
+    label(545,148,tr('installedDepth'),9,blue,true,223,'right')
+    const shown=cases.slice(0,3)
+    const scale=420/Math.max(...shown.map(m=>m.totalMm))
+    shown.forEach((m,index)=>{
+      const y=159+(index+.5)*141/shown.length
+      const end=48+m.totalMm*scale,body=48+m.bodyMm*scale
+      label(48,y-5,m.name,10,ink,true,275)
+      label(545,y-5,num(m.totalMm)+' mm',11,ink,true,117,'right')
+      rect(48,y,body-48,11,'B4C8DC')
+      rect(body,y,m.extensionMm*scale,11,blue)
+      label(545,y+22,tr('protrusion')+' +'+num(m.extensionMm)+' mm',9,blue,true,198,'right')
+    })
+    label(48,318,tr('noDetached'),9,muted,false,495)
+    return
+  }
   label(48,148,tr(size?'views':'diagram').toUpperCase(),9,blue,true,235)
   if(!size){
     const [a,b]=item.throwRange
@@ -106,6 +123,7 @@ function diagram(ops,item,fit,lang){
       else line(x,y+b,x+a,y+b,blue,.65)
     }else if(kind==='front')box(x,bodyY,a,h*scale)
     else box(x,y,a,b)
+    if(kind==='front'&&item.lensDiameter)circle(mid,229,item.lensDiameter*500*scale)
     if(kind==='front'&&center){
       const cx=mid+center[0]*scale,cy=axisY
       if(diam)circle(cx,cy,diam*scale/2)
@@ -202,7 +220,8 @@ export function sheetPages({item,lang='en',version='',main,other,notes,notesTitl
     y+=height
   }
   begin()
-  diagram(page,item,fit,lang)
+  const cases=mountedCases(item,related)
+  diagram(page,item,fit,lang,cases)
   y=335
   const fields=[...other,...main].filter(([,v])=>v!=null&&v!=='')
   if(item.kind==='projector'&&fit&&lens.diagonalRange)fields.push(['diagonalRange',lens.diagonalRange.map(number).join(' – ')+' '+tr('inches')])
@@ -240,6 +259,14 @@ export function sheetPages({item,lang='en',version='',main,other,notes,notesTitl
     points.forEach((p,i)=>row(p.name,p.position.map(v=>number(v*1000)).join(' / '),null,i%2===0))
     paragraph(tr('origin'))
   }
+  if(cases.length){
+    heading(tr('mountedDims'),Math.min(3,cases.length)*20)
+    for(const [i,m] of cases.entries()){
+      const dimension=number(m.bodyMm)+' + '+number(m.extensionMm)+' = '+number(m.totalMm)+' mm'
+      if(y+rowHeight(m.name,dimension)>779)heading(tr('mountedDims'))
+      row(m.name,dimension,m.source,i%2===0)
+    }
+  }
   const links=new Set()
   const refs=sources.filter(([key,url])=>key!=='archive'&&url&&/^https:\/\//.test(url)&&!links.has(url)&&links.add(url))
   if(refs.length){
@@ -248,11 +275,15 @@ export function sheetPages({item,lang='en',version='',main,other,notes,notesTitl
       const u=new URL(url)
       const backup=sources.find(([key,copy])=>key==='archive'&&copy.endsWith(url))
       const sourceName=u.hostname+(u.hash.startsWith('#page=')?' · p. '+u.hash.slice(6):'')
-      if(i%2===0)draw.rect(34,y,527,17,'F5F8FC')
-      draw.label(40,y+12,tr(k),9.5,muted,false,190)
+
+      const sourceLines=wrap(tr(k),190,9.5)
+      const height=17+(sourceLines.length-1)*11
+      if(y+height>779)heading(tr('sources'))
+      if(i%2===0)draw.rect(34,y,527,height,'F5F8FC')
+      sourceLines.forEach((part,index)=>draw.label(40,y+12+11*index,part,9.5,muted,false,190))
       draw.label(244,y+12,sourceName,9.5,blue,true,backup?222:305,'left',url)
       if(backup)draw.label(554,y+12,tr('archive'),9,blue,false,76,'right',backup[1])
-      y+=17
+      y+=height
     }
   }
   if(related.length){
@@ -299,7 +330,8 @@ export function exportData(item,rows,charts={},archives={},lang='en',wording={},
   const candidate=charts[lens?.id||item.id]
   const chart=lens&&candidate?.bodies&&!candidate.bodies.includes(item.id)?undefined:candidate
   const references=[['product',item.url],['geomSource',item.geometrySource],['specSource',item.source],
-    ['cadSource',item.cadUrl],['matchingSource',item.compatibilitySource],['signalSource',item.inputSource],
+    ...(item.modelFiles||[]).map(f=>[f.format+' · '+t(f.scope,lang)+' · '+f.label,f.url]),
+    [item.cadScope==='assembly'?'mountedPlan':'cadSource',item.cadUrl],['mountedPlan',item.mountSource],['matchingSource',item.compatibilitySource],['signalSource',item.inputSource],
     ['shiftSource',item.shiftSource],['pairSource',profile?.source],['shiftSource',profile?.shiftSource],
     ['pickLens',lens?.url],['chartSource',chart?.source]]
   const sources=[]
@@ -316,7 +348,7 @@ export function exportData(item,rows,charts={},archives={},lang='en',wording={},
 }
 
 export function recordJSON({item,lens,chart,related,sources,version}){
-  return JSON.stringify({version,equipment:item,fittedLens:lens,chart,relatedIds:related.map(r=>r.id),
+  return JSON.stringify({version,equipment:item,mountedCases:mountedCases(item,related),fittedLens:lens,chart,relatedIds:related.map(r=>r.id),
     sources:Object.fromEntries([...new Set(sources.map(([,url])=>url))].map(url=>[url,sources.filter(s=>s[1]===url).map(s=>s[0])]))},null,2)+'\n'
 }
 
@@ -334,6 +366,7 @@ export function recordCSV(data){
   }
   visit('version',data.version)
   visit('equipment',data.item)
+  visit('mountedCases',mountedCases(data.item,data.related))
   visit('fittedLens',data.lens)
   visit('chart',data.chart)
   visit('relatedIds',data.related.map(r=>r.id))

@@ -44,3 +44,20 @@ LED sections preserve cabinet extents. Rear frames are illustrative. Trusses use
 Run `node tools/export-sheets.mjs en /tmp/oavl-sheets-en` with a new directory to generate the English A4 sheets. Other locale codes are `fr`, `de` and `es`. The [browser export](https://le-moulin.github.io/OpenAVLibrary/docs.html#catalog/sheet) also supports choosing a fitted lens and exporting SVG, CSV or JSON. All diagrams are generated from catalogue dimensions. No manufacturer files are embedded.
 
 The [record formatter](../site/record.mjs) supplies both the detail view and document fields. The [vector writer](../site/vector.mjs) uses the standard PDF Helvetica fonts and Windows-1252 encoding. Review font coverage before adding another writing system. The SVG is a labelled presentation graphic with independent view scales. Use GLB for metre-scale geometry.
+
+## External models and incomplete geometry
+
+Run `node tools/geometry-coverage.mjs > coverage.csv` outside the public directory to reproduce the optical coverage report. Each row represents a catalogue ID. Several optical profiles can describe the same physical part. Measurements use the cited revision.
+
+| Field | Intended use |
+| --- | --- |
+| `size` on a lens | Detached dimensions in metres. A documented circular diameter can supply both width and height. |
+| `lensDiameter` on a lens | Detached barrel diameter in metres, when explicitly recorded. The procedural barrel is an approximation. |
+| `lensProfiles[id].lensLength` on a projector | The lens projection from that particular housing, in metres. A hood can change this value. |
+| `mountSource`, `cadScope` | Installation reference or assembly-only scope of an external CAD link. |
+| `modelFiles[]` | Format, label, public URL and scope. `assembly` is a combined installation, `series` can include multiple configurations and `productModel` identifies an individual product listing. |
+| `mountedCases` in record exports | Body, protrusion and total axial depth in mm, with the linked drawing. These are computed from the body and lens profile. |
+
+The full dataset remains available through the original IDs. [Panasonic CAD](https://docs.connect.panasonic.com/projector/download/cad/index.html) and [lens downloads](https://docs.connect.panasonic.com/projector/download/cad/option.html) distinguish Revit families, STEP assemblies and lens drawings. The series label identifies the intended host. A matching lens on a different projector can have a different protrusion. STEP and Revit links point to the publisher. BIMobject links open catalogue listings and can require registration. No external model is bundled. Downloads have not been tested in every target CAD application.
+
+For archival research, a missing standalone size is an open question. Never derive it by subtracting a chassis depth from an installed depth. A header or filename check cannot verify a fit.

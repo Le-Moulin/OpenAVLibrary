@@ -23,7 +23,14 @@
       0.6
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.173,
+      0.13,
+      0.267
+    ],
+    "weight": 3.71,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/210675#page=1"
   },
   {
     "id": "panasonic-et-emu100",
@@ -50,7 +57,23 @@
     ],
     "shiftMode": "motorized",
     "shiftConvention": "full",
-    "throwModel": "ust"
+    "throwModel": "ust",
+    "size": [
+      0.2,
+      0.2,
+      0.509
+    ],
+    "weight": 7.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/201726#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/201769",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-MZ20K + ET-EMU100",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      }
+    ]
   },
   {
     "id": "panasonic-et-emw200",
@@ -76,7 +99,22 @@
       0.4
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.179,
+      0.175,
+      0.314
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/190277#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-MZ20K + ET-EMW200",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      }
+    ]
   },
   {
     "id": "panasonic-et-emw300",
@@ -102,7 +140,22 @@
       0.5
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.179,
+      0.175,
+      0.284
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/190278#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-MZ20K + ET-EMW300",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      }
+    ]
   },
   {
     "id": "panasonic-et-emw400",
@@ -128,7 +181,22 @@
       0.6
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.179,
+      0.175,
+      0.284
+    ],
+    "weight": 5.05,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/190281#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-MZ20K + ET-EMW400",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      }
+    ]
   },
   {
     "id": "panasonic-et-emw500",
@@ -154,7 +222,22 @@
       0.6
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.179,
+      0.175,
+      0.285
+    ],
+    "weight": 5.15,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/190282#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-MZ20K + ET-EMW500",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      }
+    ]
   },
   {
     "id": "panasonic-et-ems600",
@@ -180,7 +263,22 @@
       0.6
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.173,
+      0.13,
+      0.267
+    ],
+    "weight": 3.6,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/190270#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-MZ20K + ET-EMS600",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      }
+    ]
   },
   {
     "id": "panasonic-et-emt700",
@@ -206,7 +304,22 @@
       0.6
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.173,
+      0.13,
+      0.327
+    ],
+    "weight": 4.55,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/190273#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-MZ20K + ET-EMT700",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      }
+    ]
   },
   {
     "id": "panasonic-et-emt750",
@@ -232,7 +345,14 @@
       0.6
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.173,
+      0.13,
+      0.327
+    ],
+    "weight": 4.59,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/210673#page=1"
   },
   {
     "id": "panasonic-et-emt800",
@@ -258,7 +378,22 @@
       0.6
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.173,
+      0.13,
+      0.334
+    ],
+    "weight": 4.75,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/190274#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-MZ20K + ET-EMT800",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      }
+    ]
   },
   {
     "id": "panasonic-et-emt850",
@@ -284,7 +419,14 @@
       0.6
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.173,
+      0.13,
+      0.336
+    ],
+    "weight": 4.45,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/210670#page=1"
   },
   {
     "id": "panasonic-pt-mz20kl",
@@ -342,7 +484,22 @@
       }
     },
     "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
-    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens.",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-MZ20K",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-MZ20K",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/211521"
+      }
+    ],
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/207536"
   },
   {
     "id": "panasonic-pt-mz17kl",
@@ -403,7 +560,22 @@
       }
     },
     "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
-    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens.",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-MZ20K",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-MZ20K",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/211521"
+      }
+    ],
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/207536"
   },
   {
     "id": "panasonic-pt-mz14kl",
@@ -464,7 +636,22 @@
       }
     },
     "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
-    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens.",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-MZ20K",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-MZ20K",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/211521"
+      }
+    ],
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/207536"
   },
   {
     "id": "panasonic-pt-mz11kl",
@@ -525,6 +712,21 @@
       }
     },
     "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
-    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens.",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-MZ20K",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184308"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-MZ20K",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/211521"
+      }
+    ],
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/207536"
   }
 ]

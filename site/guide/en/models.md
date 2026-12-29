@@ -39,3 +39,11 @@ Use the **3D model** filter on desktop. On the [Epson EB-PU2213B](./index.html#d
 Only compatible lenses with a documented projection beyond the housing and diameter appear in the 3D selector. Folded optics need separate drawings. The model uses the nominal position without optical shift. The centre marker is a mechanical reference. Check the throw datum in the lens chart.
 
 Try the [triangular truss](./index.html#detail/prolyte-h30d-l200) and [LED cabinet](./index.html#detail/roe-visual-bp2v2). The truss uses the published section and main tube diameter. Bracing layout and rear cabinet details are illustrative. Obtain assembly drawings and load data separately.
+
+## Find drawings and external 3D files {#external}
+
+On desktop, **External 3D file** filters records with STEP, Revit or BIMobject links. Check the stated scope. A series archive may cover several configurations. An assembly can include both projector and lens. Files stay with their publishers and may require an account or licence.
+
+Use **Detached lens** dimensions for transport. For installation, add the documented protrusion to the housing depth. The [Epson ELPLU03S](./index.html#detail/epson-elplu03s) is 240 mm long. On the EB-PU2213B, 60 mm extends beyond the 492 mm body, giving **552 mm** overall.
+
+The [BenQ LS1ST4](./index.html#detail/benq-ls1st4) drawing gives the installed depth on the LU9800. Detached length is unknown. Use OAVL diagrams for planning and check mounts, travel and clearances on the original drawing.

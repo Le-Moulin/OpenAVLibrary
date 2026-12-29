@@ -23,7 +23,14 @@
       0.59
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.154,
+      0.154,
+      0.265
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178244#page=1"
   },
   {
     "id": "panasonic-et-d75le95-rq22k",
@@ -50,7 +57,23 @@
     ],
     "shiftMode": "motorized",
     "shiftConvention": "full",
-    "throwModel": "ust"
+    "throwModel": "ust",
+    "size": [
+      0.154,
+      0.154,
+      0.4635
+    ],
+    "weight": 5.7,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/108210#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/108213",
+    "modelFiles": [
+      {
+        "format": "Revit",
+        "scope": "assembly",
+        "label": "PT-RQ22K / RZ21K + ET-D75LE95",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/172290"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3leu100-rq22k",
@@ -69,7 +92,15 @@
       70,
       1000
     ],
-    "throwModel": "ust"
+    "throwModel": "ust",
+    "size": [
+      0.275,
+      0.154,
+      0.4287
+    ],
+    "weight": 8,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/189227#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/189229"
   },
   {
     "id": "panasonic-et-d3lew50-rq22k",
@@ -95,7 +126,14 @@
       0
     ],
     "shiftMode": "none",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.16,
+      0.16,
+      0.347
+    ],
+    "weight": 7.1,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178256#page=1"
   },
   {
     "id": "panasonic-et-d75le50-rq22k",
@@ -113,7 +151,14 @@
     "diagonalRange": [
       70,
       1000
-    ]
+    ],
+    "size": [
+      0.16,
+      0.16,
+      0.347
+    ],
+    "weight": 7.1,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6924#page=1"
   },
   {
     "id": "panasonic-et-d3lew300-rq22k",
@@ -131,7 +176,14 @@
     "diagonalRange": [
       70,
       1000
-    ]
+    ],
+    "size": [
+      0.183,
+      0.17,
+      0.411
+    ],
+    "weight": 8,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/212139#page=1"
   },
   {
     "id": "panasonic-et-d3lew200-rq22k",
@@ -149,7 +201,15 @@
     "diagonalRange": [
       70,
       1000
-    ]
+    ],
+    "size": [
+      0.25,
+      0.193,
+      0.495
+    ],
+    "weight": 9,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/189247#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/189250"
   },
   {
     "id": "panasonic-et-d3lew60-rq22k",
@@ -175,7 +235,14 @@
       0.56
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.16,
+      0.16,
+      0.357
+    ],
+    "weight": 8.7,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178262#page=1"
   },
   {
     "id": "panasonic-et-d75le6-rq22k",
@@ -201,7 +268,14 @@
       0.56
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.16,
+      0.16,
+      0.3565
+    ],
+    "weight": 8.7,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6929#page=1"
   },
   {
     "id": "panasonic-et-d3lew10-rq22k",
@@ -227,7 +301,14 @@
       0.59
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.154,
+      0.154,
+      0.354
+    ],
+    "weight": 6.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/172486#page=1"
   },
   {
     "id": "panasonic-et-d75le10-rq22k",
@@ -253,7 +334,14 @@
       0.59
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.15,
+      0.15,
+      0.269
+    ],
+    "weight": 6.1,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6930#page=1"
   },
   {
     "id": "panasonic-et-d75le20-rq22k",
@@ -279,7 +367,14 @@
       0.59
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.134,
+      0.134,
+      0.265
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6927#page=1"
   },
   {
     "id": "panasonic-et-d3let30-rq22k",
@@ -305,7 +400,15 @@
       0.59
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.154,
+      0.154,
+      0.322
+    ],
+    "weight": 5.8,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/181711#page=1",
+    "dimensionBasis": "Excluding protrusions"
   },
   {
     "id": "panasonic-et-d75le30-rq22k",
@@ -331,7 +434,14 @@
       0.59
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.134,
+      0.134,
+      0.265
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6928#page=1"
   },
   {
     "id": "panasonic-et-d3let40-rq22k",
@@ -357,7 +467,15 @@
       0.59
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.154,
+      0.154,
+      0.279
+    ],
+    "weight": 5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/183412#page=1",
+    "dimensionBasis": "Excluding protrusions"
   },
   {
     "id": "panasonic-et-d75le40-rq22k",
@@ -383,7 +501,14 @@
       0.59
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.13,
+      0.13,
+      0.268
+    ],
+    "weight": 5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6925#page=1"
   },
   {
     "id": "panasonic-et-d3let80-rq22k",
@@ -409,7 +534,14 @@
       0.59
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.154,
+      0.154,
+      0.404
+    ],
+    "weight": 8.5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178250#page=1"
   },
   {
     "id": "panasonic-et-d75le8-rq22k",
@@ -435,7 +567,14 @@
       0.59
     ],
     "shiftMode": "motorized",
-    "shiftConvention": "full"
+    "shiftConvention": "full",
+    "size": [
+      0.15,
+      0.15,
+      0.404
+    ],
+    "weight": 8.5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6926#page=1"
   },
   {
     "id": "panasonic-pt-rq22k",
@@ -493,7 +632,16 @@
     ],
     "throwRatio": 2.19,
     "notes": "Quad Pixel Drive activé. Flux nominal sous 200–240 V, réduit de moitié environ sous 100–120 V.",
-    "notesEn": "Quad Pixel Drive on. Rated at 200–240 V, about half output at 100–120 V."
+    "notesEn": "Quad Pixel Drive on. Rated at 200–240 V, about half output at 100–120 V.",
+    "modelFiles": [
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-RQ22K / RZ21K",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/170907"
+      }
+    ],
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/176644"
   },
   {
     "id": "panasonic-pt-rz21k",
@@ -546,6 +694,15 @@
       1000
     ],
     "notes": "Sélection d’optiques WUXGA. Flux nominal sous 200–240 V, réduit de moitié environ sous 100–120 V.",
-    "notesEn": "Selected WUXGA lenses. Rated at 200–240 V, about half output at 100–120 V."
+    "notesEn": "Selected WUXGA lenses. Rated at 200–240 V, about half output at 100–120 V.",
+    "modelFiles": [
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-RQ22K / RZ21K",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/170907"
+      }
+    ],
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/176644"
   }
 ]

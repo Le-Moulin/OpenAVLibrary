@@ -125,13 +125,30 @@ function projector({box,rod},item,[w,h,d],profile){
 }
 
 export function fittedLenses(item){
-  if(item?.kind!=='projector'||!(item.brand==='Epson'||/^panasonic-pt-rz[6-9]90l$/.test(item.id))||item.geometryProfile?.body!=='installation'||
+  if(item?.kind!=='projector'||!(item.brand==='Epson'||item.brand==='Christie'||/^panasonic-pt-rz[6-9]90l$/.test(item.id))||
+     !['installation','touring'].includes(item.geometryProfile?.body)||
      !item.geometryProfile.lensCenter?.every(Number.isFinite)||item.geometryProfile.lensCenter.length!==2||
      !(item.geometryProfile.footHeight>0))return []
   return (item.lenses||[]).filter(id=>{
     const p=item.lensProfiles?.[id]
-    return p?.lensLength>0&&p.lensDiameter>0&&!/^(?:epson-elpl(?:x|u06h)|panasonic-et-dle0(?:20|35))/.test(id)
+    return p?.lensLength>0&&p.lensDiameter>0&&!/^(?:epson-elpl(?:x|u06h)|panasonic-et-dle0(?:20|35)|christie-(?:ils1-0-37-1|ils4-hb-144-136101|gs-140-153100))/.test(id)
   })
+}
+
+// A detached barrel is independent of its documented projection from a given chassis.
+function barrel({rod},[width,,depth]){
+  const r=width/2
+  const disk=(from,to,radius,color)=>rod([0,0,depth*from],[0,0,depth*to],r*radius,color,48)
+  disk(0,.044,.74,[.022,.06,.12])
+  disk(.005,.04,.89,[.08,.16,.22])
+  disk(.01,.12,1,black)
+  disk(.12,.14,.98,trim)
+  disk(.14,.37,1,edge)
+  disk(.37,.65,.92,black)
+  disk(.65,.69,.95,trim)
+  disk(.69,.87,.89,edge)
+  disk(.87,.92,.93,steel)
+  disk(.92,1,.71,black)
 }
 
 export function hasPlanningModel(item){
@@ -139,6 +156,7 @@ export function hasPlanningModel(item){
      !item.size.every(n=>Number.isFinite(n)&&n>0))return false
   if(item.kind==='truss')return ['tube','ladder','triangle','square'].includes(item.section)&&
     item.tubeDiameter>0&&item.tubeDiameter<=Math.min(item.size[1],item.size[2])
+  if(item.kind==='lens')return item.lensDiameter===item.size[0]&&item.size[0]===item.size[1]
   return item.kind==='led'||hasCompactModel(item)||fittedLenses(item).length>0
 }
 
@@ -154,6 +172,7 @@ export function planningModel(item,lensId){
   if(item.kind==='truss'){
     if(!truss(b,item,dimensions))return null
   }else if(item.kind==='led')cabinet(b,dimensions)
+  else if(item.kind==='lens')barrel(b,dimensions)
   else if(item.kind==='projector'){
     const fits=fittedLenses(item)
     lensId??=fits[0]

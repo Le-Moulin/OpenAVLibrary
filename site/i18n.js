@@ -1,6 +1,18 @@
 import {localString} from './locale.mjs'
 
 export const labels = {
+  source3D:['Fichier 3D externe','External 3D file','Archivo 3D externo','Externe 3D-Datei'],
+  sourceInfo:['Fichiers externes. Vérifiez la variante et les conditions du fournisseur.','External files. Check the variant and provider terms.','Archivos externos. Comprueba la variante y las condiciones del proveedor.','Externe Dateien. Variante und Nutzungsbedingungen prüfen.'],
+  assembly:['Ensemble monté','Assembly','Conjunto montado','Baugruppe'],
+  series:['Gamme','Series','Serie','Serie'],
+  productModel:['Modèle','Model','Modelo','Modell'],
+  mountedPlan:['Plan de montage','Installation drawing','Plano de montaje','Einbauzeichnung'],
+  mountedDims:['Optique montée · mm','Fitted lens · mm','Objetivo montado · mm','Montiertes Objektiv · mm'],
+  installedDepth:['Profondeur totale','Overall depth','Profundidad total','Gesamttiefe'],
+  protrusion:['Saillie','Protrusion','Saliente','Überstand'],
+  detached:['Objectif seul','Detached lens','Objetivo suelto','Einzelobjektiv'],
+  noDetached:['Longueur de l’objectif démonté inconnue. La saillie dépend du boîtier.','Detached lens length unknown. Protrusion depends on the housing.','Longitud del objetivo suelto desconocida. El saliente depende del cuerpo.','Länge des Einzelobjektivs unbekannt. Der Überstand hängt vom Gehäuse ab.'],
+  mountedHint:['Profondeur du boîtier + saillie. Consultez le plan de chaque montage.','Housing depth plus protrusion. Check the drawing for each assembly.','Profundidad del cuerpo más saliente. Consulta el plano de cada montaje.','Gehäusetiefe plus Überstand. Jeweilige Einbauzeichnung beachten.'],
   pdfSheet:['Fiche PDF','PDF sheet','Ficha PDF','PDF-Datenblatt'],
   otherExports:['Autres exports','More exports','Más formatos','Weitere Formate'],
   planSVG:['Schéma SVG','SVG diagram','Esquema SVG','SVG-Zeichnung'],
@@ -72,7 +84,7 @@ export const labels = {
   sources: ['Sources', 'Sources', "Fuentes", "Quellen"],
   product: ['Fiche constructeur', 'Manufacturer page', "Ficha del fabricante", "Herstellerseite"],
   specSource: ['Caractéristiques techniques', 'Technical specifications', "Especificaciones técnicas", "Technische Spezifikationen"],
-  geomSource: ['Plan coté', 'Dimension drawing', "Plano acotado", "Maßzeichnung"],
+  geomSource: ['Source des cotes', 'Dimension reference', 'Fuente de las medidas', 'Maßangaben'],
   cadSource: ['Fichier CAO constructeur', 'Manufacturer CAD file', "Archivo CAD del fabricante", "CAD-Datei des Herstellers"],
   shiftSource: ['Diagramme de décentrement', 'Lens shift diagram', "Diagrama de desplazamiento de lente", "Diagramm der Objektivverschiebung"],
   chartSource: ['Courbe de recul', 'Throw distance chart', "Curva de distancia de proyección", "Diagramm zur Projektionsdistanz"],

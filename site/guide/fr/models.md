@@ -39,3 +39,11 @@ Sur ordinateur, activez le filtre **Modèle 3D**. Sur l’[Epson EB-PU2213B](./i
 Le sélecteur 3D propose les optiques compatibles dont la saillie et le diamètre sont documentés et dont la forme se prête au modèle. Les optiques à miroir nécessitent des plans spécifiques. La position est nominale, sans décentrement. Le repère de centre est mécanique. Vérifiez le point de départ du recul dans l’abaque.
 
 Essayez le [pont triangulaire](./index.html#detail/prolyte-h30d-l200) et la [dalle LED](./index.html#detail/roe-visual-bp2v2). Le pont reprend la section et le diamètre des tubes principaux. Les diagonales et le dos des dalles sont indicatifs. Consultez séparément les plans de montage et les tableaux de charge.
+
+## Trouver les plans et fichiers 3D {#external}
+
+Sur ordinateur, le filtre **Fichier 3D externe** affiche les liens vers les fichiers STEP, les familles Revit et les pages BIMobject. Vérifiez le périmètre indiqué sur la fiche. Un fichier de gamme peut contenir plusieurs configurations. Une archive d’ensemble monté peut inclure le projecteur et son objectif. Ces ressources restent chez leurs éditeurs et peuvent exiger un compte ou une licence.
+
+La cote **Objectif seul** sert au transport. Pour le montage, additionnez la profondeur du boîtier et la saillie documentée. L’[Epson ELPLU03S](./index.html#detail/epson-elplu03s) mesure 240 mm de long. Sur l’EB-PU2213B, seuls 60 mm dépassent du boîtier de 492 mm. La profondeur équipée est donc de **552 mm**.
+
+Pour le [BenQ LS1ST4](./index.html#detail/benq-ls1st4), le schéma indique la profondeur équipée du LU9800. La longueur de l’objectif seul reste inconnue. Les schémas OAVL servent à l’implantation. Contrôlez les fixations, la course et les dégagements dans le plan original.

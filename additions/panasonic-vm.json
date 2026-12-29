@@ -67,7 +67,22 @@
     ],
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-VMZ82",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184297"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-VMZ82",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/175931"
+      }
+    ],
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/175009"
   },
   {
     "id": "panasonic-pt-vmz72",
@@ -137,7 +152,22 @@
     ],
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-VMZ82",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184297"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-VMZ82",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/175931"
+      }
+    ],
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/175009"
   },
   {
     "id": "panasonic-pt-vmz62",
@@ -207,7 +237,22 @@
     ],
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-VMZ82",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184297"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-VMZ82",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/175931"
+      }
+    ],
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/175009"
   },
   {
     "id": "panasonic-pt-vmz52",
@@ -267,7 +312,22 @@
     "source": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-VMZ82",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184297"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-VMZ82",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/175931"
+      }
+    ],
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/175009"
   },
   {
     "id": "panasonic-pt-vmz71",
@@ -327,7 +387,8 @@
     "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/205140"
   },
   {
     "id": "panasonic-pt-vmz61",
@@ -387,7 +448,16 @@
     "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-VMZ61",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184298"
+      }
+    ],
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/205140"
   },
   {
     "id": "panasonic-pt-vmz51",
@@ -447,7 +517,8 @@
     "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/205140"
   },
   {
     "id": "panasonic-pt-vmz51s",
@@ -507,7 +578,8 @@
     "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/205138"
   },
   {
     "id": "panasonic-pt-vmz5es",
@@ -577,7 +649,22 @@
     ],
     "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream/175316#page=2",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-VMZ5ES",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184296"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-VMZ5ES",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/177283"
+      }
+    ],
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/175317"
   },
   {
     "id": "panasonic-pt-vmz41",
@@ -637,7 +724,8 @@
     "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/205138"
   },
   {
     "id": "panasonic-pt-vmw61",
@@ -697,7 +785,8 @@
     "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/205140"
   },
   {
     "id": "panasonic-pt-vmw51",
@@ -757,6 +846,7 @@
     "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
     "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
-    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V.",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/205140"
   }
 ]

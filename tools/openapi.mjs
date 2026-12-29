@@ -39,7 +39,11 @@ const api={openapi:'3.1.0',info:{title:'Open AV Library',version,description:'Pu
   PixelMode:object({name:string,aliases:{type:'array',items:string},aspect:string,
     resolution:{type:'array',minItems:2,maxItems:2,items:{type:'integer',minimum:1}},
     pixels:{type:'integer',minimum:1},ppm:{type:'number',exclusiveMinimum:0},mm:{type:'number',exclusiveMinimum:0}}),
-  Equipment:object({id:string,kind,brand:string,model:string,url:{type:'string',format:'uri'},checked:{type:'string',format:'date'},size:{type:'array',items:{type:'number'}},weight:{type:'number'},power:{type:'number'},powerBasis:{type:'string',enum:['maximum','typical']},averagePower:{type:'number'},scanRatio:{type:'string',pattern:'^1/[1-9][0-9]*$'},lumens:{type:'number'},lenses:{type:'array',items:string},compatibleProjectors:{type:'array',items:string}}),
+  Equipment:object({id:string,kind,brand:string,model:string,
+    modelFiles:{type:'array',items:object({format:{type:'string',enum:['STEP','Revit','BIMobject']},
+      scope:{type:'string',enum:['series','assembly','productModel']},label:string,url:{type:'string',format:'uri'}})},
+    lensDiameter:{type:'number',exclusiveMinimum:0},mountSource:{type:'string',format:'uri'},cadUrl:{type:'string',format:'uri'},geometrySource:{type:'string',format:'uri'},cadScope:{type:'string',enum:['assembly']},
+    url:{type:'string',format:'uri'},checked:{type:'string',format:'date'},size:{type:'array',items:{type:'number'}},weight:{type:'number'},power:{type:'number'},powerBasis:{type:'string',enum:['maximum','typical']},averagePower:{type:'number'},scanRatio:{type:'string',pattern:'^1/[1-9][0-9]*$'},lumens:{type:'number'},lenses:{type:'array',items:string},compatibleProjectors:{type:'array',items:string}}),
   Pair:object({equipment:ref('Equipment'),relationship:string,source:string}),Error:object({error:string})
  }}}
 const file=new URL('../site/openapi.json',import.meta.url)

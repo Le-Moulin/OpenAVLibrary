@@ -118,7 +118,16 @@
       }
     },
     "notes": "Châssis nu. Flux nominal 9 400 lm en mode Normal, également publié en ANSI. Mesure au centre : 10 000 lm. Puissance maximale : 880 W. Le décentrement dépend de l’optique et les maxima par axe ne se cumulent pas nécessairement.",
-    "powerBasis": "maximum"
+    "powerBasis": "maximum",
+    "modelFiles": [
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-RZ990",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/199065"
+      }
+    ],
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/194821"
   },
   {
     "id": "panasonic-et-dle170",

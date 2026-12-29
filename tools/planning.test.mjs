@@ -59,3 +59,17 @@ test('projection, compatibility exclusions and measured installed depth',()=>{
     close(result.distanceRange[1],5.2175)
   }
 })
+
+test('geometry distinguishes a detached lens from its mount and series reference',()=>{
+  const detached=db.get('epson-elplu03s')
+  assert.deepEqual(detached.size,[.15,.15,.24])
+  assert.equal(db.get('epson-eb-pu2213b').lensProfiles[detached.id].lensLength,.06)
+  assert.equal(planningModel(detached).front,0)
+  assert.equal(db.get('benq-ls1st4').size,undefined)
+  assert.equal(db.get('benq-lu9800').lensProfiles['benq-ls1st4'].lensLength,.2852)
+  assert.equal(db.get('efun-glory').size,undefined)
+  assert.equal(db.get('panasonic-et-d75le95').size[2],.4635)
+  assert.ok(db.get('panasonic-et-d75le95').modelFiles.some(f=>f.scope==='assembly'&&f.format==='Revit'))
+  assert.ok(db.get('christie-m-4k25-rgb').modelFiles.some(f=>f.format==='STEP'))
+  assert.equal(planningModel(db.get('christie-m-4k25-rgb'),'christie-ils1-0-37-1'),null)
+})

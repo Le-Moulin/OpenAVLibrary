@@ -118,7 +118,21 @@
         ]
       }
     ],
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184304",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-RQ25K",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-RQ25K",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/210704"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-rz24k",
@@ -239,7 +253,21 @@
         ]
       }
     ],
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184304",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-RQ25K",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-RQ25K",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/210704"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-rq18k",
@@ -360,7 +388,21 @@
         ]
       }
     ],
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184304",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-RQ25K",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-RQ25K",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/210704"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-rz17k",
@@ -481,7 +523,21 @@
         ]
       }
     ],
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184304",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-RQ25K",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-RQ25K",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/210704"
+      }
+    ]
   },
   {
     "id": "barco-udx-4k32",
@@ -580,7 +636,15 @@
         "maxHz": 240
       }
     ],
-    "inputSource": "https://assets.barco.com/m/37f29bfd27e195ad/original/UDX-4K32-en-Spec-sheet.pdf#page=2"
+    "inputSource": "https://assets.barco.com/m/37f29bfd27e195ad/original/UDX-4K32-en-Spec-sheet.pdf#page=2",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "UDX-4K32",
+        "url": "https://www.bimobject.com/en/barco/product/udx-4k32"
+      }
+    ]
   },
   {
     "id": "christie-m-4k25-rgb",
@@ -778,7 +842,21 @@
         "lensLength": 0.1855,
         "lensDiameter": 0.1288
       }
-    }
+    },
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "M 4K25 RGB",
+        "url": "https://preproduction.christiedigital.com/globalassets/resources/public/020-103552-01-rev-05-dwg-line-m-rgb.zip"
+      },
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "M 4K25 RGB",
+        "url": "https://www.bimobject.com/en/christiedigital/product/m-4k25-rgb-laser-projector"
+      }
+    ]
   },
   {
     "id": "christie-m-4kplus25-rgb",
@@ -976,7 +1054,21 @@
         "lensLength": 0.1855,
         "lensDiameter": 0.1288
       }
-    }
+    },
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "M 4K+25 RGB",
+        "url": "https://preproduction.christiedigital.com/globalassets/resources/public/020-103552-01-rev-05-dwg-line-m-rgb.zip"
+      },
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "M 4K+25 RGB",
+        "url": "https://www.bimobject.com/en/christiedigital/product/m-4kplus25-rgb-laser-projector"
+      }
+    ]
   },
   {
     "id": "epson-eb-pu2220b",
@@ -6606,7 +6698,7 @@
     "brand": "BenQ",
     "model": "LU9800",
     "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=12",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "lumens": 10000,
     "lumensBasis": "manufacturer",
     "resolution": [
@@ -6636,7 +6728,37 @@
       0.211,
       0.5873
     ],
-    "displayTechnology": "DLP"
+    "displayTechnology": "DLP",
+    "lensProfiles": {
+      "benq-ls1sda": {
+        "lensLength": 0.0432,
+        "source": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=19"
+      },
+      "benq-ls1lt1": {
+        "lensLength": 0.0226,
+        "source": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=19"
+      },
+      "benq-ls1st3a": {
+        "lensLength": 0.0676,
+        "source": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=19"
+      },
+      "benq-ls1lt2": {
+        "lensLength": 0.0394,
+        "source": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=19"
+      },
+      "benq-ls1st1a": {
+        "lensLength": 0.0559,
+        "source": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=19"
+      },
+      "benq-ls1st4": {
+        "lensLength": 0.2852,
+        "source": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=20"
+      },
+      "benq-ls1st2a": {
+        "lensLength": 0.0536,
+        "source": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=20"
+      }
+    }
   },
   {
     "id": "benq-lu935",
@@ -6778,7 +6900,7 @@
     "brand": "BenQ",
     "model": "LU960UST",
     "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=13",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "lumens": 5200,
     "lumensBasis": "manufacturer",
     "resolution": [
@@ -6794,7 +6916,14 @@
     "lightSource": "Laser",
     "power": 450,
     "weight": 12,
-    "displayTechnology": "DLP"
+    "displayTechnology": "DLP",
+    "size": [
+      0.48,
+      0.1631,
+      0.473
+    ],
+    "geometrySource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU960UST/LU960UST_UM_EN_230926135331.pdf#page=68",
+    "dimensionBasis": "overall projector envelope"
   },
   {
     "id": "sony-vpl-phz61",
@@ -6802,7 +6931,7 @@
     "brand": "Sony",
     "model": "VPL-PHZ61",
     "url": "https://pro.sony/s3/2022/11/15150546/PHZ61_51_brochure_highres_EN_Oct_2022_Final.pdf#page=4",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "lumens": 6400,
     "lumensBasis": "standard",
     "resolution": [
@@ -6826,6 +6955,22 @@
     "diagonalRange": [
       40,
       300
+    ],
+    "size": [
+      0.422,
+      0.129,
+      0.338
+    ],
+    "geometrySource": "https://helpguide.sony.net/vpl/phz51/v1/en/print.pdf#page=168",
+    "dimensionBasis": "overall including projecting parts",
+    "weight": 7,
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "VPL-PHZ61",
+        "url": "https://www.bimobject.com/en/sonyprofessional/product/vpl-phz61-projector"
+      }
     ]
   },
   {
@@ -6834,7 +6979,7 @@
     "brand": "Sony",
     "model": "VPL-PHZ51",
     "url": "https://pro.sony/s3/2022/11/15150546/PHZ61_51_brochure_highres_EN_Oct_2022_Final.pdf#page=4",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "lumens": 5300,
     "lumensBasis": "standard",
     "resolution": [
@@ -6858,6 +7003,22 @@
     "diagonalRange": [
       40,
       300
+    ],
+    "size": [
+      0.422,
+      0.129,
+      0.338
+    ],
+    "geometrySource": "https://helpguide.sony.net/vpl/phz51/v1/en/print.pdf#page=168",
+    "dimensionBasis": "overall including projecting parts",
+    "weight": 6.8,
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "VPL-PHZ51",
+        "url": "https://www.bimobject.com/en/sonyprofessional/product/VPL-PHZ51-Projector"
+      }
     ]
   },
   {
@@ -6979,7 +7140,7 @@
     "brand": "Ricoh",
     "model": "PJ WX4152N",
     "url": "https://assets.ricoh-usa.com/j2jqn9lauv41/7ChAQaSR4AiD3LmM8NsIwr/85c6e0d04b14980a900bd80d0e9862cf/pjwx4152ni.pdf#page=4",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "lumens": 3500,
     "lumensBasis": "white",
     "resolution": [
@@ -6992,7 +7153,15 @@
       0.14
     ],
     "throwModel": "ust",
-    "lightSource": "Lamp"
+    "lightSource": "Lamp",
+    "size": [
+      0.257,
+      0.221,
+      0.144
+    ],
+    "geometrySource": "https://assets.ricoh-usa.com/j2jqn9lauv41/7ChAQaSR4AiD3LmM8NsIwr/85c6e0d04b14980a900bd80d0e9862cf/pjwx4152ni.pdf#page=4",
+    "dimensionBasis": "projector enclosure excluding protrusions",
+    "weight": 3
   },
   {
     "id": "ricoh-pj-wx4152ni",
@@ -7000,7 +7169,7 @@
     "brand": "Ricoh",
     "model": "PJ WX4152NI",
     "url": "https://assets.ricoh-usa.com/j2jqn9lauv41/7ChAQaSR4AiD3LmM8NsIwr/85c6e0d04b14980a900bd80d0e9862cf/pjwx4152ni.pdf#page=4",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "lumens": 3500,
     "lumensBasis": "white",
     "resolution": [
@@ -7013,7 +7182,15 @@
       0.14
     ],
     "throwModel": "ust",
-    "lightSource": "Lamp"
+    "lightSource": "Lamp",
+    "size": [
+      0.257,
+      0.221,
+      0.144
+    ],
+    "geometrySource": "https://assets.ricoh-usa.com/j2jqn9lauv41/7ChAQaSR4AiD3LmM8NsIwr/85c6e0d04b14980a900bd80d0e9862cf/pjwx4152ni.pdf#page=4",
+    "dimensionBasis": "projector enclosure excluding protrusions",
+    "weight": 3
   },
   {
     "id": "vivitek-du4871z",
@@ -7021,7 +7198,7 @@
     "brand": "Vivitek",
     "model": "DU4871Z",
     "url": "https://us.vivitekusa.com/productdetail/DU4871Z/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "lumens": 7000,
     "lumensBasis": "ANSI",
     "resolution": [
@@ -7043,7 +7220,15 @@
     "diagonalRange": [
       37,
       202
-    ]
+    ],
+    "size": [
+      0.36,
+      0.166,
+      0.4516
+    ],
+    "geometrySource": "https://us.vivitekusa.com/productdetail/DU4871Z/",
+    "dimensionBasis": "overall with feet",
+    "weight": 10.7
   },
   {
     "id": "viewsonic-ls751hd",
@@ -7346,7 +7531,7 @@
     "brand": "Optoma",
     "model": "ZU820T",
     "url": "https://au.optoma.com/product/zu820t",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "lumens": 8800,
     "lumensBasis": "manufacturer",
     "resolution": [
@@ -7360,7 +7545,24 @@
     ],
     "throwModel": "normal",
     "lightSource": "Laser",
-    "displayTechnology": "DLP"
+    "displayTechnology": "DLP",
+    "size": [
+      0.486,
+      0.1855,
+      0.4325
+    ],
+    "geometrySource": "https://region-resource.optoma.com/products/import/Documents/4ed96b5b-9401-49d3-86f4-21cc3b41c851.pdf",
+    "dimensionBasis": "maximum height with feet, width with vent ribs, fixed lens included",
+    "cadUrl": "https://region-resource.optoma.com/products/import/Documents/711e1370-923b-4b0d-a6e8-d2d396dd3680.stp",
+    "weight": 14,
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "productModel",
+        "label": "ZU820T",
+        "url": "https://region-resource.optoma.com/products/import/Documents/711e1370-923b-4b0d-a6e8-d2d396dd3680.stp"
+      }
+    ]
   },
   {
     "id": "optoma-zu820tst",
@@ -7368,7 +7570,7 @@
     "brand": "Optoma",
     "model": "ZU820TST",
     "url": "https://au.optoma.com/product/zu820tst",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "lumens": 8100,
     "lumensBasis": "manufacturer",
     "resolution": [
@@ -7382,7 +7584,16 @@
     ],
     "throwModel": "normal",
     "lightSource": "Laser",
-    "displayTechnology": "DLP"
+    "displayTechnology": "DLP",
+    "size": [
+      0.486,
+      0.1855,
+      0.3945
+    ],
+    "geometrySource": "https://region-resource.optoma.com/products/import/Documents/8077c486-6b14-4a93-b1b6-85f786c2415e.pdf",
+    "dimensionBasis": "maximum height with feet, width with vent ribs, fixed short-throw lens included",
+    "cadUrl": "https://region-resource.optoma.com/products/import/Documents/7a840e1b-3fa9-4a88-89f8-2d4c74684a85.dwg",
+    "weight": 12.6
   },
   {
     "id": "digital-projection-e-vision-7010-wu",
@@ -7390,7 +7601,7 @@
     "brand": "Digital Projection",
     "model": "E-Vision 7010-WU",
     "url": "https://www.digitalprojection.com/en/evision-projectors/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "lumens": 7000,
     "lumensBasis": "manufacturer",
     "resolution": [
@@ -7404,7 +7615,16 @@
     ],
     "throwModel": "normal",
     "lightSource": "Laser",
-    "displayTechnology": "DLP"
+    "displayTechnology": "DLP",
+    "size": [
+      0.36,
+      0.1653,
+      0.4456
+    ],
+    "geometrySource": "https://digitalprojection.co.uk/dpdownloads/CAD/E-Vision%207010/123-846A%20PROJECTOR%20E-VISION%207010%20WU.pdf",
+    "dimensionBasis": "CAD overall envelope with feet, standard zoom lens",
+    "cadUrl": "https://digitalprojection.co.uk/dpdownloads/CAD/E-Vision%207010/123-846A%20PROJECTOR%20E-VISION%207010%20WU.zip",
+    "weight": 12
   },
   {
     "id": "digital-projection-e-vision-4000-4k-uhd",
@@ -7412,7 +7632,7 @@
     "brand": "Digital Projection",
     "model": "E-Vision 4000 4K-UHD",
     "url": "https://www.digitalprojection.com/en/evision-projectors/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "lumens": 3800,
     "lumensBasis": "manufacturer",
     "resolution": [
@@ -7426,7 +7646,16 @@
     ],
     "throwModel": "normal",
     "lightSource": "Laser",
-    "displayTechnology": "DLP"
+    "displayTechnology": "DLP",
+    "size": [
+      0.48,
+      0.1797,
+      0.405
+    ],
+    "geometrySource": "https://digitalprojection.co.uk/dpdownloads/CAD/E-Vision-4000-Series/121-804%20PROJECTOR%20E-VISION%204000%204K-UHD%20BLACK%20WITH%20LENS_3-12-21.pdf",
+    "dimensionBasis": "CAD outline with feet, lens extension detail shown separately",
+    "cadUrl": "https://digitalprojection.co.uk/dpdownloads/CAD/E-Vision-4000-Series/121-804%20PROJECTOR%20E-VISION%204000%204K-UHD%20BLACK%20WITH%20LENS_3-12-21.zip",
+    "weight": 12
   },
   {
     "id": "norxe-p50",
@@ -7710,7 +7939,15 @@
       200,
       240
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13652"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13652",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "UDX-W22",
+        "url": "https://www.bimobject.com/en/barco/product/udx-w22"
+      }
+    ]
   },
   {
     "id": "barco-udx-w26",
@@ -7846,7 +8083,15 @@
       200,
       240
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13652"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13652",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "UDX-W32",
+        "url": "https://www.bimobject.com/en/barco/product/udx-w32"
+      }
+    ]
   },
   {
     "id": "barco-udx-w40-flex",
@@ -8020,7 +8265,15 @@
         "maxHz": 240
       }
     ],
-    "inputSource": "https://assets.barco.com/m/39d408ffad0a2b6c/original/UDM-4K22-en-Spec-sheet.pdf#page=3"
+    "inputSource": "https://assets.barco.com/m/39d408ffad0a2b6c/original/UDM-4K22-en-Spec-sheet.pdf#page=3",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "UDM-4K22",
+        "url": "https://www.bimobject.com/en/barco/product/udm-4k22"
+      }
+    ]
   },
   {
     "id": "barco-udm-w22",
@@ -8088,7 +8341,15 @@
       200,
       240
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13651"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13651",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "UDM-W22",
+        "url": "https://www.bimobject.com/en/barco/product/udm-w22"
+      }
+    ]
   },
   {
     "id": "christie-m-4k15-rgb",
@@ -8286,7 +8547,21 @@
         "lensLength": 0.1855,
         "lensDiameter": 0.1288
       }
-    }
+    },
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "M 4K15 RGB",
+        "url": "https://preproduction.christiedigital.com/globalassets/resources/public/020-103855-01_rev_04_dwg_line_m4k15_rgb.zip"
+      },
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "M 4K15 RGB",
+        "url": "https://www.bimobject.com/en/christiedigital/product/m-4k15-rgb-laser-projector"
+      }
+    ]
   },
   {
     "id": "christie-m-4kplus15-rgb",
@@ -8484,7 +8759,21 @@
         "lensLength": 0.1855,
         "lensDiameter": 0.1288
       }
-    }
+    },
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "M 4K+15 RGB",
+        "url": "https://preproduction.christiedigital.com/globalassets/resources/public/020-103855-01_rev_04_dwg_line_m4k15_rgb.zip"
+      },
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "M 4K+15 RGB",
+        "url": "https://www.bimobject.com/en/christiedigital/product/m-4kplus15-rgb-laser-projector"
+      }
+    ]
   },
   {
     "id": "christie-griffyn-4k32-rgb",
@@ -8733,7 +9022,21 @@
         "lensLength": 0.0806,
         "lensDiameter": 0.139
       }
-    }
+    },
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "Griffyn 4K35-RGB",
+        "url": "https://preproduction.christiedigital.com/globalassets/resources/public/020-103664-01-rev-01-griffyn35k-line-dwg-files.zip"
+      },
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "Griffyn 4K35-RGB",
+        "url": "https://www.bimobject.com/en/christiedigital/product/4k35-rgb-laser-projector"
+      }
+    ]
   },
   {
     "id": "christie-griffyn-4k50-rgb",
@@ -8917,7 +9220,21 @@
         "lensLength": 0.0806,
         "lensDiameter": 0.139
       }
-    }
+    },
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "Griffyn 4K50-RGB",
+        "url": "https://preproduction.christiedigital.com/globalassets/resources/public/020-103647-01-Rev-02-Griffyn50K-Line-DWG-Files.zip"
+      },
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "Griffyn 4K50-RGB",
+        "url": "https://www.bimobject.com/en/christiedigital/product/4k50-rgb-laser-projector"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-rq35k2",
@@ -8986,7 +9303,15 @@
       "panasonic-et-d75le8-096"
     ],
     "notes": "Optique initiale ET-D3LES250, réglée au milieu de sa plage. Puissance maximale. Les limites de diagonale et de décentrement dépendent de l’objectif.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184303",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-RQ35K2",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-rz34k2",
@@ -9055,7 +9380,15 @@
       "panasonic-et-d75le8-096"
     ],
     "notes": "Optique initiale ET-D3LES250, réglée au milieu de sa plage. Puissance maximale. Les limites de diagonale et de décentrement dépendent de l’objectif.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184303",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-RQ35K2",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-rq45k",
@@ -9115,7 +9448,15 @@
       "panasonic-et-d3let80-096"
     ],
     "notes": "Optique initiale ET-D3LES250, réglée au milieu de sa plage. Puissance maximale. Les limites de diagonale et de décentrement dépendent de l’objectif.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184302",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-RQ45K",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-rz44k",
@@ -9175,7 +9516,15 @@
       "panasonic-et-d3let80-096"
     ],
     "notes": "Optique initiale ET-D3LES250, réglée au milieu de sa plage. Puissance maximale. Les limites de diagonale et de décentrement dépendent de l’objectif.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184302",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-RQ45K",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-req15",
@@ -9233,7 +9582,21 @@
       "panasonic-et-c1t900"
     ],
     "notes": "Version avec zoom ET-C1S600 fourni. Puissance maximale à 200–240 V. Dimensions, masse et plage de diagonale correspondent à cette configuration.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-REQ15",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-REQ15",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/212713"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-req12",
@@ -9291,7 +9654,21 @@
       "panasonic-et-c1t900"
     ],
     "notes": "Version avec zoom ET-C1S600 fourni. Puissance maximale à 200–240 V. Dimensions, masse et plage de diagonale correspondent à cette configuration.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-REQ15",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-REQ15",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/212713"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-req10",
@@ -9349,7 +9726,21 @@
       "panasonic-et-c1t900"
     ],
     "notes": "Version avec zoom ET-C1S600 fourni. Puissance maximale à 200–240 V. Dimensions, masse et plage de diagonale correspondent à cette configuration.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-REQ15",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-REQ15",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/212713"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-req80",
@@ -9407,7 +9798,21 @@
       "panasonic-et-c1t900"
     ],
     "notes": "Version avec zoom ET-C1S600 fourni. Puissance maximale à 200–240 V. Dimensions, masse et plage de diagonale correspondent à cette configuration.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-REQ15",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-REQ15",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/212713"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-rez15",
@@ -9465,7 +9870,21 @@
       "panasonic-et-c1t900"
     ],
     "notes": "Version avec zoom ET-C1S600 fourni. Puissance maximale à 200–240 V. Dimensions, masse et plage de diagonale correspondent à cette configuration.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-REZ15",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-REZ15",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/213068"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-rez12",
@@ -9523,7 +9942,21 @@
       "panasonic-et-c1t900"
     ],
     "notes": "Version avec zoom ET-C1S600 fourni. Puissance maximale à 200–240 V. Dimensions, masse et plage de diagonale correspondent à cette configuration.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-REZ15",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-REZ15",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/213068"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-rez10",
@@ -9581,7 +10014,21 @@
       "panasonic-et-c1t900"
     ],
     "notes": "Version avec zoom ET-C1S600 fourni. Puissance maximale à 200–240 V. Dimensions, masse et plage de diagonale correspondent à cette configuration.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-REZ15",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-REZ15",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/213068"
+      }
+    ]
   },
   {
     "id": "panasonic-pt-rez80",
@@ -9639,7 +10086,21 @@
       "panasonic-et-c1t900"
     ],
     "notes": "Version avec zoom ET-C1S600 fourni. Puissance maximale à 200–240 V. Dimensions, masse et plage de diagonale correspondent à cette configuration.",
-    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/184306",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "series",
+        "label": "PT-REZ15",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      },
+      {
+        "format": "Revit",
+        "scope": "series",
+        "label": "PT-REZ15",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/213068"
+      }
+    ]
   },
   {
     "id": "nebula-capsule-3-d2425",
@@ -9647,7 +10108,7 @@
     "model": "Capsule 3 (D2425)",
     "kind": "projector",
     "url": "https://www.soundcore.com/products/capsule-3-projectors-d2425",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "resolution": [
       1920,
       1080
@@ -9666,7 +10127,14 @@
       40,
       120
     ],
-    "notes": "Fiche soundcore US. Une redirection géographique peut ouvrir la boutique locale."
+    "notes": "Fiche soundcore US. Une redirection géographique peut ouvrir la boutique locale.",
+    "size": [
+      0.078,
+      0.16,
+      0.078
+    ],
+    "geometrySource": "https://www.anker.com/uk/products/capsule-3-projectors-d2425?variant=7877533728925",
+    "dimensionBasis": "upright cylinder, 78 mm diameter"
   },
   {
     "id": "nebula-cosmos-4k-se",
@@ -9674,7 +10142,7 @@
     "model": "Cosmos 4K SE",
     "kind": "projector",
     "url": "https://www.soundcore.com/cosmos-4k-se-home-projector-specs",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "resolution": [
       3840,
       2160
@@ -9689,7 +10157,14 @@
     "weight": 4.5,
     "displayTechnology": "DLP",
     "lightSource": "Laser + LED",
-    "notes": "Fiche soundcore US. Une redirection géographique peut ouvrir la boutique locale."
+    "notes": "Fiche soundcore US. Une redirection géographique peut ouvrir la boutique locale.",
+    "size": [
+      0.165,
+      0.263,
+      0.265
+    ],
+    "geometrySource": "https://www.soundcore.com/uk/products/d2342-cosmos-4k-se-projector",
+    "dimensionBasis": "overall product dimensions, including handle height"
   },
   {
     "id": "efun-glory",
@@ -9697,7 +10172,7 @@
     "model": "Glory",
     "kind": "projector",
     "url": "https://www.efun-china.com/en/products/glory/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "resolution": [
       1920,
       1200
@@ -9712,7 +10187,9 @@
     "weight": 28.9,
     "displayTechnology": "3LCD",
     "lightSource": "Laser",
-    "notes": "Objectif standard. Lumen typique annoncé par le fabricant sans norme de mesure précisée."
+    "notes": "Objectif standard. Lumen typique annoncé par le fabricant sans norme de mesure précisée. La fiche indique 599 × 240,2 × 493,8 mm. Ordre hauteur/profondeur non confirmé.",
+    "notesEn": "Standard lens. Manufacturer lists 599 × 240.2 × 493.8 mm. Height and depth order remains unresolved.",
+    "geometrySource": "https://www.efun-china.com/en/products/glory/"
   },
   {
     "id": "projectiondesign-f85-1080",
@@ -9753,7 +10230,7 @@
     "model": "CRYSTAL 4SH",
     "kind": "projector",
     "url": "https://sim2.com/product/crystal-4sh/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "resolution": [
       3840,
       2160
@@ -9773,7 +10250,14 @@
     ],
     "displayTechnology": "DMD",
     "lightSource": "Laser phosphor",
-    "notes": "Gamme 2025–2028. Flux maximal annoncé. Tolérance de ±5 % sur le rapport. Distance de mise au point."
+    "notes": "Gamme 2025–2028. Flux maximal annoncé. Tolérance de ±5 % sur le rapport. Distance de mise au point.",
+    "size": [
+      0.507,
+      0.181,
+      0.392
+    ],
+    "geometrySource": "https://sim2.com/product/crystal-4sh/",
+    "dimensionBasis": "projector cabinet, height and depth assigned from enclosure orientation"
   },
   {
     "id": "sim2-crystal-4sh-gold",
@@ -9813,7 +10297,7 @@
     "model": "Performance H500R",
     "kind": "projector",
     "url": "https://ivankyo.com/products/vankyo-performance-h500r-roku-tv-smart-projector",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "resolution": [
       1920,
       1080
@@ -9826,7 +10310,14 @@
     ],
     "throwRatio": 1.23,
     "weight": 1.83,
-    "notes": "Le constructeur spécifie le rapport sur une diagonale de 60 pouces."
+    "notes": "Le constructeur spécifie le rapport sur une diagonale de 60 pouces.",
+    "size": [
+      0.118,
+      0.199,
+      0.1885
+    ],
+    "geometrySource": "https://cdn.shopify.com/s/files/1/0268/7015/3313/files/PERFORMANCE_H500R_User_Manual_V1.01.pdf?v=1773370976#page=27",
+    "dimensionBasis": "upright projector, axis order confirmed from front and side views"
   },
   {
     "id": "vankyo-v700-neo",
@@ -9834,7 +10325,7 @@
     "model": "V700 Neo",
     "kind": "projector",
     "url": "https://ivankyo.com/collections/performance-series/products/vankyo-v700-neo-1080p-projector-with-google-tv-and-dolby-audio-full-hd",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "resolution": [
       1920,
       1080
@@ -9850,7 +10341,14 @@
     "diagonalRange": [
       40,
       200
-    ]
+    ],
+    "size": [
+      0.251,
+      0.095,
+      0.178
+    ],
+    "geometrySource": "https://ivankyo.com/collections/projectors/products/vankyo-v700-neo-1080p-projector-with-google-tv-and-dolby-audio-full-hd",
+    "dimensionBasis": "projector enclosure"
   },
   {
     "id": "yaber-k3-pro",
@@ -9858,7 +10356,7 @@
     "model": "K3 Pro",
     "kind": "projector",
     "url": "https://www.yaber.com/products/k3-home-theater-projector",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "resolution": [
       1920,
       1080
@@ -9874,7 +10372,15 @@
       40,
       200
     ],
-    "notes": "Valeurs du K3 Pro dans la fiche commune K3 et K3 Pro."
+    "notes": "Valeurs du K3 Pro dans la fiche commune K3 et K3 Pro.",
+    "size": [
+      0.29,
+      0.154,
+      0.323
+    ],
+    "geometrySource": "https://www.yaber.com/fr/collections/yaber-projecteurs/products/yaber-projecteur-intelligent-k3",
+    "dimensionBasis": "projector enclosure and projector-only weight, separate subwoofer excluded",
+    "weight": 5.1
   },
   {
     "id": "yaber-k300s",
@@ -9882,7 +10388,7 @@
     "model": "K300S",
     "kind": "projector",
     "url": "https://www.yaber.com/products/k300s-ultra-short-throw-projector",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "resolution": [
       1920,
       1080
@@ -9902,7 +10408,14 @@
     "weight": 1.8,
     "displayTechnology": "DLP",
     "lightSource": "RGB laser",
-    "notes": "Le rapport de projection est donné avec une tolérance de ±2 %."
+    "notes": "Le rapport de projection est donné avec une tolérance de ±2 %.",
+    "size": [
+      0.29,
+      0.083,
+      0.223
+    ],
+    "geometrySource": "https://www.yaber.com/fr/products/yaber-k300s-projecteur-laser",
+    "dimensionBasis": "projector enclosure"
   },
   {
     "id": "roe-visual-bp2v2",
@@ -11811,14 +12324,36 @@
     "brand": "Panasonic",
     "model": "ET-D75LE95",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.437,
       0.437
     ],
     "throwRatio": 0.437,
     "throwModel": "ust",
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.154,
+      0.154,
+      0.4635
+    ],
+    "weight": 5.7,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/108210#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/108213",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D75LE95",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      },
+      {
+        "format": "Revit",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D75LE95",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/210705"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3leu100",
@@ -11826,7 +12361,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LEU100",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.447,
       0.447
@@ -11843,7 +12378,29 @@
       200,
       600
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.275,
+      0.154,
+      0.4287
+    ],
+    "weight": 8,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/189227#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/189229",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LEU100",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      },
+      {
+        "format": "Revit",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LEU100",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/210706"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3leu101",
@@ -11851,7 +12408,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LEU101",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.447,
       0.447
@@ -11868,7 +12425,15 @@
       200,
       600
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.275,
+      0.154,
+      0.4287
+    ],
+    "weight": 8,
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream?filter=ATTR_DAM_SYMFONY_PSD_ID=214033#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/214036"
   },
   {
     "id": "panasonic-et-d3lew50",
@@ -11876,7 +12441,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LEW50",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.838,
       0.838
@@ -11889,7 +12454,22 @@
       -0.66,
       0.66
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.16,
+      0.16,
+      0.347
+    ],
+    "weight": 7.1,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178256#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LEW50",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3lew200",
@@ -11897,7 +12477,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LEW200",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.779,
       1.03
@@ -11914,7 +12494,29 @@
       200,
       600
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.25,
+      0.193,
+      0.495
+    ],
+    "weight": 9,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/189247#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/189250",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LEW200",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      },
+      {
+        "format": "Revit",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LEW200",
+        "url": "https://bizpartner.panasonic.net/public/ppr/file_view/210706"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3lew201",
@@ -11922,7 +12524,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LEW201",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.779,
       1.03
@@ -11939,7 +12541,15 @@
       200,
       600
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.25,
+      0.193,
+      0.495
+    ],
+    "weight": 9,
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream?filter=ATTR_DAM_SYMFONY_PSD_ID=214037#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/214040"
   },
   {
     "id": "panasonic-et-d3lew300",
@@ -11947,7 +12557,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LEW300",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.924,
       1.12
@@ -11960,7 +12570,14 @@
       -0.52,
       0.52
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.183,
+      0.17,
+      0.411
+    ],
+    "weight": 8,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/212139#page=1"
   },
   {
     "id": "panasonic-et-d3lew60",
@@ -11968,7 +12585,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LEW60",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       1.11,
       1.32
@@ -11981,7 +12598,22 @@
       -0.52,
       0.52
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.16,
+      0.16,
+      0.357
+    ],
+    "weight": 8.7,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178262#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LEW60",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le6",
@@ -11989,7 +12621,7 @@
     "brand": "Panasonic",
     "model": "ET-D75LE6",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       1.11,
       1.32
@@ -12002,7 +12634,22 @@
       -0.52,
       0.52
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.16,
+      0.16,
+      0.3565
+    ],
+    "weight": 8.7,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6929#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D75LE6",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3lew600",
@@ -12010,7 +12657,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LEW600",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       1.12,
       1.55
@@ -12023,7 +12670,24 @@
       -0.52,
       0.52
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "notesEn": "The metric weight is from the lens sheet. The imperial conversion in that sheet differs.",
+    "notes": " Masse métrique retenue. La conversion en livres de la fiche diffère.",
+    "size": [
+      0.18,
+      0.168,
+      0.376
+    ],
+    "weight": 7.6,
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream/173259#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LEW600",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3lew10",
@@ -12031,7 +12695,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LEW10",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       1.52,
       2.07
@@ -12044,7 +12708,22 @@
       -0.66,
       0.66
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.154,
+      0.154,
+      0.354
+    ],
+    "weight": 6.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/172486#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LEW10",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le10",
@@ -12052,7 +12731,7 @@
     "brand": "Panasonic",
     "model": "ET-D75LE10",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       1.56,
       2.01
@@ -12065,7 +12744,22 @@
       -0.66,
       0.66
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.15,
+      0.15,
+      0.269
+    ],
+    "weight": 6.1,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6930#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D75LE10",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3les20",
@@ -12073,7 +12767,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LES20",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       2,
       2.9
@@ -12086,7 +12780,22 @@
       -0.66,
       0.66
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.154,
+      0.154,
+      0.265
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178244#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LES20",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3les250",
@@ -12094,7 +12803,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LES250",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       2,
       2.9
@@ -12107,7 +12816,14 @@
       -0.66,
       0.66
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.177,
+      0.154,
+      0.27
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream/181375#page=1"
   },
   {
     "id": "panasonic-et-d75le20",
@@ -12115,7 +12831,7 @@
     "brand": "Panasonic",
     "model": "ET-D75LE20",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       2,
       2.9
@@ -12128,7 +12844,22 @@
       -0.66,
       0.66
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.134,
+      0.134,
+      0.265
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6927#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D75LE20",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3let30",
@@ -12136,7 +12867,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LET30",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       2.88,
       5.61
@@ -12149,7 +12880,23 @@
       -0.66,
       0.66
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.154,
+      0.154,
+      0.322
+    ],
+    "weight": 5.8,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/181711#page=1",
+    "dimensionBasis": "Excluding protrusions",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LET30",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le30",
@@ -12157,7 +12904,7 @@
     "brand": "Panasonic",
     "model": "ET-D75LE30",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       2.89,
       5.61
@@ -12170,7 +12917,22 @@
       -0.66,
       0.66
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.134,
+      0.134,
+      0.265
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6928#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D75LE30",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3let40",
@@ -12178,7 +12940,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LET40",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       5.54,
       8.9
@@ -12191,7 +12953,23 @@
       -0.66,
       0.66
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.154,
+      0.154,
+      0.279
+    ],
+    "weight": 5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/183412#page=1",
+    "dimensionBasis": "Excluding protrusions",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LET40",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le40",
@@ -12199,7 +12977,7 @@
     "brand": "Panasonic",
     "model": "ET-D75LE40",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       5.55,
       8.86
@@ -12212,7 +12990,22 @@
       -0.66,
       0.66
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.13,
+      0.13,
+      0.268
+    ],
+    "weight": 5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6925#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D75LE40",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3let80",
@@ -12220,7 +13013,7 @@
     "brand": "Panasonic",
     "model": "ET-D3LET80",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       8.83,
       16.6
@@ -12237,7 +13030,22 @@
       70,
       600
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.154,
+      0.154,
+      0.404
+    ],
+    "weight": 8.5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178250#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D3LET80",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le8",
@@ -12245,7 +13053,7 @@
     "brand": "Panasonic",
     "model": "ET-D75LE8",
     "url": "https://docs.connect.panasonic.com/projector/products/rq25k/options/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       8.83,
       16.6
@@ -12262,7 +13070,22 @@
       70,
       600
     ],
-    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+    "source": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/",
+    "size": [
+      0.15,
+      0.15,
+      0.404
+    ],
+    "weight": 8.5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6926#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ25K + ET-D75LE8",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184304"
+      }
+    ]
   },
   {
     "id": "barco-tldplus-0-37-1",
@@ -12270,7 +13093,7 @@
     "brand": "Barco",
     "model": "TLD+ 90° 0.42:1 · R9801661 · WQ / 4K UDX et UDM",
     "url": "https://www.barco.com/en/support/spare-parts/r9801661",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.42,
       0.42
@@ -12284,7 +13107,8 @@
       90,
       0
     ],
-    "notes": "Rapport effectif pour WQ / 4K UDX et UDM. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé. Le tableau Barco mentionne cet objectif fixe pour la 4K et son avertissement général ne cite que les zooms. Vérifier la révision avant montage."
+    "notes": "Rapport effectif pour WQ / 4K UDX et UDM. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé. Le tableau Barco mentionne cet objectif fixe pour la 4K et son avertissement général ne cite que les zooms. Vérifier la révision avant montage.",
+    "geometrySource": "https://www.barco.com/en/support/docs/tde8555"
   },
   {
     "id": "barco-tldplus-0-65-0-85-1",
@@ -12292,7 +13116,7 @@
     "brand": "Barco",
     "model": "TLD+ 90° 0.71–0.93:1 · R9862001 · WQ / 4K UDX et UDM",
     "url": "https://www.barco.com/en/support/spare-parts/r9862001",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.71,
       0.93
@@ -12306,7 +13130,8 @@
       90,
       0
     ],
-    "notes": "Rapport effectif pour WQ / 4K UDX et UDM. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé."
+    "notes": "Rapport effectif pour WQ / 4K UDX et UDM. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé.",
+    "geometrySource": "https://www.barco.com/en/support/docs/TDE8878"
   },
   {
     "id": "barco-tldplus-0-8-1-16-1",
@@ -12699,7 +13524,7 @@
     "brand": "Epson",
     "model": "ELPLX02S",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.35,
       0.35
@@ -12714,7 +13539,16 @@
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12",
     "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
-    "shiftMode": "motorized"
+    "shiftMode": "motorized",
+    "size": [
+      0.38,
+      0.21,
+      0.34
+    ],
+    "weight": 5,
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/713d4d21958df4776e5ba4d010b7e0f3cc57b3ed/original?assetDescr=ELPLX02S_UST-Lens-Specification-Sheet-CPD-61038.pdf#page=2",
+    "cadUrl": "https://dl.epson.jp/support/manual/data/elp/setup/pu22xx_lx02s_outline.zip",
+    "cadScope": "assembly"
   },
   {
     "id": "epson-elplx02ws",
@@ -12722,7 +13556,7 @@
     "brand": "Epson",
     "model": "ELPLX02WS",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.35,
       0.35
@@ -12737,7 +13571,14 @@
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12",
     "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
-    "shiftMode": "motorized"
+    "shiftMode": "motorized",
+    "size": [
+      0.38,
+      0.21,
+      0.34
+    ],
+    "weight": 5,
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/8651f77253961e4cf4eb863f98db0f9934f1b930/original?assetDescr=ELPLX02WS_UST-Lens-Specification-Sheet-CPD-61039.pdf#page=2"
   },
   {
     "id": "epson-elplx02",
@@ -12745,7 +13586,7 @@
     "brand": "Epson",
     "model": "ELPLX02",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.35,
       0.35
@@ -12760,7 +13601,14 @@
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12",
     "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
-    "shiftMode": "motorized"
+    "shiftMode": "motorized",
+    "size": [
+      0.38,
+      0.21,
+      0.34
+    ],
+    "weight": 5,
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/ac04e4e3f3ffa951796aab8b36170c5741426acd/original?assetDescr=Epson+EB-L1000+Series.pdf#page=14"
   },
   {
     "id": "epson-elplx02w",
@@ -12768,7 +13616,7 @@
     "brand": "Epson",
     "model": "ELPLX02W",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.35,
       0.35
@@ -12783,7 +13631,9 @@
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12",
     "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
-    "shiftMode": "motorized"
+    "shiftMode": "motorized",
+    "weight": 5,
+    "mountSource": "https://download3.ebz.epson.net/dsc/f/03/00/14/88/76/f17378154261e35b777f3e2fd72d59629d22d72e/Specifications_EBL1755U_JA_Rev05.pdf#page=8"
   },
   {
     "id": "epson-elplu03",
@@ -12791,7 +13641,7 @@
     "brand": "Epson",
     "model": "ELPLU03",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.48,
       0.57
@@ -12810,7 +13660,15 @@
     "diagonalRange": [
       80,
       1000
-    ]
+    ],
+    "size": [
+      0.15,
+      0.15,
+      0.24
+    ],
+    "weight": 1.8,
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/ac04e4e3f3ffa951796aab8b36170c5741426acd/original?assetDescr=Epson+EB-L1000+Series.pdf#page=14",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplu03s",
@@ -12818,7 +13676,7 @@
     "brand": "Epson",
     "model": "ELPLU03S",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.48,
       0.57
@@ -12837,7 +13695,15 @@
     "diagonalRange": [
       80,
       1000
-    ]
+    ],
+    "size": [
+      0.15,
+      0.15,
+      0.24
+    ],
+    "weight": 2.3,
+    "geometrySource": "https://pdf.projectorpoint.co.uk/pub/media/pp_products/projectors/epson/epson_lens-data1.pdf#page=2",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplu04",
@@ -12845,7 +13711,7 @@
     "brand": "Epson",
     "model": "ELPLU04",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.64,
       0.77
@@ -12864,7 +13730,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.15,
+      0.15,
+      0.267
+    ],
+    "weight": 3.1,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplw05",
@@ -12872,7 +13746,7 @@
     "brand": "Epson",
     "model": "ELPLW05",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.77,
       1.07
@@ -12891,7 +13765,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.135,
+      0.135,
+      0.2005
+    ],
+    "weight": 1.45,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
+    "lensDiameter": 0.135
   },
   {
     "id": "epson-elplw08",
@@ -12899,7 +13781,7 @@
     "brand": "Epson",
     "model": "ELPLW08",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       0.86,
       1.21
@@ -12918,7 +13800,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.14,
+      0.14,
+      0.2635
+    ],
+    "weight": 3.05,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.14
   },
   {
     "id": "epson-elplw06",
@@ -12926,7 +13816,7 @@
     "brand": "Epson",
     "model": "ELPLW06",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=34",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       1.19,
       1.62
@@ -12945,7 +13835,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.1298,
+      0.1298,
+      0.236
+    ],
+    "weight": 2.95,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
+    "lensDiameter": 0.1298
   },
   {
     "id": "epson-elplm08",
@@ -12953,7 +13851,7 @@
     "brand": "Epson",
     "model": "ELPLM08",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       1.06,
       1.69
@@ -12972,7 +13870,15 @@
     "diagonalRange": [
       80,
       1000
-    ]
+    ],
+    "size": [
+      0.115,
+      0.115,
+      0.191
+    ],
+    "weight": 1.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.115
   },
   {
     "id": "epson-elplm15",
@@ -12980,7 +13886,7 @@
     "brand": "Epson",
     "model": "ELPLM15",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       1.57,
       2.56
@@ -12995,7 +13901,15 @@
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12",
     "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
-    "shiftMode": "motorized"
+    "shiftMode": "motorized",
+    "size": [
+      0.1112,
+      0.1112,
+      0.202
+    ],
+    "weight": 1.9,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.1112
   },
   {
     "id": "epson-elplm09",
@@ -13003,7 +13917,7 @@
     "brand": "Epson",
     "model": "ELPLM09",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       1.57,
       2.56
@@ -13018,7 +13932,9 @@
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12",
     "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
-    "shiftMode": "motorized"
+    "shiftMode": "motorized",
+    "weight": 1.9,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=8"
   },
   {
     "id": "epson-elplm10",
@@ -13026,7 +13942,7 @@
     "brand": "Epson",
     "model": "ELPLM10",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       2.42,
       3.71
@@ -13041,7 +13957,15 @@
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12",
     "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
-    "shiftMode": "motorized"
+    "shiftMode": "motorized",
+    "size": [
+      0.104,
+      0.104,
+      0.243
+    ],
+    "weight": 2.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   },
   {
     "id": "epson-elplm11",
@@ -13049,7 +13973,7 @@
     "brand": "Epson",
     "model": "ELPLM11",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       3.54,
       5.41
@@ -13064,7 +13988,15 @@
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12",
     "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
-    "shiftMode": "motorized"
+    "shiftMode": "motorized",
+    "size": [
+      0.104,
+      0.104,
+      0.245
+    ],
+    "weight": 2.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   },
   {
     "id": "epson-elpll08",
@@ -13072,7 +14004,7 @@
     "brand": "Epson",
     "model": "ELPLL08",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=35",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRange": [
       5.27,
       7.41
@@ -13087,7 +14019,15 @@
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=12",
     "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
-    "shiftMode": "motorized"
+    "shiftMode": "motorized",
+    "size": [
+      0.104,
+      0.104,
+      0.247
+    ],
+    "weight": 2.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   },
   {
     "id": "epson-elplm08-pu10",
@@ -13095,7 +14035,7 @@
     "brand": "Epson",
     "model": "ELPLM08",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13112,7 +14052,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.115,
+      0.115,
+      0.191
+    ],
+    "weight": 1.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.115
   },
   {
     "id": "epson-elplx01-pu10",
@@ -13120,7 +14068,7 @@
     "brand": "Epson",
     "model": "ELPLX01",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13137,7 +14085,14 @@
       0.17
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.215,
+      0.164,
+      0.321
+    ],
+    "weight": 3.5,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7"
   },
   {
     "id": "epson-elplx01s-pu10",
@@ -13145,7 +14100,7 @@
     "brand": "Epson",
     "model": "ELPLX01S",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13162,7 +14117,16 @@
       0.17
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.222,
+      0.164,
+      0.321
+    ],
+    "weight": 3.5,
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/b057146fb206eb31ce8dd9f49a2ff0a9aae5717e/original?assetDescr=ELPLX01S_UST-Lens-Specification-Sheet-CPD-61036.pdf#page=2",
+    "cadUrl": "https://dl.epson.jp/support/manual/data/elp/setup/pu100x_lx01s_outline.zip",
+    "cadScope": "assembly"
   },
   {
     "id": "epson-elplx01w-pu10",
@@ -13170,7 +14134,7 @@
     "brand": "Epson",
     "model": "ELPLX01W",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13187,7 +14151,14 @@
       0.17
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.215,
+      0.164,
+      0.321
+    ],
+    "weight": 3.5,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7"
   },
   {
     "id": "epson-elplx01ws-pu10",
@@ -13195,7 +14166,7 @@
     "brand": "Epson",
     "model": "ELPLX01WS",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13212,7 +14183,14 @@
       0.17
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.222,
+      0.164,
+      0.321
+    ],
+    "weight": 3.5,
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/a440458ae6bc94d7b839a5ec539b83b27ebc9e14/original?assetDescr=ELPLX01WS_UST-Lens-Specification-Sheet-CPD-61037.pdf#page=2"
   },
   {
     "id": "epson-elplu02-pu10",
@@ -13220,7 +14198,7 @@
     "brand": "Epson",
     "model": "ELPLU02",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13237,7 +14215,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.15,
+      0.15,
+      0.267
+    ],
+    "weight": 3,
+    "geometrySource": "https://www.ceconet.ch/data/dokumente/00001643/Deutsch/Support/Anleitung/Betriebsanleitung_ELPLU02_D.pdf#page=1",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplu04-pu10",
@@ -13245,7 +14231,7 @@
     "brand": "Epson",
     "model": "ELPLU04",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13262,7 +14248,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.15,
+      0.15,
+      0.267
+    ],
+    "weight": 3.1,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplu03-pu10",
@@ -13270,7 +14264,7 @@
     "brand": "Epson",
     "model": "ELPLU03",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13287,7 +14281,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.15,
+      0.15,
+      0.24
+    ],
+    "weight": 1.8,
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/ac04e4e3f3ffa951796aab8b36170c5741426acd/original?assetDescr=Epson+EB-L1000+Series.pdf#page=14",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplu03s-pu10",
@@ -13295,7 +14297,7 @@
     "brand": "Epson",
     "model": "ELPLU03S",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13312,7 +14314,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.15,
+      0.15,
+      0.24
+    ],
+    "weight": 2.3,
+    "geometrySource": "https://pdf.projectorpoint.co.uk/pub/media/pp_products/projectors/epson/epson_lens-data1.pdf#page=2",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplw04-pu10",
@@ -13320,7 +14330,7 @@
     "brand": "Epson",
     "model": "ELPLW04",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13337,7 +14347,9 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 2.86,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=8"
   },
   {
     "id": "epson-elplw06-pu10",
@@ -13345,7 +14357,7 @@
     "brand": "Epson",
     "model": "ELPLW06",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13362,7 +14374,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.1298,
+      0.1298,
+      0.236
+    ],
+    "weight": 2.95,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
+    "lensDiameter": 0.1298
   },
   {
     "id": "epson-elplw05-pu10",
@@ -13370,7 +14390,7 @@
     "brand": "Epson",
     "model": "ELPLW05",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13387,7 +14407,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.135,
+      0.135,
+      0.2005
+    ],
+    "weight": 1.45,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
+    "lensDiameter": 0.135
   },
   {
     "id": "epson-elplw08-pu10",
@@ -13395,7 +14423,7 @@
     "brand": "Epson",
     "model": "ELPLW08",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13412,7 +14440,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.14,
+      0.14,
+      0.2635
+    ],
+    "weight": 3.05,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.14
   },
   {
     "id": "epson-elplm06-pu10",
@@ -13420,7 +14456,7 @@
     "brand": "Epson",
     "model": "ELPLM06",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13437,7 +14473,9 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 2.6,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=8"
   },
   {
     "id": "epson-elplm10-pu10",
@@ -13445,7 +14483,7 @@
     "brand": "Epson",
     "model": "ELPLM10",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13462,7 +14500,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.104,
+      0.104,
+      0.243
+    ],
+    "weight": 2.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   },
   {
     "id": "epson-elplm07-pu10",
@@ -13470,7 +14516,7 @@
     "brand": "Epson",
     "model": "ELPLM07",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13487,7 +14533,9 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 2.2,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=8"
   },
   {
     "id": "epson-elplm11-pu10",
@@ -13495,7 +14543,7 @@
     "brand": "Epson",
     "model": "ELPLM11",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13512,7 +14560,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.104,
+      0.104,
+      0.245
+    ],
+    "weight": 2.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   },
   {
     "id": "epson-elplm09-pu10",
@@ -13520,7 +14576,7 @@
     "brand": "Epson",
     "model": "ELPLM09",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13537,7 +14593,9 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 1.9,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=8"
   },
   {
     "id": "epson-elplm15-pu10",
@@ -13545,7 +14603,7 @@
     "brand": "Epson",
     "model": "ELPLM15",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13562,7 +14620,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.1112,
+      0.1112,
+      0.202
+    ],
+    "weight": 1.9,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.1112
   },
   {
     "id": "epson-elpls04-pu10",
@@ -13570,7 +14636,7 @@
     "brand": "Epson",
     "model": "ELPLS04",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13587,7 +14653,9 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 1.82,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=9"
   },
   {
     "id": "epson-elpll07-pu10",
@@ -13595,7 +14663,7 @@
     "brand": "Epson",
     "model": "ELPLL07",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13612,7 +14680,9 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 2.2,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=9"
   },
   {
     "id": "epson-elpll08-pu10",
@@ -13620,7 +14690,7 @@
     "brand": "Epson",
     "model": "ELPLL08",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13637,7 +14707,15 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.104,
+      0.104,
+      0.247
+    ],
+    "weight": 2.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   },
   {
     "id": "epson-elplr04-pu10",
@@ -13645,7 +14723,7 @@
     "brand": "Epson",
     "model": "ELPLR04",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=32",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU10"
     ],
@@ -13662,7 +14740,9 @@
       0.67
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=75",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 1.95,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=9"
   },
   {
     "id": "epson-elplm15-pq",
@@ -13670,7 +14750,7 @@
     "brand": "Epson",
     "model": "ELPLM15",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -13691,7 +14771,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.1112,
+      0.1112,
+      0.202
+    ],
+    "weight": 1.9,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.1112
   },
   {
     "id": "epson-elplm09-pq",
@@ -13699,7 +14787,7 @@
     "brand": "Epson",
     "model": "ELPLM09",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -13720,7 +14808,9 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "weight": 1.9,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=8"
   },
   {
     "id": "epson-elplx02-pq",
@@ -13728,7 +14818,7 @@
     "brand": "Epson",
     "model": "ELPLX02",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -13749,7 +14839,14 @@
     "diagonalRange": [
       100,
       1000
-    ]
+    ],
+    "size": [
+      0.38,
+      0.21,
+      0.34
+    ],
+    "weight": 5,
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/ac04e4e3f3ffa951796aab8b36170c5741426acd/original?assetDescr=Epson+EB-L1000+Series.pdf#page=14"
   },
   {
     "id": "epson-elplx02s-pq",
@@ -13757,7 +14854,7 @@
     "brand": "Epson",
     "model": "ELPLX02S",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -13778,7 +14875,16 @@
     "diagonalRange": [
       100,
       1000
-    ]
+    ],
+    "size": [
+      0.38,
+      0.21,
+      0.34
+    ],
+    "weight": 5,
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/713d4d21958df4776e5ba4d010b7e0f3cc57b3ed/original?assetDescr=ELPLX02S_UST-Lens-Specification-Sheet-CPD-61038.pdf#page=2",
+    "cadUrl": "https://dl.epson.jp/support/manual/data/elp/setup/pq22xx_lx02s_outline.zip",
+    "cadScope": "assembly"
   },
   {
     "id": "epson-elplx02w-pq",
@@ -13786,7 +14892,7 @@
     "brand": "Epson",
     "model": "ELPLX02W",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -13807,7 +14913,9 @@
     "diagonalRange": [
       100,
       1000
-    ]
+    ],
+    "weight": 5,
+    "mountSource": "https://download3.ebz.epson.net/dsc/f/03/00/14/88/76/f17378154261e35b777f3e2fd72d59629d22d72e/Specifications_EBL1755U_JA_Rev05.pdf#page=8"
   },
   {
     "id": "epson-elplx02ws-pq",
@@ -13815,7 +14923,7 @@
     "brand": "Epson",
     "model": "ELPLX02WS",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -13836,7 +14944,14 @@
     "diagonalRange": [
       100,
       1000
-    ]
+    ],
+    "size": [
+      0.38,
+      0.21,
+      0.34
+    ],
+    "weight": 5,
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/8651f77253961e4cf4eb863f98db0f9934f1b930/original?assetDescr=ELPLX02WS_UST-Lens-Specification-Sheet-CPD-61039.pdf#page=2"
   },
   {
     "id": "epson-elplu03-pq",
@@ -13844,7 +14959,7 @@
     "brand": "Epson",
     "model": "ELPLU03",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -13865,7 +14980,15 @@
     "diagonalRange": [
       80,
       1000
-    ]
+    ],
+    "size": [
+      0.15,
+      0.15,
+      0.24
+    ],
+    "weight": 1.8,
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/ac04e4e3f3ffa951796aab8b36170c5741426acd/original?assetDescr=Epson+EB-L1000+Series.pdf#page=14",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplu03s-pq",
@@ -13873,7 +14996,7 @@
     "brand": "Epson",
     "model": "ELPLU03S",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -13894,7 +15017,15 @@
     "diagonalRange": [
       80,
       1000
-    ]
+    ],
+    "size": [
+      0.15,
+      0.15,
+      0.24
+    ],
+    "weight": 2.3,
+    "geometrySource": "https://pdf.projectorpoint.co.uk/pub/media/pp_products/projectors/epson/epson_lens-data1.pdf#page=2",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplu04-pq",
@@ -13902,7 +15033,7 @@
     "brand": "Epson",
     "model": "ELPLU04",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -13923,7 +15054,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.15,
+      0.15,
+      0.267
+    ],
+    "weight": 3.1,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplw05-pq",
@@ -13931,7 +15070,7 @@
     "brand": "Epson",
     "model": "ELPLW05",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -13952,7 +15091,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.135,
+      0.135,
+      0.2005
+    ],
+    "weight": 1.45,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
+    "lensDiameter": 0.135
   },
   {
     "id": "epson-elplw08-pq",
@@ -13960,7 +15107,7 @@
     "brand": "Epson",
     "model": "ELPLW08",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -13981,7 +15128,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.14,
+      0.14,
+      0.2635
+    ],
+    "weight": 3.05,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.14
   },
   {
     "id": "epson-elplw06-pq",
@@ -13989,7 +15144,7 @@
     "brand": "Epson",
     "model": "ELPLW06",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -14010,7 +15165,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.1298,
+      0.1298,
+      0.236
+    ],
+    "weight": 2.95,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
+    "lensDiameter": 0.1298
   },
   {
     "id": "epson-elplm08-pq",
@@ -14018,7 +15181,7 @@
     "brand": "Epson",
     "model": "ELPLM08",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -14039,7 +15202,15 @@
     "diagonalRange": [
       80,
       1000
-    ]
+    ],
+    "size": [
+      0.115,
+      0.115,
+      0.191
+    ],
+    "weight": 1.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.115
   },
   {
     "id": "epson-elplm10-pq",
@@ -14047,7 +15218,7 @@
     "brand": "Epson",
     "model": "ELPLM10",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -14068,7 +15239,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.104,
+      0.104,
+      0.243
+    ],
+    "weight": 2.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   },
   {
     "id": "epson-elplm11-pq",
@@ -14076,7 +15255,7 @@
     "brand": "Epson",
     "model": "ELPLM11",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -14097,7 +15276,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.104,
+      0.104,
+      0.245
+    ],
+    "weight": 2.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   },
   {
     "id": "epson-elpll08-pq",
@@ -14105,7 +15292,7 @@
     "brand": "Epson",
     "model": "ELPLL08",
     "url": "https://files.support.epson.com/docid/cpd6/cpd64101.pdf#page=365",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PQ"
     ],
@@ -14126,7 +15313,15 @@
     "diagonalRange": [
       60,
       1000
-    ]
+    ],
+    "size": [
+      0.104,
+      0.104,
+      0.247
+    ],
+    "weight": 2.2,
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   },
   {
     "id": "epson-elplu02-pu20",
@@ -14134,7 +15329,7 @@
     "brand": "Epson",
     "model": "ELPLU02",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=27",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU20"
     ],
@@ -14151,7 +15346,15 @@
       0.6
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=74",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "size": [
+      0.15,
+      0.15,
+      0.267
+    ],
+    "weight": 3,
+    "geometrySource": "https://www.ceconet.ch/data/dokumente/00001643/Deutsch/Support/Anleitung/Betriebsanleitung_ELPLU02_D.pdf#page=1",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplw04-pu20",
@@ -14159,7 +15362,7 @@
     "brand": "Epson",
     "model": "ELPLW04",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=27",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU20"
     ],
@@ -14176,7 +15379,9 @@
       0.6
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=74",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 2.86,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=8"
   },
   {
     "id": "epson-elplm06-pu20",
@@ -14184,7 +15389,7 @@
     "brand": "Epson",
     "model": "ELPLM06",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=27",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU20"
     ],
@@ -14201,7 +15406,9 @@
       0.6
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=74",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 2.6,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=8"
   },
   {
     "id": "epson-elplm07-pu20",
@@ -14209,7 +15416,7 @@
     "brand": "Epson",
     "model": "ELPLM07",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=27",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU20"
     ],
@@ -14226,7 +15433,9 @@
       0.6
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=74",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 2.2,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=8"
   },
   {
     "id": "epson-elpls04-pu20",
@@ -14234,7 +15443,7 @@
     "brand": "Epson",
     "model": "ELPLS04",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=27",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU20"
     ],
@@ -14251,7 +15460,9 @@
       0.6
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=74",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 1.82,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=9"
   },
   {
     "id": "epson-elpll07-pu20",
@@ -14259,7 +15470,7 @@
     "brand": "Epson",
     "model": "ELPLL07",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=27",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU20"
     ],
@@ -14276,7 +15487,9 @@
       0.6
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=74",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 2.2,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=9"
   },
   {
     "id": "epson-elplr04-pu20",
@@ -14284,7 +15497,7 @@
     "brand": "Epson",
     "model": "ELPLR04",
     "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=27",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "variants": [
       "PU20"
     ],
@@ -14301,7 +15514,9 @@
       0.6
     ],
     "source": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=74",
-    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale."
+    "notes": "Limites indépendantes par axe. Le décentrement maximal horizontal réduit la course verticale.",
+    "weight": 1.95,
+    "mountSource": "https://files.support.epson.com/pdf/specs/specifications_ebpu2010series_en_r106.pdf#page=9"
   },
   {
     "id": "benq-ls1sda",
@@ -14309,7 +15524,7 @@
     "brand": "BenQ",
     "model": "LS1SDA",
     "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=12",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 1.735,
     "throwRange": [
       1.54,
@@ -14318,7 +15533,8 @@
     "throwModel": "normal",
     "variants": [
       "LU9800"
-    ]
+    ],
+    "mountSource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=19"
   },
   {
     "id": "benq-ls1st4",
@@ -14326,7 +15542,7 @@
     "brand": "BenQ",
     "model": "LS1ST4",
     "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=12",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 0.38,
     "throwRange": [
       0.38,
@@ -14335,7 +15551,8 @@
     "throwModel": "ust",
     "variants": [
       "LU9800"
-    ]
+    ],
+    "mountSource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=20"
   },
   {
     "id": "benq-ls1st3a",
@@ -14343,7 +15560,7 @@
     "brand": "BenQ",
     "model": "LS1ST3A",
     "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=12",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 0.935,
     "throwRange": [
       0.77,
@@ -14352,7 +15569,8 @@
     "throwModel": "normal",
     "variants": [
       "LU9800"
-    ]
+    ],
+    "mountSource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=19"
   },
   {
     "id": "benq-ls1st2a",
@@ -14360,7 +15578,7 @@
     "brand": "BenQ",
     "model": "LS1ST2A",
     "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=12",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 1.2,
     "throwRange": [
       1.1,
@@ -14369,7 +15587,8 @@
     "throwModel": "normal",
     "variants": [
       "LU9800"
-    ]
+    ],
+    "mountSource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=20"
   },
   {
     "id": "benq-ls1st1a",
@@ -14377,7 +15596,7 @@
     "brand": "BenQ",
     "model": "LS1ST1A",
     "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=12",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 1.425,
     "throwRange": [
       1.25,
@@ -14386,7 +15605,8 @@
     "throwModel": "normal",
     "variants": [
       "LU9800"
-    ]
+    ],
+    "mountSource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=19"
   },
   {
     "id": "benq-ls1lt1",
@@ -14394,7 +15614,7 @@
     "brand": "BenQ",
     "model": "LS1LT1",
     "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=12",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 2.945,
     "throwRange": [
       2.22,
@@ -14403,7 +15623,8 @@
     "throwModel": "normal",
     "variants": [
       "LU9800"
-    ]
+    ],
+    "mountSource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=19"
   },
   {
     "id": "benq-ls1lt2",
@@ -14411,7 +15632,7 @@
     "brand": "BenQ",
     "model": "LS1LT2",
     "url": "https://www.benq.com/content/dam/newb2b/en-ap/campaign/brochure-download/pdf-file/2024-benq-laser-projector-brochure-s-web.pdf#page=12",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 4.48,
     "throwRange": [
       3.58,
@@ -14420,7 +15641,8 @@
     "throwModel": "normal",
     "variants": [
       "LU9800"
-    ]
+    ],
+    "mountSource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf#page=19"
   },
   {
     "id": "appotronics-f-pro-1-23-1-97",
@@ -14782,7 +16004,7 @@
     "model": "ET-D3LES250 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 2.04,
     "throwRange": [
       1.67,
@@ -14794,7 +16016,22 @@
       -0.55,
       0.55
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.177,
+      0.154,
+      0.27
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream/181375#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D3LES250",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le95-096",
@@ -14803,7 +16040,7 @@
     "model": "ET-D75LE95 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-12/PT-RQ45KG_spec_en_2.pdf#page=21",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 0.364,
     "throwRange": [
       0.364,
@@ -14820,7 +16057,35 @@
       0.73
     ],
     "throwModel": "ust",
-    "notes": "Décalage vertical de +68 à +78 % du cadre, position standard à +73 %. Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Décalage vertical de +68 à +78 % du cadre, position standard à +73 %. Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.154,
+      0.154,
+      0.4635
+    ],
+    "weight": 5.7,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/108210#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/108213",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D75LE95",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      },
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D75LE95",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      },
+      {
+        "format": "Revit",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D75LE95",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/176730"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3leu100-096",
@@ -14829,7 +16094,7 @@
     "model": "ET-D3LEU100 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 0.37,
     "throwRange": [
       0.37,
@@ -14842,7 +16107,29 @@
       0.55
     ],
     "throwModel": "ust",
-    "notes": "Plage horizontale asymétrique. Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Plage horizontale asymétrique. Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.275,
+      0.154,
+      0.4287
+    ],
+    "weight": 8,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/189227#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/189229",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LEU100",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      },
+      {
+        "format": "Revit",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LEU100",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/176732"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3leu101-096",
@@ -14851,7 +16138,7 @@
     "model": "ET-D3LEU101 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 0.37,
     "throwRange": [
       0.37,
@@ -14864,7 +16151,29 @@
       0.55
     ],
     "throwModel": "ust",
-    "notes": "Plage horizontale asymétrique. Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Plage horizontale asymétrique. Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.275,
+      0.154,
+      0.4287
+    ],
+    "weight": 8,
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream?filter=ATTR_DAM_SYMFONY_PSD_ID=214033#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/214036",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D3LEU101",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      },
+      {
+        "format": "Revit",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LEU101",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/176732"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3lew50-096",
@@ -14873,7 +16182,7 @@
     "model": "ET-D3LEW50 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 0.694,
     "throwRange": [
       0.694,
@@ -14885,7 +16194,28 @@
       0,
       0
     ],
-    "notes": "Décentrement désactivé. Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Décentrement désactivé. Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.16,
+      0.16,
+      0.347
+    ],
+    "weight": 7.1,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178256#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LEW50",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      },
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D3LEW50",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3lew200-096",
@@ -14894,7 +16224,7 @@
     "model": "ET-D3LEW200 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 0.7475,
     "throwRange": [
       0.645,
@@ -14906,7 +16236,29 @@
       -0.48,
       0.48
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.25,
+      0.193,
+      0.495
+    ],
+    "weight": 9,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/189247#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/189250",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LEW200",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      },
+      {
+        "format": "Revit",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LEW200",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/176732"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3lew201-096",
@@ -14915,7 +16267,7 @@
     "model": "ET-D3LEW201 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 0.7475,
     "throwRange": [
       0.645,
@@ -14927,7 +16279,29 @@
       -0.48,
       0.48
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.25,
+      0.193,
+      0.495
+    ],
+    "weight": 9,
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream?filter=ATTR_DAM_SYMFONY_PSD_ID=214037#page=1",
+    "cadUrl": "https://bizpartner.panasonic.net/public/ppr/file_view/214040",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D3LEW201",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      },
+      {
+        "format": "Revit",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LEW201",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/176732"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3lew300-096",
@@ -14936,7 +16310,7 @@
     "model": "ET-D3LEW300 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 0.8515,
     "throwRange": [
       0.77,
@@ -14948,7 +16322,22 @@
       -0.44,
       0.44
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.183,
+      0.17,
+      0.411
+    ],
+    "weight": 8,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/212139#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D3LEW300",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3lew60-096",
@@ -14957,7 +16346,7 @@
     "model": "ET-D3LEW60 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 1.012,
     "throwRange": [
       0.924,
@@ -14969,7 +16358,22 @@
       -0.44,
       0.44
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.16,
+      0.16,
+      0.357
+    ],
+    "weight": 8.7,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178262#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LEW60",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le6-096",
@@ -14991,7 +16395,22 @@
       0.44
     ],
     "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
-    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis.",
+    "size": [
+      0.16,
+      0.16,
+      0.3565
+    ],
+    "weight": 8.7,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6929#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D75LE6",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3lew600-096",
@@ -15000,7 +16419,7 @@
     "model": "ET-D3LEW600 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 1.102,
     "throwRange": [
       0.924,
@@ -15012,7 +16431,23 @@
       -0.44,
       0.44
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables. Masse métrique retenue. La conversion en livres de la fiche diffère.",
+    "notesEn": "The metric weight is from the lens sheet. The imperial conversion in that sheet differs.",
+    "size": [
+      0.18,
+      0.168,
+      0.376
+    ],
+    "weight": 7.6,
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream/173259#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D3LEW600",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3lew10-096",
@@ -15034,7 +16469,28 @@
       0.55
     ],
     "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
-    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis.",
+    "size": [
+      0.154,
+      0.154,
+      0.354
+    ],
+    "weight": 6.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/172486#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LEW10",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      },
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D3LEW10",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le10-096",
@@ -15056,7 +16512,22 @@
       0.55
     ],
     "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
-    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis.",
+    "size": [
+      0.15,
+      0.15,
+      0.269
+    ],
+    "weight": 6.1,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6930#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D75LE10",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3les20-096",
@@ -15078,7 +16549,28 @@
       0.55
     ],
     "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
-    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis.",
+    "size": [
+      0.154,
+      0.154,
+      0.265
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178244#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LES20",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      },
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D3LES20",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le20-096",
@@ -15100,7 +16592,22 @@
       0.55
     ],
     "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
-    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis.",
+    "size": [
+      0.134,
+      0.134,
+      0.265
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6927#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D75LE20",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3let30-096",
@@ -15122,7 +16629,29 @@
       0.55
     ],
     "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
-    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis.",
+    "size": [
+      0.154,
+      0.154,
+      0.322
+    ],
+    "weight": 5.8,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/181711#page=1",
+    "dimensionBasis": "Excluding protrusions",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LET30",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      },
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D3LET30",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le30-096",
@@ -15144,7 +16673,22 @@
       0.55
     ],
     "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
-    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis.",
+    "size": [
+      0.134,
+      0.134,
+      0.265
+    ],
+    "weight": 5.2,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6928#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D75LE30",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3let40-096",
@@ -15166,7 +16710,29 @@
       0.55
     ],
     "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
-    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis.",
+    "size": [
+      0.154,
+      0.154,
+      0.279
+    ],
+    "weight": 5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/183412#page=1",
+    "dimensionBasis": "Excluding protrusions",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LET40",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      },
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D3LET40",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le40-096",
@@ -15188,7 +16754,22 @@
       0.55
     ],
     "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
-    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis.",
+    "size": [
+      0.13,
+      0.13,
+      0.268
+    ],
+    "weight": 5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6925#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D75LE40",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d3let80-096",
@@ -15197,7 +16778,7 @@
     "model": "ET-D3LET80 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 10.57,
     "throwRange": [
       7.34,
@@ -15209,7 +16790,28 @@
       -0.55,
       0.55
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.154,
+      0.154,
+      0.404
+    ],
+    "weight": 8.5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/178250#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D3LET80",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      },
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ45K + ET-D3LET80",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184302"
+      }
+    ]
   },
   {
     "id": "panasonic-et-d75le8-096",
@@ -15218,7 +16820,7 @@
     "model": "ET-D75LE8 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 10.57,
     "throwRange": [
       7.34,
@@ -15230,14 +16832,29 @@
       -0.55,
       0.55
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.15,
+      0.15,
+      0.404
+    ],
+    "weight": 8.5,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/6926#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-RQ35K2 + ET-D75LE8",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184303"
+      }
+    ]
   },
   {
     "id": "panasonic-et-c1s600",
     "kind": "lens",
     "brand": "Panasonic",
     "model": "ET-C1S600",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://docs.connect.panasonic.com/projector/products/req15/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
     "throwRatio": 1.73,
@@ -15255,14 +16872,29 @@
       70,
       1000
     ],
-    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.135,
+      0.148,
+      0.205
+    ],
+    "weight": 1.7,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/212085#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-REQ15 / REZ15 + ET-C1S600",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      }
+    ]
   },
   {
     "id": "panasonic-et-c1u090",
     "kind": "lens",
     "brand": "Panasonic",
     "model": "ET-C1U090",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://docs.connect.panasonic.com/projector/products/req15/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
     "throwRatio": 0.308,
@@ -15277,14 +16909,22 @@
       0.5
     ],
     "throwModel": "ust",
-    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.339,
+      0.139,
+      0.256
+    ],
+    "weight": 5.1,
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream/188205#page=1",
+    "cadUrl": "https://pim-api.connect.panasonic.com/mediaStream/188203"
   },
   {
     "id": "panasonic-et-c1u100",
     "kind": "lens",
     "brand": "Panasonic",
     "model": "ET-C1U100",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://docs.connect.panasonic.com/projector/products/req15/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
     "throwRatio": 0.319,
@@ -15299,7 +16939,22 @@
       0.5
     ],
     "throwModel": "ust",
-    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.13,
+      0.139,
+      0.477
+    ],
+    "weight": 4.7,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/212768#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-REQ15 / REZ15 + ET-C1U100",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      }
+    ]
   },
   {
     "id": "panasonic-et-c1u200",
@@ -15331,14 +16986,28 @@
       0.359
     ],
     "weight": 2.2,
-    "notes": "Séries PT-REQ15 et PT-REZ15 en 16/10. En pose au sol, la limite basse de +78 % sert de référence et le réglage vertical disponible atteint +10 % supplémentaires."
+    "notes": "Séries PT-REQ15 et PT-REZ15 en 16/10. En pose au sol, la limite basse de +78 % sert de référence et le réglage vertical disponible atteint +10 % supplémentaires.",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-REQ15 / REZ15 + ET-C1U200",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      },
+      {
+        "format": "Revit",
+        "scope": "assembly",
+        "label": "PT-REQ15 + ET-C1U200",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/176900"
+      }
+    ]
   },
   {
     "id": "panasonic-et-c1w300",
     "kind": "lens",
     "brand": "Panasonic",
     "model": "ET-C1W300",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://docs.connect.panasonic.com/projector/products/req15/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
     "throwRatio": 0.62,
@@ -15352,14 +17021,29 @@
       -0.5,
       0.5
     ],
-    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.154,
+      0.155,
+      0.245
+    ],
+    "weight": 2.6,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/212084#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-REQ15 / REZ15 + ET-C1W300",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      }
+    ]
   },
   {
     "id": "panasonic-et-c1w400",
     "kind": "lens",
     "brand": "Panasonic",
     "model": "ET-C1W400",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://docs.connect.panasonic.com/projector/products/req15/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
     "throwRatio": 0.815,
@@ -15373,14 +17057,29 @@
       -0.6,
       0.6
     ],
-    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.154,
+      0.155,
+      0.239
+    ],
+    "weight": 2.4,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/212416#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-REQ15 / REZ15 + ET-C1W400",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      }
+    ]
   },
   {
     "id": "panasonic-et-c1w500",
     "kind": "lens",
     "brand": "Panasonic",
     "model": "ET-C1W500",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://docs.connect.panasonic.com/projector/products/req15/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
     "throwRatio": 1.165,
@@ -15394,14 +17093,29 @@
       -0.6,
       0.6
     ],
-    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.154,
+      0.155,
+      0.234
+    ],
+    "weight": 2.4,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/212418#page=1",
+    "modelFiles": [
+      {
+        "format": "STEP",
+        "scope": "assembly",
+        "label": "PT-REQ15 / REZ15 + ET-C1W500",
+        "url": "https://pim-api.connect.panasonic.com/mediaStream/184306"
+      }
+    ]
   },
   {
     "id": "panasonic-et-c1t700",
     "kind": "lens",
     "brand": "Panasonic",
     "model": "ET-C1T700",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://docs.connect.panasonic.com/projector/products/req15/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
     "throwRatio": 2.725,
@@ -15415,14 +17129,21 @@
       -0.6,
       0.6
     ],
-    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.135,
+      0.148,
+      0.253
+    ],
+    "weight": 2.4,
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/212414#page=1"
   },
   {
     "id": "panasonic-et-c1t800",
     "kind": "lens",
     "brand": "Panasonic",
     "model": "ET-C1T800",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://docs.connect.panasonic.com/projector/products/req15/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
     "throwRatio": 4.95,
@@ -15436,14 +17157,21 @@
       -0.6,
       0.6
     ],
-    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.135,
+      0.148,
+      0.254
+    ],
+    "weight": 2.4,
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream/172882#page=1"
   },
   {
     "id": "panasonic-et-c1t900",
     "kind": "lens",
     "brand": "Panasonic",
     "model": "ET-C1T900",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://docs.connect.panasonic.com/projector/products/req15/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/req15/spec/",
     "throwRatio": 8.8,
@@ -15457,7 +17185,14 @@
       -0.6,
       0.6
     ],
-    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Rapport 16/10 des séries PT-REQ15 et PT-REZ15. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "size": [
+      0.135,
+      0.148,
+      0.259
+    ],
+    "weight": 2.65,
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream/189484#page=1"
   },
   {
     "id": "projectiondesign-en23-1080-wuxga",
@@ -19005,7 +20740,7 @@
     "kind": "lens",
     "brand": "Barco",
     "model": "TLD+ 90° 0.39:1 · R9801661 · WUXGA / 4K QDX",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www.barco.com/en/support/spare-parts/r9801661",
     "throwRatio": 0.39,
     "throwRange": [
@@ -19020,14 +20755,15 @@
       90,
       0
     ],
-    "notes": "Rapport effectif pour WUXGA / 4K QDX. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé."
+    "notes": "Rapport effectif pour WUXGA / 4K QDX. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé.",
+    "geometrySource": "https://www.barco.com/en/support/docs/tde8555"
   },
   {
     "id": "barco-tldplus-r9862001-wu",
     "kind": "lens",
     "brand": "Barco",
     "model": "TLD+ 90° 0.67–0.88:1 · R9862001 · WUXGA / 4K QDX",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www.barco.com/en/support/spare-parts/r9862001",
     "throwRatio": 0.775,
     "throwRange": [
@@ -19042,7 +20778,8 @@
       90,
       0
     ],
-    "notes": "Rapport effectif pour WUXGA / 4K QDX. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé."
+    "notes": "Rapport effectif pour WUXGA / 4K QDX. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé.",
+    "geometrySource": "https://www.barco.com/en/support/docs/TDE8878"
   },
   {
     "id": "barco-tldplus-r9801414-wu",
@@ -19168,7 +20905,7 @@
     "kind": "lens",
     "brand": "Barco",
     "model": "TLD+ 90° 0.47:1 · R9801661 · UXGA UDX",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www.barco.com/en/support/spare-parts/r9801661",
     "throwRatio": 0.47,
     "throwRange": [
@@ -19183,14 +20920,15 @@
       90,
       0
     ],
-    "notes": "Rapport effectif pour UXGA UDX. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé."
+    "notes": "Rapport effectif pour UXGA UDX. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé.",
+    "geometrySource": "https://www.barco.com/en/support/docs/tde8555"
   },
   {
     "id": "barco-tldplus-r9862001-ux",
     "kind": "lens",
     "brand": "Barco",
     "model": "TLD+ 90° 0.8–1.05:1 · R9862001 · UXGA UDX",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www.barco.com/en/support/spare-parts/r9862001",
     "throwRatio": 0.925,
     "throwRange": [
@@ -19205,7 +20943,8 @@
       90,
       0
     ],
-    "notes": "Rapport effectif pour UXGA UDX. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé."
+    "notes": "Rapport effectif pour UXGA UDX. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé.",
+    "geometrySource": "https://www.barco.com/en/support/docs/TDE8878"
   },
   {
     "id": "barco-tldplus-r9801414-ux",
@@ -19331,7 +21070,7 @@
     "kind": "lens",
     "brand": "Barco",
     "model": "TLD+ 90° 0.36:1 · R9801661 · QDX N4K",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www.barco.com/en/support/spare-parts/r9801661",
     "throwRatio": 0.36,
     "throwRange": [
@@ -19346,14 +21085,15 @@
       90,
       0
     ],
-    "notes": "Rapport effectif pour QDX N4K. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé."
+    "notes": "Rapport effectif pour QDX N4K. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé.",
+    "geometrySource": "https://www.barco.com/en/support/docs/tde8555"
   },
   {
     "id": "barco-tldplus-r9862001-n4k",
     "kind": "lens",
     "brand": "Barco",
     "model": "TLD+ 90° 0.63–0.83:1 · R9862001 · QDX N4K",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www.barco.com/en/support/spare-parts/r9862001",
     "throwRatio": 0.73,
     "throwRange": [
@@ -19368,7 +21108,8 @@
       90,
       0
     ],
-    "notes": "Rapport effectif pour QDX N4K. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé."
+    "notes": "Rapport effectif pour QDX N4K. Sortie à gauche vue du dos en position de table. Orientation réglable par quarts de tour. Vérifier la course propre à cet objectif coudé.",
+    "geometrySource": "https://www.barco.com/en/support/docs/TDE8878"
   },
   {
     "id": "barco-tldplus-r9801414-n4k",
@@ -19661,7 +21402,15 @@
       1600,
       1200
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13652"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13652",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "UDX-U32",
+        "url": "https://www.bimobject.com/en/barco/product/udx-u32"
+      }
+    ]
   },
   {
     "id": "barco-udx-u40",
@@ -19729,7 +21478,15 @@
       1600,
       1200
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13652"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13652",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "UDX-U40",
+        "url": "https://www.bimobject.com/en/barco/product/udx-u40"
+      }
+    ]
   },
   {
     "id": "barco-udx-w28",
@@ -19903,7 +21660,15 @@
         "maxHz": 240
       }
     ],
-    "inputSource": "https://assets.barco.com/asset/b5a36438-902b-4590-a7be-6e78eedc4fc3/UDM-4K15-en-Spec-sheet.pdf#page=2"
+    "inputSource": "https://assets.barco.com/asset/b5a36438-902b-4590-a7be-6e78eedc4fc3/UDM-4K15-en-Spec-sheet.pdf#page=2",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "UDM-4K15",
+        "url": "https://www.bimobject.com/en/barco/product/udm-4k15"
+      }
+    ]
   },
   {
     "id": "barco-udm-4k30",
@@ -20077,7 +21842,15 @@
       1920,
       1200
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/tde13651"
+    "cadUrl": "https://www.barco.com/en/support/docs/tde13651",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "UDM-W15",
+        "url": "https://www.bimobject.com/en/barco/product/udm-w15"
+      }
+    ]
   },
   {
     "id": "barco-udm-w19",
@@ -20398,7 +22171,15 @@
       240
     ],
     "notes": "Flux ANSI et puissance maximale sous 230 V. Les courses indiquées sont celles que recommande le manuel pour le châssis. Vérifier la course combinée selon l’objectif et le zoom.",
-    "cadUrl": "https://www.barco.com/en/support/docs/TDE13435"
+    "cadUrl": "https://www.barco.com/en/support/docs/TDE13435",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "QDX-4K35",
+        "url": "https://www.bimobject.com/en/barco/product/qdx-4k35"
+      }
+    ]
   },
   {
     "id": "barco-qdx-4k45",
@@ -20457,7 +22238,15 @@
       240
     ],
     "notes": "Flux ANSI et puissance maximale sous 230 V. Les courses indiquées sont celles que recommande le manuel pour le châssis. Vérifier la course combinée selon l’objectif et le zoom.",
-    "cadUrl": "https://www.barco.com/en/support/docs/TDE13435"
+    "cadUrl": "https://www.barco.com/en/support/docs/TDE13435",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "QDX-4K45",
+        "url": "https://www.bimobject.com/en/barco/product/qdx-4k45"
+      }
+    ]
   },
   {
     "id": "barco-qdx-n4k25",
@@ -20583,7 +22372,15 @@
       4096,
       2176
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/TDE13435"
+    "cadUrl": "https://www.barco.com/en/support/docs/TDE13435",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "QDX-N4K35",
+        "url": "https://www.bimobject.com/en/barco/product/qdx-n4k35"
+      }
+    ]
   },
   {
     "id": "barco-qdx-n4k45",
@@ -20646,7 +22443,15 @@
       4096,
       2176
     ],
-    "cadUrl": "https://www.barco.com/en/support/docs/TDE13435"
+    "cadUrl": "https://www.barco.com/en/support/docs/TDE13435",
+    "modelFiles": [
+      {
+        "format": "BIMobject",
+        "scope": "productModel",
+        "label": "QDX-N4K45",
+        "url": "https://www.bimobject.com/en/barco/product/qdx-n4k45"
+      }
+    ]
   },
   {
     "id": "barco-qdx-n4k25-rgb",
@@ -26573,6 +28378,14 @@
     "throwRange": [
       1.45,
       2.17
+    ],
+    "modelFiles": [
+      {
+        "format": "Revit",
+        "scope": "productModel",
+        "label": "Sapphire 4K40-RGBH",
+        "url": "https://www.christiedigital.com/globalassets/resources/public/revit/sapphire-4k40-rgbh-revit-file.zip"
+      }
     ]
   },
   {
@@ -29507,7 +31320,7 @@
       "XQ",
       "V12H004M0J"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 1.9,
@@ -29525,7 +31338,10 @@
       -0.64,
       0.64
     ],
-    "opticalZoom": 1.6
+    "opticalZoom": 1.6,
+    "cadUrl": "https://dl.epson.jp/support/manual/data/elp/setup/ebxq2030b-outline.zip",
+    "mountSource": "https://dl.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=15",
+    "cadScope": "assembly"
   },
   {
     "id": "epson-elplx04h-xq",
@@ -29536,7 +31352,7 @@
       "XQ",
       "V12H004X04"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 4.3,
@@ -29562,7 +31378,9 @@
     ],
     "geometrySource": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=18",
     "cadUrl": "https://dl.epson.jp/support/manual/data/elp/setup/ebxq2030-elplx04h.zip",
-    "notes": "The drawing shows the lens pointing 90° upwards with the projector on its feet. Check the optical origin and orientation before placement."
+    "notes": "The drawing shows the lens pointing 90° upwards with the projector on its feet. Check the optical origin and orientation before placement.",
+    "mountSource": "https://dl.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=18",
+    "cadScope": "assembly"
   },
   {
     "id": "epson-elplu06h-xq",
@@ -29573,7 +31391,7 @@
       "XQ",
       "V12H004U08"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 4.1,
@@ -29591,7 +31409,8 @@
       -0.64,
       0.64
     ],
-    "opticalZoom": 1.3
+    "opticalZoom": 1.3,
+    "mountSource": "https://dl.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=17"
   },
   {
     "id": "epson-elplu07h-xq",
@@ -29602,7 +31421,7 @@
       "XQ",
       "V12H004U09"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 3.22,
@@ -29620,7 +31439,8 @@
       -0.64,
       0.64
     ],
-    "opticalZoom": 1.35
+    "opticalZoom": 1.35,
+    "mountSource": "https://dl.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=5"
   },
   {
     "id": "epson-elplu04h-xq",
@@ -29631,7 +31451,7 @@
       "XQ",
       "V12H004U07"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 3.3,
@@ -29649,7 +31469,8 @@
       -0.64,
       0.64
     ],
-    "opticalZoom": 1.4
+    "opticalZoom": 1.4,
+    "mountSource": "https://dl.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=5"
   },
   {
     "id": "epson-elplw08h-xq",
@@ -29660,7 +31481,7 @@
       "XQ",
       "V12H004W0A"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 3.05,
@@ -29678,7 +31499,8 @@
       -0.64,
       0.64
     ],
-    "opticalZoom": 1.4
+    "opticalZoom": 1.4,
+    "mountSource": "https://dl.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=5"
   },
   {
     "id": "epson-elplw06h-xq",
@@ -29689,7 +31511,7 @@
       "XQ",
       "V12H004W09"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 2.95,
@@ -29707,7 +31529,8 @@
       -0.64,
       0.64
     ],
-    "opticalZoom": 1.4
+    "opticalZoom": 1.4,
+    "mountSource": "https://dl.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=5"
   },
   {
     "id": "epson-elplm10h-xq",
@@ -29718,7 +31541,7 @@
       "XQ",
       "V12H004M0G"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 2.2,
@@ -29736,7 +31559,8 @@
       -0.64,
       0.64
     ],
-    "opticalZoom": 1.5
+    "opticalZoom": 1.5,
+    "mountSource": "https://dl.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=5"
   },
   {
     "id": "epson-elplm11h-xq",
@@ -29747,7 +31571,7 @@
       "XQ",
       "V12H004M0H"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 2.2,
@@ -29765,7 +31589,8 @@
       -0.64,
       0.64
     ],
-    "opticalZoom": 1.5
+    "opticalZoom": 1.5,
+    "mountSource": "https://dl.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=5"
   },
   {
     "id": "epson-elpll08-xq",
@@ -29776,7 +31601,7 @@
       "XQ",
       "V12H004L08"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 2.2,
@@ -29794,7 +31619,14 @@
       -0.64,
       0.64
     ],
-    "opticalZoom": 1.4
+    "opticalZoom": 1.4,
+    "size": [
+      0.104,
+      0.104,
+      0.247
+    ],
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   },
   {
     "id": "epson-elpll11h-xq",
@@ -29805,7 +31637,7 @@
       "XQ",
       "V12H004L0B"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 3.5,
@@ -29823,7 +31655,8 @@
       -0.64,
       0.64
     ],
-    "opticalZoom": 1.6
+    "opticalZoom": 1.6,
+    "mountSource": "https://dl.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=5"
   },
   {
     "id": "epson-elplx02s-xq",
@@ -29834,7 +31667,7 @@
       "XQ",
       "V12H004X0B"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 5,
@@ -29852,7 +31685,13 @@
       -0.05,
       0.25
     ],
-    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 79% and output at 20,000 lm."
+    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 79% and output at 20,000 lm.",
+    "size": [
+      0.38,
+      0.21,
+      0.34
+    ],
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/713d4d21958df4776e5ba4d010b7e0f3cc57b3ed/original?assetDescr=ELPLX02S_UST-Lens-Specification-Sheet-CPD-61038.pdf#page=2"
   },
   {
     "id": "epson-elplx02ws-xq",
@@ -29862,7 +31701,7 @@
     "variants": [
       "XQ"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 5,
@@ -29880,7 +31719,13 @@
       -0.05,
       0.25
     ],
-    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 79% and output at 20,000 lm."
+    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 79% and output at 20,000 lm.",
+    "size": [
+      0.38,
+      0.21,
+      0.34
+    ],
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/8651f77253961e4cf4eb863f98db0f9934f1b930/original?assetDescr=ELPLX02WS_UST-Lens-Specification-Sheet-CPD-61039.pdf#page=2"
   },
   {
     "id": "epson-elplx02-xq",
@@ -29890,7 +31735,7 @@
     "variants": [
       "XQ"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 5,
@@ -29908,7 +31753,13 @@
       -0.05,
       0.25
     ],
-    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 79% and output at 20,000 lm."
+    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 79% and output at 20,000 lm.",
+    "size": [
+      0.38,
+      0.21,
+      0.34
+    ],
+    "geometrySource": "https://mediaserver.goepson.com/ImConvServlet/imconv/ac04e4e3f3ffa951796aab8b36170c5741426acd/original?assetDescr=Epson+EB-L1000+Series.pdf#page=14"
   },
   {
     "id": "epson-elplx02w-xq",
@@ -29918,7 +31769,7 @@
     "variants": [
       "XQ"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 5,
@@ -29936,7 +31787,8 @@
       -0.05,
       0.25
     ],
-    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 79% and output at 20,000 lm."
+    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 79% and output at 20,000 lm.",
+    "mountSource": "https://download3.ebz.epson.net/dsc/f/03/00/14/88/76/f17378154261e35b777f3e2fd72d59629d22d72e/Specifications_EBL1755U_JA_Rev05.pdf#page=8"
   },
   {
     "id": "epson-elplu03s-xq",
@@ -29946,7 +31798,7 @@
     "variants": [
       "XQ"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=24",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=9",
     "weight": 2.3,
@@ -29965,7 +31817,14 @@
       0.25
     ],
     "opticalZoom": 1.2,
-    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 78% and output at 20,000 lm."
+    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 78% and output at 20,000 lm.",
+    "size": [
+      0.15,
+      0.15,
+      0.24
+    ],
+    "geometrySource": "https://pdf.projectorpoint.co.uk/pub/media/pp_products/projectors/epson/epson_lens-data1.pdf#page=2",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplu04-xq",
@@ -29975,7 +31834,7 @@
     "variants": [
       "XQ"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=24",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 3.1,
@@ -29994,7 +31853,14 @@
       0.64
     ],
     "opticalZoom": 1.2,
-    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 70% and output at 20,000 lm."
+    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 70% and output at 20,000 lm.",
+    "size": [
+      0.15,
+      0.15,
+      0.267
+    ],
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
+    "lensDiameter": 0.15
   },
   {
     "id": "epson-elplw08-xq",
@@ -30004,7 +31870,7 @@
     "variants": [
       "XQ"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 3.05,
@@ -30023,7 +31889,14 @@
       0.64
     ],
     "opticalZoom": 1.4,
-    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 72% and output at 20,000 lm."
+    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 72% and output at 20,000 lm.",
+    "size": [
+      0.14,
+      0.14,
+      0.2635
+    ],
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.14
   },
   {
     "id": "epson-elplw06-xq",
@@ -30033,7 +31906,7 @@
     "variants": [
       "XQ"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 2.95,
@@ -30052,7 +31925,14 @@
       0.64
     ],
     "opticalZoom": 1.4,
-    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 70% and output at 20,000 lm."
+    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 70% and output at 20,000 lm.",
+    "size": [
+      0.1298,
+      0.1298,
+      0.236
+    ],
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=7",
+    "lensDiameter": 0.1298
   },
   {
     "id": "epson-elplm15-xq",
@@ -30062,7 +31942,7 @@
     "variants": [
       "XQ"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 1.9,
@@ -30081,7 +31961,14 @@
       0.64
     ],
     "opticalZoom": 1.6,
-    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 67% and output at 20,000 lm."
+    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 67% and output at 20,000 lm.",
+    "size": [
+      0.1112,
+      0.1112,
+      0.202
+    ],
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.1112
   },
   {
     "id": "epson-elplm10-xq",
@@ -30091,7 +31978,7 @@
     "variants": [
       "XQ"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 2.2,
@@ -30110,7 +31997,14 @@
       0.64
     ],
     "opticalZoom": 1.5,
-    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 67% and output at 20,000 lm."
+    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 67% and output at 20,000 lm.",
+    "size": [
+      0.104,
+      0.104,
+      0.243
+    ],
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   },
   {
     "id": "epson-elplm11-xq",
@@ -30120,7 +32014,7 @@
     "variants": [
       "XQ"
     ],
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=23",
     "source": "https://www2.epson.jp/support/manual/data/elp/setup/specifications-ebxq2030b-ja-rev01.pdf#page=8",
     "weight": 2.2,
@@ -30139,6 +32033,13 @@
       0.64
     ],
     "opticalZoom": 1.5,
-    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 70% and output at 20,000 lm."
+    "notes": "On the EB-XQ2030B at 200–240 V, the brightness setting is capped at 70% and output at 20,000 lm.",
+    "size": [
+      0.104,
+      0.104,
+      0.245
+    ],
+    "geometrySource": "https://download.epson.com.sg/product_brochures/projector/ETH/TH/EB-L1060UNL_1070UNL_1495UNL__L1505UHNL_L1515SNL_L1715SNL_L1755UNL_EN_compressed.pdf#page=8",
+    "lensDiameter": 0.104
   }
 ]

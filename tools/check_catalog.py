@@ -52,9 +52,22 @@ def shift_edge(data, limits):
 
 
 def shape_fields(row, need):
-    for field in ("geometrySource", "cadUrl"):
+    for field in ("geometrySource", "cadUrl", "mountSource"):
         if field in row:
             need(source_url(row[field]), f"invalid {field}")
+    if "lensDiameter" in row:
+        need(row.get("kind")=="lens" and positive(row["lensDiameter"]) and vector(row.get("size"),3)
+             and row["size"][:2]==[row["lensDiameter"]]*2,"inconsistent detached lens diameter")
+    if "cadScope" in row:
+        need(row["cadScope"]=="assembly" and source_url(row.get("cadUrl")), "invalid CAD scope")
+    if "modelFiles" in row:
+        files=row["modelFiles"]
+        valid=(isinstance(files,list) and bool(files) and all(
+            isinstance(f,dict) and set(f)=={"url","format","label","scope"}
+            and source_url(f["url"]) and text(f["label"]) and len(f["label"])<=100
+            and f["format"] in ("STEP","Revit","BIMobject")
+            and f["scope"] in ("productModel","series","assembly") for f in files))
+        need(valid and len({f["url"] for f in files})==len(files),"invalid external model reference")
     if "shiftAtLimit" in row or "shiftSource" in row:
         need(shift_edge(row, row.get("shiftRange")), "invalid vertical travel or missing source")
     if "shiftConvention" in row:
