@@ -95,6 +95,7 @@ async function show(){
 }
 function language(){
   document.documentElement.lang=lang
+  $('manual').href='./docs.html?lang='+lang+'#market'
   document.title=t('market')+' · Open AV Library'
 
   $('language').textContent=lang==='fr'?'EN':'FR'

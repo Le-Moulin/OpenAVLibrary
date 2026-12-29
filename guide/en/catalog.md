@@ -1,0 +1,32 @@
+# Equipment catalogue
+
+Use the [catalogue](./index.html#catalog) to identify an exact product variant, shortlist compatible equipment, and open the drawings and specifications behind each record.
+
+## Find a reference {#search}
+
+1. Press `/` to focus the search field. Enter `Epson PU2213B` to find the chassis, or `ELPLU03S` for the lens. Search ignores case, accents, hyphens and underscores in model IDs. All search terms must match.
+2. Select a family and, on desktop, a brand to narrow the results. Typing into an empty search with no brand selected first searches **All** families. Select a family again to restrict the search.
+3. Use **With dimensions** and **CAD link** in the desktop sidebar when you need dated geometry or a manufacturer file. Clear both filters when looking for an optic or another item with sparse physical data.
+4. Open the model name. Use the **Source** link in the row for a quick look at the reference, or open **Sources** on the record to find the dimension drawing, optical data, and compatibility documentation where available.
+
+Use **Highest light output** in Projectors to rank chassis ratings. For more rows, select **Show more equipment**. Share the record URL to keep the exact variant, such as [Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b).
+
+## Read the record {#record}
+
+| Field | How to use it |
+| --- | --- |
+| Model, notes and power | Confirm the suffix, supply and documented operating mode. Similar commercial names can have distinct records. |
+| Sources and checked date | Open the cited drawing or specification for the chosen variant. The date records when the source was checked. |
+| Dimensions and construction | Read the dimension basis and mass before adding an optic, cage, connector clearance or other allowance. |
+| Optics and compatible projectors | Follow a linked pair to the relevant record. Look for its specific flux and shift data in the calculator. |
+| Em dash or **Not recorded** | The value is unknown. A missing compatibility link means the catalogue has no documented match. |
+
+## From a chassis to a working shortlist {#shortlist}
+
+1. Open [EB-PU2213B](./index.html#detail/epson-eb-pu2213b). The chassis rating is 13,000 lm. Under **Lenses for this projector**, find **ELPLU03S**, which shows a documented pair output of 11,300 lm.
+2. Open that lens and select **Use in the calculator**. Pick EB-PU2213B in the compatible projector list. With a 15.40 m width at 7.70 m throw, compare throw, focus and shift against the [worked example](#calculator/epson-example).
+3. Back on the projector record, open the accessory links. Compare the [Epson ELPMB59 frame](./index.html#detail/epson-elpmb59) with the [Tempest Cyclone 55.200.L outdoor enclosure](./index.html#detail/tempest-cyclone-55-200-l). Read the matching source and notes for the exact lens, installed orientation and configuration. See [frames and enclosures](#models/accessories) for what to take into the drawing.
+
+## Take the data with you {#export}
+
+The catalogue sidebar’s **JSON** download contains the main hardware table. [Accessories](./data/accessories.json) and [optical charts](./data/optics.json) are separate files. The [release manifest](./data/manifest.json) records the release, counts and checksums. See [Data and formats](#data) for reuse by ID, and [Contributing](#contribute) to propose a correction backed by a public source.
