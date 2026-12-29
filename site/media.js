@@ -4,7 +4,7 @@ import {localPreferences,localString,mountLanguage} from './locale.mjs'
 import {demoImage,demoCorners} from './media-demo.mjs'
 import {guidedCorners} from './media-guide.mjs'
 import {words} from './media-text.mjs'
-import {dimensions,fullFrame,rectify,sidecar} from './media.mjs'
+import {dimensions,fullFrame,homography,rectify,sidecar} from './media.mjs'
 
 import {readPanel,panelPoints} from './photo-handoff.mjs'
 
@@ -76,18 +76,30 @@ function schedule(){
   cancelAnimationFrame(request)
   request=requestAnimationFrame(render)
 }
+function position(node,[x,y]){
+  node.style.left=x*100+'%'
+  node.style.top=y*100+'%'
+}
+function moveCorner(i,p){
+  if(proposal){
+    proposal[i]=p
+    drawProposal()
+  }else{
+    if(hintState==='noHint')showHint('')
+    corners[i]=p
+    updateCorners()
+  }
+  magnify(i)
+}
 function updateCorners(){
-  corners.forEach(([x,y],i)=>{
-    handles[i].style.left=x*100+'%'
-    handles[i].style.top=y*100+'%'
-  })
+  corners.forEach((p,i)=>position(handles[i],p))
   $('mask').setAttribute('d','M0 0H1V1H0Z M'+corners.join(' L')+'Z')
   $('outline').setAttribute('points',corners.join(' '))
   schedule()
 }
 // The inset samples original pixels even when the displayed photo is reduced.
 function magnify(i){
-  const [x,y]=corners[i],loupe=$('loupe')
+  const [x,y]=(proposal||corners)[i],loupe=$('loupe')
   const ctx=loupe.getContext('2d')
   loupe.hidden=false
   loupe.style.left=x>.5?'0':'auto'
@@ -112,50 +124,69 @@ for(let i=0;i<4;i++){
   handle.textContent=i+1
   $('frame').append(handle)
   handles.push(handle)
+  let dragTarget
   handle.onpointerdown=e=>{
     if(!e.isPrimary||e.button!==0)return
-    cancelHint()
+    dragTarget=proposal||corners
     handle.setPointerCapture(e.pointerId)
     magnify(i)
   }
   handle.onlostpointercapture=handle.onblur=()=>{$('loupe').hidden=true}
   handle.onpointermove=e=>{
-    if(!handle.hasPointerCapture(e.pointerId))return
-    corners[i]=coords(e,$('frame'))
-    updateCorners()
-    magnify(i)
+    if(!handle.hasPointerCapture(e.pointerId)||dragTarget!==(proposal||corners))return
+    moveCorner(i,coords(e,$('frame')))
   }
   handle.onkeydown=e=>{
     const delta={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key]
     if(!Array.isArray(delta))return
     e.preventDefault()
-    cancelHint()
-    const [x,y]=corners[i],step=e.shiftKey?10:1
-    corners[i]=[clamp(x+step*delta[0]/source.width),clamp(y+step*delta[1]/source.height)]
-    updateCorners()
-    magnify(i)
+    const [x,y]=(proposal||corners)[i],step=e.shiftKey?10:1
+    moveCorner(i,[clamp(x+step*delta[0]/source.width),clamp(y+step*delta[1]/source.height)])
   }
 }
-// Only the explicit Apply action commits a proposal to the editable crop.
-let hintState='',firstHint=null,proposal=null
+// The yellow draft has its own points. Only Apply changes the export.
+let hintState='',hints=[],proposal=null
+const markers=[1,2,3].map(n=>{
+  const mark=document.createElement('span')
+  mark.className='hintPoint'
+  mark.textContent=n
+  mark.hidden=true
+  $('frame').append(mark)
+  return mark
+})
 function showHint(key){
   hintState=key
-  const picking=key==='firstHint'||key==='lastHint'
+  const picking=['firstHint','lastHint','placeTwo','placeFour'].includes(key)
   $('frame').classList.toggle('picking',picking)
   $('frame').classList.toggle('proposing',!!proposal)
-  $('hintPoint').hidden=!firstHint||!picking
+  markers.forEach((mark,i)=>{
+    mark.hidden=!picking||!hints[i]
+    if(!mark.hidden)position(mark,hints[i])
+  })
   $('assist').hidden=picking||!!proposal
   $('fromHandles').hidden=key!=='firstHint'
   $('acceptHint').hidden=!proposal
+  $('acceptHint').disabled=key==='invalidHint'
   $('cancelHint').hidden=!picking&&!proposal
   $('hintStatus').textContent=key?t(key):''
+  $('resultTitle').textContent=t(proposal?'appliedResult':'result')
 }
 function cancelHint(message=''){
-  firstHint=proposal=null
+  hints=[]
+  proposal=null
+  $('loupe').hidden=true
   $('suggestion').removeAttribute('points')
+  corners.forEach((p,i)=>position(handles[i],p))
   showHint(message)
 }
-function propose(a,b){
+function drawProposal(){
+  proposal.forEach((p,i)=>position(handles[i],p))
+  $('suggestion').setAttribute('points',proposal.join(' '))
+  try{homography(proposal)}catch{return showHint('invalidHint')}
+  showHint('checkHint')
+}
+function propose(a,b,fromHandles=false){
+  if(b[0]<=a[0]||b[1]<=a[1])return cancelHint('noHint')
   const photo=$('photo'),mini=document.createElement('canvas')
   const scale=Math.min(1,480/Math.max(photo.width,photo.height))
   mini.width=Math.max(1,Math.round(photo.width*scale))
@@ -165,24 +196,36 @@ function propose(a,b){
     ctx.drawImage(photo,0,0,mini.width,mini.height)
     proposal=guidedCorners(ctx.getImageData(0,0,mini.width,mini.height),a,b)
   }catch{proposal=null}
-  if(!proposal)return cancelHint('noHint')
-  $('suggestion').setAttribute('points',proposal.join(' '))
-  showHint('checkHint')
+  if(proposal)return drawProposal()
+  if(fromHandles)return cancelHint('noHint')
+  // Keep the two taps, without inferring the remaining corners.
+  hints[2]=b
+  showHint('placeTwo')
 }
 $('assist').onclick=()=>showHint('firstHint')
-$('fromHandles').onclick=()=>propose(corners[0],corners[2])
+$('fromHandles').onclick=()=>{
+  propose(corners[0],corners[2],true)
+  if(proposal)handles[0].focus({preventScroll:true})
+}
 $('photo').onclick=e=>{
+  const p=coords(e,$('photo'))
   if(hintState==='firstHint'){
-    firstHint=coords(e,$('photo'))
-    $('hintPoint').style.left=firstHint[0]*100+'%'
-    $('hintPoint').style.top=firstHint[1]*100+'%'
+    hints[0]=p
     showHint('lastHint')
-  }else if(hintState==='lastHint')propose(firstHint,coords(e,$('photo')))
+  }else if(hintState==='lastHint'){
+    propose(hints[0],p)
+  }else if(hintState==='placeTwo'){
+    hints[1]=p
+    showHint('placeFour')
+  }else if(hintState==='placeFour'){
+    proposal=[...hints,p]
+    drawProposal()
+  }
 }
 $('cancelHint').onclick=()=>cancelHint()
 window.addEventListener('keydown',e=>{if(e.key==='Escape'&&hintState)cancelHint()})
 $('acceptHint').onclick=()=>{
-  if(!proposal)return
+  if(!proposal||hintState!=='checkHint')return
   corners=proposal
   cancelHint(zones.length?'checkAreas':'')
   updateCorners()
@@ -393,3 +436,4 @@ form.onsubmit=async e=>{
   }catch{$('message').textContent=t('saveError')}
 }
 translate()
+document.querySelector('.layout').hidden=false

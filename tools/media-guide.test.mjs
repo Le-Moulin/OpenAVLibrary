@@ -32,3 +32,26 @@ test('guidance abstains on missing edges, invalid hints and oversized inputs',()
   image.data.fill(255)
   assert.equal(guidedCorners(image,[.1,.25],[.9,.5]),null)
 })
+test('a long shallow seam is localized even between angular bins',()=>{
+  const image=scene()
+  const {data}=image
+  for(let y=0;y<height;y++)for(let x=0;x<width;x++){
+    const inside=x>=18&&x<382&&y>=61+.05*x&&y<130+.03*x
+    const gray=inside?82:96
+    data.fill(gray,4*(x+y*width),4*(x+y*width)+3)
+  }
+  const p=guidedCorners(image,[20/width,59/height],[380/width,144/height])
+  assert.ok(p)
+  for(const [i,[x,y]] of p.entries()){
+    const u=i===0||i===3?18:382,v=i<2?61+.05*u:130+.03*u
+    assert.ok(Math.hypot(x*width-u,y*height-v)<=3)
+  }
+})
+test('do not complete a face with a missing end of its left edge',()=>{
+  const image=scene()
+  // Cover the corner to the left of the clicked diagonal.
+  for(let y=100;y<height;y++)for(let x=0;x<91;x++){
+    image.data.fill(210,4*(x+y*width),4*(x+y*width)+3)
+  }
+  assert.equal(guidedCorners(image,[38/width,56/height],[356/width,109/height]),null)
+})
