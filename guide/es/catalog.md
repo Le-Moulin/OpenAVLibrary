@@ -1,0 +1,34 @@
+# Catálogo de equipos
+
+Usa el [catálogo](./index.html#catalog) para identificar una variante concreta, seleccionar equipos compatibles y acceder a los planos y especificaciones que respaldan cada ficha.
+
+## Encuentra una referencia {#search}
+
+1. Pulsa `/` para activar el campo de búsqueda. Introduce `Epson PU2213B` para encontrar el proyector o `ELPLU03S` para el objetivo. La búsqueda ignora mayúsculas, tildes, guiones y guiones bajos en los identificadores de modelo. Deben coincidir todos los términos.
+2. Selecciona una familia y, en un ordenador, una marca para acotar los resultados. Si empiezas a escribir con el campo vacío y sin marca seleccionada, la búsqueda abarca todas las familias (**Todo**). Vuelve a seleccionar una familia para limitarla.
+3. Usa **Con dimensiones** y **Enlace CAD** en la barra lateral de la versión de escritorio si necesitas medidas verificadas en una fecha registrada o un archivo del fabricante. Desactiva ambos filtros si buscas un objetivo u otro equipo con pocos datos físicos.
+4. Abre la ficha pulsando el nombre del modelo. El enlace **Fuente** de la fila permite consultar la referencia rápidamente. En **Fuentes**, dentro de la ficha, verás el plano acotado, los datos ópticos y la documentación sobre compatibilidad cuando estén disponibles.
+
+Usa **Mayor flujo luminoso** en Proyectores para ordenar los cuerpos por el flujo declarado. Pulsa **Mostrar más equipos** para ampliar la lista. Comparte la URL de la ficha para conservar la variante exacta, como [Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b).
+
+## Lee la ficha {#record}
+
+Si la fuente original no responde, abre la copia con fecha cuando esté disponible. En las fichas LED, **LED Wall Configurator ↓** descarga un panel. Guarda tu diseño antes de importar el archivo.
+
+| Campo | Cómo usarlo |
+| --- | --- |
+| Modelo, notas y potencia | Comprueba el sufijo, la alimentación y el modo de funcionamiento documentado. Puede haber fichas distintas para modelos con nombres comerciales parecidos. |
+| Fuentes y fecha de verificación | Abre el plano o la especificación de la variante seleccionada. La fecha indica cuándo se comprobó la fuente. |
+| Dimensiones y construcción | Revisa la referencia de las medidas y la masa antes de añadir un objetivo, una jaula u holgura para conectores u otros elementos. |
+| Objetivos y proyectores compatibles | Sigue el enlace de una combinación hasta la ficha correspondiente. Consulta en la calculadora su flujo y sus límites de desplazamiento específicos. |
+| Raya o **Sin datos** | El valor se desconoce. Si falta un enlace de compatibilidad, el catálogo carece de una combinación documentada. |
+
+## Selecciona una combinación a partir de un cuerpo {#shortlist}
+
+1. Abre [EB-PU2213B](./index.html#detail/epson-eb-pu2213b). El flujo nominal del cuerpo es de 13 000 lm. En **Ópticas para este proyector**, localiza el **ELPLU03S**, con un flujo documentado de 11 300 lm para la combinación.
+2. Abre la ficha del objetivo y elige **Usar en la calculadora**. Selecciona EB-PU2213B en la lista de proyectores compatibles. Con un ancho de 15,40 m a una distancia de 7,70 m, compara el tiro, el enfoque y el desplazamiento con el [ejemplo práctico](#calculator/epson-example).
+3. Vuelve a la ficha del proyector y abre los enlaces de accesorios. Compara el [bastidor Epson ELPMB59](./index.html#detail/epson-elpmb59) y la [carcasa para exteriores Tempest Cyclone 55.200.L](./index.html#detail/tempest-cyclone-55-200-l). Consulta las referencias y las notas para el objetivo, la orientación de montaje y la configuración concretos. En [Bastidores y carcasas](#models/accessories) se indica qué incorporar al plano.
+
+## Descarga los datos {#export}
+
+La descarga **JSON** de la barra lateral contiene la tabla principal de equipos. Los [accesorios](./data/accessories.json) y los [gráficos ópticos](./data/optics.json) tienen archivos separados. El [manifiesto de la versión](./data/manifest.json) registra la versión, el número de registros y las sumas de comprobación. Consulta [Datos y formatos](#data) para reutilizar los datos por identificador y [Contribuir](#contribute) para proponer correcciones con una fuente pública.

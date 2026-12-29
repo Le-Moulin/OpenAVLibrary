@@ -1,7 +1,10 @@
+import {ledWall} from './led-wall.mjs'
+import {snapshot} from './archives.mjs'
+let archiveIndex={}
 import {raster,outputs,outputTerms,projectedPixels} from './pixels.mjs'
-import {localPreferences,apiRoot} from './locale.mjs'
+import {localPreferences,apiRoot,languages,mountLanguage,withLanguage} from './locale.mjs'
 import { envelopeFor, mountEnvelope } from './envelope.mjs'
-import { t } from './i18n.js'
+import { equipmentTerm,t } from './i18n.js'
 import { evaluate, chartFor, solveZoom, pivotProjection } from './optics.mjs'
 import { paintCalc, paintShift } from './illustration.js'
 
@@ -11,8 +14,8 @@ const pages = ['catalog', 'detail', 'calculator', 'contribute']
 const state = { family: 'projector', brand: '', query: '', order: 'suggested', limit: 24 }
 const defaultCalc = { mode:'', by: 'body', body: '', lens: '', width: 6, distance: 12, x: 0, y: 0, efficiency: 100, lock: 'free', orientation: 'landscape' }
 const calc = { ...defaultCalc }
-const collators = { fr: new Intl.Collator('fr', { numeric: true }), en: new Intl.Collator('en', { numeric: true }) }
-const formatters = { fr: new Intl.NumberFormat('fr', { maximumFractionDigits: 3 }), en: new Intl.NumberFormat('en', { maximumFractionDigits: 3 }) }
+const collators = Object.fromEntries(languages.map(code=>[code,new Intl.Collator(code,{numeric:true})]))
+const formatters = Object.fromEntries(languages.map(code=>[code,new Intl.NumberFormat(code,{maximumFractionDigits:3})]))
 let {lang}=localPreferences()
 let rows = [], charts = {}, wording = {}, byId = new Map(), lensBodies = new Map(), stats = new Map()
 let brands = [], loadStatus = 'loading', draft
@@ -64,10 +67,11 @@ function pixelSpecs(item){
 const nameOf = (item) => item.brand + ' ' + item.model
 const labelFor = (id) => id === 'all' || familyList.includes(id) ? l(id) : id
 const marketHref = (row) => './market.html?lang=' + lang + (row ? '&id=' + encodeURIComponent(row.id) : '')
-const section = (value) => typeof value === 'string' ? value : vec(value, 'mm', 1000)
-const localized = (value) => lang === 'en' ? wording.en?.[value] ?? value : wording.fr?.[value] ?? value
+const term = (value) => equipmentTerm(value,lang)
+const section = (value) => typeof value === 'string' ? term(value) : vec(value, 'mm', 1000)
+const localized = (value) => wording[lang]?.[value] ?? (lang !== 'fr' ? wording.en?.[value] : undefined) ?? value
 const voltage = (value) => Array.isArray(value) ? range(value, 'V') : finite(value) ? unit(value, 'V') : value
-const nominalFlux = (flux, basis) => finite(flux) ? unit(flux, 'lm') + (basis ? ' ' + basis : '') : null
+const nominalFlux = (flux, basis) => finite(flux) ? unit(flux, 'lm') + (basis ? ' ' + term(basis) : '') : null
 
 function parseRoute() {
   const [page, slug] = location.hash.slice(1).split('?')[0].split('/')
@@ -78,11 +82,16 @@ function parseRoute() {
 
 function updateShell() {
   document.documentElement.lang = lang
-  $('#language').textContent = lang === 'fr' ? 'EN' : 'FR'
-  $('#language').setAttribute('aria-label', lang === 'fr' ? 'Read in English' : 'Lire en français')
-  $('#navigation').setAttribute('aria-label', lang === 'fr' ? 'Navigation principale' : 'Main navigation')
+  document.querySelector('meta[name=description]').content = l('siteDescription')
+  $('#navigation').setAttribute('aria-label', l('navigation'))
+  mountLanguage($('#language'),lang,(next,url)=>{
+    lang=next
+    history.replaceState(null,'',url)
+    updateShell()
+    render()
+  })
   $('#market-link').href = marketHref()
-  for(const a of document.querySelectorAll('a[href^="./api.html"]'))a.href='./api.html?lang='+lang
+  for(const a of document.querySelectorAll('a[data-localized-link]'))a.href=withLanguage(a.href,lang)
   for (const element of document.querySelectorAll('[data-text]')) element.textContent = l(element.dataset.text)
   for (const element of document.querySelectorAll('[data-placeholder]')) element.placeholder = l(element.dataset.placeholder)
   for (const element of document.querySelectorAll('[data-label]')) element.setAttribute('aria-label', l(element.dataset.label))
@@ -96,15 +105,17 @@ async function load() {
   loadStatus = 'loading'
   render()
   try {
-    const [responses, textData] = await Promise.all([
+    const [responses, textData, savedSources] = await Promise.all([
       Promise.all(['hardware', 'optics', 'accessories'].map((file) => fetch('./data/' + file + '.json'))),
-      fetch('./data/wording.json').then((r) => r.ok ? r.json() : {}).catch(() => ({}))
+      fetch('./data/wording.json').then((r) => r.ok ? r.json() : {}).catch(() => ({})),
+      fetch('./data/archives.json').then(r=>r.ok?r.json():{}).catch(()=>({}))
     ])
     if (responses.some((response) => !response.ok)) throw new Error('HTTP')
     const [hardware, optics, accessories] = await Promise.all(responses.map((response) => response.json()))
     if (!Array.isArray(hardware) || !optics || typeof optics !== 'object') throw new Error('Format')
     rows = hardware.concat(accessories).filter((x) => x?.id && x?.brand && x?.model && familyList.includes(x.kind))
     charts = optics
+    archiveIndex = savedSources||{}
     wording = textData
     byId = new Map(rows.map((item) => [item.id, item]))
     brands = [...new Set(rows.map((item) => item.brand))].sort(collators.en.compare)
@@ -167,7 +178,7 @@ function equipmentTable(items){
     const metrics={
       typeShort:row.accessoryType?l(row.accessoryType):labelFor(row.kind),specifics:cardSummary(row)[0],fluxShort:unit(row.lumens,'lm'),
       resolutionShort:vec(row.resolution),mass:unit(row.weight,'kg'),
-      ratios:row.lenses?.length?row.lenses.length+' '+l('lens').toLowerCase():range(row.throwRange),
+      ratios:row.lenses?.length?n(row.lenses.length)+' '+(lang==='de'?l('lens'):l('lens').toLocaleLowerCase(lang)):range(row.throwRange),
       fitting:row.compatibleProjectors?.length||lensBodies.get(row.id)?.length,shiftH:range(row.shiftRange?.slice(0,2),'%',100),
       shiftV:range(row.shiftRange?.slice(2),'%',100),pitch:unit(row.pitch,'mm'),
       cabinets:vec(row.panelSize,'',1000),nits:unit(row.nits,'cd/m²'),
@@ -205,8 +216,9 @@ function renderResults() {
     if (state.family !== 'all' && item.kind !== state.family) return false
     if (state.brand && item.brand !== state.brand) return false
     if (!q.length) return true
-    const hay = norm([item.brand, item.model, item.id, labelFor(item.kind), item.displayTechnology, item.lightSource,
-      item.environment, item.accessoryType, item.accessoryType && l(item.accessoryType),item.compatibleProjectors?.join(' '), outputTerms(item), ...(item.tags ?? [])].join(' '))
+    const hay = norm([item.brand, item.model, item.id, labelFor(item.kind), item.displayTechnology, term(item.displayTechnology), item.lightSource,
+      term(item.lightSource), item.environment, term(item.environment), item.accessoryType, item.accessoryType && l(item.accessoryType),
+      item.compatibleProjectors?.join(' '), outputTerms(item), ...(item.tags ?? [])].join(' '))
     const standards = ['wuxga','wqxga','wxga','uxga','fhd','uhd','1080p','2160p','4k','wquxga']
     const words=outputTerms(item).toLowerCase().split(' ')
     if(q.some(term=>(standards.includes(term)||/^\d+x\d+$/.test(term))&&!words.includes(term)))return false
@@ -224,6 +236,13 @@ function renderResults() {
       equipmentTable(filtered.slice(0,state.limit))
 }
 
+function archiveLink(url) {
+  const entry=snapshot(url,archiveIndex)
+  if(!entry)return ''
+  const label=({fr:'Archive du',es:'Copia del',de:'Archiv vom'})[lang]||'Archived'
+  return external(entry.href,label+' '+entry.date,'quiet-link')
+}
+
 function sourceList(pairs) {
   const visited = new Map()
   for (const [label, raw] of pairs) {
@@ -234,7 +253,7 @@ function sourceList(pairs) {
   }
   return visited.size ? '<ul class="source-list">' + [...visited].map(([url, labels]) =>
     '<li><a class="text-link" href="' + clean(url) + '" target="_blank" rel="noopener noreferrer"><span>' +
-    clean(labels.join(' · ')) + ' <span aria-hidden="true">↗</span></span><small>' + clean(new URL(url).hostname) + '</small></a></li>'
+    clean(labels.join(' · ')) + ' <span aria-hidden="true">↗</span></span><small>' + clean(new URL(url).hostname) + '</small></a>'+archiveLink(url)+'</li>'
   ).join('') + '</ul>' : '<p class="unknown">' + l('unlisted') + '</p>'
 }
 
@@ -247,9 +266,9 @@ function formatFixed(value) {
 }
 
 const dimensionBases = {
-  'overall with feet, lens excluded': ['Hors tout avec pieds, sans optique', 'Overall with feet, lens excluded'],
-  'overall with feet': ['Hors tout avec pieds', 'Overall with feet'],
-  'body only': ['Châssis seul', 'Body only'],
+  'overall with feet, lens excluded': 'dimensionsWithFeetNoLens',
+  'overall with feet': 'dimensionsWithFeet',
+  'body only': 'dimensionsBody',
 }
 
 let releaseEnvelope
@@ -267,7 +286,7 @@ function renderDetail() {
   const envelope = envelopeFor(item)
   const main = item.kind === 'projector' ? [
     ['flux', nominalFlux(item.lumens, item.lumensBasis)], ...pixelSpecs(item),
-    ['lightSource', item.lightSource], ['displayTechnology', item.displayTechnology], ['inputVoltage', voltage(item.inputVoltage)],
+    ['lightSource', term(item.lightSource)], ['displayTechnology', term(item.displayTechnology)], ['inputVoltage', voltage(item.inputVoltage)],
     ...(!item.lenses?.length ? [['throwRange', range(item.throwRange)], ['throwDistance', range(item.throwDistance, 'm')],
       ['diagonalRange', range(item.diagonalRange, l('inches'))]] : [])
   ] : item.kind === 'lens' ? [
@@ -276,7 +295,7 @@ function renderDetail() {
   ] : item.kind === 'led' ? [
     ...pixelSpecs(item), ['pitch', unit(item.pitch, 'mm')], ['nits', unit(item.nits, 'cd/m²')],
     ['refreshRate', unit(item.refreshRate, 'Hz')], ['viewingAngle', vec(item.viewingAngle, '°')],
-    ['environment', item.environment], ['inputVoltage', voltage(item.inputVoltage)]
+    ['environment', term(item.environment)], ['inputVoltage', voltage(item.inputVoltage)]
   ] : item.kind === 'truss' ? [['section', section(item.section)], ['tubeDiameter', unit(item.tubeDiameter * 1000, 'mm')]] : []
   const isOptic = item.kind === 'lens' || (item.kind === 'projector' && !item.lenses?.length)
   if (isOptic) main.push(['shiftH', range(item.shiftRange?.slice(0, 2), '%', 100)], ['shiftV', range(item.shiftRange?.slice(2, 4), '%', 100)])
@@ -285,7 +304,7 @@ function renderDetail() {
   const other = [
     ['size', vec(item.size, 'mm', 1000)], ...(item.kind === 'led' ? [['panelSize', vec(item.panelSize, 'mm', 1000)]] : []),
     ['weight', unit(item.weight, 'kg')],
-    ...(item.dimensionBasis ? [['dimensionBasis', dimensionBases[item.dimensionBasis]?.[lang === 'en' ? 1 : 0] ?? localized(item.dimensionBasis)]] : [])
+    ...(item.dimensionBasis ? [['dimensionBasis', dimensionBases[item.dimensionBasis] ? l(dimensionBases[item.dimensionBasis]) : localized(item.dimensionBasis)]] : [])
   ]
   const attachments=item.kind==='accessory'?item.compatibleProjectors.map(id=>byId.get(id)).filter(Boolean):rows.filter(a=>a.compatibleProjectors?.includes(item.id))
   const frameInfo=(attachments.length||item.kind==='accessory')?'<div class="panel"><h2>'+l(item.kind==='accessory'?'bodyList':'accessory')+'</h2>'+
@@ -301,17 +320,21 @@ function renderDetail() {
       return '<div class="link-row">' + internal('detail', part.id, nameOf(part)) +
         '<span>' + clean([range(lens.throwRange), unit(pair?.lumens, 'lm')].filter(Boolean).join(' · ')) + '</span></div>'
     }).join('') : '<p class="notes">' + l(item.kind === 'projector' && !item.lenses?.length ? 'fixed' : 'noCompatible') + '</p>') + '</div>' : ''
-  const notes = lang === 'en' ? item.notesEn ?? localized(item.notes) : item.notes
-  const notesTitle = lang === 'en' && notes === item.notes ? 'originalNotes' : 'notes'
+  const englishNotes = item.notesEn ?? wording.en?.[item.notes]
+  const nativeNotes = lang === 'fr' ? item.notes : lang === 'en' ? englishNotes : wording[lang]?.[item.notes]
+  const notes = nativeNotes ?? englishNotes ?? item.notes
+  const notesLang = nativeNotes ? lang : englishNotes ? 'en' : 'fr'
+  const notesTitle = notesLang === lang ? 'notes' : notesLang === 'en' ? 'notesEnglish' : 'originalNotes'
   target.innerHTML = '<div class="inner-page">' + back +
     '<div class="page-heading"><div class="detail-header">' + '<div><div class="eyebrow">' +
     clean(item.brand) + ' · ' + (item.accessoryType?l(item.accessoryType):labelFor(item.kind)) + '</div><h1>' + clean(item.model) + '</h1></div></div>' +
     '<div class="actions">' + (item.kind === 'projector' || item.kind === 'lens' ? internal('calculator', item.id, l('useCalculator') + ' ↗', 'button') : '') +
+    (item.kind==='led'?'<a class="button outline" download="'+clean(item.id)+'-wall.json" href="data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(ledWall(item),null,2))+'">LED Wall Configurator ↓</a>':'')+
     '<a href="' + marketHref(item) + '" class="button outline">' + l('seePrices') + '</a>' +
     internal('contribute', item.id, l('correction'), 'button outline') + '</div></div><div class="columns"><div>' +
     (main.length ? '<div class="panel"><h2>' + l('specs') + '</h2>' + specs(main) + (item.inputModes?'<p class="notes">'+l('inputHint')+'</p>':'')+(item.resolution?pixelLink():'') + '</div>' : '') +
     '<div class="panel"><h2>' + l('physical') + '</h2>' + specs(other) + '</div>' +
-    (notes ? '<div class="panel"><h2>' + l(notesTitle) + '</h2><p class="notes">' + clean(notes) + '</p></div>' : '') +
+    (notes ? '<div class="panel"><h2>' + l(notesTitle) + '</h2><p class="notes" lang="' + notesLang + '">' + clean(notes) + '</p></div>' : '') +
     '</div><div><div class="panel"><h2>' + l('sources') + '</h2>' +
     sourceList([['product', item.url], ['signalSource',item.inputSource], ['specSource', item.source], ['geomSource', item.geometrySource],
       ['shiftSource', item.shiftSource], ['chartSource', chart?.source], ['cadSource', item.cadUrl],['matchingSource',item.compatibilitySource]]) +
@@ -468,7 +491,7 @@ function renderCalculatorOutput(refreshZoom = false) {
     params.set('orientation', calc.orientation)
     params.set('lock', calc.lock)
     if(calc.mode&&calc.mode!==body.resolution?.join('x'))params.set('mode',calc.mode)
-    share.href = href('calculator', (calc.by === 'lens' ? lens : body).id) + '?' + params
+    share.href = withLanguage(href('calculator',(calc.by === 'lens' ? lens : body).id)+'?'+params,lang,location.href)
   }
 
   $('#calc-pivot-note').hidden = calc.orientation !== 'portrait'
@@ -678,15 +701,6 @@ $('.skip').addEventListener('click', (event) => {
 })
 window.addEventListener('resize', () => {
   if (route.page === 'calculator') renderCalculatorOutput()
-})
-$('#language').addEventListener('click', () => {
-  lang = lang === 'fr' ? 'en' : 'fr'
-  try { localStorage.setItem('openAVLanguage', lang) } catch {}
-  const url = new URL(location.href)
-  url.searchParams.set('lang', lang)
-  history.replaceState(null, '', url.href)
-  updateShell()
-  render()
 })
 $('#query').addEventListener('input', (event) => {
   if(!state.query && event.target.value && !state.brand){state.prior=state.family;state.family='all';renderFilters()}

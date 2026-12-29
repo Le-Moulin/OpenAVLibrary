@@ -1,10 +1,12 @@
 # Hosting and moderation
 
-Choose static hosting for the catalogue and calculator, Python with SQLite for an integrated contribution service, or a Cloudflare Worker with D1 for the public API and a private review queue. Run the commands below from the repository root.
+Serve the catalogue and calculator on any static host. Add Python and SQLite for contributions, or Node.js for REST and MCP. Managed hosting is optional. Run the commands from the repository root.
 
 ## Static catalogue {#static}
 
 Serve the contents of `site/` under one URL, including `data/` and `guide/`. Use an HTTP server for local testing so the browser can load the modules and data files. For contributions on a standalone copy, use the form’s JSON export.
+
+GitHub Pages, Codeberg Pages, Netlify, Caddy or nginx can serve these files. [Compare hosting options and HTTPS proxies](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/hosting.md)
 
 ```sh
 python3 -m http.server 8080 --bind 127.0.0.1 --directory site
@@ -29,7 +31,7 @@ docker run --name openavlibrary -p 127.0.0.1:8080:8080 \
   -v oal-market:/var/lib/oal openavlibrary
 ```
 
-For public access, place an HTTPS reverse proxy in front, preserve `Host`, and suppress or redact logs for private tracking URLs. Set `serve --trusted-proxy PROXY_IP_ADDRESS` only for a trusted proxy that replaces `X-Real-IP` with the verified client address. The Python service serves contributions and price indices under `/api/`. For JSON catalogue queries and remote MCP, deploy the Worker or use local MCP. [SQLite service reference](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/server/README.md)
+For public access, place an HTTPS reverse proxy in front, preserve `Host`, and suppress or redact logs for private tracking URLs. Set `serve --trusted-proxy PROXY_IP_ADDRESS` only for a trusted proxy that replaces `X-Real-IP` with the verified client address. The Python service serves contributions and price indices under `/api/`. For JSON catalogue queries and remote MCP, run `node server/catalog-http.mjs` with Node.js 22 or later. This serves `/v1` and `/mcp` at `127.0.0.1:8090`. [SQLite service reference](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/server/README.md)
 
 ## SQLite moderation {#sqlite-review}
 

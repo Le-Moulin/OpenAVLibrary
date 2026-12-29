@@ -24,7 +24,7 @@ nav a,.lang,.contribute-nav{display:inline-flex;align-items:center;position:rela
 nav a:hover,nav a[aria-current],.lang:hover,.contribute-nav:hover{color:white}
 nav a[aria-current]:after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:#77abff}
 .top-actions{margin-left:auto;align-items:center;gap:18px}
-.lang{background:none;border:0;padding:6px;font-size:12px}
+.top select.lang{color-scheme:dark;background:#192025;border:1px solid #51606e;padding:5px 6px;font-size:12px}
 .button,.chip{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 13px;font-size:13px;font-weight:500;line-height:1.4;border-radius:4px;background:var(--violet);color:white;border:1px solid var(--violet)}
 .button:hover{background:#104fae}
 .button.outline,.chip{background:transparent;color:var(--ink);border-color:#cdd4db}
@@ -202,6 +202,13 @@ kbd{position:absolute;right:12px;top:10px;border:1px solid var(--line);color:#72
 @media(max-width:1040px){.api-access{display:none}}
 @media(min-width:761px) and (max-width:920px){.top-inner{gap:20px}nav{gap:16px}.top-actions{gap:6px}}
 @media(max-width:440px){nav{gap:0;justify-content:space-between}nav a{font-size:12px}.top .wordmark{font-size:14px}}
+@media(max-width:355px){
+ .top-inner{gap:0 6px}
+ .top .wordmark{font-size:12px;gap:4px}
+ .top .mark{width:17px;height:17px}
+ .top .contribute-nav{padding-inline:6px;gap:3px}
+ .top select.lang{padding-inline:3px}
+}
 .raster{display:block;line-height:1.35;padding:4px 0}
 .raster small,.mobile-raster{display:block;color:#546473;font-size:11px;font-weight:400}
 .mobile-raster{display:none}

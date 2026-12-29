@@ -13,6 +13,8 @@ Use **Highest light output** in Projectors to rank chassis ratings. For more row
 
 ## Read the record {#record}
 
+Open a dated archive link when the original document is unavailable. On LED records, **LED Wall Configurator ↓** downloads a single cabinet. Save your existing layout before importing the file.
+
 | Field | How to use it |
 | --- | --- |
 | Model, notes and power | Confirm the suffix, supply and documented operating mode. Similar commercial names can have distinct records. |
