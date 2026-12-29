@@ -52,20 +52,20 @@ MODERATION = {
             "required": ["type", "id", "country", "kind", "currency", "amount", "tax", "date"],
             "optional": ["sourceUrl"],
             "rules": {
-                "new": "Offre commerciale publique neuve, prix unitaire HT et URL HTTPS obligatoire.",
-                "quote": "Devis neuf autorisé à l’usage, prix unitaire HT. URL publique facultative.",
-                "paid": "Achat neuf réellement réglé, prix unitaire HT. URL publique facultative.",
-                "used": "Transaction d’occasion réellement conclue. HT et TTC séparés. URL publique facultative.",
+                "new": "New public offer, unit price before tax and public HTTPS URL required.",
+                "quote": "Authorized quote for new equipment, pre-tax. Optional public URL.",
+                "paid": "Completed purchase of new equipment, pre-tax. Optional public URL.",
+                "used": "Completed used sale. Tax-inclusive and tax-exclusive series are separate.",
             },
         },
     },
     "approve": [
-        "Confirmer le modèle et une unité de matériel comparable, hors transport, service, location ou lot.",
-        "Vérifier la date, le prix, la devise et la fiscalité dans une source commerciale autorisée.",
-        "Vérifier qu’un prix réglé correspond à une transaction conclue et qu’un devis est un devis.",
-        "Rapprocher enseignes, revendeurs et domaines d’une même organisation. Ignorer les doublons.",
-        "Pour une transaction privée, vérifier l’attestation de manière indépendante sans collecter de document ni d’identité.",
-        "Refuser les relevés sans preuve, les offres privées non autorisées et toute donnée personnelle.",
+        "Confirm the model and a single comparable unit without shipping, services, rental or bundles.",
+        "Check the date, price, currency and taxes against an authorized source.",
+        "Separate quotes from completed purchases.",
+        "Group related vendors and domains under one organization. Exclude duplicates.",
+        "Independently verify private transactions without collecting files or identities.",
+        "Reject unverifiable records, unauthorized offers and personal data.",
     ],
     "indices": {
         kind: {"maxAgeDays": days, "minSources": minimum, "embargoDays": 0 if kind == "new" else PRIVATE_EMBARGO_DAYS}
@@ -112,7 +112,7 @@ class Server(ThreadingHTTPServer):
             self._workers.release()
 
     def handle_error(self, request, client_address):
-        print("OAVL : échec réseau.", file=sys.stderr)
+        print("OAVL network error.", file=sys.stderr)
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -137,7 +137,7 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError
             path = unquote(url.path, errors="strict")
         except (ValueError, UnicodeError):
-            raise MarketError("Chemin invalide.") from None
+            raise MarketError("Invalid path.") from None
         return path, url.query
 
     def headers_for(self, status, content_type, length, *, private=True):
@@ -162,7 +162,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def send_error(self, code, message=None, explain=None):
         self.close_connection = True
-        self.respond(code, {"error": "Requête HTTP non acceptée."})
+        self.respond(code, {"error": "HTTP request not supported."})
 
     def do_GET(self):
         self.dispatch(self.read)
@@ -181,22 +181,22 @@ class Handler(BaseHTTPRequestHandler):
         except (BrokenPipeError, ConnectionResetError, TimeoutError, socket.timeout):
             self.close_connection = True
         except sqlite3.Error:
-            self.respond(503, {"error": "Service temporairement indisponible."})
+            self.respond(503, {"error": "Service temporarily unavailable."})
 
     def read(self, path, query):
         if path == "/api/prices":
             try:
                 params = parse_qs(query, keep_blank_values=True, max_num_fields=2, strict_parsing=True)
             except ValueError:
-                raise MarketError("Paramètres de recherche invalides.") from None
+                raise MarketError("Invalid query parameters.") from None
             if params.keys() != {"id", "country"} or any(len(value) != 1 for value in params.values()):
-                raise MarketError("Les paramètres id et country sont requis.")
+                raise MarketError("Both id and country are required.")
             self.respond(200, self.server.market.prices(params["id"][0], params["country"][0]))
         elif path.startswith("/api/contributions/") and not query:
             status = self.server.market.track(path.removeprefix("/api/contributions/"))
             self.respond(200, {"status": status})
         elif path == "/api" or path.startswith("/api/"):
-            raise MarketError("Route inconnue.", 404)
+            raise MarketError("Unknown route.", 404)
         else:
             self.static(path)
 
@@ -208,7 +208,7 @@ class Handler(BaseHTTPRequestHandler):
             not part or part.startswith(".") or "\\" in part or any(ord(char) < 32 for char in part)
             for part in parts
         ):
-            raise MarketError("Fichier introuvable.", 404)
+            raise MarketError("File not found.", 404)
         public = self.server.site
         try:
             file = public.joinpath(*parts).resolve(strict=True)
@@ -220,7 +220,7 @@ class Handler(BaseHTTPRequestHandler):
                 raise FileNotFoundError
             handle = file.open("rb")
         except (FileNotFoundError, OSError, ValueError, RuntimeError):
-            raise MarketError("Fichier introuvable.", 404) from None
+            raise MarketError("File not found.", 404) from None
         with handle:
             self.headers_for(200, mime, file.stat().st_size, private=False)
             if self.command != "HEAD":
@@ -231,19 +231,19 @@ class Handler(BaseHTTPRequestHandler):
         if peer == self.server.trusted_proxy:
             values = self.headers.get_all("X-Real-IP", [])
             if len(values) != 1:
-                raise MarketError("Métadonnée réseau du proxy manquante.", 503)
+                raise MarketError("Missing proxy network metadata.", 503)
             try:
                 peer = ipaddress.ip_address(values[0].strip())
             except ValueError:
-                raise MarketError("Métadonnée réseau du proxy invalide.", 503) from None
+                raise MarketError("Invalid proxy network metadata.", 503) from None
         return str(peer)
 
     def contribute(self, path, query):
         if path != "/api/contributions" or query:
-            raise MarketError("Route inconnue.", 404)
+            raise MarketError("Unknown route.", 404)
         origin = self.headers.get("Origin")
         if self.headers.get("Sec-Fetch-Site") == "cross-site":
-            raise MarketError("Origine non autorisée.", 403)
+            raise MarketError("Origin not permitted.", 403)
         if origin is not None:
             try:
                 url = urlsplit(origin)
@@ -252,16 +252,16 @@ class Handler(BaseHTTPRequestHandler):
             except (ValueError, AttributeError):
                 valid = False
             if not valid:
-                raise MarketError("Origine non autorisée.", 403)
+                raise MarketError("Origin not permitted.", 403)
         lengths = self.headers.get_all("Content-Length", [])
         if (len(lengths) != 1 or self.headers.get("Transfer-Encoding") is not None
                 or len(lengths[0]) > 12 or not lengths[0].isascii() or not lengths[0].isdigit()):
-            raise MarketError("Taille de contenu invalide.", 411)
+            raise MarketError("Invalid content length.", 411)
         length = int(lengths[0])
         if not 1 <= length <= BODY_LIMIT:
-            raise MarketError("Taille de contenu dépassée.", 413)
+            raise MarketError("Body too large.", 413)
         if self.headers.get_content_type() != "application/json":
-            raise MarketError("Envoyez un objet JSON.", 415)
+            raise MarketError("Send a JSON object.", 415)
         self.server.market.charge(self.client_ip())
         raw = self.rfile.read(length)
         try:
@@ -269,40 +269,40 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError
             body = json.loads(raw.decode("utf-8"), parse_float=Decimal, object_pairs_hook=no_duplicate_keys)
         except (ValueError, UnicodeError, RecursionError, ArithmeticError):
-            raise MarketError("JSON invalide.") from None
+            raise MarketError("Invalid JSON.") from None
         secret = self.server.market.submit(body)
         self.respond(202, {"status": "pending", "trackingUrl": f"/api/contributions/{secret}"})
 
 
 def parser():
-    cli = argparse.ArgumentParser(description="Serveur et modération privée Open AV Library")
+    cli = argparse.ArgumentParser(description="Open AV Library server and private moderation")
     cli.add_argument("--db", type=Path, default=DEFAULT_DB)
     cli.add_argument("--site", type=Path, default=DEFAULT_SITE)
     actions = cli.add_subparsers(dest="action", required=True)
-    actions.add_parser("init", help="Initialise la base privée")
-    schema = actions.add_parser("schema", help="Affiche le contrat et les critères de modération")
-    schema.add_argument("--sql", action="store_true", help="Affiche le schéma SQLite")
-    server = actions.add_parser("serve", help="Démarre le site et l’API")
+    actions.add_parser("init", help="Initialize private database")
+    schema = actions.add_parser("schema", help="Show moderation rules and request format")
+    schema.add_argument("--sql", action="store_true", help="Show SQLite schema")
+    server = actions.add_parser("serve", help="Run the site and API")
     server.add_argument("--host", default="127.0.0.1")
     server.add_argument("--port", type=int, default=8080)
-    server.add_argument("--trusted-proxy", type=ipaddress.ip_address, help="IP du proxy qui remplace X-Real-IP")
-    listing = actions.add_parser("list", help="Affiche la file de modération")
+    server.add_argument("--trusted-proxy", type=ipaddress.ip_address, help="Trusted proxy replacing X-Real-IP")
+    listing = actions.add_parser("list", help="List the review queue")
     listing.add_argument("--status", choices=("pending", "approved", "rejected"), default="pending")
     listing.add_argument("--limit", type=int, choices=range(1, 201), default=30, metavar="1..200")
-    show = actions.add_parser("show", help="Affiche une contribution dans le terminal privé")
+    show = actions.add_parser("show", help="Read a private submission")
     show.add_argument("number", type=int)
-    approve = actions.add_parser("approve", help="Approuve après les vérifications de schema")
+    approve = actions.add_parser("approve", help="Approve after checking the review criteria")
     approve.add_argument("number", type=int)
-    approve.add_argument("--source", help="Organisation indépendante utilisée pour les relevés de prix")
-    reject = actions.add_parser("reject", help="Efface le contenu soumis et retire son éventuel relevé de l’indice")
+    approve.add_argument("--source", help="Independent organization supplying the price")
+    reject = actions.add_parser("reject", help="Reject a submission and withdraw any price observation")
     reject.add_argument("number", type=int)
-    sources = actions.add_parser("sources", help="Affiche le registre privé des organisations")
-    register = actions.add_parser("source-add", help="Enregistre une organisation et les domaines publics autorisés")
+    sources = actions.add_parser("sources", help="List private source groups")
+    register = actions.add_parser("source-add", help="Register an organization and its public domains")
     register.add_argument("organization")
-    register.add_argument("--host", action="append", default=[], help="Domaine commercial autorisé, option répétable")
-    actions.add_parser("prune", help="Supprime les contributions hors durée de conservation")
-    export = actions.add_parser("export-prices", help="Écrit les indices publics au format JSON sur stdout")
-    export.add_argument("--country", default="FR")
+    register.add_argument("--host", action="append", default=[], help="Approved public domain, repeatable")
+    actions.add_parser("prune", help="Purge expired records")
+    export = actions.add_parser("export-prices", help="Write published indices to stdout as JSON")
+    export.add_argument("--country", required=True)
     return cli
 
 
@@ -320,7 +320,7 @@ def main(argv=None):
             dump(MODERATION)
         return 0
     if args.db.resolve().is_relative_to(args.site.resolve()):
-        cli.error("Placez la base et sa réplique SQLite hors du dossier public.")
+        cli.error("Keep the database and SQLite files outside the public directory.")
     catalog = Catalog(args.site / "data" / "hardware.json")
     market = Market(args.db, catalog)
     try:
@@ -328,9 +328,9 @@ def main(argv=None):
         if args.action == "serve":
             catalog.ids()
             if not (args.site / "index.html").is_file():
-                raise MarketError("Page d’accueil introuvable.")
+                raise MarketError("Home page missing.")
             with Server((args.host, args.port), market, args.site, args.trusted_proxy) as server:
-                print(f"OAVL écoute sur {args.host}:{server.server_port}.", file=sys.stderr)
+                print(f"OAVL listening on {args.host}:{server.server_port}.", file=sys.stderr)
                 server.serve_forever()
         elif args.action == "list":
             dump(market.queue(args.status, args.limit))

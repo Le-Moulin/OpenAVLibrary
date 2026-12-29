@@ -91,9 +91,9 @@ def host_name(value):
     try:
         hostname = value.rstrip(".").encode("idna").decode("ascii").lower()
     except (UnicodeError, AttributeError):
-        raise MarketError("Nom d’hôte commercial invalide.") from None
+        raise MarketError("Invalid commercial host.") from None
     if not DOMAIN.fullmatch(hostname) or hostname.endswith((".local", ".localhost", ".internal")):
-        raise MarketError("Nom d’hôte commercial invalide.")
+        raise MarketError("Invalid commercial host.")
     return hostname
 
 
@@ -101,7 +101,7 @@ def source_url(value, *, required, equipment=False):
     if value is None and not required:
         return None
     if not isinstance(value, str) or len(value) > 1024:
-        raise MarketError("Source commerciale invalide.")
+        raise MarketError("Invalid source.")
     if not value.strip() and not required:
         return None
     try:
@@ -110,18 +110,18 @@ def source_url(value, *, required, equipment=False):
             raise ValueError
         hostname = host_name(url.hostname)
     except ValueError:
-        raise MarketError("Utilisez l’URL HTTPS publique d’une source commerciale.") from None
+        raise MarketError("Use a public HTTPS source.") from None
     try:
         path = unquote(url.path, errors="strict")
     except UnicodeError:
-        raise MarketError("URL commerciale invalide.") from None
+        raise MarketError("Invalid source URL.") from None
     # Allow public specification URLs, never fetch a submitted document.
     pdf = equipment and path.lower().endswith(".pdf")
     check_path = path[:-4] if pdf else path
     if (any(ord(char) < (32 if equipment else 33) or ord(char) == 127 for char in path)
             or any(char in path for char in ("\\", "@", "?", "#", "%"))
             or PRIVATE_PATH.search(check_path)):
-        raise MarketError("Indiquez une page publique, sans document ni données personnelles.")
+        raise MarketError("Use a public page without personal information.")
     page = url.fragment if pdf and re.fullmatch(r"page=[1-9][0-9]{0,4}",url.fragment) else ""
     return urlunsplit(("https", hostname, url.path.rstrip("/") or "/", "", page))
 
@@ -129,41 +129,41 @@ def source_url(value, *, required, equipment=False):
 def short_text(body, key, *, max_length, optional=False):
     value = body.get(key, "") if optional else body.get(key)
     if not isinstance(value, str) or len(value) > max_length:
-        raise MarketError(f"Champ {key} invalide.")
+        raise MarketError(f"Invalid {key} field.")
     if any(ord(char) < 32 or ord(char) == 127 for char in value) or EMAIL_OR_PHONE.search(value):
-        raise MarketError("Retirez toutes les coordonnées et données personnelles.")
+        raise MarketError("Remove contact details and personal information.")
     value = value.strip()
     if not value and not optional:
-        raise MarketError(f"Champ {key} requis.")
+        raise MarketError(f"Missing {key} field.")
     return value
 
 
 def check_fields(body, allowed):
     if body.keys() - allowed:
-        raise MarketError("Champs inconnus. Les documents et les coordonnées sont refusés.")
+        raise MarketError("Unexpected fields. Attachments and personal information are not accepted.")
 
 
 def country_code(value):
     if not isinstance(value, str) or value not in COUNTRIES:
-        raise MarketError("Pays invalide. Indiquez son code ISO à deux lettres majuscules.")
+        raise MarketError("Use a two-letter uppercase ISO country code.")
     return value
 
 
 def product_id(value):
     if not isinstance(value, str) or not ID.fullmatch(value):
-        raise MarketError("Identifiant matériel invalide.")
+        raise MarketError("Invalid equipment identifier.")
     return value
 
 
 def validate(body, catalog, today):
     if not isinstance(body, dict):
-        raise MarketError("L’envoi doit être un objet JSON.")
+        raise MarketError("Submit a JSON object.")
     kind = body.get("type")
     if kind == "equipment":
         check_fields(body, {"type", "manufacturer", "model", "category", "sourceUrl", "notes"})
         category = body.get("category")
         if not isinstance(category, str) or category not in CATEGORIES:
-            raise MarketError("Catégorie de matériel inconnue.")
+            raise MarketError("Unknown equipment category.")
         return dict(
             type=kind, category=category,
             manufacturer=short_text(body, "manufacturer", max_length=80),
@@ -172,35 +172,35 @@ def validate(body, catalog, today):
             notes=short_text(body, "notes", max_length=240, optional=True),
         )
     if kind != "price":
-        raise MarketError("Type de contribution inconnu.")
+        raise MarketError("Unknown contribution type.")
     check_fields(body, {"type", "id", "country", "kind", "currency", "amount", "tax", "date", "sourceUrl"})
     product = product_id(body.get("id"))
     if product not in catalog.ids():
-        raise MarketError("Matériel inconnu.", 404)
+        raise MarketError("Unknown equipment.", 404)
     observation_kind = body.get("kind")
     if not isinstance(observation_kind, str) or observation_kind not in PRICE_KINDS:
-        raise MarketError("Type de relevé invalide.")
+        raise MarketError("Invalid price category.")
     country = country_code(body.get("country"))
     tax = body.get("tax")
     if tax not in ("excl", "incl") or (tax == "incl" and observation_kind != "used"):
-        raise MarketError("Indiquez le montant HT pour le neuf, le devis et le prix payé.")
+        raise MarketError("Enter a pre-tax amount for new offers, quotes and purchases.")
     currency = body.get("currency")
     if not isinstance(currency, str) or not re.fullmatch(r"[A-Z]{3}", currency):
-        raise MarketError("Code monétaire invalide.")
+        raise MarketError("Invalid currency code.")
     amount = body.get("amount")
     if type(amount) is int:
         amount = Decimal(amount)
     if (not isinstance(amount, Decimal) or not amount.is_finite()
             or not Decimal("0.01") <= amount <= Decimal("100000000")
             or amount * 100 != (amount * 100).to_integral_value()):
-        raise MarketError("Montant unitaire invalide. Deux décimales au maximum.")
+        raise MarketError("Invalid unit price. Use up to two decimal places.")
     try:
         observed = date.fromisoformat(body.get("date"))
     except (TypeError, ValueError):
-        raise MarketError("Date invalide. Utilisez AAAA-MM-JJ.") from None
+        raise MarketError("Use a valid YYYY-MM-DD date.") from None
     max_age, _ = PRICE_KINDS[observation_kind]
     if body["date"] != observed.isoformat() or not today - timedelta(days=max_age) <= observed <= today:
-        raise MarketError(f"Date de relevé hors période. Maximum {max_age} jours.")
+        raise MarketError(f"Observation outside the allowed window of {max_age} days.")
     return dict(
         type=kind, id=product, country=country, kind=observation_kind, currency=currency,
         tax=tax, amount=int(amount * 100) / 100, date=observed.isoformat(),
@@ -231,7 +231,7 @@ class Catalog:
                     self._version = version
             except (OSError, ValueError, TypeError, KeyError):
                 if self._version is None:
-                    raise MarketError("Catalogue temporairement indisponible.", 503) from None
+                    raise MarketError("Catalogue temporarily unavailable.", 503) from None
             return self._ids
 
 
@@ -289,7 +289,7 @@ class Market:
                     "SELECT count FROM limits WHERE bucket=? AND subject=?", (bucket, subject),
                 ).fetchone()
                 if stored and stored["count"] >= limit:
-                    raise MarketError("Nombre d’envois atteint. Réessayez plus tard.", 429)
+                    raise MarketError("Submission limit reached. Try later.", 429)
                 conn.execute(
                     "INSERT INTO limits VALUES (?, ?, 1) "
                     "ON CONFLICT(bucket, subject) DO UPDATE SET count=count+1",
@@ -303,7 +303,7 @@ class Market:
             conn.execute("BEGIN IMMEDIATE")
             pending = conn.execute("SELECT count(*) FROM contributions WHERE status='pending'").fetchone()[0]
             if pending >= 2000:
-                raise MarketError("File de modération pleine. Réessayez plus tard.", 503)
+                raise MarketError("Moderation queue full. Try later.", 503)
             conn.execute(
                 "INSERT INTO contributions (token_hash, type, payload, received) VALUES (?, ?, ?, ?)",
                 (token_hash(secret), payload["type"], json.dumps(payload, ensure_ascii=False), int(self.now())),
@@ -312,16 +312,16 @@ class Market:
 
     def track(self, secret):
         if not SECRET.fullmatch(secret):
-            raise MarketError("Suivi introuvable.", 404)
+            raise MarketError("Tracking link not found.", 404)
         with self.connect() as conn:
             row = conn.execute("SELECT status FROM contributions WHERE token_hash=?", (token_hash(secret),)).fetchone()
         if row is None:
-            raise MarketError("Suivi introuvable.", 404)
+            raise MarketError("Tracking link not found.", 404)
         return row["status"]
 
     def add_source(self, organization, hosts):
         if not ORG.fullmatch(organization):
-            raise MarketError("Utilisez une clé d’organisation de 3 à 64 caractères.")
+            raise MarketError("Use an organization key of 3 to 64 characters.")
         with self.connect() as conn:
             conn.execute("BEGIN IMMEDIATE")
             conn.execute("INSERT OR IGNORE INTO sources VALUES (?)", (organization,))
@@ -332,7 +332,7 @@ class Market:
                         hostname == row["host"] or hostname.endswith("." + row["host"])
                         or row["host"].endswith("." + hostname)
                     ):
-                        raise MarketError("Ce domaine commercial recouvre une source déjà enregistrée.")
+                        raise MarketError("The domain overlaps a registered source.")
                 conn.execute("INSERT OR IGNORE INTO source_hosts VALUES (?, ?)", (hostname, organization))
 
     def list_sources(self):
@@ -360,7 +360,7 @@ class Market:
                 (number,),
             ).fetchone()
         if row is None:
-            raise MarketError("Contribution inconnue.", 404)
+            raise MarketError("Unknown contribution.", 404)
         result = dict(row)
         result["payload"] = json.loads(result["payload"])
         return result
@@ -370,11 +370,11 @@ class Market:
             conn.execute("BEGIN IMMEDIATE")
             row = conn.execute("SELECT type, status, payload FROM contributions WHERE number=?", (number,)).fetchone()
             if row is None:
-                raise MarketError("Contribution inconnue.", 404)
+                raise MarketError("Unknown contribution.", 404)
             if row["status"] == status:
                 return
             if row["status"] != "pending" and status != "rejected":
-                raise MarketError("Cette contribution a déjà fait l’objet d’une décision.")
+                raise MarketError("A decision has already been made on this contribution.")
             if status == "rejected":
                 conn.execute("UPDATE contributions SET status=?, decided=?, payload='{}' WHERE number=?",
                              (status, int(self.now()), number))
@@ -383,19 +383,19 @@ class Market:
             info = validate(payload, self.catalog, self.today())
             if row["type"] == "equipment":
                 if organization:
-                    raise MarketError("La clé d’organisation concerne les relevés de prix.")
+                    raise MarketError("Organization keys apply only to price submissions.")
                 conn.execute("UPDATE contributions SET status=?, decided=? WHERE number=?",
                              (status, int(self.now()), number))
                 return
             if not organization or not conn.execute("SELECT 1 FROM sources WHERE id=?", (organization,)).fetchone():
-                raise MarketError("Enregistrez puis indiquez l’organisation commerciale indépendante.")
+                raise MarketError("Register and specify the independent commercial organization.")
             if info["sourceUrl"]:
                 hostname = urlsplit(info["sourceUrl"]).hostname
                 hosts = (row["host"] for row in conn.execute(
                     "SELECT host FROM source_hosts WHERE source=?", (organization,),
                 ))
                 if not any(hostname == host or hostname.endswith("." + host) for host in hosts):
-                    raise MarketError("L’URL ne correspond à aucun hôte autorisé pour cette organisation.")
+                    raise MarketError("The URL does not match an allowed host for that organization.")
             conn.execute(
                 "UPDATE contributions SET status=?, decided=?, product=?, country=?, kind=?, currency=?, "
                 "tax=?, amount_cents=?, observed=?, source=?, payload='{}' WHERE number=?",
@@ -425,7 +425,7 @@ class Market:
         product_id(product)
         country_code(country)
         if product not in self.catalog.ids():
-            raise MarketError("Matériel inconnu.", 404)
+            raise MarketError("Unknown equipment.", 404)
         today = self.today()
         earliest = today - timedelta(days=max(days for days, _ in PRICE_KINDS.values()))
         with self.connect() as conn:
