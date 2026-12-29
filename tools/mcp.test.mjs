@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
+import { runInNewContext } from 'node:vm'
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
@@ -134,7 +135,7 @@ test('validates envelopes and tool input and keeps execution errors distinct', (
 test('publishes documented catalogue resources and validates the data supplied by a transport', () => {
   const handle = stateless()
   const list = handle(request(2, 'resources/list')).result.resources
-  assert.equal(list.length, 4)
+  assert.equal(list.length, 5)
   const read = uri => handle(request(3, 'resources/read', { uri }))
   assert.equal(JSON.parse(read('openav://catalog/index').result.contents[0].text).total, hardware.length + 1)
   assert.deepEqual(JSON.parse(read('openav://catalog/accessories').result.contents[0].text), [accessory])
@@ -169,4 +170,66 @@ test('runs the stdio process from another working directory and writes only MCP 
   assert.equal(lines[1].result.tools.length, 4)
   assert.equal(JSON.parse(lines[2].result.contents[0].text).id, 'epson-eb-pu2213b')
   assert.equal(lines[3].error.code, -32700)
+})
+
+test('links preserve device mode, displayed shift and efficiency within calculator reload limits', () => {
+  const handle = stateless()
+  const args = { projectorId: 'barco-udx-4k32', lensId: 'barco-tldplus-1-5-2-1', mode: '2560x1600',
+    distance: 7.7, width: 2.5, orientation: 'portrait', x: -.025, y: .075, efficiency: .84 }
+  const calculate = overrides => call(handle, 'calculate_projection', { ...args, ...overrides })
+  const response = calculate({})
+  const out = response.structuredContent
+  assert.deepEqual(JSON.parse(response.content[0].text), out)
+  assert.equal(out.calculatorUrl, 'https://openavlibrary.org/#calculator/barco-udx-4k32?lens=barco-tldplus-1-5-2-1&width=2.5&distance=7.7&x=-2.5&y=7.5&efficiency=84&orientation=portrait&lock=free&mode=2560x1600')
+  assert.deepEqual(out.optics.selectedPixels.resolution, [1600, 2560])
+  assert.equal(out.optics.selectedPixels.ppm, 640)
+  assert.equal(out.projector.libraryUrl, 'https://openavlibrary.org/equipment/' + args.projectorId)
+  assert.equal(call(handle, 'get_equipment', { id: args.lensId }).structuredContent.libraryUrl, out.lens.libraryUrl)
+  assert(calculate({ mode: '1600x2560' }).isError)
+  for (const limit of [{ width: 100000 }, { distance: 100000 }, { x: -1000 }, { y: 1000 }]) {
+    const result = calculate(limit).structuredContent
+    assert(!result.calculatorUrl && result.calculatorLinkWarning)
+  }
+  const fixed = call(handle, 'calculate_projection', { projectorId: 'epson-eb-l890e', width: 2, distance: 4, efficiency: 0 })
+  assert.equal(fixed.structuredContent.calculatorUrl, 'https://openavlibrary.org/#calculator/epson-eb-l890e?width=2&distance=4&x=0&y=0&efficiency=0&orientation=landscape&lock=free')
+})
+
+test('projection card negotiates with the parent, renders text and opens only catalogue links on demand', () => {
+  const handle = stateless()
+  const tool = handle(request(1, 'tools/list')).result.tools.find(t => t.name === 'calculate_projection')
+  const uri = tool._meta.ui.resourceUri
+  assert.equal(uri, tool._meta['openai/outputTemplate'])
+  assert(handle(request(2, 'resources/list')).result.resources.some(r => r.uri === uri))
+  const [resource] = handle(request(3, 'resources/read', { uri })).result.contents
+  assert.equal(resource.mimeType, 'text/html;profile=mcp-app')
+  assert.equal(handle(request(4, 'resources/read', { uri: uri + '?extra' })).error.code, -32002)
+  const nodes = {}, messages = []
+  const parent = { postMessage: m => messages.push(m) }
+  const document = { getElementById: id => nodes[id] ??= { dataset: {} } }
+  const window = { addEventListener: (type, cb) => { window[type] = cb } }
+  const notify = (data, source = parent) => window.message({ source, origin: 'null', data: { jsonrpc: '2.0', ...data } })
+  runInNewContext(resource.text.split('<script>')[1].split('</script>')[0], { parent, document, window, URL })
+  const init = messages[0]
+  assert.equal(init.method, 'ui/initialize')
+  notify({ id: init.id, result: { protocolVersion: init.params.protocolVersion } })
+  assert.equal(messages[1].method, 'ui/notifications/initialized')
+  const params = call(handle, 'calculate_projection', { projectorId: 'epson-eb-l890e', width: 2, distance: 4 })
+  const event = { method: 'ui/notifications/tool-result', params }
+  notify(event, {})
+  assert.equal(nodes.model, undefined)
+  params.structuredContent.projector.model = '<img src=x>'
+  notify(event)
+  assert.match(nodes.model.textContent, /<img src=x>/)
+  assert.equal(nodes.distance.textContent, '4 m')
+  nodes.units.onclick()
+  assert.match(nodes.distance.textContent, / ft$/)
+  assert.equal(messages.length, 2)
+  nodes.open.onclick()
+  assert.equal(messages[2].method, 'ui/open-link')
+  assert.equal(messages[2].params.url, params.structuredContent.calculatorUrl)
+  params.structuredContent.calculatorUrl = 'https://openavlibrary.org@invalid.example/#calculator/x?width=2'
+  notify(event)
+  assert(nodes.open.hidden && !nodes.open.onclick)
+  notify({ method: event.method, params: { isError: true } })
+  assert(nodes.card.hidden)
 })

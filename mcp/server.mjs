@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
+import { card, cardHtml } from './projection-card.mjs'
 import {
   accessoryTypes, createCatalogTools, equipmentKinds, idPattern, isObject, resourceBase, ToolError
 } from './catalog.mjs'
@@ -38,17 +39,22 @@ const tools = [
     'Find listed lenses and accessories for a projector, or listed projectors for a lens or accessory. An empty result means there is no documented match in this catalogue.',
     { id, ...pagination }, ['id']),
   tool('calculate_projection', 'Evaluate projector geometry',
-    'Evaluate the published zoom and simultaneous shift constraints and estimate average illuminance when a documented flux applies. Values depend on the exact projector and lens.', {
+    'Evaluate the published zoom and simultaneous shift constraints and estimate average illuminance when a documented flux applies. Share calculatorUrl when present to reopen the calculation. Use libraryUrl for equipment pages.', {
       projectorId: id,
+      mode: { type: 'string', maxLength: 24, description: 'Documented device raster, e.g. 3840x2160 before portrait rotation. Changes pixel density only.' },
       lensId: { ...id, description: 'Required for a projector with interchangeable lenses.' },
       distance: { ...positive, description: 'Optical distance along the nominal axis in metres.' },
       width: { ...positive, description: 'Projected image width in metres.' },
-      x: { ...number, default: 0, description: 'Horizontal shift in fractions of the full image width.' },
-      y: { ...number, default: 0, description: 'Vertical shift in fractions of the full image height.' },
+      x: { ...number, default: 0, description: 'Horizontal shift in fractions of the full displayed width, positive right.' },
+      y: { ...number, default: 0, description: 'Vertical shift in fractions of the full displayed height, positive up.' },
       efficiency: { ...number, minimum: 0, maximum: 1, default: 1, description: 'Fraction of published flux reaching the image.' },
       orientation: { type: 'string', enum: ['landscape', 'portrait'], default: 'landscape' }
     }, ['projectorId', 'distance', 'width'])
 ]
+
+tools.find(def => def.name === 'calculate_projection')._meta = {
+  ui: { resourceUri: card.uri }, 'openai/outputTemplate': card.uri
+}
 
 const resourceTitles = {
   index: ['Catalogue index', 'Counts by equipment family and the collection URIs.'],
@@ -59,6 +65,7 @@ const resourceTitles = {
 const resources = Object.entries(resourceTitles).map(([name, [title, description]]) => ({
   uri: resourceBase + name, name, title, description, mimeType
 }))
+resources.push(card)
 const resourceTemplates = [{
   uriTemplate: equipmentPrefix + '{id}', name: 'equipment', title: 'Equipment specification', mimeType
 }]
@@ -153,6 +160,11 @@ export function createMcpHandler({
 
   function readResource({ uri }) {
     if (typeof uri !== 'string') throw new RpcError(-32602, 'Expected a resource URI')
+    if (uri === card.uri) {
+      return { contents: [{ uri, mimeType: card.mimeType, text: cardHtml,
+        _meta: { ui: { prefersBorder: true, csp: { connectDomains: [], resourceDomains: [] } } }
+      }] }
+    }
     const name = uri.slice(resourceBase.length)
     let data
     if (uri.startsWith(resourceBase) && Object.hasOwn(catalogue.resources, name)) {

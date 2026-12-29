@@ -87,9 +87,23 @@ function collectText(value, result = []) {
 export const resourceBase = 'openav://catalog/'
 export const equipmentUri = id => resourceBase + 'equipment/' + id
 
+const publicSite = 'https://openavlibrary.org'
+const libraryUrl = id => publicSite + '/equipment/' + id
+
+// Mirror initializeCalculator in site/app.js. Never offer a link that silently
+// drops a dimension or offset and reopens with the calculator defaults.
+function calculatorLink(projectorId, lensId, { width, distance, x, y, efficiency, orientation, mode }) {
+  const values = { width, distance, x: x * 100, y: y * 100, efficiency: efficiency * 100 }
+  if (Object.values(values).some(value => Math.abs(value) >= 100000)) {
+    return { calculatorLinkWarning: 'The web calculator requires dimensions in metres and absolute percentages below 100000.' }
+  }
+  const params = new URLSearchParams({ ...(lensId && { lens: lensId }), ...values, orientation, lock: 'free', ...(mode && { mode }) })
+  return { calculatorUrl: publicSite + '/#calculator/' + projectorId + '?' + params }
+}
+
 function summary(row) {
   const { id, kind, brand, model, url, checked, accessoryType } = row
-  return { id, kind, brand, model, url, checked, ...(accessoryType && { accessoryType }), uri: equipmentUri(id) }
+  return { id, kind, brand, model, url, checked, ...(accessoryType && { accessoryType }), uri: equipmentUri(id), libraryUrl: libraryUrl(id) }
 }
 
 function paginate(items, { limit = 20, offset = 0 }) {
@@ -146,29 +160,34 @@ export function createCatalogTools({ hardware, optics, accessories = [] }) {
       return paginate(matching.map(entry => summary(entry.row)), page)
     },
     equipment({ id }) {
-      return { equipment: get(id), uri: equipmentUri(id) }
+      return { equipment: get(id), uri: equipmentUri(id), libraryUrl: libraryUrl(id) }
     },
     compatibility({ id, ...page }) {
       return { equipment: summary(get(id)), ...paginate(links.get(id), page) }
     },
-    projection({ projectorId, lensId, distance, width, x = 0, y = 0, efficiency = 1, orientation = 'landscape' }) {
+    projection({ projectorId, lensId, distance, width, x = 0, y = 0, efficiency = 1, orientation = 'landscape', mode }) {
       let pair
       try {
         pair = db.pair(projectorId, lensId)
       } catch (error) {
         throw new ToolError(error.message)
       }
-      const input = { distance, width, x, y, efficiency, orientation }
+      const modes = outputs(pair.body)
+      if (mode !== undefined && !modes.some(size => size.join('x') === mode)) {
+        throw new ToolError('Output mode is not documented for this projector.')
+      }
+      const input = { distance, width, x, y, efficiency, orientation, ...(mode && { mode }) }
       const result = evaluate(pair.body, pair.lens, optics, input)
       if (!result) throw new ToolError('This projector and lens combination is not listed.')
-      result.pixelModes=outputs(pair.body).map(r=>projectedPixels(pair.body,r.join('x'),width,orientation==='portrait'))
+      result.pixelModes = modes.map(r => projectedPixels(pair.body, r.join('x'), width, orientation === 'portrait'))
+      result.selectedPixels = projectedPixels(pair.body, mode, width, orientation === 'portrait')
       const encoded = JSON.stringify(result, (key, value) => {
         if (typeof value === 'number' && !Number.isFinite(value)) {
           throw new ToolError('The supplied dimensions exceed the calculation range.')
         }
         return value
       })
-      return { projector: summary(pair.body), lens: pair.lens ? summary(pair.lens) : null, input, optics: JSON.parse(encoded) }
+      return { projector: summary(pair.body), lens: pair.lens ? summary(pair.lens) : null, input, optics: JSON.parse(encoded), ...calculatorLink(projectorId, lensId, input) }
     }
   }
 }

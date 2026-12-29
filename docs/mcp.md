@@ -28,3 +28,13 @@ The handler accepts a parsed JSON-RPC message and returns a response object or `
 Run the local protocol and catalogue tests with `node --test tools/mcp.test.mjs`.
 
 [Protocol lifecycle](https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle) · [Transport reference](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports)
+
+## Projection card and public links
+
+The four tools keep returning JSON in both `structuredContent` and text. Equipment summaries and the top level of `get_equipment` include `libraryUrl`. The existing `url` points to the source and `uri` identifies an MCP resource. Links target the live public catalogue. When embedding a private or modified dataset, IDs and values may differ from that catalogue.
+
+`calculate_projection` returns `calculatorUrl`. Its fragment contains the projector, optional interchangeable lens, displayed width and throw in metres, orientation, free lock, shift and efficiency. The last three numeric fractions (X, Y and efficiency) become percentages. Right and up are positive in the displayed frame, including portrait. Avoid a second rotation. The optional MCP argument `mode` selects a documented device raster before rotation, such as `2560x1600`. It affects `optics.selectedPixels` and the calculator's pixel density, leaving the optical model unchanged. If a dimension or absolute percentage reaches 100000, the site would discard that field. The server returns `calculatorLinkWarning` instead of a misleading link. A link preserves inputs and can also describe an infeasible installation. Read zoom and shift independently.
+
+The [MCP Apps UI](https://modelcontextprotocol.io/extensions/apps/overview) is optional. Read the URI in `_meta.ui.resourceUri` with `resources/read` and serve the returned `text/html;profile=mcp-app` document in the host sandbox. The [ChatGPT integration](https://developers.openai.com/plugins/build/chatgpt-ui) uses the same bridge. The tool also declares the compatibility alias `openai/outputTemplate`. The card uses the [2026-01-26 UI protocol](https://apps.extensions.modelcontextprotocol.io/api/variables/app.LATEST_PROTOCOL_VERSION.html) independently of the MCP transport version.
+
+The document requests no remote assets or data. After `ui/initialize` and `ui/notifications/initialized`, it consumes `ui/notifications/tool-result`. Switching units and expanding limits are local operations. Only explicit clicks request `ui/open-link` for the public calculator or equipment pages. Hosts that suppress links or UI can use the URLs in the JSON directly. The card does not store a project or submit the calculation to a separate service.

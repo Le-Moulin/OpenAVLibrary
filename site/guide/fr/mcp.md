@@ -52,3 +52,11 @@ Utilisez `resources/list` et `resources/templates/list` pour découvrir les ress
 Vérifiez d’abord `error` dans la réponse JSON-RPC, puis `isError` dans le résultat de l’outil pour les arguments invalides ou les fiches et couples introuvables. `-32602` indique par exemple des paramètres RPC mal formés ou un outil inconnu, `-32002` une ressource indisponible ou une connexion locale non initialisée, et `-32700` un JSON illisible. Le transport distant peut renvoyer les statuts HTTP `403` pour une origine refusée, `405` pour une méthode autre que POST ou OPTIONS, `406` pour un en-tête Accept incompatible, `413` pour un corps trop volumineux et `415` pour un type de contenu autre que JSON.
 
 Exécutez `node --test tools/mcp.test.mjs` depuis le dépôt pour vérifier le protocole et le catalogue locaux. Pour intégrer le gestionnaire dans un serveur, consultez la [documentation MCP du dépôt](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/docs/mcp.md).
+
+## Résultat de projection interactif {#widget}
+
+Dans un client compatible avec MCP Apps, y compris certaines sessions ChatGPT, `calculate_projection` peut afficher une carte. Passez des mètres aux pieds ou dépliez les limites optiques. Vérifiez séparément le zoom et le décentrement. Une valeur non vérifiée reste à confirmer auprès du fabricant.
+
+Ouvrez `calculatorUrl` pour modifier les mêmes réglages dans le calculateur public. Le décentrement est positif vers la droite et vers le haut, même en portrait. Le paramètre facultatif `mode` utilise la résolution de l’appareil avant rotation, par exemple `2560x1600`. Il change uniquement la densité de pixels. Si une dimension en mètres ou un pourcentage en valeur absolue atteint 100000, `calculatorLinkWarning` explique pourquoi le calculateur ne peut pas rétablir cette valeur.
+
+Utilisez `libraryUrl` pour les fiches du matériel. Les clients sans carte reçoivent les mêmes liens dans le JSON et le texte. Les liens utilisent le catalogue public actuel.
