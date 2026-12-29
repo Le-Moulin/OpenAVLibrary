@@ -80,3 +80,18 @@
 }
 @media print{.top,#rail,#toc,.trail,.bottom-links,.snippet button,.example input{display:none!important}.manual{display:block;padding:0}#article pre code{white-space:pre-wrap;color:black}.snippet{background:white}.tabular{overflow:visible}#article table{min-width:0}#article h2{break-after:avoid}}
 @media(max-width:520px){.example svg text{font-size:20px}}
+
+/* The first list in the introduction is a set of task links. */
+#article[data-chapter=overview] h2{margin-top:24px;font-size:19px}
+#article[data-chapter=overview] h1+p{font-size:16px;line-height:1.55;color:#425368}
+#article[data-chapter=overview] ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0;list-style:none;margin:0 0 15px}
+#article[data-chapter=overview] li{position:relative;margin:0;padding:13px 15px;border:1px solid #dce3eb;border-radius:6px;color:#46596d;font-size:14px;line-height:1.45}
+#article[data-chapter=overview] li a{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-weight:600;font-size:15px;line-height:1.35;color:#142942;text-decoration:none;margin-bottom:5px}
+#article[data-chapter=overview] li a::before{content:'';position:absolute;inset:0}
+#article[data-chapter=overview] li a::after{content:'→';color:#1658bd}
+#article[data-chapter=overview] li:is(:hover,:focus-within){background:#f5f9ff;border-color:#789ccc}
+@media(max-width:600px){
+ #article[data-chapter=overview] ul{grid-template-columns:1fr;gap:8px}
+ #article[data-chapter=overview] li{padding:10px 13px}
+ #article[data-chapter=overview] h1+p{font-size:15px}
+}

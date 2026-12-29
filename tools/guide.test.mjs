@@ -93,7 +93,7 @@ test('repository and API shortcuts resolve to handbook sections in every languag
     if(u.origin!=='https://le-moulin.github.io'||u.pathname!=='/OpenAVLibrary/docs.html')return
     const [key,id='']=u.hash.slice(1).split('/')
     for(const [lang,book] of Object.entries(books)){
-      assert.ok(book[key||'start']?.sections.some(s=>s.id===id),source+' '+lang+' '+href)
+      assert.ok(book[key||chapters[0]]?.sections.some(s=>s.id===id),source+' '+lang+' '+href)
     }
   }
   for(const path of docs){
@@ -105,4 +105,14 @@ test('repository and API shortcuts resolve to handbook sections in every languag
   }
   for(const [,href] of read('api.html').matchAll(/href="([^"]+)"/g))check(href,'api.html')
   check(JSON.parse(read('openapi.json')).externalDocs.url,'openapi.json')
+})
+
+test('the overview routes every language to all ten guides, including the original lesson',()=>{
+  assert.equal(chapters[0],'overview')
+  for(const [lang,book] of Object.entries(books)){
+    const links=book.overview.sections.flatMap(s=>s.blocks.flatMap(b=>[b.value].flat(3).flatMap(tokens)))
+      .filter(token=>token.link?.startsWith('#')).map(token=>token.link)
+    assert.ok(links.includes('#start/try'),lang)
+    for(const key of chapters.slice(1))assert.ok(links.some(link=>link.split('/')[0]==='#'+key),lang+' '+key)
+  }
 })

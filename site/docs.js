@@ -9,7 +9,8 @@ const lang=localPreferences().lang
 const t=(en,fr,es,de)=>localString([fr,en,es,de],lang)
 const local=key=>shared(key,lang)
 const titles={
-  start:t('Quick start','Premiers pas','Primeros pasos','Schnelleinstieg'), catalog:local('catalog'),
+  overview:t('Overview','Présentation','Presentación','Überblick'),
+  start:t('Projection tutorial','Exemple de projection','Ejemplo de proyección','Projektionsbeispiel'), catalog:local('catalog'),
   calculator:local('calcTitle'),
   models:t('3D models & mounting','Modèles 3D et accroches','Modelos 3D y montaje','3D-Modelle und Montage'),
   market:t('Price indices','Indices de prix','Índices de precios','Preisindizes'),
@@ -18,7 +19,7 @@ const titles={
   api:'API HTTP', mcp:t('MCP connections','Connexions MCP','Conexiones MCP','MCP-Verbindungen'),
   hosting:t('Self-hosting','Auto-hébergement','Alojamiento propio','Selbsthosting')
 }
-const sections={start:t('Using OAVL','Utiliser OAVL','Usar OAVL','OAVL nutzen'),market:t('Community','Communauté','Comunidad','Community'),data:t('Integration','Intégration','Integración','Integration')}
+const sections={overview:t('Using OAVL','Utiliser OAVL','Usar OAVL','OAVL nutzen'),market:t('Community','Communauté','Comunidad','Community'),data:t('Integration','Intégration','Integración','Integration')}
 const groups={}
 const node=(tag,value,cls)=>{
   const e=document.createElement(tag)
@@ -165,18 +166,19 @@ function selectSection(){
 }
 function render(focus=false){
   const [slug,section]=location.hash.slice(1).split('/')
-  const key=chapters.includes(slug)?slug:'start'
+  const key=chapters.includes(slug)?slug:chapters[0]
   const page=book[key]
   clearSearch();toggle(false)
   if(!page)return
   const main=$('article'),toc=$('toc')
   if(current!==key){
     observer?.disconnect()
+    main.dataset.chapter=key
     main.replaceChildren();toc.replaceChildren(node('h2',t('On this page','Sur cette page','En esta página','Auf dieser Seite')))
     const trail=node('div',undefined,'trail')
     trail.append(node('span',local('docs')+' / '+groups[key]),copyButton(()=>withLanguage(location.href,lang),local('copyCalc')))
     main.append(trail,node('h1',page.title))
-    document.title=page.title+' · Open AV Library'
+    document.title=(key==='overview'?local('docs'):page.title)+' · Open AV Library'
     for(const s of page.sections){
       if(s.id){
         const heading=node('h2')

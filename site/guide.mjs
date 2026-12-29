@@ -1,5 +1,5 @@
 // Markdown subset used by the handbook. Author HTML is always plain text.
-export const chapters=['start','catalog','calculator','models','market','contribute','data','api','mcp','hosting']
+export const chapters=['overview','start','catalog','calculator','models','market','contribute','data','api','mcp','hosting']
 export {languages} from './locale.mjs'
 export const normalize=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[-_/]/g,' ')
 export function parse(text){
