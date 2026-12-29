@@ -10,11 +10,11 @@ Open-source and proprietary products can use the technical data under CC0. Redis
 
 ## Try an offline import {#offline}
 
-Save [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/515236635708f9d817229c84343dd6a610eb3d53/examples/import_catalog.py) beside your terminal’s working files. The example uses Python 3.11+ with no dependencies. It checks the archive and reads only the manifest and hardware. Expect version 0.7.0 and 789 records.
+Save [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/f59e06dc6763ab7a76d39a19bfa3b29c89437063/examples/import_catalog.py) beside your terminal’s working files. The example uses Python 3.11+ with no dependencies. It checks the archive and reads only the manifest and hardware. Expect version 0.8.0 and 1231 records.
 
 ~~~sh
-curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip -o data.zip
-python3 import_catalog.py data.zip 9d2049d349ab84fd27b6e4f36f3c99297eae86dcef3e8920410f17a2ee001f65
+curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.8.0/OpenAVLibrary-0.8.0-data.zip -o data.zip
+python3 import_catalog.py data.zip 3ef9d0fa24d487f6bc122a33f55e105445b7431624f52312c82376a34fd64239
 ~~~
 
 ## Upgrade an existing project {#upgrade}
@@ -25,7 +25,7 @@ Store the opaque ID and version with the design. Keep local measurements separat
 
 Bundle a verified snapshot with your application. The Python example checks the local cache first, then Cloudflare and GitHub Releases. Both sources must match the same digest. Never change versions in response to an outage. Public services have no uptime guarantee.
 
-[Python](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/examples/fetch_catalog.py) · [Cloudflare ZIP](https://data.openavlibrary.org/releases/0.7.0/data.zip) · [GitHub ZIP](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip) · [SHA-256](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/upstream/releases.json)
+[Python](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/examples/fetch_catalog.py) · [Cloudflare ZIP](https://data.openavlibrary.org/releases/0.8.0/data.zip) · [GitHub ZIP](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.8.0/OpenAVLibrary-0.8.0-data.zip) · [SHA-256](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/upstream/releases.json)
 
 ## Snapshot files {#files}
 

@@ -7,8 +7,8 @@ from urllib.request import Request, urlopen
 from http.client import HTTPException
 from import_catalog import load_catalog
 
-VERSION = "0.7.0"
-SHA256 = "9d2049d349ab84fd27b6e4f36f3c99297eae86dcef3e8920410f17a2ee001f65"
+VERSION = "0.8.0"
+SHA256 = "3ef9d0fa24d487f6bc122a33f55e105445b7431624f52312c82376a34fd64239"
 SOURCES = (
     f"https://data.openavlibrary.org/releases/{VERSION}/data.zip",
     f"https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v{VERSION}/OpenAVLibrary-{VERSION}-data.zip",

@@ -4,7 +4,7 @@ For production, ship a known release or store a verified copy locally. User proj
 
 | Need | Primary | Alternative |
 | --- | --- | --- |
-| Exact data release | [Static ZIP](https://data.openavlibrary.org/releases/0.7.0/data.zip) | [GitHub release asset](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip) |
+| Exact data release | [Static ZIP](https://data.openavlibrary.org/releases/0.8.0/data.zip) | [GitHub release asset](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.8.0/OpenAVLibrary-0.8.0-data.zip) |
 | Current metadata | [Data manifest](https://data.openavlibrary.org/v1/manifest.json) | [GitHub Pages manifest](https://le-moulin.github.io/OpenAVLibrary/data/manifest.json) |
 | Catalogue interface | [OAVL](https://openavlibrary.org/) | [Pages](https://le-moulin.github.io/OpenAVLibrary/) or a local checkout |
 | Lookups and calculations | [API and MCP](https://openavlibrary.org/api) | [Local services](https://openavlibrary.org/docs#hosting) |
