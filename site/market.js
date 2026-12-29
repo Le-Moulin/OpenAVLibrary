@@ -45,7 +45,7 @@ function populate(id,options,chosen){
 function list(selected){
   const words=$('query').value.toLowerCase().trim().split(/\s+/)
   populate('item',rows.filter(r=>words.every(w=>(nameOf(r)+' '+r.id).toLowerCase().includes(w))).sort((a,b)=>nameOf(a).localeCompare(nameOf(b),lang,{numeric:true})).map(r=>[r.id,nameOf(r)]),selected)
-  if(!words[0]&&byId.has(selected)) $('query').value=''
+  if(!words[0]&&!selected)$('item').selectedIndex=-1
   show()
 }
 function inputs(){
@@ -70,11 +70,19 @@ async function show(){
   requestController=new AbortController()
   $('results').replaceChildren()
   $('model').textContent=byId.has(id)?nameOf(byId.get(id)):t('missing')
+  const back=$('back-product')
+  back.hidden=!byId.has(id)
+  document.querySelector('.submission').hidden=!id
+  document.querySelector('.indices').hidden=!id&&!$('query').value.trim()
+  if(!back.hidden){
+    back.textContent='← '+shared('viewRecord',lang)+' · '+nameOf(byId.get(id))
+    back.href='./?lang='+lang+(country?'&country='+country:'')+'#detail/'+encodeURIComponent(id)
+  }
   $('status').textContent=id?t('wait'):''
   $('submit').disabled=true
   inputs()
-  if(!country){$('status').textContent=t('choose');return}
   if(!id)return
+  if(!country){$('status').textContent=t('choose');return}
   try{
     if(!apiRoot&&location.hostname.endsWith('.github.io'))throw Error()
     const res=await fetch(apiRoot+'/api/prices?'+new URLSearchParams({id,country}),{cache:'no-store',credentials:'omit',signal:requestController.signal})
@@ -109,6 +117,7 @@ function language(){
     language()
   })
   for(const e of document.querySelectorAll('[data-i]'))e.textContent=t(e.dataset.i)
+  if(params.has('id')&&byId.has(params.get('id'))&&!$('item').options.length)$('query').value=byId.get(params.get('id')).model
   $('query').placeholder=t('placeholder')
   $('item').setAttribute('aria-label',t('item'))
   const names=new Intl.DisplayNames([lang],{type:'region'})
@@ -121,7 +130,7 @@ $('query').oninput=()=>{
   clearTimeout(searchTimer)
   seq++
   $('submit').disabled=true
-  searchTimer=setTimeout(()=>list($('item').value),270)
+  searchTimer=setTimeout(()=>list($('query').value.trim()?$('item').value:null),270)
 }
 for(const id of ['country','item'])$(id).onchange=()=>{if(id==='country'){initialCountry=$('country').value;try{localStorage.setItem('openAVMarket',initialCountry)}catch{}}resetEntry();show()}
 for(const id of ['kind','tax'])$(id).onchange=()=>{resetEntry();inputs()}

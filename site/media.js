@@ -14,6 +14,13 @@ let source=null,corners=fullFrame(),zones=[],request=0,generation=0
 const handles=[]
 function translate(){
   document.documentElement.lang=lang
+  const back=$('returnToProduct')
+  const id=new URLSearchParams(location.search).get('id')
+  if(id&&/^[a-z0-9-]+$/.test(id)&&new URLSearchParams(location.search).get('from')!=='rack'){
+    back.hidden=false
+    back.href='./?lang='+lang+'#detail/'+id
+    back.textContent='← '+t('back')
+  }
   document.title=t('title')+' · Open AV Library'
   for(const node of document.querySelectorAll('[data-i]'))node.textContent=t(node.dataset.i)
   navigation(lang)
@@ -110,7 +117,11 @@ $('drop').ondrop=e=>{
   load(e.dataTransfer.files[0])
 }
 let synthetic=false,identity=null
-$('demo').onclick=()=>load(demoImage(),true)
+const sample=demoImage()
+$('before').getContext('2d').drawImage(sample,0,0,600,239)
+const samplePixels=sample.getContext('2d').getImageData(0,0,sample.width,sample.height)
+$('after').getContext('2d').putImageData(new ImageData(rectify(samplePixels,demoCorners(),600,111),600,111),0,0)
+$('demo').onclick=()=>load(sample,true)
 async function load(file,demo=false){
   if(!file)return
   const serial=++generation
@@ -133,6 +144,7 @@ async function load(file,demo=false){
     photo.getContext('2d').drawImage(bitmap,0,0,photo.width,photo.height)
     const replacing=!!source
     source=pixels
+    document.querySelector('.studio').classList.add('editing')
     $('size').textContent=w+' × '+h+' px'
     $('width').value=demo?482.6:w
     $('height').value=demo?88.9:h
@@ -265,12 +277,19 @@ function download(blob,name){
   a.click()
   setTimeout(()=>URL.revokeObjectURL(a.href),30000)
 }
+form.addEventListener('invalid',e=>{const box=e.target.closest('details');if(box)box.open=true},true)
 form.onsubmit=async e=>{
   e.preventDefault()
   if(!source)return
   $('message').textContent=''
   try{
     const fields=Object.fromEntries([...form.querySelectorAll('input,select')].map(el=>[el.id,el.value.trim()]))
+    if(!fields.productId&&e.submitter?.value==='json'){
+      $('message').textContent=t('needProduct')
+      $('productId').focus()
+      return
+    }
+    fields.productId||='panel'
     const record=sidecar({...fields,source,corners,ratio:ratio(),longSide:longSide(),zones})
     if(synthetic)record.synthetic=true
     const {file,width,height}=record.output

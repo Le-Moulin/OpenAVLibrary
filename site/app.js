@@ -53,7 +53,13 @@ const specs = (entries) => '<dl class="specs">' + entries.map(([name, value]) =>
 const pixelLink=()=>'<a class="quiet-link" href="./docs.html?lang='+lang+'#calculator/pixels">'+l('pixelHelp')+' ↗</a>'
 const nameOf = (item) => item.brand + ' ' + item.model
 const labelFor = (id) => id === 'all' || familyList.includes(id) ? l(id) : id
-const marketHref = (row) => './market.html?lang=' + lang + (row ? '&id=' + encodeURIComponent(row.id) : '')
+const marketHref = row => {
+  const params=new URLSearchParams({lang})
+  const country=localPreferences().country
+  if(country)params.set('country',country)
+  if(row)params.set('id',row.id)
+  return './market.html?'+params
+}
 const term = (value) => equipmentTerm(value,lang)
 const nominalFlux = (flux, basis) => finite(flux) ? unit(flux, 'lm') + (basis ? ' ' + term(basis) : '') : null
 
@@ -306,34 +312,45 @@ function renderDetail() {
   const notes = nativeNotes ?? englishNotes ?? item.notes
   const notesLang = nativeNotes ? lang : englishNotes ? 'en' : 'fr'
   const notesTitle = notesLang === lang ? 'notes' : notesLang === 'en' ? 'notesEnglish' : 'originalNotes'
-  target.innerHTML = '<div class="inner-page">' + back +
-    '<div class="page-heading"><div class="detail-header">' + '<div><div class="eyebrow">' +
-    clean(item.brand) + ' · ' + (item.accessoryType?l(item.accessoryType):labelFor(item.kind)) + '</div><h1>' + clean(item.model) + '</h1></div></div>' +
-    '<div class="actions"><button type="button" class="button" data-export="pdf">'+l('pdfSheet')+' ↓</button>'+
-    '<select class="asset-export" aria-label="'+l('otherExports')+'"><option value="">'+l('otherExports')+'</option>'+
-    '<option value="svg">'+l('planSVG')+'</option><option value="csv">CSV</option><option value="json">JSON</option></select>' +
-    (item.kind === 'projector' || item.kind === 'lens' ? internal('calculator', item.id, l('useCalculator') + ' ↗', 'button outline') : '') +
-    (item.kind==='led'?'<a class="button outline" download="'+clean(item.id)+'-wall.json" href="data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(ledWall(item),null,2))+'">LED Wall Configurator ↓</a>':'')+
-    (/^panasonic-pt-r(q25|q18|z24|z17)k$/.test(item.id)?'<a class="button outline" href="./rack.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('systems')+'</a>':'')+
-    '<a class="button outline" id="short-link" href="https://oavl.org/'+encodeURIComponent(item.id)+'?lang='+lang+'">'+l('copyShort')+'</a>'+
-    '<a href="' + marketHref(item) + '" class="button outline">' + l('seePrices') + '</a>' +
-    internal('contribute', item.id, l('correction'), 'button outline') + '</div></div><div class="columns"><div>' +
+  target.innerHTML = '<div class="inner-page"><div class="record-top">'+back+internal('contribute',item.id,l('correction'),'quiet-link')+'</div>'+
+    '<div class="page-heading product-head"><div class="product-name"><div class="eyebrow">'+
+    clean(item.brand)+' · '+(item.accessoryType?l(item.accessoryType):labelFor(item.kind))+'</div><h1>'+clean(item.model)+'</h1></div>'+
+    '<div class="product-actions">'+
+    (['projector','lens'].includes(item.kind)?internal('calculator',item.id,l('openCalc'),'button'):'')+
+    '<details class="file-menu"><summary class="button '+(['projector','lens'].includes(item.kind)?'outline':'')+'">'+
+    '<svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 12v5h14v-5"/></svg>'+l('downloadFile')+'</summary>'+
+    '<div class="file-list">'+[['pdf',l('pdfSheet')],['svg',l('planSVG')],['csv','CSV'],['json','JSON']].map(([format,label])=>
+      '<button type="button" data-export="'+format+'">'+label+'<span aria-hidden="true">↓</span></button>').join('')+
+    (item.kind==='led'?'<a download="'+clean(item.id)+'-wall.json" href="data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(ledWall(item),null,2))+'">LED Wall Configurator ↓</a>':'')+
+    '</div></details><a class="button outline share-product" id="short-link" title="'+l('copyShort')+'" aria-label="'+l('copyShort')+'" href="https://oavl.org/'+encodeURIComponent(item.id)+'?lang='+lang+'">'+
+    '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 15l6-6M7 10l-3 3a5 5 0 0 0 7 7l3-3M17 14l3-3a5 5 0 0 0-7-7l-3 3"/></svg></a>'+
+    '<span class="copy-feedback" role="status"></span></div></div>'+
+    '<div class="columns"><div>'+
     (item.identifiers?.length?'<div class="panel"><h2>'+l('identity')+'</h2>'+item.identifiers.map(c=>'<div class="link-row"><span>'+clean(c.type.toUpperCase()+' · '+c.issuer+' · '+c.market)+'</span>'+external(c.source,c.value)+'</div>').join('')+'</div>':'')+
     (main.length ? '<div class="panel"><h2>' + l('specs') + '</h2>' + specs(main) + (item.inputModes?'<p class="notes">'+l('inputHint')+'</p>':'')+(item.resolution?pixelLink():'') + '</div>' : '') +
     '<div class="panel"><h2>' + l('physical') + '</h2>' + specs(other) + '</div>' +
     (notes ? '<div class="panel"><h2>' + l(notesTitle) + '</h2><p class="notes" lang="' + notesLang + '">' + clean(notes) + '</p></div>' : '') +
-    '</div><div><div class="panel"><h2>' + l('sources') + '</h2>' +
+    '</div><div>'+
+    (envelope ? '<div data-envelope></div>' : '')+
+    '<div class="panel product-tools"><a href="'+marketHref(item)+'">'+l('relatedPrice')+' →</a>'+
+    (/^panasonic-pt-r(q25|q18|z24|z17)k$/.test(item.id)?'<a href="./rack.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('systems')+' →</a>':'')+
+    '<a href="./media.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('studio')+' →</a></div>'+
+    '<div class="panel"><h2>' + l('sources') + '</h2>' +
     sourceList([['product', item.url],['makerPhotos',item.photoPage], ['signalSource',item.inputSource], ['specSource', item.source], ['geomSource', item.geometrySource],
       ['shiftSource', item.shiftSource], ['chartSource', chart?.source], [item.cadScope==='assembly'?'mountedPlan':'cadSource',item.modelFiles?.some(f=>f.url===item.cadUrl)?null:item.cadUrl],['mountedPlan',item.mountSource],['matchingSource',item.compatibilitySource]]) +
-    '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + (envelope ? '<div data-envelope></div>' : '') + files + installs + frameInfo + compatibility +
+    '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + files + installs + frameInfo + compatibility +
     '</div></div></div>'
-  const pdf=target.querySelector('[data-export]')
-  const formats=target.querySelector('.asset-export')
+  const menu=target.querySelector('.file-menu')
+  const formats=menu.querySelectorAll('[data-export]')
+  const close=()=>{menu.open=false;menu.querySelector('summary').focus()}
+  menu.onkeydown=e=>{if(e.key==='Escape')close()}
+  menu.addEventListener('focusout',e=>{if(e.relatedTarget&&!menu.contains(e.relatedTarget))menu.open=false})
+  menu.querySelector('.file-list').onclick=()=>close()
   const download=async format=>{
     const picker=target.querySelector('.volume-lens select')
     const selected=picker&&!picker.disabled?byId.get(picker.value):undefined
     const language=lang
-    pdf.disabled=formats.disabled=true
+    formats.forEach(b=>b.disabled=true)
     try{
       const {downloadSheet,exportData}=await import('./sheet.mjs')
       downloadSheet(format,exportData(item,rows,charts,archiveIndex,language,wording,selected,catalogVersion))
@@ -342,15 +359,13 @@ function renderDetail() {
       const alert=document.createElement('span')
       alert.setAttribute('role','alert')
       alert.textContent=localString(['Échec du téléchargement. Réessayez.','Download failed. Try again.','Error de descarga. Vuelve a intentarlo.','Download fehlgeschlagen. Erneut versuchen.'],language)
-      formats.after(alert)
+      menu.after(alert)
       setTimeout(()=>alert.remove(),5000)
     }finally{
-      pdf.disabled=formats.disabled=false
-      formats.value=''
+      formats.forEach(b=>b.disabled=false)
     }
   }
-  pdf.onclick=()=>download('pdf')
-  formats.onchange=()=>{if(formats.value)download(formats.value)}
+  formats.forEach(b=>b.onclick=()=>download(b.dataset.export))
   if (envelope) releaseEnvelope = mountEnvelope(target.querySelector('[data-envelope]'), envelope, lang, item, byId)
 }
 
@@ -593,24 +608,30 @@ function renderContribution() {
   const item = byId.get(route.id)
   const defaults = { brand: item?.brand ?? '', model: item?.model ?? '', category: item?.kind ?? '', source: item?.url ?? '', notes: '' }
   const prior = draft?.id === route.id ? draft : defaults
-  const label = (name, title, type = 'text', max = 100, hint = '') => '<label>' + l(title) +
+  const label = (name, title, type = 'text', max = 100) => (name==='source'?'<label class="full">':'<label>') + l(title) +
     '<input required name="' + name + '" type="' + type + '" value="' + clean(prior[name]) + '" maxlength="' + max + '"></label>'
   $('#contribute-page').innerHTML = '<div class="inner-page">' +
     (item ? internal('detail', item.id, '← ' + nameOf(item), 'quiet-link back-link') : internal('catalog', '', '← ' + l('back'), 'quiet-link back-link')) +
-    '<div class="page-heading"><h1>' + l(item ? 'correctionTitle' : 'contributionTitle') + '</h1><p>' + l('contributionBody') + '</p></div>' +
-    '<div class="library-tools"><a href="./media.html?lang='+lang+'&amp;id='+encodeURIComponent(item?.id||'')+'">'+l('studio')+'</a><a href="./tools.html?lang='+lang+'#projects">'+l('projects')+'</a></div>'+
-    '<div class="panel"><form id="contribution-form"><div class="form-grid">' + label('brand', 'brand', 'text', 80) + label('model', 'model') +
-    '<label>' + l('kind') + '<select name="category" required>' + selectedOption('', '—', prior.category) +
-    familyList.map((family) => selectedOption(family, l(family), prior.category)).join('') +
-    '</select></label>' + label('source', 'contributionSource', 'url', 1024, localSubmission ? 'sourceHint' : '') +
-    '<label class="full">' + l('contributionNotes') + '<textarea name="notes" rows="5" maxlength="' + (240 - (item ? item.id.length + 'Correction (). '.length : 0)) + '"' + (item ? ' required' : '') +
-    ' placeholder="' + clean(l('contributionPlaceholder')) + '">' + clean(prior.notes) + '</textarea></label></div>' +
-    '<p class="notes calc-note">' + l('contributionTerms') + '</p><div class="actions"><button type="submit" class="button" name="action" value="export">' + l('export') + '</button>' +
-    (localSubmission ? '<button type="submit" class="button outline" name="action" value="submit">' + l('submit') + '</button>' : '') +
-    '<a class="button outline" href="https://github.com/Le-Moulin/OpenAVLibrary/issues/new?template=equipment.yml" target="_blank" rel="noopener noreferrer">' + l('report') +
-    ' ↗</a></div><p class="submit-result" id="submission-status" role="status"></p></form></div></div>'
+    '<div class="page-heading"><h1>'+l(item?'correctionTitle':'contributionTitle')+'</h1></div>'+
+    '<div class="panel"><form id="contribution-form"><div class="form-grid">' +
+    (item?'<details class="full identity-edit"><summary>'+clean(nameOf(item))+'</summary><div class="form-grid">':'')+
+    label('brand','brand','text',80)+label('model','model')+
+    '<label class="full">'+l('kind')+'<select name="category" required>'+selectedOption('','—',prior.category)+familyList.map(f=>selectedOption(f,l(f),prior.category)).join('')+'</select></label>'+
+    (item?'</div></details>':'')+
+    '<label class="full">' + l(item?'pointOut':'contributionNotes') + '<textarea name="notes" rows="5" maxlength="' + (240 - (item ? item.id.length + 'Correction (). '.length : 0)) + '"' + (item ? ' required' : '') +
+    ' placeholder="' + clean(l('contributionPlaceholder')) + '">' + clean(prior.notes) + '</textarea></label>'+label('source','contributionSource','url',1024)+'</div>'+
+    '<p class="notes calc-note">'+l('contributionTerms')+'</p><div class="actions send-actions">'+
+    (localSubmission?'<button type="submit" class="button" name="action" value="submit">'+l('submit')+'</button>':'')+
+    '<button type="submit" class="'+(localSubmission?'text-link':'button')+'" name="action" value="export">'+l('export')+'</button></div>'+
+    '<p class="submit-result" id="submission-status" role="status"></p></form></div>'+
+    '<a class="quiet-link github-option" href="https://github.com/Le-Moulin/OpenAVLibrary/issues/new?template=equipment.yml" target="_blank" rel="noopener noreferrer">'+l('report')+' ↗</a></div>'
+
 }
 
+$('#contribute-page').addEventListener('invalid',event=>{
+  const details=event.target.closest('details')
+  if(details)details.open=true
+},true)
 async function submitContribution(event) {
   event.preventDefault()
   const form = event.target
@@ -630,6 +651,11 @@ async function submitContribution(event) {
     }
   }
   const item = byId.get(route.id)
+  if(item&&!values.notes.trim()){
+    form.elements.notes.setCustomValidity(l('pointOut'))
+    form.elements.notes.reportValidity()
+    return
+  }
   const data = {
     type: 'equipment', manufacturer: values.brand.trim(), model: values.model.trim(),
     category: values.category, sourceUrl: safeURL(values.source)
@@ -748,6 +774,10 @@ $('#families').addEventListener('click',e=>{
 })
 $('#mobile-family').onchange=e=>chooseFamily(e.target.value)
 for(const key of ['has-size','has-cad','has-model','has-external-model'])$('#'+key).onchange=renderResults
+document.addEventListener('click',e=>{
+  const menu=$('.file-menu[open]')
+  if(menu&&!menu.contains(e.target))menu.open=false
+})
 document.addEventListener('keydown',e=>{
   if(route.page==='catalog'&&e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.matches('input,textarea,select')){
     e.preventDefault();$('#query').focus()
@@ -767,9 +797,9 @@ $('#main').addEventListener('click', async (event) => {
     event.preventDefault()
     try{
       await navigator.clipboard.writeText(shortLink.href)
-      shortLink.textContent=l('copied')
-      setTimeout(()=>{shortLink.textContent=l('copyShort')},2000)
-    }catch{shortLink.textContent=shortLink.href}
+      shortLink.nextElementSibling.textContent=l('copied')
+      setTimeout(()=>{shortLink.nextElementSibling.textContent=''},2000)
+    }catch{window.prompt(l('copyShort'),shortLink.href)}
     return
   }
   if (event.target.closest('[data-retry]')) load()

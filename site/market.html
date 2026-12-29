@@ -10,7 +10,7 @@
 <body>
   <header class="top" data-section="toolbox"></header>
   <main class="wrap prices">
-    <section class="intro"><h1 data-i="title"></h1></section>
+    <section class="intro"><a class="quiet-link back-link" id="back-product" hidden></a><h1 data-i="title"></h1></section>
     <div class="grid-market">
       <section>
         <div class="choose">
@@ -21,8 +21,8 @@
         <section class="indices"><h2 id="model"></h2><p id="status" role="status"></p><div id="results"></div></section>
         <details><summary data-i="method"></summary><p data-i="explain"></p><p data-i="explain2"></p></details>
       </section>
-      <section class="submission">
-        <h2 data-i="give"></h2>
+      <details class="submission">
+        <summary data-i="give"></summary>
         <form id="form">
           <label><span data-i="kind"></span><select id="kind"></select></label>
           <div class="pair"><label><span id="amountLabel"></span><input id="amount" inputmode="decimal" type="number" step=".01" min=".01" max="100000000" required></label>
@@ -34,7 +34,7 @@
           <button type="submit" class="button" id="submit"></button>
           <p id="response" role="status"></p>
         </form>
-      </section>
+      </details>
     </div>
   </main>
 </body></html>

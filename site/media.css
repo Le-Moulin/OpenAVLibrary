@@ -36,3 +36,38 @@
 .corner:active,.corner:focus-visible{color:transparent;background:transparent}
 #demo{background:none;border:none;padding:4px 0;margin-bottom:8px}
 #example{color:#124f80;background:#eaf4fb;padding:8px 10px;margin-bottom:10px;font-weight:600}
+.studio:not(.editing){max-width:920px}
+.studio:not(.editing) .layout{display:block}
+.studio:not(.editing) form,.studio:not(.editing) #reset,.studio:not(.editing) .editor-output,.studio:not(.editing) .row h2,.studio:not(.editing) #size{display:none}
+.studio:not(.editing) .layout section{display:flex;flex-direction:column;position:relative}
+.studio:not(.editing) .row{order:1;align-self:center;gap:12px}
+.studio:not(.editing) .photo-start{display:contents}
+.studio:not(.editing) #demo{order:2;align-self:center}
+.studio:not(.editing) .photo-start small{order:3;align-self:center}
+.studio:not(.editing) .desk{border-radius:11px;min-height:290px;margin-bottom:20px}
+.studio:not(.editing) #empty{padding:0}
+.studio h1{letter-spacing:-.035em;font-size:clamp(23px,3vw,30px)}
+#purpose{margin-top:7px;max-width:64ch;font-size:15px}
+.studio.editing #purpose{display:none}
+.comparison{display:grid;grid-template-columns:1fr auto 1fr;width:min(100%,735px);gap:22px;align-items:center;margin-bottom:20px}
+.comparison>span:not([aria-hidden]){display:grid;grid-template-rows:1fr auto;align-items:center;height:100%;font-size:13px;font-weight:400;color:#c3d2e0;gap:12px;min-width:0}
+.comparison>span[aria-hidden]{font-size:25px;color:#88dccc;margin-bottom:30px}
+#before,#after{max-width:100%;height:auto}
+.photo-start small{color:var(--soft)}
+.studio #demo{padding:8px 12px;border:1px solid var(--line);margin:8px 0 15px}
+.credits summary{cursor:pointer;font-weight:600}
+.credits>div{display:grid;gap:12px;padding-top:12px}
+.studio .editor-output{margin-top:12px}
+@media(min-width:650px){
+ .studio:not(.editing) .layout section{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ .studio:not(.editing) .desk,.studio:not(.editing) #fileError,.studio:not(.editing) small{grid-column:1/-1}
+ .studio:not(.editing) #fileError:empty{display:none}
+ .studio:not(.editing) .row{justify-self:end}
+ .studio:not(.editing) #demo{justify-self:start;margin:0}
+ .studio:not(.editing) .photo-start small{text-align:center}
+}
+@media(max-width:649px){
+ .comparison{grid-template-columns:1fr;gap:7px;max-width:260px}
+ .comparison>span[aria-hidden]{transform:rotate(90deg);margin:0}
+ .comparison>span:not([aria-hidden]){gap:4px}
+}

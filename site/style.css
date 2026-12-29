@@ -223,3 +223,55 @@ kbd{position:absolute;right:12px;top:10px;border:1px solid var(--line);color:#72
 .library-tools{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px}
 .library-tools a{color:var(--violet-dark);font-size:13px;font-weight:550}
 .library-tools a:hover{text-decoration:underline}
+.record-top,.product-head,.product-actions,.send-actions{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.record-top{margin-bottom:26px;flex-wrap:wrap}
+.record-top .back-link{margin:0}
+.record-top a:last-child,.github-option{color:var(--soft);font-weight:400}
+.product-head{margin-bottom:24px}
+.product-head h1{font-size:clamp(23px,3vw,32px);letter-spacing:-.04em}
+.product-head .eyebrow{margin-bottom:5px}
+.product-actions{position:relative;gap:8px;flex:none;justify-content:flex-start}
+.product-actions .button{border-radius:6px;min-height:40px}
+.share-product{width:40px;padding:0}
+.copy-feedback:not(:empty){position:absolute;right:0;top:calc(100% + 5px);background:#192027;color:white;border-radius:4px;padding:6px 10px;z-index:6}
+.file-menu{position:relative}
+.file-menu summary{cursor:pointer;list-style:none}
+.file-menu summary:focus-visible,.identity-edit summary:focus-visible{outline:2px solid #3475de;outline-offset:3px}
+.file-menu summary::-webkit-details-marker{display:none}
+.file-menu summary:after{content:'';width:5px;height:5px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(45deg);margin:-3px 1px 0 4px}
+.file-list{position:absolute;right:0;top:calc(100% + 6px);width:max-content;min-width:195px;max-width:80vw;z-index:10;background:white;border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 24px #17294518;padding:5px}
+.file-list>*{display:flex;justify-content:space-between;gap:14px;width:100%;padding:10px 12px;border:0;border-radius:5px;background:none;text-align:left;font-size:14px}
+.file-list>*:hover,.file-list>*:focus-visible{background:var(--pale);color:var(--violet-dark)}
+.file-list span{color:var(--soft)}
+#detail-page .panel,#contribute-page .panel{border-radius:9px}
+#detail-page .panel h2{margin-bottom:16px}
+#detail-page .product-tools{display:flex;gap:0;flex-direction:column;padding:4px 20px}
+.product-tools a{font-size:13px;color:var(--violet-dark);padding:11px 0;font-weight:500}
+.product-tools a+a{border-top:1px solid var(--line)}
+.product-tools a:hover{text-decoration:underline}
+#contribute-page .inner-page{max-width:690px}
+#contribute-page .form-grid{gap:17px}
+#contribute-page input,#contribute-page textarea,#contribute-page select{padding:10px 12px;font-weight:400;min-width:0;width:100%}
+#contribute-page textarea{resize:vertical;min-height:104px}
+.identity-edit summary{cursor:pointer;font-weight:600;background:#f2f6fa;padding:12px;border-radius:5px}
+.identity-edit .form-grid{padding:16px 0 4px}
+.send-actions{border-top:1px solid var(--line);padding-top:17px}
+.send-actions .text-link{background:none;border:0;padding:8px 0}
+.github-option{display:inline-block;margin-top:16px}
+.submit-result:empty{display:none}
+@media(max-width:760px){
+ .product-head{align-items:flex-start;flex-direction:column;gap:16px}
+ .product-actions{width:100%;flex-wrap:wrap}
+ .file-menu{position:static}
+ .file-list{right:auto;left:0}
+ .product-actions .button{min-height:42px}
+ .record-top{margin-bottom:18px}
+ #contribute-page .form-grid{grid-template-columns:1fr}
+ #contribute-page input,#contribute-page textarea,#contribute-page select{font-size:16px}
+ .send-actions{align-items:stretch;flex-direction:column;gap:6px}
+}
+@media(max-width:480px){
+ .product-actions>.button:first-child:not(.share-product){flex:1 0 100%}
+ .product-actions .file-menu{flex:1}
+ .product-actions summary{width:100%}
+}

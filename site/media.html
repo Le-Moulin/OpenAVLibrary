@@ -12,7 +12,8 @@
 <body>
   <header class="top" data-section="toolbox"></header>
   <main class="wrap studio">
-    <h1 data-i="title"></h1><p data-i="privacy"></p>
+    <a class="quiet-link back-link" id="returnToProduct" hidden></a>
+    <h1 data-i="title"></h1><p id="purpose" data-i="purpose"></p>
     <div class="layout">
       <section>
         <div class="row"><h2 data-i="original"></h2><span id="size"></span>
@@ -22,11 +23,11 @@
         </div>
         <div class="desk" id="drop">
           <button id="empty">
-            <svg viewBox="0 0 220 86" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M15 25L183 8L205 24V60L38 78L15 63Z M15 25L38 42L205 24 M38 42V78 M55 54L95 50 M55 61L95 57"/>
-              <g transform="skewY(-6)"><circle cx="158" cy="63" r="7"/><circle cx="181" cy="63" r="7"/></g>
-              <path stroke="#74e6d3" stroke-width="3" d="M38 52V42L48 41 M195 25L205 24V34 M205 50V60L195 61 M48 77L38 78V68"/>
-            </svg>
+            <span class="comparison">
+              <span><canvas id="before" width="600" height="239"></canvas><span data-i="before"></span></span>
+              <span aria-hidden="true">→</span>
+              <span><canvas id="after" width="600" height="111"></canvas><span data-i="after"></span></span>
+            </span>
             <strong data-i="drop"></strong><small>JPEG · PNG · WebP</small>
           </button>
           <div id="frame" hidden>
@@ -35,18 +36,18 @@
             <svg viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"><path id="mask" fill-rule="evenodd"/><polygon id="outline" vector-effect="non-scaling-stroke"/></svg>
           </div>
         </div>
-        <button id="demo" class="text-link" data-i="tryDemo"></button>
+        <div class="photo-start"><button id="demo" class="button outline" data-i="tryDemo"></button><small data-i="privacy"></small></div>
         <p id="example" data-i="example" hidden></p>
         <p id="fileError" role="alert"></p>
-        <p data-i="guide"></p>
+        <div class="editor-output"><p data-i="guide"></p>
         <div class="row"><h2 data-i="result"></h2><span id="pixels"></span></div>
         <div class="desk result"><div id="output" hidden><canvas id="preview"></canvas></div><span id="placeholder" data-i="wait"></span></div>
         <p data-i="zones"></p><div id="zoneList"></div>
-        <p id="error" role="alert"></p>
+        <p id="error" role="alert"></p></div>
       </section>
       <form autocomplete="off">
         <h2 data-i="target"></h2>
-        <label><span data-i="product"></span><input id="productId" required maxlength="200" pattern=".*\S.*"></label>
+        <label><span data-i="product"></span><input id="productId" maxlength="200" pattern=".*\S.*"></label>
         <div class="pair">
           <label><span data-i="revision"></span><input id="revision" maxlength="60"></label>
           <label><span data-i="view"></span><select id="view"><option value="front" data-i="front"></option><option value="rear" data-i="rear"></option><option value="other" data-i="other"></option></select></label>
@@ -58,12 +59,12 @@
         <div class="row rack"><span>19″</span><button type="button" class="chip">1U</button><button type="button" class="chip">2U</button><button type="button" class="chip">3U</button><button type="button" class="chip">4U</button></div>
         <p data-i="ratio"></p>
         <label><span data-i="resolution"></span><select id="resolution"><option>1024</option><option selected>2048</option><option>4096</option></select></label>
-        <h2 data-i="credits"></h2>
+        <details class="credits"><summary data-i="credits"></summary><div>
         <label><span data-i="author"></span><input id="author" maxlength="300"></label>
         <label><span data-i="url"></span><input id="sourceUrl" type="url" pattern="https?://.+" placeholder="https://"></label>
         <label><span data-i="rights"></span><select id="status"><option value="unknown" data-i="unknown"></option><option value="own" data-i="own"></option><option value="licensed" data-i="licensed"></option><option value="permission" data-i="permission"></option></select></label>
         <div class="pair"><label><span data-i="license"></span><input id="license"></label><label><span data-i="notes"></span><input id="notes"></label></div>
-        <p data-i="review"></p>
+        </div></details><p data-i="review"></p>
         <div class="pair"><button type="submit" class="button" value="png" disabled>↓ PNG</button><button type="submit" class="button outline" value="json" disabled>↓ JSON</button></div>
         <p id="message" role="status"></p>
       </form>

@@ -35,9 +35,9 @@ Dans le panneau latéral du catalogue, le bouton **JSON** télécharge la table 
 
 ## Télécharger une fiche technique {#sheet}
 
-Ouvrez une référence et choisissez **Fiche PDF**. Le document A4 indique la version du catalogue, la date de vérification, les caractéristiques et les sources cliquables. Pour un [objectif interchangeable](#models/fitted), sélectionnez d’abord l’optique dans la vue 3D. Revenez au gabarit pour exporter le boîtier seul.
+Ouvrez une référence et choisissez **Télécharger → Fiche PDF**. Le document A4 indique la version du catalogue, la date de vérification, les caractéristiques et les sources cliquables. Pour un [objectif interchangeable](#models/fitted), sélectionnez d’abord l’optique dans la vue 3D. Revenez au gabarit pour exporter le boîtier seul.
 
-**Autres exports** propose le schéma SVG pour une mise en page, le CSV UTF-8 avec les champs et valeurs pour un tableur, et le JSON avec la fiche, les identifiants associés, les sources et les données optiques disponibles. Le navigateur génère ces fichiers localement. Les [lots PDF par langue](https://github.com/Le-Moulin/OpenAVLibrary/releases) présentent les projecteurs à optique interchangeable en boîtier nu.
+Le menu **Télécharger** propose le schéma SVG pour une mise en page, le CSV UTF-8 avec les champs et valeurs pour un tableur, et le JSON avec la fiche, les identifiants associés, les sources et les données optiques disponibles. Le navigateur génère ces fichiers localement. Les [lots PDF par langue](https://github.com/Le-Moulin/OpenAVLibrary/releases) présentent les projecteurs à optique interchangeable en boîtier nu.
 
 Les cotes sont en millimètres et les vues ont des échelles indépendantes. Si la profondeur manque, seule la face avant est représentée. Si les dimensions de l’objectif seul manquent, le schéma compare les [montages documentés](#models/external) ou illustre le recul nominal pour une image de 4 m de large. Vérifiez le cas réel dans le [calculateur](#calculator) et consultez les plans constructeur pour le montage.
 
