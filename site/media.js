@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
-import {localPreferences,localString,mountLanguage,withLanguage} from './locale.mjs'
+import {navigation} from './navigation.mjs'
+import {localPreferences,localString,mountLanguage} from './locale.mjs'
 import {demoImage,demoCorners} from './media-demo.mjs'
 import {words} from './media-text.mjs'
 import {dimensions,fullFrame,rectify,sidecar} from './media.mjs'
@@ -15,7 +16,7 @@ function translate(){
   document.documentElement.lang=lang
   document.title=t('title')+' · Open AV Library'
   for(const node of document.querySelectorAll('[data-i]'))node.textContent=t(node.dataset.i)
-  for(const link of document.querySelectorAll('header a'))link.href=withLanguage(link.href,lang,location.href)
+  navigation(lang)
   handles.forEach((b,i)=>b.setAttribute('aria-label',t('corner')+' '+(i+1)))
   listZones()
   schedule()

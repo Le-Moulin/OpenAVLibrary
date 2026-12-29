@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
+import './navigation.mjs'
 import {localPreferences,localString,mountLanguage,withLanguage} from './locale.mjs'
 import {t as shared} from './i18n.js'
 const $=id=>document.getElementById(id)
@@ -6,8 +7,8 @@ const {lang}=localPreferences()
 const t=(...values)=>localString(values,lang)
 const url=href=>withLanguage(href,lang,location.href)
 document.documentElement.lang=lang
-for(const key of ['catalog','toolbox','docs','developers','studio','contribute'])$(key).textContent=shared(key,lang)
-for(const a of document.querySelectorAll('a[href^="./"]'))a.href=url(a.href)
+for(const key of ['studio','contribute'])$(key).textContent=shared(key,lang)
+for(const a of document.querySelectorAll('main a[href^="./"]'))a.href=url(a.href)
 mountLanguage($('language'),lang,(_,next)=>location.assign(next))
 $('title').textContent=t('Outils du catalogue','Catalogue tools','Herramientas del catálogo','Katalogwerkzeuge')
 document.title=$('title').textContent+' · Open AV Library'

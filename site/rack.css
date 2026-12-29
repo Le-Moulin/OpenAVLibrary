@@ -35,7 +35,6 @@
 @media(max-width:620px){
  .workshop{padding-top:18px}.workshop section{padding:12px}
  .builder{grid-template-columns:1fr}.builder span{display:none}
- .workshop select{font-size:16px}.workshop nav{gap:9px}
- .top nav{font-size:12px;gap:13px}
+ .workshop select{font-size:16px}
  .workshop .bar{gap:12px}
 }

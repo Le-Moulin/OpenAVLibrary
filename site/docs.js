@@ -1,3 +1,4 @@
+import {highlight} from './navigation.mjs'
 import {localPreferences,localString,mountLanguage,withLanguage} from './locale.mjs'
 import {t as shared} from './i18n.js'
 import {chapters,parse,search,tokens} from './guide.mjs'
@@ -98,15 +99,6 @@ function shell(){
   mountLanguage($('language'),lang,(_,url)=>location.assign(url))
   $('skip').textContent=local('skip')
   $('skip').onclick=e=>{e.preventDefault();$('article').focus()}
-  $('market').textContent=local('market')
-  $('catalog').textContent=local('catalog')
-  $('calc').textContent=local('calculator')
-  $('docs').textContent=local('docs')
-  $('contribute').textContent='+ '+local('contribute')
-  $('navigation').setAttribute('aria-label',local('navigation'))
-  for(const a of document.querySelectorAll('.top a[href^="./"]')){
-    a.href=withLanguage(a.href,lang)
-  }
   $('filter').placeholder=t('Search the guide','Rechercher','Buscar en la guía','Handbuch durchsuchen')
   $('filter').setAttribute('aria-label',t('Search documentation','Rechercher dans la documentation','Buscar en la documentación','Dokumentation durchsuchen'))
   const chapterLabel=t('Chapters','Chapitres','Capítulos','Kapitel')
@@ -167,6 +159,7 @@ function selectSection(){
 function render(focus=false){
   const [slug,section]=location.hash.slice(1).split('/')
   const key=chapters.includes(slug)?slug:chapters[0]
+  highlight(key==='data'&&section==='integrate'?'developers':'docs')
   const page=book[key]
   clearSearch();toggle(false)
   if(!page)return

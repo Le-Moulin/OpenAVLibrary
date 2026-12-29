@@ -1,4 +1,5 @@
-import {localPreferences,markets,apiRoot,localString,mountLanguage,withLanguage} from './locale.mjs'
+import {navigation} from './navigation.mjs'
+import {localPreferences,markets,apiRoot,localString,mountLanguage} from './locale.mjs'
 import {t as shared} from './i18n.js'
 const labels={
   sources:['sources','sources','fuentes','Quellen'],
@@ -100,9 +101,8 @@ async function show(){
 }
 function language(){
   document.documentElement.lang=lang
-  $('navigation').setAttribute('aria-label',t('navigation'))
   document.title=t('market')+' · Open AV Library'
-  for(const a of document.querySelectorAll('.top a'))a.href=withLanguage(a.href,lang)
+  navigation(lang)
   mountLanguage($('language'),lang,(next,url)=>{
     lang=next
     history.replaceState(null,'',url)

@@ -1,3 +1,4 @@
+import {navigation,highlight} from './navigation.mjs'
 import {detailFields,dimensions,mountedCases} from './record.mjs'
 import {hasPlanningModel} from './planning.mjs'
 import {ledWall} from './led-wall.mjs'
@@ -78,7 +79,7 @@ function updateShell() {
   }
   document.documentElement.lang = lang
   document.querySelector('meta[name=description]').content = l('siteDescription')
-  $('#navigation').setAttribute('aria-label', l('navigation'))
+  navigation(lang)
   mountLanguage($('#language'),lang,(next,url)=>{
     lang=next
     history.replaceState(null,'',url)
@@ -680,13 +681,8 @@ async function submitContribution(event) {
 }
 
 function render() {
-  const help = route.page==='detail' ? 'models' : route.page==='catalog' ? 'overview' : route.page
-  $('#manual').href='./docs.html?lang='+lang+'#'+help
+  highlight(route.page==='calculator'?'toolbox':route.page==='detail'?'catalog':route.page)
   for (const page of pages) $('#' + page + '-page').hidden = page !== route.page
-  for (const link of document.querySelectorAll('[data-nav]')) {
-    if (link.dataset.nav === (route.page === 'detail' ? 'catalog' : route.page)) link.setAttribute('aria-current', 'page')
-    else link.removeAttribute('aria-current')
-  }
   if (route.page === 'detail') {
     renderDetail()
     const item = byId.get(route.id)
