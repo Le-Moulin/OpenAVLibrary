@@ -38,3 +38,28 @@ test('manufacturer links are scoped to catalogued projectors',()=>{
   assert.equal(new URL(url).protocol,'https:')
  }
 })
+test('the expanded catalogue exposes every known imager family in all languages',async()=>{
+ const {techOptions}=await import('../site/projector-filters.mjs')
+ for(const lang of ['fr','en','de','es']){
+  const {matrixType,sourceType}=techOptions(lang)
+  for(const p of hardware.filter(x=>x.kind==='projector')){
+   assert.ok(matrixType.some(([value])=>matchesTech(p,'',value)),p.id)
+   assert.ok(sourceType.some(([value])=>matchesTech(p,value,'')),p.id)
+  }
+ }
+ const match=(displayTechnology,filter)=>matchesTech({kind:'projector',displayTechnology},'',filter)
+ assert.ok(match('3DLP','3-chip DLP'))
+ assert.ok(!match('6DLP','3-chip DLP'))
+ assert.ok(match('D-ILA','D-ILA'))
+ assert.equal(sourceType({lightSource:'Xenon'}),'lamp')
+})
+test('a bundled lens does not make a chassis incompatible with optional optics',()=>{
+ for(const id of ['panasonic-pt-dz870','panasonic-pt-rz670','panasonic-pt-rz770']){
+  const p=rows.get(id)
+  assert.ok(p.lenses.length>1)
+  assert.ok(matchesProjector(p,{lens:'supplied'},rows))
+  assert.ok(matchesProjector(p,{lens:'changeable'},rows))
+  assert.ok(!matchesProjector(p,{lens:'integrated'},rows))
+ }
+ assert.ok(!matchesProjector(example,{lens:'supplied'},rows))
+})

@@ -142,7 +142,10 @@ export function evaluate(body, lens, charts, { distance, width, x = 0, y = 0, ef
   }
   const invalidDistance = distanceLimits && distance > 0 && !inside(distance, distanceLimits)
   const invalidWidth = !placement?.diagonalIn && diagonalLimits && diagonal && !inside(diagonal, diagonalLimits)
-  const zoom = !dimOK ? 'dimensions' : invalidDistance ? 'distance' : invalidWidth ? 'diagonal' : noThrow ? 'distance' : !distanceRange ? 'unknown' :
+  // A documented placement can rule out a throw, but cannot certify zoom.
+  const [centre, tolerance] = placement?.lensMm ?? []
+  const placementConflict = centre !== undefined && Math.abs(distance * 1000 - centre) > tolerance + 1e-8
+  const zoom = !dimOK ? 'dimensions' : placementConflict ? (distance*1000 < centre ? 'near' : 'far') : invalidDistance ? 'distance' : invalidWidth ? 'diagonal' : noThrow ? 'distance' : !distanceRange ? 'unknown' :
     inside(distance, distanceRange) ? 'fit' : distance < distanceRange[0] ? 'near' : 'far'
   const zoomSpan = rawDistance ? rawDistance[1] - rawDistance[0] : undefined
   const zoomPosition = zoomSpan > 1e-7 && dimOK ? (distance - rawDistance[0]) / zoomSpan : undefined

@@ -46003,8 +46003,10 @@
       "dimensionBasis": "url",
       "shiftMode": "url",
       "shiftConvention": "url",
-      "shiftRange": "url"
-    }
+      "shiftRange": "url",
+      "includesLens": "url"
+    },
+    "includesLens": true
   },
   {
     "id": "panasonic-pt-rz120",
@@ -46077,8 +46079,10 @@
       "dimensionBasis": "url",
       "shiftMode": "url",
       "shiftConvention": "url",
-      "shiftRange": "url"
-    }
+      "shiftRange": "url",
+      "includesLens": "url"
+    },
+    "includesLens": true
   },
   {
     "id": "panasonic-pt-vx610",
@@ -61017,10 +61021,12 @@
       "throwRatio": "url",
       "matrixResolution": "url",
       "inputVoltage": "url",
-      "dimensionBasis": "url"
+      "dimensionBasis": "url",
+      "includesLens": "url"
     },
     "geometrySource": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RCQ10_2P_ctlg_Eng_PC.pdf#page=2",
-    "notesEn": "Select the installed lens from the documented subset. The first profile is equivalent to the supplied lens. Dimensions and mass include the supplied lens. Output resolution is for Smooth Pixel Drive."
+    "notesEn": "Select the installed lens from the documented subset. The first profile is equivalent to the supplied lens. Dimensions and mass include the supplied lens. Output resolution is for Smooth Pixel Drive.",
+    "includesLens": true
   },
   {
     "id": "panasonic-pt-rcq80",
@@ -61082,10 +61088,12 @@
       "throwRatio": "url",
       "matrixResolution": "url",
       "inputVoltage": "url",
-      "dimensionBasis": "url"
+      "dimensionBasis": "url",
+      "includesLens": "url"
     },
     "geometrySource": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RCQ10_2P_ctlg_Eng_PC.pdf#page=2",
-    "notesEn": "Select the installed lens from the documented subset. The first profile is equivalent to the supplied lens. Dimensions and mass include the supplied lens. Output resolution is for Smooth Pixel Drive."
+    "notesEn": "Select the installed lens from the documented subset. The first profile is equivalent to the supplied lens. Dimensions and mass include the supplied lens. Output resolution is for Smooth Pixel Drive.",
+    "includesLens": true
   },
   {
     "id": "panasonic-pt-rz970",
@@ -61145,11 +61153,13 @@
       "throwRatio": "source",
       "matrixResolution": "url",
       "inputVoltage": "url",
-      "dimensionBasis": "url"
+      "dimensionBasis": "url",
+      "includesLens": "url"
     },
     "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz970/spec/",
     "source": "https://docs.connect.panasonic.com/projector/products/rz970/accessories/",
-    "notesEn": "Select the installed lens from the documented subset. The first profile is equivalent to the supplied lens. Dimensions and mass include the supplied lens. The options table specifies more precise WUXGA ratios."
+    "notesEn": "Select the installed lens from the documented subset. The first profile is equivalent to the supplied lens. Dimensions and mass include the supplied lens. The options table specifies more precise WUXGA ratios.",
+    "includesLens": true
   },
   {
     "id": "panasonic-pt-dz780",
@@ -97833,8 +97843,10 @@
       "lightSource": "url",
       "displayTechnology": "url",
       "power": "url",
-      "inputVoltage": "url"
-    }
+      "inputVoltage": "url",
+      "includesLens": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4"
+    },
+    "includesLens": true
   },
   {
     "id": "panasonic-pt-rz670",
@@ -97892,8 +97904,10 @@
       "power": "url",
       "inputVoltage": "url",
       "size": "url",
-      "dimensionBasis": "url"
-    }
+      "dimensionBasis": "url",
+      "includesLens": "url"
+    },
+    "includesLens": true
   },
   {
     "id": "epson-eb-l20000u",
@@ -98495,8 +98509,10 @@
       "lightSource": "url",
       "displayTechnology": "url",
       "power": "url",
-      "inputVoltage": "url"
-    }
+      "inputVoltage": "url",
+      "includesLens": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5"
+    },
+    "includesLens": true
   },
   {
     "id": "barco-rlm-w12",

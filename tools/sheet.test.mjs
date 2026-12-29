@@ -67,3 +67,12 @@ test('mounted-only diagrams and exports name the host chassis and keep the origi
   assert.match(recordCSV(d),/mountedCases.0.extensionMm/)
   assert.match(Buffer.from(pdfSheet(d)).toString('latin1'),/LU9800_IG_EN_230414192456.pdf#page=20/)
 })
+
+test('undimensioned diagrams never imply a four-metre installation or select an optional lens',()=>{
+ for(const item of rows.filter(r=>!r.size&&!r.panelSize)){
+  const drawing=sheetPages(make(item,'en'))[0].filter(op=>op.type==='text'&&op.y>=128&&op.y<=328).map(op=>op.value)
+  assert.ok(!drawing.includes('4 m'),item.id)
+  if(item.lenses?.length)assert.ok(drawing.some(x=>x.startsWith('Select a compatible lens')),item.id)
+  if(item.id==='emotn-n1')assert.ok(drawing.includes('1.25:1'))
+ }
+})

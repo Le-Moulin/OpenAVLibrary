@@ -656,13 +656,13 @@ const setCalcText = (element, value) => { if (element.textContent !== value) ele
 function updateCalcField(key, value, config) {
   const number = $('#calc-' + key)
   const slider = $('[data-range="' + key + '"]')
-  const { active, locked, min, max, note, band, refresh = false } = config
+  const { active, locked, min, max, note, band } = config
   number.readOnly = !!locked
   number.disabled = !active
   slider.disabled = !active || !!locked || !(max > min)
-  if (refresh || number !== document.activeElement) {
-    number.value = finite(value) ? Number(value.toFixed(key === 'lensZoom' ? 1 : 3)) : ''
-  }
+  const display = finite(value) ? String(Number(value.toFixed(key === 'lensZoom' ? 1 : 3))) : ''
+  if (key === 'lensZoom') number.dataset.applied = display
+  if (number !== document.activeElement) number.value = display
   slider.min = min
   slider.max = max
   if (finite(value)) slider.value = Math.max(min, Math.min(max, value))
@@ -701,7 +701,7 @@ function renderStops(key,allowed,body,lens,options){
   }
 }
 
-function renderCalculatorOutput(refreshZoom = false) {
+function renderCalculatorOutput() {
   const out = $('#calc-results')
   if (!out || route.page !== 'calculator') return
   const body = byId.get(calc.body)
@@ -740,7 +740,7 @@ function renderCalculatorOutput(refreshZoom = false) {
   const zoomActive = !!(result?.chart || result?.ratio) && !result.fixedZoom && calc.lock !== 'free'
   const zoomInRange = result?.zoomPosition >= -1e-6 && result?.zoomPosition <= 1 + 1e-6
   updateCalcField('lensZoom', zoomInRange ? Math.max(0, Math.min(100, result.zoomPosition * 100)) : undefined,
-    {active: zoomActive, min: 0, max: 100, refresh: refreshZoom, note: result?.fixedZoom ? l('calcFixedZoom') :
+    {active: zoomActive, min: 0, max: 100, note: result?.fixedZoom ? l('calcFixedZoom') :
       !result?.chart && !result?.ratio ? l('unknownMethod') : zoomActive ? l('calcZoomStops') : l('calcZoomLock')})
   for (const [key, pair, conditional] of [['x',0,result?.shift.horizontal], ['y',2,result?.shift.vertical]]) {
     const full = result?.shift.limits?.slice(pair, pair + 2).map((value) => 100 * value)
@@ -1099,7 +1099,8 @@ $('#main').addEventListener('change', (event) => {
 })
 $('#main').addEventListener('focusout', (event) => {
   if (event.target.id !== 'calc-lensZoom') return
-  renderCalculatorOutput(true)
+  // A full render here would detach the clicked stop before its click event.
+  event.target.value = event.target.dataset.applied ?? ''
 })
 $('#main').addEventListener('submit', (event) => {
   if (event.target.id === 'contribution-form') submitContribution(event)

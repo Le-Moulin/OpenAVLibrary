@@ -331,8 +331,10 @@
       "lightSource": "url",
       "displayTechnology": "url",
       "power": "url",
-      "inputVoltage": "url"
-    }
+      "inputVoltage": "url",
+      "includesLens": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4"
+    },
+    "includesLens": true
   },
   {
     "id": "panasonic-pt-rz670",
@@ -390,8 +392,10 @@
       "power": "url",
       "inputVoltage": "url",
       "size": "url",
-      "dimensionBasis": "url"
-    }
+      "dimensionBasis": "url",
+      "includesLens": "url"
+    },
+    "includesLens": true
   },
   {
     "id": "epson-eb-l20000u",
@@ -993,8 +997,10 @@
       "lightSource": "url",
       "displayTechnology": "url",
       "power": "url",
-      "inputVoltage": "url"
-    }
+      "inputVoltage": "url",
+      "includesLens": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5"
+    },
+    "includesLens": true
   },
   {
     "id": "barco-rlm-w12",

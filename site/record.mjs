@@ -39,6 +39,7 @@ export function detailFields(item,lang,wording={}){
   }
   const main = item.kind === 'projector' ? [
     ['flux', nominalFlux(item.lumens, item.lumensBasis)], ...pixelSpecs(item),
+    ...(item.includesLens ? [['pickLens',l('supplied')]] : []),
     ['lightSource', term(item.lightSource)], ['displayTechnology', term(item.displayTechnology)], ['inputVoltage', voltage(item.inputVoltage)],
     ...(!item.lenses?.length ? [['throwRange', range(item.throwRange)], item.wideThrowDistance ? ['wideThrowDistance', range(item.wideThrowDistance, 'm')] : ['throwDistance', range(item.throwDistance, 'm')],
       ['diagonalRange', range(item.diagonalRange, l('inches'))]] : [])

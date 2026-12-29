@@ -136,6 +136,10 @@ function status(item){
   if(item.shift==='outside')issues.unshift('shift')
   return '<span class="'+item.status+'">'+labels[item.status]+' · '+issues.map(k=>labels[k]).join(', ')+'</span>'
 }
+function throwText(item){
+  const datum=item.placement?.lensMm
+  return datum ? datum.join(' ± ')+' mm' : range(item.distanceRange,'m')
+}
 function zoom(item){
   if(item.fixedZoom)return t('Fixe','Fixed','Fijo','Fest')
   if(item.zoom!=='fit'||!Number.isFinite(item.zoomPosition))return labels[item.zoom]||'—'
@@ -153,7 +157,7 @@ function comparison(items){
     [t('Diagnostic','Result','Resultado','Ergebnis'),status],
     [labels.lux,i=>fmt(i.lux,'lx')],
     [t('Flux publié','Rated output','Flujo publicado','Lichtstrom'),i=>fmt(i.publishedFlux,fluxUnit(i.lumensBasis,lang))],
-    [labels.distance,i=>range(i.distanceRange,'m')],
+    [labels.distance,throwText],
     ['Zoom',i=>i.zoom==='fit'&&!i.fixedZoom?pct(i.zoomPosition):zoom(i)],
     [labels.projected,i=>i.resolution?.join(' × ')||'—'],
     [t('Hauteur','Height','Altura','Höhe'),i=>fmt(i.height,'m')],
@@ -322,7 +326,7 @@ function start(db){
     const selected=choices.some(i=>key(i)===key(item))
     const action=selected?labels.remove:labels.add
     return '<div class="data"><div>'+localPhoto(byId.get(item.projectorId),db.photos.has(item.projectorId),lang)+calculator(item,esc(item.projectorName))+'<small>'+esc(technicalLine(byId.get(item.projectorId),lang))+'</small><small>'+esc(opticName(item))+'</small></div>'+
-      '<div>'+range(item.distanceRange,'m')+zoom(item)+'</div><div>'+(item.resolution?.join(' × ')||'—')+
+      '<div>'+throwText(item)+zoom(item)+'</div><div>'+(item.resolution?.join(' × ')||'—')+
       '<small>'+labels.shift+' · '+(item.shift==='fit'?'✓':labels.unknown)+'</small></div><div><strong>'+fmt(item.lux,'lx')+
       '</strong><small>'+fmt(item.publishedFlux,fluxUnit(item.lumensBasis,lang))+'</small></div><button class="chip" data-item="'+index+'" aria-pressed="'+selected+'" title="'+action+
       '" aria-label="'+action+' · '+esc(item.projectorName)+' '+esc(opticName(item))+'" '+(!selected&&choices.length===4?'disabled':'')+'>'+(selected?'✓':'+')+'</button>'+

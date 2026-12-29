@@ -111,6 +111,8 @@ def validate_batch(existing, minimal, full):
                 or ("lifecycleSource" in row and "lifecycle" not in row)):
             raise ValueError(f"{row['id']}: invalid inventory-only facts")
     for row in full:
+        if "includesLens" in row and (row["includesLens"] is not True or not row.get("lenses")):
+            raise ValueError(f"{row['id']}: supplied kit needs explicit optical profiles")
         refs = row.get("factSources")
         if (row.get("kind") != "projector" or not isinstance(refs, dict)
                 or set(refs) != set(row) - METADATA):

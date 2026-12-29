@@ -15,8 +15,9 @@ const text={
   top:['Dessus','Top','Planta','Draufsicht'],
   missing:['Profondeur non renseignée','Depth unknown','Profundidad desconocida','Tiefe unbekannt'],
   diagram:['Principe de projection','Projection diagram','Esquema de proyección','Projektionsschema'],
-  ratio:['Recul nominal pour 4 m de largeur','Nominal throw for 4 m width','Distancia nominal para 4 m de ancho','Nennabstand bei 4 m Bildbreite'],
-  noSize:['Cotes physiques absentes. Estimation par rapport optique, hors décentrement.','No physical dimensions. Ratio estimate only, before lens shift.','Sin cotas físicas. Estimación por relación óptica sin desplazamiento.','Keine Gerätemaße. Schätzung aus Projektionsverhältnis ohne Lens Shift.'],
+  ratio:['Rapport nominal','Nominal throw ratio','Relación de tiro nominal','Nenn-Projektionsverhältnis'],
+  selectLens:['Choisir une optique compatible pour calculer le recul.','Select a compatible lens to calculate throw.','Elige un objetivo compatible para calcular la distancia.','Für die Abstandsberechnung ein passendes Objektiv wählen.'],
+  noSize:['Cotes physiques absentes. Schéma de principe sans échelle.','No physical dimensions. Diagram not to scale.','Sin cotas físicas. Esquema sin escala.','Keine Gerätemaße. Schema nicht maßstabsgetreu.'],
   caution:['Schéma indicatif. Vérifier les cotes, dégagements et fixations sur le plan constructeur.','Planning diagram. Verify dimensions, clearances and mounts against the manufacturer drawing.','Esquema orientativo. Verifica medidas, espacios y anclajes en el plano del fabricante.','Planungsskizze. Maße, Freiräume und Befestigung anhand der Herstellerzeichnung prüfen.'],
   pair:['Objectif représenté','Lens shown','Objetivo mostrado','Dargestelltes Objektiv'],
   installed:['Profondeur équipée','Installed depth','Profundidad total','Gesamttiefe'],
@@ -72,18 +73,23 @@ function diagram(ops,item,fit,lang,cases){
   }
   label(48,148,tr(size?'views':'diagram').toUpperCase(),9,blue,true,235)
   if(!size){
+    if(item.lenses?.length){
+      label(298,224,tr('selectLens'),12,ink,true,480,'center')
+      label(298,248,item.lenses.length+' '+tr('lensList'),10,blue,true,480,'center')
+      return
+    }
     const [a,b]=item.throwRange
     const pos=r=>485-335*r/b
     label(545,148,tr('ratio'),10,muted,false,251,'right')
     line(485,174,485,280,ink,2)
-    label(496,230,'4 m',11,ink,true)
+    label(496,230,'1',11,ink,true)
     for(const r of new Set([b,a])){
       const x=pos(r)
       for(const y of [174,280])line(x,227,485,y,r===a?blue:muted,1)
       rect(x-20,219,16,16,ink);rect(x-5,223,5,8,blue)
     }
     line(60,227,480,227,muted,.4)
-    label(298,299,(a===b?num(4*a):num(4*a)+' – '+num(4*b))+' m',13,blue,true,390,'center')
+    label(298,299,(a===b?num(a):num(a)+' – '+num(b))+':1',13,blue,true,390,'center')
     label(48,318,tr('noSize'),9,muted,false,495)
     return
   }

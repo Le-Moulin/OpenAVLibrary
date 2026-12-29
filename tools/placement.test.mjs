@@ -14,7 +14,14 @@ test('tabletop reference never turns a tolerance or a conflicting ratio into a v
   assert.deepEqual(out.placement.lensMm,[496,15])
   assert.deepEqual(out.placement.bottomMm,[360,20])
   assert.deepEqual(out.placement.frontMm,[157,15])
-  assert.equal(out.zoom,'unknown')
+  assert.equal(out.zoom,'far')
+  for(const distance of [.481,.496,.511]){
+   assert.equal(evaluate(body,null,{},{...input,distance}).zoom,'unknown')
+  }
+  for(const distance of [.480,.512,12]){
+   assert.equal(findSetups(db,{...input,distance,projectorId:id,includeUnknown:true}).total,0)
+  }
+  assert.equal(findSetups(db,{...input,distance:.496,projectorId:id,includeUnknown:true}).total,1)
   assert.equal(out.distanceRange,undefined)
   assert.equal(out.widthRange,undefined)
   assert.equal(solveZoom(body,null,{},{...input,lock:'distance'}),null)
