@@ -13,7 +13,11 @@ const dataDir = fileURLToPath(new URL('../site/data/', import.meta.url))
 
 test('Blend Calc series preserve the OAVL compatibility graph and integrated lenses', async () => {
   const library = await readBlendLibrary(dataDir)
-  const bodies = rows.filter((entry) => entry.kind === 'projector')
+  const excluded = new Set(rows.filter(r => ['center','LED'].includes(r.lumensBasis)).map(r => r.id))
+  excluded.add('barco-udx-4k22')
+  assert.ok(excluded.has('asus-zenbeam-e2') && excluded.has('barco-hdx-w20-flex'))
+  const bodies = rows.filter((entry) => entry.kind === 'projector' && !excluded.has(entry.id))
+  assert.ok(bodies.some(entry => entry.lightSource === 'LED' && entry.lumensBasis === 'ANSI'))
   assert.equal(library.projectors.length, bodies.length)
   const seriesById = new Map(library.lensSeries.map((series) => [series.id, series]))
   assert.equal(seriesById.size, bodies.length)

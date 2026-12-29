@@ -21,8 +21,10 @@ test('batch 4 preserves exact identity, profiles and optical round trips', () =>
   const charts = read('optics.json')
   const db = catalog(hardware)
   for (const r of minimal) assert.equal(db.get(r.id), undefined)
+  const additions=JSON.parse(readFileSync(new URL('additions/projectors-6/links.json',root)))
   for (const body of bodies) {
-    assert.deepEqual(db.get(body.id), body)
+    const extra=additions.filter(edge=>edge.projector===body.id).map(edge=>edge.lens)
+    assert.deepEqual(db.get(body.id), extra.length?{...body,lenses:[...body.lenses,...extra]}:body)
     if (body.lenses) {
       assert.throws(() => db.pair(body.id), /Choose a lens/)
       assert.equal(evaluate(body, null, charts, { width: 3, distance: 4 }), null)

@@ -1,0 +1,100 @@
+[
+  {
+    "projector": "panasonic-pt-dz12000e",
+    "model": "ET-D75LE1",
+    "aspect": [
+      16,
+      10
+    ],
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "source": "https://www.panasonic.com/content/dam/Panasonic/support_manual/Projectors/English/pt-d12000e_usermanual_pt-d_dz12000instructions_1627651833_.pdf#page=25",
+    "checked": "2026-12-29"
+  },
+  {
+    "projector": "panasonic-pt-dz12000e",
+    "model": "ET-D75LE2",
+    "aspect": [
+      16,
+      10
+    ],
+    "throwRange": [
+      1.8,
+      2.8
+    ],
+    "source": "https://www.panasonic.com/content/dam/Panasonic/support_manual/Projectors/English/pt-d12000e_usermanual_pt-d_dz12000instructions_1627651833_.pdf#page=25",
+    "checked": "2026-12-29"
+  },
+  {
+    "projector": "panasonic-pt-dz12000e",
+    "model": "ET-D75LE3",
+    "aspect": [
+      16,
+      10
+    ],
+    "throwRange": [
+      2.8,
+      4.6
+    ],
+    "source": "https://www.panasonic.com/content/dam/Panasonic/support_manual/Projectors/English/pt-d12000e_usermanual_pt-d_dz12000instructions_1627651833_.pdf#page=25",
+    "checked": "2026-12-29"
+  },
+  {
+    "projector": "panasonic-pt-dz12000e",
+    "model": "ET-D75LE4",
+    "aspect": [
+      16,
+      10
+    ],
+    "throwRange": [
+      4.6,
+      7.4
+    ],
+    "source": "https://www.panasonic.com/content/dam/Panasonic/support_manual/Projectors/English/pt-d12000e_usermanual_pt-d_dz12000instructions_1627651833_.pdf#page=25",
+    "checked": "2026-12-29"
+  },
+  {
+    "projector": "panasonic-pt-dz12000e",
+    "model": "ET-D75LE5",
+    "aspect": [
+      16,
+      10
+    ],
+    "throwRange": [
+      0.7,
+      0.7
+    ],
+    "source": "https://www.panasonic.com/content/dam/Panasonic/support_manual/Projectors/English/pt-d12000e_usermanual_pt-d_dz12000instructions_1627651833_.pdf#page=25",
+    "checked": "2026-12-29"
+  },
+  {
+    "projector": "panasonic-pt-dz12000e",
+    "model": "ET-D75LE6",
+    "aspect": [
+      16,
+      10
+    ],
+    "throwRange": [
+      0.9,
+      1.1
+    ],
+    "source": "https://www.panasonic.com/content/dam/Panasonic/support_manual/Projectors/English/pt-d12000e_usermanual_pt-d_dz12000instructions_1627651833_.pdf#page=25",
+    "checked": "2026-12-29"
+  },
+  {
+    "projector": "panasonic-pt-dz12000e",
+    "model": "ET-D75LE8",
+    "aspect": [
+      16,
+      10
+    ],
+    "throwRange": [
+      7.3,
+      13.8
+    ],
+    "source": "https://www.panasonic.com/content/dam/Panasonic/support_manual/Projectors/English/pt-d12000e_usermanual_pt-d_dz12000instructions_1627651833_.pdf#page=25",
+    "checked": "2026-12-29"
+  }
+]

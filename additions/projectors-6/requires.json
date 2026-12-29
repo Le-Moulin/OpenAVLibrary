@@ -1,0 +1,358 @@
+{
+  "hardware": {
+    "barco-tldplus-0-37-1": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        0.42,
+        0.42
+      ],
+      "shiftConvention": "half",
+      "article": "R9801661"
+    },
+    "barco-tldplus-0-65-0-85-1": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        0.71,
+        0.93
+      ],
+      "shiftConvention": "half",
+      "article": "R9862001"
+    },
+    "barco-tldplus-0-8-1-16-1": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        0.93,
+        1.33
+      ],
+      "shiftConvention": "half",
+      "article": "R9801414"
+    },
+    "barco-tldplus-1-25-1-6-1": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        1.25,
+        1.6
+      ],
+      "shiftConvention": "half",
+      "article": "R9862005"
+    },
+    "barco-tldplus-1-5-2-1": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        1.49,
+        2.03
+      ],
+      "shiftConvention": "half",
+      "article": "R9862010"
+    },
+    "barco-tldplus-2-2-8-1": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        2.02,
+        2.73
+      ],
+      "shiftConvention": "half",
+      "article": "R9862020"
+    },
+    "barco-tldplus-2-8-4-5-1": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        2.74,
+        4.43
+      ],
+      "shiftConvention": "half",
+      "article": "R9862030"
+    },
+    "barco-tldplus-4-5-7-5-1": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        4.42,
+        7.46
+      ],
+      "shiftConvention": "half",
+      "article": "R9862040"
+    },
+    "barco-tldplus-7-5-11-5-1": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        7.41,
+        11.03
+      ],
+      "shiftConvention": "half",
+      "article": "R9829997"
+    },
+    "barco-tldplus-r9801414-wu": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        0.86,
+        1.25
+      ],
+      "shiftConvention": "half",
+      "article": "R9801414"
+    },
+    "barco-tldplus-r9801661-wu": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        0.39,
+        0.39
+      ],
+      "shiftConvention": "half",
+      "article": "R9801661"
+    },
+    "barco-tldplus-r9829997-wu": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        6.92,
+        10.21
+      ],
+      "shiftConvention": "half",
+      "article": "R9829997"
+    },
+    "barco-tldplus-r9862001-wu": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        0.67,
+        0.88
+      ],
+      "shiftConvention": "half",
+      "article": "R9862001"
+    },
+    "barco-tldplus-r9862005-wu": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        1.17,
+        1.5
+      ],
+      "shiftConvention": "half",
+      "article": "R9862005"
+    },
+    "barco-tldplus-r9862010-wu": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        1.39,
+        1.89
+      ],
+      "shiftConvention": "half",
+      "article": "R9862010"
+    },
+    "barco-tldplus-r9862020-wu": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        1.89,
+        2.55
+      ],
+      "shiftConvention": "half",
+      "article": "R9862020"
+    },
+    "barco-tldplus-r9862030-wu": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        2.56,
+        4.13
+      ],
+      "shiftConvention": "half",
+      "article": "R9862030"
+    },
+    "barco-tldplus-r9862040-wu": {
+      "brand": "Barco",
+      "kind": "lens",
+      "throwRange": [
+        4.12,
+        6.97
+      ],
+      "shiftConvention": "half",
+      "article": "R9862040"
+    },
+    "epson-elpll08": {
+      "brand": "Epson",
+      "model": "ELPLL08",
+      "kind": "lens",
+      "throwRange": [
+        5.27,
+        7.41
+      ],
+      "shiftRange": [
+        -0.18,
+        0.18,
+        -0.6,
+        0.6
+      ],
+      "shiftMode": "motorized"
+    },
+    "epson-elplm10": {
+      "brand": "Epson",
+      "model": "ELPLM10",
+      "kind": "lens",
+      "throwRange": [
+        2.42,
+        3.71
+      ],
+      "shiftRange": [
+        -0.18,
+        0.18,
+        -0.6,
+        0.6
+      ],
+      "shiftMode": "motorized"
+    },
+    "epson-elplm11": {
+      "brand": "Epson",
+      "model": "ELPLM11",
+      "kind": "lens",
+      "throwRange": [
+        3.54,
+        5.41
+      ],
+      "shiftRange": [
+        -0.18,
+        0.18,
+        -0.6,
+        0.6
+      ],
+      "shiftMode": "motorized"
+    },
+    "epson-elplm15": {
+      "brand": "Epson",
+      "model": "ELPLM15",
+      "kind": "lens",
+      "throwRange": [
+        1.57,
+        2.56
+      ],
+      "shiftRange": [
+        -0.18,
+        0.18,
+        -0.6,
+        0.6
+      ],
+      "shiftMode": "motorized"
+    },
+    "epson-elplu03s": {
+      "brand": "Epson",
+      "model": "ELPLU03S",
+      "kind": "lens",
+      "throwRange": [
+        0.48,
+        0.57
+      ],
+      "shiftRange": [
+        -0.1,
+        0.1,
+        -0.24,
+        0.24
+      ],
+      "diagonalRange": [
+        80,
+        1000
+      ],
+      "shiftMode": "motorized"
+    },
+    "epson-elplu04": {
+      "brand": "Epson",
+      "model": "ELPLU04",
+      "kind": "lens",
+      "throwRange": [
+        0.64,
+        0.77
+      ],
+      "shiftRange": [
+        -0.18,
+        0.18,
+        -0.6,
+        0.6
+      ],
+      "diagonalRange": [
+        60,
+        1000
+      ],
+      "shiftMode": "motorized"
+    },
+    "epson-elplw06": {
+      "brand": "Epson",
+      "model": "ELPLW06",
+      "kind": "lens",
+      "throwRange": [
+        1.19,
+        1.62
+      ],
+      "shiftRange": [
+        -0.18,
+        0.18,
+        -0.6,
+        0.6
+      ],
+      "diagonalRange": [
+        60,
+        1000
+      ],
+      "shiftMode": "motorized"
+    },
+    "epson-elplw08": {
+      "brand": "Epson",
+      "model": "ELPLW08",
+      "kind": "lens",
+      "throwRange": [
+        0.86,
+        1.21
+      ],
+      "shiftRange": [
+        -0.18,
+        0.18,
+        -0.6,
+        0.6
+      ],
+      "diagonalRange": [
+        60,
+        1000
+      ],
+      "shiftMode": "motorized"
+    },
+    "panasonic-pt-dz21k": {
+      "brand": "Panasonic",
+      "model": "PT-DZ21K",
+      "kind": "projector",
+      "resolution": [
+        1920,
+        1200
+      ],
+      "throwRange": [
+        1.67,
+        2.41
+      ]
+    }
+  },
+  "inventory": {
+    "barco-hdx-w20-flex": {
+      "brand": "Barco",
+      "model": "HDX-W20 FLEX",
+      "lifecycle": "discontinued"
+    },
+    "barco-hdx-4k20-flex": {
+      "brand": "Barco",
+      "model": "HDX-4K20 FLEX",
+      "lifecycle": "discontinued"
+    },
+    "barco-udx-4k22": {
+      "brand": "Barco",
+      "model": "UDX-4K22",
+      "lifecycle": "discontinued"
+    }
+  }
+}

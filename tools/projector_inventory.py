@@ -12,6 +12,7 @@ else:
 
 
 DOMAINS = {
+    "Sanyo": ("panasonic.com",),
     "Panasonic": ("panasonic.com",),
     "Christie": ("christiedigital.com",),
     "Epson": ("epson.com",),
@@ -239,4 +240,12 @@ def load_batches(directory):
     for minimal, bodies, profiles in batch_stages(directory):
         full.extend(bodies)
         lenses.extend(profiles)
-    return minimal, full, lenses
+    sixth = directory / "projectors-6"
+    def part(key):
+        return json.loads((sixth / (key + ".json")).read_text(encoding="utf-8"))
+    promotions = part("requires")["inventory"]
+    minimal = [row for row in minimal if row["id"] not in promotions] + part("inventory")
+    by_id = {row["id"]: row for row in full}
+    for edge in part("links"):
+        by_id[edge["projector"]]["lenses"].append(edge["lens"])
+    return minimal, full + part("projectors"), lenses + part("lenses")

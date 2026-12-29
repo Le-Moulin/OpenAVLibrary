@@ -1,0 +1,83 @@
+[
+  {
+    "brand": "Barco",
+    "designation": "UDX-4K40",
+    "relatedId": "barco-udx-4k40-flex",
+    "scope": "searchHint",
+    "url": "https://assets.barco.com/m/668cf02f3a6c9d9b/original/UDX-4K40-FLEX-en-Spec-sheet.pdf#page=1",
+    "checked": "2026-12-29",
+    "notesEn": "The FLEX sheet uses the short name. Confirm the kit, operating mode and article number before selection."
+  },
+  {
+    "brand": "Barco",
+    "designation": "UDX-W40",
+    "relatedId": "barco-udx-w40-flex",
+    "scope": "searchHint",
+    "url": "https://assets.barco.com/m/58ad5f096b4a886c/original/UDX-W40-FLEX-en-Spec-sheet.pdf#page=1",
+    "checked": "2026-12-29",
+    "notesEn": "Short name in the FLEX sheet. WUXGA is distinct from 4K and UXGA."
+  },
+  {
+    "brand": "Panasonic",
+    "designation": "PT-RZ21KU",
+    "relatedId": "panasonic-pt-rz21k",
+    "scope": "familyOnly",
+    "url": "https://news.panasonic.com/global/topics/5132",
+    "checked": "2026-12-29",
+    "notesEn": "The US announcement identifies the WUXGA member. Keep the U suffix."
+  },
+  {
+    "brand": "Panasonic",
+    "designation": "PT-RQ32KE",
+    "relatedId": "panasonic-pt-rq32k",
+    "scope": "manualReview",
+    "url": "https://b2b.cis.panasonic.com/projector/awards/",
+    "checked": "2026-12-29",
+    "notesEn": "The E designation is documented. Confirm the nameplate and electrical version separately."
+  },
+  {
+    "brand": "Panasonic",
+    "designation": "PT-DZ21KE",
+    "relatedId": "panasonic-pt-dz21k",
+    "scope": "familyOnly",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2015-05/Certificate%20of%20Conformity.pdf#page=1",
+    "checked": "2026-12-29",
+    "notesEn": "Regional designation in the declaration of conformity. Do not copy power specifications."
+  },
+  {
+    "brand": "Panasonic",
+    "designation": "PT-DZ870EK",
+    "relatedId": "panasonic-pt-dz870",
+    "scope": "familyOnly",
+    "url": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4",
+    "checked": "2026-12-29",
+    "notesEn": "Named in the power cord table. The presence of a lens must be checked separately."
+  },
+  {
+    "brand": "Panasonic",
+    "designation": "PT-RQ25KU",
+    "relatedId": "panasonic-pt-rq25k",
+    "scope": "familyOnly",
+    "url": "https://connect.na.panasonic.com/ppnda/projectors/large-venue/pt-rq25k-3-chip-dlp-projector",
+    "checked": "2026-12-29",
+    "notesEn": "US designation. No automatic equivalence between regional kits."
+  },
+  {
+    "brand": "Panasonic",
+    "designation": "PT-MZ16K",
+    "relatedId": "panasonic-pt-mz16kl",
+    "scope": "manualReview",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/options/",
+    "checked": "2026-12-29",
+    "notesEn": "Series heading only. Confirm the L body and installed lens."
+  },
+  {
+    "brand": "Panasonic",
+    "designation": "PT-RZ31KEJ",
+    "relatedId": "panasonic-pt-rz31k",
+    "scope": "manualReview",
+    "url": "https://eu.connect.panasonic.com/ae/en/case-studies/panasonic-and-novaline-bring-andre-hazes-back-life-hologram",
+    "checked": "2026-12-29",
+    "notesEn": "Documented in a case study. The suffix alone does not establish a hardware match."
+  }
+]

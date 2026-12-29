@@ -1,29 +1,5 @@
 [
   {
-    "id": "barco-hdx-4k20-flex",
-    "brand": "Barco",
-    "model": "HDX-4K20 FLEX",
-    "url": "https://www.barco.com/en/support/hdx-4k20-flex",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-hdx-w20-flex",
-    "brand": "Barco",
-    "model": "HDX-W20 FLEX",
-    "url": "https://www.barco.com/en/support/hdx-w20-flex",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-udx-4k22",
-    "brand": "Barco",
-    "model": "UDX-4K22",
-    "url": "https://www.barco.com/en/support/udx-4k22",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
     "id": "epson-eb-l730g",
     "brand": "Epson",
     "model": "EB-L730G",
@@ -666,5 +642,44 @@
     "model": "VPL-GTZ380/P",
     "url": "https://rebate.pro.channel.sony.com/uploads/SONY-EUR/DNrcmvR7_VPLGT380_P_Instant_Rebate_flyer_US.pdf#page=1",
     "checked": "2026-12-29"
+  },
+  {
+    "id": "sanyo-plc-xf45",
+    "brand": "Sanyo",
+    "model": "PLC-XF45",
+    "checked": "2026-12-29",
+    "url": "https://docs.connect.panasonic.com/projector/products/optional_accessories/sanyo/"
+  },
+  {
+    "id": "sanyo-plc-hf15000",
+    "brand": "Sanyo",
+    "model": "PLC-HF15000",
+    "checked": "2026-12-29",
+    "url": "https://docs.connect.panasonic.com/projector/products/optional_accessories/sanyo/"
+  },
+  {
+    "id": "sanyo-plc-xf47",
+    "brand": "Sanyo",
+    "model": "PLC-XF47",
+    "checked": "2026-12-29",
+    "url": "https://docs.connect.panasonic.com/projector/products/optional_accessories/sanyo/"
+  },
+  {
+    "id": "sanyo-plc-xu116",
+    "brand": "Sanyo",
+    "model": "PLC-XU116",
+    "checked": "2026-12-29",
+    "url": "https://docs.connect.panasonic.com/projector/products/optional_accessories/sanyo/"
+  },
+  {
+    "id": "panasonic-pt-dz12000e",
+    "brand": "Panasonic",
+    "model": "PT-DZ12000E",
+    "checked": "2026-12-29",
+    "url": "https://www.panasonic.com/content/dam/Panasonic/support_manual/Projectors/English/pt-d12000e_usermanual_pt-d_dz12000instructions_1627651833_.pdf#page=120",
+    "resolution": [
+      1920,
+      1200
+    ]
   }
 ]

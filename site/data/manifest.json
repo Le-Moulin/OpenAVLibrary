@@ -13,17 +13,17 @@
       "sha256": "6b8d48c4fdafc9518f13810b7f5e01e9667d1bd20ceb935658c999dde39ef7ba"
     },
     "projector-inventory.json": {
-      "records": 75,
-      "sha256": "c11a0ed7173c242da6e6597c9ed46ed76a9feb904516fc45954446b13d4fbcac"
+      "records": 77,
+      "sha256": "e8b91fd08d37fad638e53cc31dc8b1c2ab9ddc47b7e683fcf8ce6545e949361e"
     }
   },
   "format": "oavl-1",
-  "version": "0.9.0-rc.2",
+  "version": "0.9.0-rc.3",
   "license": "CC0-1.0",
-  "records": 2461,
+  "records": 2576,
   "sha256": {
     "archives.json": "34cebd6d77b47a375faa035be32004213c5781f8b02fe4ae1c1a15fcdf5ffdb6",
-    "hardware.json": "4d1c7946a3256777038f830babba4af5765f762b578a9ebbfec38fdbaed80747",
+    "hardware.json": "cfb8da9c13cf91e6774f80d411c0eb9aeae000ee6f5b43433ef509a9584e5942",
     "optics.json": "3170133e6762d3657a8c51f737d9b4d940825cb1473ec837a4dd05265c0dfd0d",
     "wording.json": "addfebde7a39f56605c097436fdd1a8e03eb58c750efb9a754c746c04835be0b"
   }

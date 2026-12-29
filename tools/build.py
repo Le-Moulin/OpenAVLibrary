@@ -1,6 +1,7 @@
 """Generate the portable OAVL release, without a network or project files."""
 import argparse, hashlib, json
 from pathlib import Path
+from build_projectors_6 import load_delta, validate_and_merge
 from projector_inventory import batch_stages, validate_batch, check_lenses
 from check_catalog import check, references, source_url, vector, positive, identifiers_ok
 
@@ -22,6 +23,7 @@ def build(verify):
             check_lenses(rows + accessories, minimal, full, lenses)
             rows.extend(full)
             rows.extend(lenses)
+        rows, minimal = validate_and_merge(rows, minimal, accessories, load_delta())
     except ValueError as error:
         raise SystemExit(str(error)) from error
     # Keep the 0.1 hardware contract readable by existing applications.
@@ -51,7 +53,7 @@ def build(verify):
     files["hardware.json"]=encode(rows)
     frames=encode(accessories)
     manifest={"extensions":{"accessories.json":{"records":len(accessories),"sha256":hashlib.sha256(frames).hexdigest()}},
-        "format":"oavl-1","version":"0.9.0-rc.2","license":"CC0-1.0","records":len(rows),
+        "format":"oavl-1","version":"0.9.0-rc.3","license":"CC0-1.0","records":len(rows),
         "sha256":{k:hashlib.sha256(v).hexdigest() for k,v in files.items()}}
     systems=out/"systems.json"
     modules=read(systems)

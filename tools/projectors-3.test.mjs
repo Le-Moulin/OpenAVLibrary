@@ -30,7 +30,9 @@ test('third batch promotes existing IDs once and exercises each supported optica
     ...batch('inventory'),
     ...batch('projectors-2/minimal').filter(r => !promoted.has(r.id)),
   ]
-  assert.deepEqual(remaining, [...original.filter(r=>!later.has(r.id)), ...batch('projectors-5/minimal')])
+  const sixth = file => JSON.parse(readFileSync(new URL('additions/projectors-6/'+file+'.json',root)))
+  const previous = [...original.filter(r=>!later.has(r.id)), ...batch('projectors-5/minimal')]
+  assert.deepEqual(remaining, [...previous.filter(r=>!Object.hasOwn(sixth('requires').inventory,r.id)), ...sixth('inventory')])
   for (const row of original.filter(r=>later.has(r.id))) assert.equal(db.get(row.id).model,row.model)
   for (const row of remaining) assert.equal(db.get(row.id), undefined)
   for (const row of batch('projectors-2/full')) assert.deepEqual(db.get(row.id), row)
