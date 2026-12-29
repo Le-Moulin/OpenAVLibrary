@@ -12,6 +12,7 @@ import { envelopeFor, mountEnvelope } from './envelope.mjs'
 import { equipmentTerm,t } from './i18n.js'
 import { evaluate, chartFor, solveZoom, pivotProjection } from './optics.mjs'
 import { paintCalc, paintShift } from './illustration.js'
+import {notesLimit, readProposal} from './proposal.mjs'
 
 const $ = (selector) => document.querySelector(selector)
 const familyList = ['projector', 'lens', 'led', 'truss', 'base', 'accessory']
@@ -631,20 +632,48 @@ function applyCalcInput(key, value) {
 const localSubmission = !!apiRoot || (location.protocol !== 'file:' && !location.hostname.endsWith('.github.io'))
 
 function renderContribution() {
+  let linked
+  if (/[?&]draft(?:=|&|$)/.test(location.hash)) {
+    if (loadStatus !== 'ready') {
+      $('#contribute-page').innerHTML = empty(loadStatus, loadStatus === 'loadError')
+      return
+    }
+    try {
+      linked = readProposal({hardware: rows}, location.hash)
+    } catch {
+      const error = localString([
+        'Ce brouillon est invalide ou la référence a changé. Vérifiez le lien.',
+        'This draft is invalid or the equipment has changed. Check the link.',
+        'Este borrador no es válido o la referencia ha cambiado. Comprueba el enlace.',
+        'Der Entwurf ist ungültig oder das Gerät hat sich geändert. Bitte prüfe den Link.'
+      ], lang)
+      $('#contribute-page').innerHTML = '<div class="inner-page"><p role="alert" class="proposal-notice">' +
+        clean(error) + '</p>' + internal('contribute', '', l('contributionTitle')) + '</div>'
+      return
+    }
+  }
+  const notice = linked ? '<p class="proposal-notice">' + clean(localString([
+    'Brouillon à vérifier. L’ouverture du lien n’envoie rien. Relisez les données et vérifiez la source.',
+    'Draft for review. Opening this link submits nothing. Check the details and source.',
+    'Borrador para revisar. Abrir el enlace no envía nada. Comprueba los datos y la fuente.',
+    'Entwurf zur Prüfung. Beim Öffnen des Links wird nichts gesendet. Prüfe die Angaben und die Quelle.'
+  ], lang)) + '</p>' : ''
   const item = byId.get(route.id)
   const defaults = { brand: item?.brand ?? '', model: item?.model ?? '', category: item?.kind ?? '', source: item?.url ?? '', notes: '' }
-  const prior = draft?.id === route.id ? draft : defaults
+  const initial = linked ? {brand: linked.manufacturer, model: linked.model, category: linked.category,
+    source: linked.sourceUrl, notes: linked.notes} : defaults
+  const prior = draft?.hash === location.hash && draft.id === route.id ? draft : initial
   const label = (name, title, type = 'text', max = 100) => (name==='source'?'<label class="full">':'<label>') + l(title) +
     '<input required name="' + name + '" type="' + type + '" value="' + clean(prior[name]) + '" maxlength="' + max + '"></label>'
   $('#contribute-page').innerHTML = '<div class="inner-page">' +
     (item ? internal('detail', item.id, '← ' + nameOf(item), 'quiet-link back-link') : internal('catalog', '', '← ' + l('back'), 'quiet-link back-link')) +
     '<div class="page-heading"><h1>'+l(item?'correctionTitle':'contributionTitle')+'</h1></div>'+
-    '<div class="panel"><form id="contribution-form"><div class="form-grid">' +
-    (item?'<details class="full identity-edit"><summary>'+clean(nameOf(item))+'</summary><div class="form-grid">':'')+
+    notice + '<div class="panel"><form id="contribution-form"><div class="form-grid">' +
+    (item?'<details class="full identity-edit"' + (linked ? ' open' : '') + '><summary>'+clean(nameOf(item))+'</summary><div class="form-grid">':'')+
     label('brand','brand','text',80)+label('model','model')+
     '<label class="full">'+l('kind')+'<select name="category" required>'+selectedOption('','—',prior.category)+familyList.map(f=>selectedOption(f,l(f),prior.category)).join('')+'</select></label>'+
     (item?'</div></details>':'')+
-    '<label class="full">' + l(item?'pointOut':'contributionNotes') + '<textarea name="notes" rows="5" maxlength="' + (240 - (item ? item.id.length + 'Correction (). '.length : 0)) + '"' + (item ? ' required' : '') +
+    '<label class="full">' + l(item?'pointOut':'contributionNotes') + '<textarea name="notes" rows="5" maxlength="' + notesLimit(item?.id) + '"' + (item ? ' required' : '') +
     ' placeholder="' + clean(l('contributionPlaceholder')) + '">' + clean(prior.notes) + '</textarea></label>'+label('source','contributionSource','url',1024)+'</div>'+
     '<p class="notes calc-note">'+l('contributionTerms')+'</p><div class="actions send-actions">'+
     (localSubmission?'<button type="submit" class="button" name="action" value="submit">'+l('submit')+'</button>':'')+
@@ -866,12 +895,12 @@ $('#main').addEventListener('input', (event) => {
   const form = field.closest('#contribution-form')
   if (form) {
     field.setCustomValidity?.('')
-    draft = { id: route.id, ...Object.fromEntries(new FormData(form)) }
+    draft = { id: route.id, hash: location.hash, ...Object.fromEntries(new FormData(form)) }
   }
 })
 $('#main').addEventListener('change', (event) => {
   const field = event.target
-  if (field.closest('#contribution-form')) draft = { id: route.id, ...Object.fromEntries(new FormData(field.form)) }
+  if (field.closest('#contribution-form')) draft = { id: route.id, hash: location.hash, ...Object.fromEntries(new FormData(field.form)) }
   if (!field.closest('#calc-form') || field.tagName !== 'SELECT') return
   calc[field.name] = field.value
   renderCalculator()
