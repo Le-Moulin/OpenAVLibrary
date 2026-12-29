@@ -8,6 +8,8 @@ An open equipment catalog for projection and live events. Look up projectors, le
 
 The site remembers the language and market you select in your browser. A language or market specified in the URL takes precedence. The site uses browser language and region settings as defaults and does not use IP lookup or geolocation to choose either setting. A language alone does not determine the market.
 
+Browse [related open-source projects and technical references](docs/resources.md) for multi-projector blending, LED layouts, fixture definitions, scene exchange and 3D validation.
+
 ## Download the data
 
 Use the JSON download in the catalog or take [hardware.json](site/data/hardware.json) and optionally [accessories.json](site/data/accessories.json) and [optics.json](site/data/optics.json) from the repository. [The manifest](site/data/manifest.json) identifies the release and exact checksums. No package registry is required.
