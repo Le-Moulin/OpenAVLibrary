@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {dimensions,fullFrame,homography,rectify,sidecar} from '../site/media.mjs'
+import {dimensions,fullFrame,homography,pngName,previewState,rectify,sidecar} from '../site/media.mjs'
 import {words} from '../site/media-text.mjs'
 import {languages,localString} from '../site/locale.mjs'
 
@@ -68,4 +68,18 @@ test('synthetic panel projects back to its nominal face',async()=>{
     assert.ok(Math.abs((a*u+b*v+c)/(1+g*u+h*v)*1536-(76+1230*t))<1e-8)
     assert.ok(Math.abs((d*u+e*v+f)/(1+g*u+h*v)*612-(267-135*t+261*v/(1+.26*u)))<1e-8)
   }
+})
+test('a pending guide never exports, even while comparing the applied crop',()=>{
+  const applied=fullFrame(),draft=[[.1,.2],[.8,.1],[.9,.8],[.2,.9]]
+  assert.deepEqual(previewState(applied,null,false,true),{points:applied,pending:true,draft:false})
+  assert.deepEqual(previewState(applied,draft,false,false),{points:draft,pending:true,draft:true})
+  assert.deepEqual(previewState(applied,draft,true,false),{points:applied,pending:true,draft:false})
+  assert.deepEqual(previewState(applied,null,false,false),{points:applied,pending:false,draft:false})
+  assert.deepEqual(previewState(draft,null,false,false),{points:draft,pending:false,draft:false})
+})
+test('PNG filename is independent of credit fields and matches the JSON sidecar',()=>{
+  assert.equal(pngName('','','front'),'panel-front.png')
+  const args={productId:'box/a',revision:'rev B',view:'rear',source:{width:10,height:8},
+    corners:fullFrame(),ratio:[5,4],longSide:1024,status:'own'}
+  assert.equal(pngName(args.productId,args.revision,args.view),sidecar(args).output.file)
 })

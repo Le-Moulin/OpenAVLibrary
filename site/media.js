@@ -4,7 +4,7 @@ import {localPreferences,localString,mountLanguage} from './locale.mjs'
 import {demoImage,demoCorners} from './media-demo.mjs'
 import {guidedCorners} from './media-guide.mjs'
 import {words} from './media-text.mjs'
-import {dimensions,fullFrame,homography,rectify,sidecar} from './media.mjs'
+import {dimensions,fullFrame,homography,pngName,previewState,rectify,sidecar} from './media.mjs'
 
 import {readPanel,panelPoints} from './photo-handoff.mjs'
 
@@ -35,8 +35,7 @@ function explainLink(){
 }
 
 const $=id=>document.getElementById(id)
-const form=document.querySelector('form')
-const downloads=form.querySelectorAll('button[type=submit]')
+const downloads=document.querySelectorAll('.settings button[type=submit]')
 let {lang}=localPreferences()
 const t=key=>localString(words[key],lang)
 let source=null,corners=fullFrame(),zones=[],request=0,generation=0
@@ -145,7 +144,21 @@ for(let i=0;i<4;i++){
   }
 }
 // The yellow draft has its own points. Only Apply changes the export.
-let hintState='',hints=[],proposal=null
+let hintState='',hints=[],proposal=null,compareApplied=false,picking=false
+const preview=()=>previewState(corners,proposal,compareApplied,picking)
+function compare(applied){
+  compareApplied=applied
+  $('frame').classList.toggle('comparing',applied)
+  const status=applied?t('compareHint'):hintState?t(hintState):''
+  if($('hintStatus').textContent!==status)$('hintStatus').textContent=status
+  if(applied)$('loupe').hidden=true
+  $('proposedView').setAttribute('aria-pressed',String(!applied))
+  $('appliedView').setAttribute('aria-pressed',String(applied))
+  $('acceptHint').disabled=hintState==='invalidHint'||applied
+  schedule()
+}
+$('proposedView').onclick=()=>compare(false)
+$('appliedView').onclick=()=>compare(true)
 const markers=[1,2,3].map(n=>{
   const mark=document.createElement('span')
   mark.className='hintPoint'
@@ -156,7 +169,7 @@ const markers=[1,2,3].map(n=>{
 })
 function showHint(key){
   hintState=key
-  const picking=['firstHint','lastHint','placeTwo','placeFour'].includes(key)
+  picking=['firstHint','lastHint','placeTwo','placeFour'].includes(key)
   $('frame').classList.toggle('picking',picking)
   $('frame').classList.toggle('proposing',!!proposal)
   markers.forEach((mark,i)=>{
@@ -166,10 +179,15 @@ function showHint(key){
   $('assist').hidden=picking||!!proposal
   $('fromHandles').hidden=key!=='firstHint'
   $('acceptHint').hidden=!proposal
-  $('acceptHint').disabled=key==='invalidHint'
+  $('guide').hidden=!!key
+  $('compare').hidden=!proposal
+  const {pending}=preview()
+  $('pending').hidden=!pending
+  $('markers').hidden=pending
+  if(pending&&start){start=null;temp?.remove()}
+  if(pending)downloads.forEach(b=>b.disabled=true)
   $('cancelHint').hidden=!picking&&!proposal
-  $('hintStatus').textContent=key?t(key):''
-  $('resultTitle').textContent=t(proposal?'appliedResult':'result')
+  compare(!!proposal&&compareApplied)
 }
 function cancelHint(message=''){
   hints=[]
@@ -180,6 +198,7 @@ function cancelHint(message=''){
   showHint(message)
 }
 function drawProposal(){
+  compareApplied=false
   proposal.forEach((p,i)=>position(handles[i],p))
   $('suggestion').setAttribute('points',proposal.join(' '))
   try{homography(proposal)}catch{return showHint('invalidHint')}
@@ -244,7 +263,7 @@ $('drop').ondrop=e=>{
   $('drop').classList.remove('over')
   load(e.dataTransfer.files[0])
 }
-let synthetic=false,identity=null
+let synthetic=false,identity=null,photoRatio=false
 const sample=demoImage()
 $('before').getContext('2d').drawImage(sample,0,0,600,239)
 const samplePixels=sample.getContext('2d').getImageData(0,0,sample.width,sample.height)
@@ -277,6 +296,7 @@ async function load(file,demo=false){
     document.querySelector('.studio').classList.add('editing')
     $('size').textContent=w+' × '+h+' px'
     // A crop has no known physical aspect unless both measures were supplied.
+    photoRatio=!demo&&!panel.widthMm&&!panel.corners
     $('width').value=demo?482.6:panel.widthMm??(panel.corners?'':w)
     $('height').value=demo?88.9:panel.heightMm??(panel.corners?'':h)
     if(demo!==synthetic){
@@ -301,6 +321,7 @@ async function load(file,demo=false){
     $('empty').hidden=true
     $('frame').hidden=false
     corners=demo?demoCorners():panel.corners?panelPoints(panel.corners):fullFrame()
+    $('markers').open=false
     zones=[]
     listZones()
     updateCorners()
@@ -312,31 +333,43 @@ const ratio=()=>[$('width').valueAsNumber,$('height').valueAsNumber]
 const longSide=()=>Number($('resolution').value)
 for(const button of document.querySelectorAll('.rack button')){
   button.onclick=()=>{
+    photoRatio=false
     $('width').value=482.6
     $('height').value=(44.45*parseInt(button.textContent,10)).toFixed(2)
     schedule()
   }
 }
-for(const id of ['width','height','resolution'])$(id).oninput=schedule
-function draw(canvas,width,height){
-  const data=rectify(source,corners,width,height)
+for(const id of ['width','height','resolution'])$(id).oninput=()=>{
+  if(id!=='resolution')photoRatio=false
+  schedule()
+}
+function draw(canvas,width,height,points){
+  const data=rectify(source,points,width,height)
   canvas.width=width;canvas.height=height
   canvas.getContext('2d').putImageData(new ImageData(data,width,height),0,0)
 }
 function render(){
+  const {points,draft,pending}=preview()
+  $('output').classList.toggle('marking',!pending&&$('markers').open)
+  $('output').classList.toggle('withZones',!draft&&$('markers').open)
+  const title=t(proposal?(draft?'proposed':'appliedResult'):'result')
+  $('resultTitle').textContent=proposal?t('wait'):title
+  $('preview').setAttribute('aria-label',title)
+  $('ratioNote').textContent=t(photoRatio?'photoRatio':'ratio')
   const aspect=source.width/source.height
   $('frame').style.width=Math.min($('drop').clientWidth-48,Math.min(560,innerHeight*.55)*aspect)+'px'
   try{
+    if(!$('width').validity.valid||!$('height').validity.valid)throw RangeError()
     const [w,h]=dimensions(...ratio(),longSide())
     const width=Math.max(1,Math.min($('output').parentElement.clientWidth-28,320*w/h))
     $('output').style.width=width+'px'
     const scale=Math.min(1,width*1.6/w)
-    draw($('preview'),Math.max(1,Math.round(w*scale)),Math.max(1,Math.round(h*scale)))
+    draw($('preview'),Math.max(1,Math.round(w*scale)),Math.max(1,Math.round(h*scale)),points)
     $('pixels').textContent=w+' × '+h+' px'
     $('placeholder').hidden=true
     $('output').hidden=false
     $('error').textContent=''
-    downloads.forEach(b=>b.disabled=false)
+    downloads.forEach(b=>b.disabled=pending)
   }catch{
     $('error').textContent=t('invalid')
     $('pixels').textContent=''
@@ -355,6 +388,7 @@ function area({x,y,width,height},label){
   return box
 }
 function listZones(){
+  $('zoneCount').textContent=zones.length?'('+zones.length+')':''
   $('zoneList').replaceChildren()
   $('output').querySelectorAll('.area').forEach(el=>el.remove())
   zones.forEach((zone,i)=>{
@@ -380,8 +414,10 @@ function listZones(){
 }
 let start,temp
 const output=$('output')
+$('markers').ontoggle=schedule
+const canMark=()=>$('markers').open&&!preview().pending
 output.onpointerdown=e=>{
-  if(!e.isPrimary||e.button!==0)return
+  if(!canMark()||!e.isPrimary||e.button!==0)return
   output.setPointerCapture(e.pointerId)
   start=coords(e,output)
 }
@@ -390,12 +426,12 @@ function rectangle(e){
   return {x:Math.min(a,c),y:Math.min(b,d),width:Math.abs(c-a),height:Math.abs(d-b)}
 }
 output.onpointermove=e=>{
-  if(!start||!output.hasPointerCapture(e.pointerId))return
+  if(!canMark()||!start||!output.hasPointerCapture(e.pointerId))return
   temp?.remove()
   temp=area(rectangle(e),zones.length+1)
 }
 output.onpointerup=e=>{
-  if(!start||!output.hasPointerCapture(e.pointerId))return
+  if(!canMark()||!start||!output.hasPointerCapture(e.pointerId))return
   const zone=rectangle(e)
   if(zone.width*output.clientWidth>=3&&zone.height*output.clientHeight>=3)zones.push(zone)
   listZones()
@@ -408,31 +444,35 @@ function download(blob,name){
   a.click()
   setTimeout(()=>URL.revokeObjectURL(a.href),30000)
 }
-form.addEventListener('invalid',e=>{const box=e.target.closest('details');if(box)box.open=true},true)
-form.onsubmit=async e=>{
+// Separate forms keep optional metadata validation out of the PNG path.
+$('format').onsubmit=async e=>{
   e.preventDefault()
-  if(!source)return
+  if(!source||preview().pending)return
   $('message').textContent=''
   try{
-    const fields=Object.fromEntries([...form.querySelectorAll('input,select')].map(el=>[el.id,el.value.trim()]))
-    if(!fields.productId&&e.submitter?.value==='json'){
+    const [width,height]=dimensions(...ratio(),longSide())
+    const file=pngName($('productId').value.trim(),$('revision').value.trim(),$('view').value)
+    const canvas=document.createElement('canvas')
+    draw(canvas,width,height,corners)
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'))
+    if(!blob)throw Error()
+    download(blob,file)
+  }catch{$('message').textContent=t('saveError')}
+}
+$('metadata').onsubmit=e=>{
+  e.preventDefault()
+  if(!source||preview().pending||!$('format').reportValidity())return
+  $('message').textContent=''
+  try{
+    const fields=Object.fromEntries([...$('metadata').querySelectorAll('input,select')].map(el=>[el.id,el.value.trim()]))
+    if(!fields.productId){
       $('message').textContent=t('needProduct')
       $('productId').focus()
       return
     }
-    fields.productId||='panel'
     const record=sidecar({...fields,source,corners,ratio:ratio(),longSide:longSide(),zones})
     if(synthetic)record.synthetic=true
-    const {file,width,height}=record.output
-    if(e.submitter?.value==='json'){
-      download(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}),file.replace(/\.png$/,'.json'))
-    }else{
-      const canvas=document.createElement('canvas')
-      draw(canvas,width,height)
-      const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'))
-      if(!blob)throw Error()
-      download(blob,file)
-    }
+    download(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}),record.output.file.replace(/\.png$/,'.json'))
   }catch{$('message').textContent=t('saveError')}
 }
 translate()
