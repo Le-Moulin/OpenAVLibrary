@@ -4,6 +4,8 @@ Check whether a projector and lens can fill a flat image from a proposed positio
 
 ## Set up the projection {#setup}
 
+Select the model to search by name or part number. Filter projectors by brand, resolution and brightness, or lenses by brand and throw ratio. The second choice shows documented matches. Discontinued models remain visible.
+
 1. Choose **By projector** to see documented compatible lenses, or **By lens** to see documented compatible projectors. For an integrated lens the calculator uses the projector’s optical data.
 2. Choose **Landscape** or **Portrait** and set **Lock** to **None**. Enter the full image width and optical throw distance in metres. Take the distance along the nominal optical axis, using the distance reference in the manufacturer’s drawing.
 3. Enter horizontal and vertical lens shift as percentages of the full displayed width and height. Positive means right and up. Enter `10` for 10%. For a 15.40 m image, that is a 1.54 m horizontal offset from the centred position.

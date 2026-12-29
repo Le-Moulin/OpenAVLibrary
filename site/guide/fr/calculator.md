@@ -4,6 +4,8 @@ Vérifiez qu’un projecteur et son optique couvrent une image plane depuis un p
 
 ## Définir l’implantation {#setup}
 
+Cliquez sur le modèle pour rechercher une référence. Filtrez les projecteurs par marque, définition et flux lumineux, ou les optiques par marque et rapport de projection. Le second choix reste limité aux associations documentées. Les modèles arrêtés restent visibles.
+
 1. Choisissez **Par projecteur** pour voir les optiques compatibles documentées, ou **Par optique** pour voir les projecteurs correspondants. Avec une optique intégrée, le calculateur utilise les données optiques de la fiche du projecteur.
 2. Choisissez **Paysage** ou **Portrait** et réglez **Cote fixe** sur **Aucune**. Saisissez la largeur de l’image entière et le recul optique en mètres. Prenez la distance le long de l’axe optique nominal, à partir du repère indiqué sur le plan constructeur.
 3. Saisissez le décentrement horizontal et vertical en pourcentage de la largeur et de la hauteur affichées. Droite et haut sont positifs. Saisissez `10` pour 10 %. Sur une image de 15,40 m, cela décale le centre de 1,54 m horizontalement.

@@ -4,6 +4,8 @@ Prüfen Sie, ob Projektor und Objektiv aus der vorgesehenen Position ein ebenes 
 
 ## Projektion einrichten {#setup}
 
+Modell auswählen und nach der Artikelnummer suchen. Projektoren nach Marke, Auflösung und Lichtstrom filtern, Objektive nach Marke und Projektionsverhältnis. Die zweite Auswahl zeigt dokumentierte Kombinationen. Eingestellte Modelle bleiben sichtbar.
+
 1. Wählen Sie **Nach Projektor** für dokumentierte kompatible Objektive oder **Nach Objektiv** für kompatible Projektoren. Bei fest eingebautem Objektiv verwendet der Rechner die optischen Daten des Projektors.
 2. Wählen Sie **Querformat** oder **Hochformat** und stellen Sie **Maß fixieren** auf **Keines**. Geben Sie die volle Bildbreite und den optischen Projektionsabstand in Metern ein. Messen Sie den Abstand entlang der nominalen optischen Achse ab dem Bezugspunkt in der Herstellerzeichnung.
 3. Geben Sie die horizontale und vertikale Objektivverschiebung als Prozentsatz der vollen Bildbreite und -höhe ein. Positive Werte verschieben nach rechts und oben. Geben Sie für 10 % den Wert `10` ein. Bei 15,40 m Bildbreite entspricht das 1,54 m horizontalem Abstand von der Mitte.
