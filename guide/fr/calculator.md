@@ -2,7 +2,7 @@
 
 Vérifiez qu’un projecteur et son optique couvrent une image plane depuis un point prévu. Le [calculateur](./index.html#calculator) contrôle séparément le recul et le décentrement et estime l’éclairement moyen incident quand le flux nominal est renseigné.
 
-[Trouver et comparer des projecteurs](./find.html?lang=fr&width=15.4&distance=7.7)
+[Comparateur de projection](./find.html?lang=fr&width=15.4&distance=7.7)
 
 ## Définir l’implantation {#setup}
 

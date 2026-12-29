@@ -11,6 +11,10 @@ Use the [catalogue](./index.html#catalog) to identify an exact product variant, 
 
 Use **Highest light output** in Projectors to rank chassis ratings. For more rows, select **Show more equipment**. Share the record URL to keep the exact variant, such as [Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b).
 
+Filter by light source, imaging technology, output resolution, format, light output and mass. A target throw ratio must fit at least one documented lens interval. Unknown status does not establish availability.
+
+The image icon opens the manufacturer’s page, sometimes shared by a series. Your own photo stays in this browser and appears in the catalogue and comparison. Remove it on the record.
+
 ## Read the record {#record}
 
 Choose **With projection data** to hide partial projector records. A partial record links to the manufacturer and accepts corrections. It cannot be used for a projection. A discontinued model may still be rented.

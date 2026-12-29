@@ -21,7 +21,6 @@
         <h2 data-text="families"></h2>
         <div id="families" role="group" data-label="families"></div>
         <label class="brand-select"><span data-text="brand"></span><select id="brand"></select></label>
-        <label class="optical-filter"><input id="has-optics" type="checkbox"><span data-text="calculable"></span></label>
         <fieldset><legend data-text="docs"></legend>
           <label><input id="has-size" type="checkbox"><span data-text="hasSize"></span></label>
           <label><input id="has-model" type="checkbox"><span data-text="hasModel"></span></label>
@@ -34,6 +33,8 @@
         <div class="library-tools"><a href="#calculator" data-text="calculator"></a><a href="./find.html" data-localized-link data-text="finder"></a><a href="./market.html" id="market-link" data-text="market"></a><a href="./tools.html#projects" data-localized-link data-text="projects"></a></div>
         <div class="tools"><label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><span class="sr" data-text="search"></span><input id="query" type="search" autocomplete="off" data-placeholder="searchHint"><kbd>/</kbd></label>
         <select id="mobile-family" data-label="families"></select></div>
+        <details class="projector-filter" id="projector-filters"><summary><span data-text="filterProjectors"></span><span id="filter-count"></span></summary>
+        <form id="projector-form" autocomplete="off"></form></details>
         <div class="results-head"><h1 id="inventory-title"></h1><span id="results-count" role="status"></span>
           <label><span class="sr" data-text="order"></span><select id="order"></select></label>
         </div>

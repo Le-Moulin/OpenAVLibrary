@@ -1,3 +1,5 @@
+import {matchesProjector,technicalLine,technologyControls} from './projector-filters.mjs'
+import {photoTools,gallery,savedPhotos,showPhotos,localPhoto} from './product-photos.mjs'
 import {controlReference} from './control-reference.mjs'
 import {assistantButton,ask} from './assistant.mjs'
 import {openEquipment} from './equipment-picker.mjs'
@@ -6,6 +8,7 @@ import {detailFields,dimensions,mountedCases} from './record.mjs'
 import {hasPlanningModel} from './planning.mjs'
 import {ledWall} from './led-wall.mjs'
 import {snapshot} from './archives.mjs'
+let photoKeys=new Set()
 let controlData,archiveIndex={},catalogVersion=''
 import {raster,outputs,outputTerms,projectedPixels} from './pixels.mjs'
 import {localString,localPreferences,apiRoot,languages,mountLanguage,withLanguage} from './locale.mjs'
@@ -114,13 +117,13 @@ async function load() {
   loadStatus = 'loading'
   render()
   try {
-    const [responses, textData, savedSources, manifest, inventory, controls] = await Promise.all([
+    const [responses, textData, savedSources, manifest, inventory, controls, localKeys] = await Promise.all([
       Promise.all(['hardware', 'optics', 'accessories'].map((file) => fetch('./data/' + file + '.json'))),
       fetch('./data/wording.json').then((r) => r.ok ? r.json() : {}).catch(() => ({})),
       fetch('./data/archives.json').then(r=>r.ok?r.json():{}).catch(()=>({})),
       fetch('./data/manifest.json').then(r=>r.ok?r.json():{}).catch(()=>({})),
       fetch('./data/projector-inventory.json').then(r=>r.ok?r.json():[]).catch(()=>[]),
-      fetch('./data/pjlink.json').then(r=>r.ok?r.json():null).catch(()=>null)
+      fetch('./data/pjlink.json').then(r=>r.ok?r.json():null).catch(()=>null),savedPhotos()
     ])
     if (responses.some((response) => !response.ok)) throw new Error('HTTP')
     const [hardware, optics, accessories] = await Promise.all(responses.map((response) => response.json()))
@@ -134,6 +137,7 @@ async function load() {
       }
     }
     controlData=controls
+    photoKeys=localKeys
     charts = optics
     archiveIndex = savedSources||{}
     catalogVersion = manifest?.version||''
@@ -170,7 +174,41 @@ const pictograms={
   base:'M2 13l10-5 10 5-10 5z M2 13v3l10 5 10-5v-3M10 10V4h4v6',
   accessory:'M3 12h18 M12 3v18'
 }
+const filterForm=$('#projector-form')
+const criteria=()=>Object.fromEntries(new FormData(filterForm))
+function projectorFilters(){
+  if(loadStatus!=='ready'||filterForm.dataset.lang===lang)return
+  const previous=criteria()
+  const modes=[...new Set(rows.filter(r=>r.kind==='projector').flatMap(r=>outputs(r).map(pair=>pair.join('x'))))].sort((a,b)=>parseInt(b)-parseInt(a))
+  const aspects=[...new Set(modes.map(v=>raster(v.split('x').map(Number)).aspect))]
+  const pick=(key,label,options)=>'<label>'+l(label)+'<select name="'+key+'">'+selectedOption('',l('all'),'')+
+    options.map(([value,name])=>selectedOption(value,name,previous[key])).join('')+'</select></label>'
+  const num=(key,label)=>'<label>'+l(label)+'<input type="number" step="any" min="0" name="'+key+'" inputmode="decimal" placeholder="—"></label>'
+  filterForm.innerHTML=technologyControls(lang)+
+    pick('pixels','resolutionShort',modes.map(v=>{const r=raster(v.split('x').map(Number));return [v,(r.name?r.name+' · ':'')+v.replace('x',' × ')]}))+
+    pick('format','pixelAspect',aspects.map(v=>[v,v]))+
+    num('minLumens','lightMin')+num('maxLumens','lightMax')+
+    pick('lens','pickLens',[['changeable',l('interchangeable')],['supplied',l('supplied')],['integrated',l('fixed')]])+
+    num('throwAt','targetRatio')+num('maxWeight','weightLimit')+
+    pick('life','saleStatus',[['discontinued',l('discontinued')],['unknown',l('marketUnknown')]])+
+    '<label class="only-photos"><input type="checkbox" name="calcOnly" id="has-optics">'+l('calculable')+'</label>'+
+    '<label class="only-photos"><input type="checkbox" name="photos">'+l('withPhotos')+'</label>'+
+    '<button type="reset" class="quiet-link">'+l('clearFilters')+'</button>'
+  for(const [k,v] of Object.entries(previous)){
+    const el=filterForm.elements[k]
+    if(el.type==='checkbox')el.checked=true
+    else el.value=v
+  }
+  filterForm.dataset.lang=lang
+}
+filterForm.oninput=()=>{state.limit=24;renderResults()}
+filterForm.onsubmit=e=>e.preventDefault()
+filterForm.onreset=()=>queueMicrotask(()=>{
+  for(const el of filterForm.querySelectorAll('select'))el.value=''
+  state.limit=24;renderResults()
+})
 function renderFilters() {
+  projectorFilters()
   const available=state.family==='all'?brands:brands.filter(b=>rows.some(r=>r.brand===b&&r.kind===state.family))
   if(!available.includes(state.brand)) state.brand=''
   $('#brand').innerHTML = [selectedOption('', l('allBrands'), state.brand), ...available.map((brand) => selectedOption(brand, brand, state.brand))].join('')
@@ -195,6 +233,7 @@ function equipmentTable(items){
     all:['typeShort','specifics','mass']
   }[family]||['sizeShort','mass']
   function cell(row,k) {
+    if(k==='resolutionShort'&&!row.resolution)return '—'
     if(k==='resolutionShort')return outputs(row).map(r=>'<span class="raster">'+r.join(' × ')+(row.kind==='projector'&&raster(r).name?'<small>'+clean(raster(r).name)+'</small>':'')+'</span>').join('')
     const metrics={
       typeShort:row.accessoryType?l(row.accessoryType):labelFor(row.kind),specifics:cardSummary(row)[0],fluxShort:unit(row.lumens,'lm'),
@@ -213,7 +252,10 @@ function equipmentTable(items){
     items.map(row=>{
       const source=safeURL(row.url)||safeURL(row.source)
       const short=source?new URL(source).hostname.replace(/^www[.]/,''):''
-      return '<tr><td>'+clean(row.brand)+'</td><td>'+internal('detail',row.id,row.model,'model')+(row.inventoryOnly?'<small class="identity-tag">'+l('basicRecord')+'</small>':'')+(row.resolution?'<small class="mobile-raster'+(family==='all'?' show-raster':'')+'">'+clean(outputs(row).map(r=>[r.join('×'),row.kind==='projector'&&raster(r).name].filter(Boolean).join(' ')).join(' / '))+'</small>':'')+'</td>'+
+      const tech=technicalLine(row,lang)
+      const photo=gallery(row)
+      const picture=photo&&row.kind==='projector'?'<a class="gallery-link" target="_blank" rel="noopener noreferrer" href="'+clean(photo)+'" title="'+l('projectorPhotos')+'" aria-label="'+l('projectorPhotos')+' · '+clean(row.model)+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m5 18 5-4 3 2 4-5 4 5"/></svg></a>':''
+      return '<tr><td>'+clean(row.brand)+'</td><td>'+localPhoto(row,photoKeys.has(row.id))+internal('detail',row.id,row.model,'model')+picture+(tech?'<small class="tech">'+clean(tech)+'</small>':'')+(row.inventoryOnly?'<small class="identity-tag">'+l('basicRecord')+'</small>':'')+(row.resolution?'<small class="mobile-raster'+(family==='all'?' show-raster':'')+'">'+clean(outputs(row).map(r=>[r.join('×'),row.kind==='projector'&&raster(r).name].filter(Boolean).join(' ')).join(' / '))+'</small>':'')+'</td>'+
         cols.map((k,i)=>'<td class="v'+i+'">'+cell(row,k)+'</td>').join('')+
         '<td class="ref">'+(source?'<a rel="noopener noreferrer" target="_blank" title="'+clean(short+' · '+row.checked)+'" href="'+clean(source)+'" aria-label="'+clean(l('reference')+' '+nameOf(row))+'">'+clean(row.checked)+' <span>↗</span></a>':'—')+'</td></tr>'
     }).join('')+'</tbody></table>'
@@ -229,13 +271,17 @@ function cardSummary(item) {
 }
 
 function renderResults() {
-  const filter=$('#has-optics')
-  filter.parentElement.hidden=!['all','projector'].includes(state.family)
-  if(filter.parentElement.hidden)filter.checked=false
+  const panel=$('#projector-filters')
+  panel.hidden=!['all','projector'].includes(state.family)
+  const options=panel.hidden?{}:criteria()
+  const active=Object.values(options).filter(Boolean).length
+  $('#filter-count').textContent=active?' ('+active+')':''
   const q = norm(state.query.trim()).replace(/(\d)\s*[x×]\s*(?=\d)/g,'$1x').split(/\s+/).filter(Boolean)
   $('#inventory-title').textContent=state.family==='all'?l('total'):labelFor(state.family)
   const filtered = rows.filter((item) => {
-    if($('#has-optics').checked&&(item.kind!=='projector'||item.inventoryOnly))return false
+    if(active&&(item.kind!=='projector'||!matchesProjector(item,options,byId)))return false
+    if(options.photos&&!gallery(item)&&!photoKeys.has(item.id))return false
+    if(options.calcOnly&&item.inventoryOnly)return false
     if($('#has-model').checked && !hasPlanningModel(item))return false
     if($('#has-external-model').checked && !item.modelFiles?.length)return false
     if($('#has-cad').checked && !item.cadUrl && !item.modelFiles?.length)return false
@@ -243,7 +289,7 @@ function renderResults() {
     if (state.family !== 'all' && item.kind !== state.family) return false
     if (state.brand && item.brand !== state.brand) return false
     if (!q.length) return true
-    const hay = norm([item.brand, item.model, item.id, labelFor(item.kind), item.displayTechnology, term(item.displayTechnology), item.lightSource,
+    const hay = norm([technicalLine(item,lang),item.brand, item.model, item.id, labelFor(item.kind), item.displayTechnology, term(item.displayTechnology), item.lightSource,
       term(item.lightSource), item.environment, term(item.environment), item.accessoryType, item.accessoryType && l(item.accessoryType),
       item.compatibleProjectors?.join(' '),...(item.identifiers||[]).map(c=>c.value), outputTerms(item), ...(item.tags ?? [])].join(' '))
     const standards = ['wuxga','wqxga','wxga','uxga','fhd','uhd','1080p','2160p','4k','wquxga']
@@ -261,6 +307,7 @@ function renderResults() {
   $('#results').innerHTML = loadStatus === 'loadError' ? empty('loadError', true) : loadStatus !== 'ready' ? '' :
     !filtered.length ? empty('noResults') :
       equipmentTable(filtered.slice(0,state.limit))
+  if(photoKeys.size)showPhotos($("#results"))
 }
 
 function archiveLink(url) {
@@ -304,6 +351,7 @@ function renderDetail() {
     target.innerHTML = '<div class="inner-page">' + back + empty(loadStatus === 'ready' ? 'absent' : loadStatus, loadStatus === 'loadError') + '</div>'
     return
   }
+  const photos=item.kind==='projector'?'<section class="panel product-photos"></section>':''
   if(item.inventoryOnly){
     target.innerHTML='<div class="inner-page basic-page">'+back+'<div class="page-heading"><div class="eyebrow">'+clean(item.brand)+' · '+l('basicRecord')+'</div><h1>'+clean(item.model)+'</h1></div>'+
       '<section class="panel"><h2>'+l('specs')+'</h2>'+specs([
@@ -312,7 +360,8 @@ function renderDetail() {
         ['checked',clean(item.checked)]
       ])+'<p class="notes calc-note">'+l('noOpticsYet')+'</p>'+
       sourceList([['product',item.url],['saleStatus',item.lifecycleSource]])+
-      internal('contribute',item.id,l('completeRecord'),'button outline')+'</section></div>'
+      internal('contribute',item.id,l('completeRecord'),'button outline')+'</section>'+photos+'</div>'
+    photoTools(target.querySelector('.product-photos'),item,lang,photoKeys)
     return
   }
   const envelope = envelopeFor(item)
@@ -347,7 +396,7 @@ function renderDetail() {
   const notesTitle = notesLang === lang ? 'notes' : notesLang === 'en' ? 'notesEnglish' : 'originalNotes'
   target.innerHTML = '<div class="inner-page"><div class="record-top">'+back+internal('contribute',item.id,l('correction'),'quiet-link')+'</div>'+
     '<div class="page-heading product-head"><div class="product-name"><div class="eyebrow">'+
-    clean(item.brand)+' · '+(item.accessoryType?l(item.accessoryType):labelFor(item.kind))+'</div><h1>'+clean(item.model)+'</h1></div>'+
+    clean(item.brand)+' · '+(item.accessoryType?l(item.accessoryType):labelFor(item.kind))+'</div><h1>'+clean(item.model)+'</h1>'+(technicalLine(item,lang)?'<div class="detail-tech">'+clean(technicalLine(item,lang))+'</div>':'')+'</div>'+
     '<div class="product-actions">'+
     (['projector','lens'].includes(item.kind)?internal('calculator',item.id,l('openCalc'),'button'):'')+
     '<details class="file-menu"><summary class="button '+(['projector','lens'].includes(item.kind)?'outline':'')+'">'+
@@ -364,7 +413,7 @@ function renderDetail() {
     '<div class="panel"><h2>' + l('physical') + '</h2>' + specs(other) + '</div>' +
     (notes ? '<div class="panel"><h2>' + l(notesTitle) + '</h2><p class="notes" lang="' + notesLang + '">' + clean(notes) + '</p></div>' : '') +
     '</div><div>'+
-    (envelope ? '<div data-envelope></div>' : '')+
+    photos+(envelope ? '<div data-envelope></div>' : '')+
     controlReference(controlData,item.id,lang,clean)+
     '<div class="panel product-tools"><a href="'+marketHref(item)+'">'+l('relatedPrice')+' →</a>'+
     (/^panasonic-pt-r(q25|q18|z24|z17)k$/.test(item.id)?'<a href="./rack.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('systems')+' →</a>':'')+
@@ -374,6 +423,7 @@ function renderDetail() {
       ['shiftSource', item.shiftSource], ['chartSource', chart?.source], [item.cadScope==='assembly'?'mountedPlan':'cadSource',item.modelFiles?.some(f=>f.url===item.cadUrl)?null:item.cadUrl],['mountedPlan',item.mountSource],['matchingSource',item.compatibilitySource]]) +
     '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + files + installs + frameInfo + compatibility +
     '</div></div></div>'
+  if(photos)photoTools(target.querySelector('.product-photos'),item,lang,photoKeys)
   const menu=target.querySelector('.file-menu')
   const formats=menu.querySelectorAll('[data-export]')
   const close=()=>{menu.open=false;menu.querySelector('summary').focus()}
@@ -841,7 +891,7 @@ window.addEventListener('resize', () => {
   if (route.page === 'calculator') renderCalculatorOutput()
 })
 $('#query').addEventListener('input', (event) => {
-  if(!state.query && event.target.value && !state.brand){state.prior=state.family;state.family='all';renderFilters()}
+  if(!state.query && event.target.value && !state.brand&&($('#projector-filters').hidden||!Object.values(criteria()).some(Boolean))){state.prior=state.family;state.family='all';renderFilters()}
   if(!event.target.value&&state.prior){state.family=state.prior;state.prior=null;renderFilters()}
   state.query = event.target.value
   state.limit = 24
@@ -869,7 +919,7 @@ $('#families').addEventListener('click',e=>{
   if(button) {chooseFamily(button.dataset.family);$('#families [aria-pressed=true]').focus({preventScroll:true})}
 })
 $('#mobile-family').onchange=e=>chooseFamily(e.target.value)
-for(const key of ['has-size','has-cad','has-model','has-external-model','has-optics'])$('#'+key).onchange=renderResults
+for(const key of ['has-size','has-cad','has-model','has-external-model'])$('#'+key).onchange=renderResults
 document.addEventListener('click',e=>{
   const menu=$('.file-menu[open]')
   if(menu&&!menu.contains(e.target))menu.open=false
@@ -892,6 +942,7 @@ $('#main').addEventListener('click', async (event) => {
     const context=route.page==='calculator'?{calc,item:byId.get(calc.body),lensName:byId.get(calc.lens)?.model}
       :route.page==='detail'?{item:byId.get(route.id)}
       :{filters:[state.family==='all'?'':labelFor(state.family),state.brand,state.query,
+        ...($('#projector-filters').hidden?[]:[...filterForm.elements].filter(e=>e.name&&(e.type==='checkbox'?e.checked:e.value)).map(e=>e.parentElement.firstChild.textContent.trim()+' '+(e.type==='checkbox'?e.parentElement.textContent.trim():e.selectedOptions?.[0]?.textContent||e.value))),
         ...[...document.querySelectorAll('.rail input:checked')].map(e=>e.parentElement.textContent.trim())]}
     ask(lang,context)
     return

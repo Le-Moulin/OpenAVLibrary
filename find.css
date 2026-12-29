@@ -82,3 +82,6 @@
 .finder #criteria [data-clear]{font-size:18px;width:28px}
 #compare{scroll-margin:12px}
 #compare .scroll:focus:not(:focus-visible){outline:0}
+#compare .local-product{display:block;float:none;width:100%;height:100px;margin:0 0 8px;object-fit:contain}
+#compare .maker{display:inline-block;font-size:12px;margin:5px 0}
+#compare .maker+button{display:block}

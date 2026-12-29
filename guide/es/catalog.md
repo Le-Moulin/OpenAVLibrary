@@ -11,6 +11,10 @@ Usa el [catálogo](./index.html#catalog) para identificar una variante concreta,
 
 Usa **Mayor flujo luminoso** en Proyectores para ordenar los cuerpos por el flujo declarado. Pulsa **Mostrar más equipos** para ampliar la lista. Comparte la URL de la ficha para conservar la variante exacta, como [Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b).
 
+Filtra por fuente de luz, matriz, resolución de salida, formato, flujo y peso. La relación de tiro debe estar en el intervalo de al menos una óptica documentada. Un estado desconocido no confirma la disponibilidad.
+
+El icono de foto abre la página del fabricante, a veces común a una serie. Tu foto se guarda en este navegador y aparece en el catálogo y en la comparativa. Puedes quitarla en la ficha.
+
 ## Lee la ficha {#record}
 
 Selecciona **Con datos de proyección** para ocultar las fichas parciales. Admiten correcciones y enlazan al fabricante. No intervienen en el cálculo. Un modelo descatalogado puede seguir en alquiler.

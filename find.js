@@ -1,7 +1,9 @@
 // SPDX-License-Identifier: Apache-2.0
 import './navigation.mjs'
+import {technologyControls,technicalLine,matchesTech} from './projector-filters.mjs'
 import {openEquipment} from './equipment-picker.mjs'
-import {t as shared} from './i18n.js'
+import {gallery,localPhoto,savedPhotos,showPhotos} from './product-photos.mjs'
+import {t as shared,equipmentTerm} from './i18n.js'
 import {localPreferences, localString, mountLanguage, withLanguage} from './locale.mjs'
 import {findSetups, compareSetups} from './finder.mjs'
 
@@ -35,7 +37,7 @@ const labels = {
 }
 document.documentElement.lang=lang
 mountLanguage($('language'),lang,(_,url)=>location.assign(url))
-$('title').textContent=t('Trouver un projecteur','Projector finder','Buscar un proyector','Projektor finden')
+$('title').textContent=shared('finder',lang)
 document.title=$('title').textContent+' · Open AV Library'
 $('share').textContent=labels.share
 $('share').onclick=async()=>{
@@ -72,7 +74,7 @@ function renderForm(projectors,lenses) {
       'Desplazamiento en % de la imagen completa, adicional al desfase fijo. Distancia sobre el eje óptico.',
       'Shift in % des gesamten Bildes zusätzlich zum festen Versatz. Abstand entlang der optischen Achse.')+'</p>'+
     '<details><summary>'+t('Filtres','Filters','Filtros','Filter')+'</summary><div class="fields filters">'+
-    select('brand')+select('projectorId')+select('lensId')+number('minLux','',0)+number('minPixels','',0)+'</div></details>'+
+    select('brand')+technologyControls(lang)+select('projectorId')+select('lensId')+number('minLux','',0)+number('minPixels','',0)+'</div></details>'+
     '<label class="check"><input type="checkbox" name="includeUnknown">'+t('Inclure les données partielles','Include incomplete data','Incluir datos parciales','Unvollständige Daten einbeziehen')+'</label>'+
     '<p>'+t('Les lux sont des moyennes estimées avec le flux publié pour le couple. Un flux de boîtier seul ne suffit pas.',
     'Average lux uses published setup output. Projector-only lumens are never substituted for missing lens data.',
@@ -80,7 +82,7 @@ function renderForm(projectors,lenses) {
     'Mittlere Luxwerte basieren auf dem Lichtstrom der Kombination. Reine Gehäusewerte reichen nicht aus.')+'</p>'
   fields.brand.add(new Option(labels.any,''))
   for(const brand of [...new Set(projectors.map(p=>p.brand))].sort())fields.brand.add(new Option(brand,brand))
-  for(const id of [...Object.keys(unitFields),'orientation','brand','projectorId','lensId','minLux','minPixels']) {
+  for(const id of [...Object.keys(unitFields),'orientation','brand','sourceType','matrixType','projectorId','lensId','minLux','minPixels']) {
     if(!input.has(id))continue
     let value=input.get(id)
     if(id==='brand'){
@@ -99,7 +101,7 @@ function renderForm(projectors,lenses) {
     }
   }
   fields.includeUnknown.checked=['1','true'].includes(input.get('includeUnknown'))
-  form.querySelector('details').open=innerWidth>1000||['brand','projectorId','lensId','minLux','minPixels'].some(k=>fields[k].value)
+  form.querySelector('details').open=innerWidth>1000||['brand','sourceType','matrixType','projectorId','lensId','minLux','minPixels'].some(k=>fields[k].value)
 }
 function warnLink(){
   $('warning').textContent=t('Certaines références du lien sont inconnues ou incompatibles et ont été écartées.',
@@ -132,12 +134,16 @@ function zoom(item){
   return '<span class="track" aria-label="Zoom '+pct(item.zoomPosition)+'" title="Zoom '+pct(item.zoomPosition)+'"><i style="left:'+Math.max(0,Math.min(100,item.zoomPosition*100))+'%"></i></span>'
 }
 function identity(item){
-  return esc(item.projectorName)+'<small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small>'
+  return localPhoto(item.body,item.photo)+esc(item.projectorName)+'<small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small>'+
+   (gallery(item.body)?'<a class="quiet-link maker" target="_blank" rel="noopener noreferrer" href="'+esc(gallery(item.body))+'">'+shared('projectorPhotos',lang)+' ↗</a>':'')
 }
 function comparison(items){
   const shiftLimits=(i,axis)=>range(i[axis],'%')+(i.interpolated?' *':'')
   const rows=[
     [t('Diagnostic','Result','Resultado','Ergebnis'),status],
+    [shared('lightSource',lang),i=>esc(equipmentTerm(i.lightSource,lang)||'—')],
+    [shared('imager',lang),i=>esc(equipmentTerm(i.displayTechnology,lang)||'—')],
+    [shared('matrixResolution',lang),i=>esc(i.matrixResolution?.join(' × ')||'—')],
     [labels.lux,i=>fmt(i.lux,'lx')],
     [t('Flux publié','Rated output','Flujo publicado','Lichtstrom'),i=>fmt(i.publishedFlux,'lm')],
     [labels.distance,i=>range(i.distanceRange,'m')],
@@ -162,6 +168,10 @@ function start(db){
   const projectors=db.hardware.filter(o=>o.kind==='projector').sort(sort)
   const lenses=db.hardware.filter(o=>o.kind==='lens').sort(sort)
   const byId=new Map(db.hardware.map(i=>[i.id,i]))
+  function specs(item){
+    const p=byId.get(item.projectorId)
+    return {...item,body:p,photo:db.photos.has(p.id),lightSource:p.lightSource,displayTechnology:p.displayTechnology,matrixResolution:p.matrixResolution}
+  }
   renderForm(projectors,lenses)
   const choices=[]
   for(const encoded of input.getAll('pick')){
@@ -191,7 +201,7 @@ function start(db){
     const selected=byId.get(calc.body)
     const done=id=>{fields[choose].value=id;form.oninput()}
     if(choose==='projectorId'){
-      const items=projectors.filter(p=>(!fields.brand.value||p.brand===fields.brand.value)&&(!calc.lens||p.lenses?.includes(calc.lens)))
+      const items=projectors.filter(p=>matchesTech(p,fields.sourceType.value,fields.matrixType.value)&&(!fields.brand.value||p.brand===fields.brand.value)&&(!calc.lens||p.lenses?.includes(calc.lens)))
       pick('body',items,calc,done,byId.get(calc.lens))
     }else{
       const brand=fields.brand.value
@@ -243,7 +253,7 @@ function start(db){
     const title=t('Comparatif','Comparison','Comparativa','Vergleich')
     compare.innerHTML='<div class="line"><h2>'+title+' · '+choices.length+'/4</h2>'+
       (choices.length?'<button class="quiet-link" id="clear">'+t('Tout retirer','Clear all','Quitar todo','Alle entfernen')+'</button>':'')+'</div>'
-    if(choices.length>=2)compare.insertAdjacentHTML('beforeend',comparison(compareSetups(db,{...o,choices}).items))
+    if(choices.length>=2)compare.insertAdjacentHTML('beforeend',comparison(compareSetups(db,{...o,choices}).items.map(specs)))
     else{
       if(choices.length){
         const {projectorId,lensId}=choices[0]
@@ -264,7 +274,7 @@ function start(db){
   function row(item,index){
     const selected=choices.some(i=>key(i)===key(item))
     const action=selected?labels.remove:labels.add
-    return '<div class="data"><div>'+calculator(item,esc(item.projectorName))+'<small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small></div>'+
+    return '<div class="data"><div>'+calculator(item,esc(item.projectorName))+'<small>'+esc(technicalLine(byId.get(item.projectorId),lang))+'</small><small>'+esc(item.lensName||(item.lensConfiguration==='supplied'?labels.supplied:labels.builtin))+'</small></div>'+
       '<div>'+range(item.distanceRange,'m')+zoom(item)+'</div><div>'+(item.resolution?.join(' × ')||'—')+
       '<small>'+labels.shift+' · '+(item.shift==='fit'?'✓':labels.unknown)+'</small></div><div><strong>'+fmt(item.lux,'lx')+
       '</strong><small>'+fmt(item.publishedFlux,'lm')+'</small></div><button class="chip" data-item="'+index+'" aria-pressed="'+selected+'" title="'+action+
@@ -315,8 +325,12 @@ function start(db){
     const options=read()
     try{
       if(!form.checkValidity())throw new RangeError()
-      results=findSetups(db,{...options,limit,offset})
-      if(offset&&offset>=results.total){offset=0;results=findSetups(db,{...options,limit,offset})}
+      const source=fields.sourceType.value,matrix=fields.matrixType.value
+      const filtered=source||matrix?{...db,hardware:db.hardware.filter(r=>r.kind!=='projector'||matchesTech(r,source,matrix))}:db
+      const conflict=options.projectorId&&!matchesTech(byId.get(options.projectorId),source,matrix)
+      results=findSetups(conflict?db:filtered,{...options,limit,offset})
+      if(conflict)results={...results,total:0,items:[],nextOffset:undefined}
+      else if(offset&&offset>=results.total){offset=0;results=findSetups(filtered,{...options,limit,offset})}
     }catch(error){
       if(!(error instanceof RangeError))throw error
       $('output').hidden=true
@@ -328,8 +342,10 @@ function start(db){
     $('output').hidden=false
     $('share').disabled=false
     showCompare(options)
+    if(db.photos.size)showPhotos($('compare'))
     showResults(results)
     const params=new URL(results.searchUrl).searchParams
+    for(const k of ['sourceType','matrixType'])if(fields[k].value)params.set(k,fields[k].value)
     for(const choice of choices)params.append('pick',key(choice))
     params.set('lang',lang)
     if(country&&input.has('country'))params.set('country',country)
@@ -357,7 +373,7 @@ async function load(file){
   if(!response.ok)throw Error(response.statusText)
   return response.json()
 }
-Promise.all([load('hardware'),load('optics')]).then(([hardware,optics])=>start({hardware,optics})).catch(error=>{
+Promise.all([load('hardware'),load('optics'),savedPhotos()]).then(([hardware,optics,photos])=>start({hardware,optics,photos})).catch(error=>{
   console.error(error)
   $('warning').textContent=t('Chargement impossible. Rechargez la page.','Loading failed. Reload the page.',
     'No se pudo cargar. Recarga la página.','Laden fehlgeschlagen. Seite neu laden.')

@@ -1,6 +1,7 @@
 import {localString} from './locale.mjs'
 
 export const labels = {
+  withPhotos:['Photos disponibles','Photos available','Fotos disponibles','Mit Fotos'],
   calculable:['Avec données de projection','With projection data','Con datos de proyección','Mit Projektionsdaten'],
   basicRecord:['Fiche partielle','Partial record','Ficha parcial','Teilprofil'],
   saleStatus:['Commercialisation','Market status','Estado comercial','Verkaufsstatus'],
@@ -8,7 +9,17 @@ export const labels = {
   supplied:['Optique fournie','Supplied lens','Óptica incluida','Mitgeliefertes Objektiv'],
   completeRecord:['Compléter la fiche','Complete this record','Completar la ficha','Daten ergänzen'],
   noOpticsYet:['Données optiques insuffisantes pour calculer une implantation.','Insufficient optical data for a projection calculation.','Datos ópticos insuficientes para el cálculo.','Optische Daten für die Berechnung unvollständig.'],
-  finder:['Trouver un projecteur','Projector finder','Buscar un proyector','Projektor finden'],
+  finder:['Comparateur de projection','Projection comparison','Comparador de proyección','Projektionsvergleich'],
+  imager:['Matrice','Imaging technology','Matriz','Bildchip'],
+  filterProjectors:['Filtres de projection','Projector filters','Filtros de proyección','Projektorfilter'],
+  clearFilters:['Effacer les filtres','Clear filters','Quitar filtros','Filter löschen'],
+  lightMin:['Flux min. (lm)','Min. output (lm)','Flujo mín. (lm)','Min. Lichtstrom (lm)'],
+  lightMax:['Flux max. (lm)','Max. output (lm)','Flujo máx. (lm)','Max. Lichtstrom (lm)'],
+  weightLimit:['Masse max. (kg)','Max. mass (kg)','Masa máx. (kg)','Max. Masse (kg)'],
+  targetRatio:['Rapport cible','Target ratio','Relación objetivo','Zielverhältnis'],
+  interchangeable:['Interchangeable','Interchangeable','Intercambiable','Wechselobjektiv'],
+  marketUnknown:['Statut inconnu','Unknown status','Estado desconocido','Status unbekannt'],
+  projectorPhotos:['Photos du fabricant','Manufacturer photos','Fotos del fabricante','Herstellerfotos'],
   alternatives:['Comparer d’autres configurations','Compare alternatives','Comparar alternativas','Alternativen vergleichen'],
   copyShort:['Copier le lien court','Copy short link','Copiar enlace corto','Kurzlink kopieren'],
   toolbox:['Outils','Tools','Herramientas','Werkzeuge'],

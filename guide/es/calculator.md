@@ -2,7 +2,7 @@
 
 Comprueba si un proyector y un objetivo pueden cubrir una imagen plana desde la posición propuesta. La [calculadora](./index.html#calculator) evalúa por separado la distancia y el desplazamiento del objetivo. Estima la iluminancia incidente media cuando hay un flujo nominal disponible.
 
-[Buscar y comparar proyectores](./find.html?lang=es&width=15.4&distance=7.7)
+[Comparador de proyección](./find.html?lang=es&width=15.4&distance=7.7)
 
 ## Configura la proyección {#setup}
 
