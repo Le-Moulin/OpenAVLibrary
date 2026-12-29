@@ -32,3 +32,11 @@ Open a dated archive link when the original document is unavailable. On LED reco
 ## Take the data with you {#export}
 
 The catalogue sidebar’s **JSON** download contains the main hardware table. [Accessories](./data/accessories.json) and [optical charts](./data/optics.json) are separate files. The [release manifest](./data/manifest.json) records the release, counts and checksums. See [Data and formats](#data) for reuse by ID, and [Contributing](#contribute) to propose a correction backed by a public source.
+
+## Download an equipment sheet {#sheet}
+
+Open a record and choose **PDF sheet**. The A4 file includes the catalogue version, review date, specifications, diagrams and clickable references. For an [interchangeable lens](#models/fitted), select the lens in the 3D view first. Choose the body envelope for the chassis alone.
+
+**More exports** provides an SVG diagram for layouts, a UTF-8 CSV with field paths and values for spreadsheets, and JSON with equipment, related IDs, sources and available optical data. These files are generated locally. [Release downloads](https://github.com/Le-Moulin/OpenAVLibrary/releases) include PDF collections by language, with interchangeable projectors shown as bare bodies.
+
+Dimensions are in millimetres. Views use independent scales. If depth is unknown, the sheet shows only the front. When projector or lens dimensions are missing, the graphic illustrates nominal throw for a 4 m image. Check the actual setup in the [calculator](#calculator) and verify dimensions and mounting against manufacturer drawings.
