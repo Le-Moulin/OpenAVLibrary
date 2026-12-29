@@ -10,13 +10,25 @@ FEATURES = ("powerStatus", "hdmiSelection", "electricalSdiSelection", "videoOnly
 # Brand, exact models, source, class, class page and reviewed pages in FEATURES order.
 # None means unknown. A negative page records an explicit exclusion.
 SCOPES = {
+    "epsonL20000u": ("Epson", "EB-L20000U", "epsonL20000u", 2, 51,
+        (51, None, 51, -51, 52, 51, 51)),
+    "epsonL30000u": ("Epson", "EB-L30000U", "epsonL30000u", 2, 47,
+        (46, 46, 46, -46, 47, 46, 46)),
+    "panasonicRz12k": ("Panasonic", "PT-RZ12K", "panasonicRz12k", 1, 192,
+        (192, 192, 192, None, None, 192, 192)),
+    "panasonicRz570": ("Panasonic", "PT-RZ570", "panasonicRz570", 1, 156,
+        (156, 156, None, 156, None, 156, 156)),
+    "panasonicRz670": ("Panasonic", "PT-RZ670", "panasonicRz670", 1, 165,
+        (165, 165, 165, None, None, 165, 165)),
+    "panasonicRz770": ("Panasonic", "PT-RZ770", "panasonicRz770", 1, 183,
+        (183, 183, 183, None, None, 183, 183)),
     "rq": ("Panasonic", "PT-RQ25K PT-RZ24K PT-RQ18K PT-RZ17K", "panasonic", 2, 315,
            (315, 315, 315, None, 316, 315, 315)),
     "pu22": ("Epson", "EB-PU2220B EB-PU2216B EB-PU2213B", "epson", 2, 68,
              (67, 67, 67, -68, 70, 68, 68)),
     "pu21": ("Epson", "EB-PU2120W EB-PU2116W EB-PU2113W", "epson", 2, 68,
              (67, 67, -67, -68, 70, 68, 68)),
-    "barcoUdx": ("Barco", "UDX-4K32 UDX-4K28 UDX-4K26 UDX-W32 UDX-W28 UDX-W26 UDX-W22 "
+    "barcoUdx": ("Barco", "UDX-4K32 UDX-4K28 UDX-4K26 UDX-4K22 UDX-W32 UDX-W28 UDX-W26 UDX-W22 "
                  "UDX-U45LC UDX-U40 UDX-U32", "barcoUdx", 2, 131,
                  (131, None, None, 130, -130, 131, -131)),
     "christieD1": ("Christie", "LW401 LW551i", "christieD1", 1, 41,
@@ -33,6 +45,18 @@ SCOPES = {
                   (90, 90, 90, 90, 92, 90, 90)),
 }
 SOURCES = {
+    "epsonL20000u": ("https://files.support.epson.com/pdf/specs/specification_l20000useries_en.pdf",
+        "413702000EN (2019-06)", 3),
+    "epsonL30000u": ("https://files.support.epson.com/pdf/specs/specification_l30000useries_v120_en.pdf",
+        "413986702EN (2022-08)", 3),
+    "panasonicRz12k": ("https://www.projectorcentral.com/pdf/projector_manual_9144.pdf",
+        "TQBJ0904-1 (English, mirrored PDF)", 1),
+    "panasonicRz570": ("https://www.projectorcentral.com/pdf/projector_manual_9222.pdf",
+        "TQBJ0945-1 (English, mirrored PDF)", 1),
+    "panasonicRz670": ("https://www.cpl.tech/wp-content/uploads/2018/10/Panasonic-PT-RZ670-User-Guide.pdf",
+        "TQBJ0712-1 (English, mirrored PDF)", 1),
+    "panasonicRz770": ("https://www.projectorcentral.com/pdf/projector_manual_9492.pdf",
+        "DPQP1064ZA (English, mirrored PDF)", 1),
     "panasonic": ("https://bizpartner.panasonic.net/public/ppr/file_view/208536",
         "DPQP1406ZF/X1", 1),
     "epson": ("https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf",
@@ -79,6 +103,9 @@ def validate(data, hardware):
     require(data["profiles"].keys() == SCOPES.keys(), "Profile list")
     rows = {r["id"]: r for r in hardware}
     require(len(rows) == len(hardware), "Duplicate hardware ID")
+    udx = rows.get("barco-udx-4k22", {})
+    require(udx.get("notesEn", "").startswith("R9008605 only."), "UDX-4K22 article scope")
+    require(data["models"].get("barco-udx-4k22") == "barcoUdx", "UDX-4K22 profile")
     require(len(data["models"]) == sum(len(s[1].split()) for s in SCOPES.values()), "Model count")
     for group, (brand, names, source, level, class_page, pages) in SCOPES.items():
         ids = [i for i, g in data["models"].items() if g == group]

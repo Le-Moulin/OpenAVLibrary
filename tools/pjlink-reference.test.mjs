@@ -47,3 +47,14 @@ test('classes, partial support and unknown features stay distinct', () => {
     assert.equal(controlReference(pjlink,id,'en',String),'')
   }
 })
+test('batch six respects model boundaries and does not infer a replaceable input',()=>{
+  assert.equal(pjlink.models['barco-udx-4k22'],'barcoUdx')
+  assert.match(hardware.find(r=>r.id==='barco-udx-4k22').notesEn,/^R9008605 only\./)
+  assert.equal(read('barco-udm-4k22'),undefined)
+  assert.equal(read('epson-eb-l20000u').capabilities.hdmiSelection.status,'unknown')
+  assert.equal(read('epson-eb-l30000u').capabilities.hdmiSelection.status,'documented')
+  for(const id of ['panasonic-pt-rz12k','panasonic-pt-rz570','panasonic-pt-rz670','panasonic-pt-rz770']){
+    assert.equal(read(id).class,1)
+    assert.equal(read(id).manualFirmwareFrom,null)
+  }
+})

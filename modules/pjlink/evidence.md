@@ -16,7 +16,7 @@ Page fields use PDF viewer pages for direct PDF links, since the renderer append
 
 ## Exclusions and rendering limits
 
-- No inference from Barco digital source ordering to a specific HDMI or electrical SDI connector. Board type and slot order vary. Do not equate UDX-4K40 or W40 names in the manual with the FLEX order codes. UDX-4K22 appears in the document but was absent from the pinned RC2 hardware list.
+- No inference from Barco digital source ordering to a specific HDMI or electrical SDI connector. Board type and slot order vary. Do not equate UDX-4K40 or W40 names in the manual with the FLEX order codes. UDX-4K22 was added separately in the [sixth batch](evidence-6.md).
 - The [older Christie Q guide](https://www.christiedigital.com/globalassets/resources/public/020-000664-03-christie-lit-man-usr-q-series-tech-guide.pdf#page=1) does not name DWU1052-Q. No inference to other Q, HS, GS or TruLife+ projectors. No transfer from Christie LW650 documentation to BenQ LW650.
 - The Fujifilm PDF filename mentions Z6000, but its PJLink table identifies Z8000 and uses a different input order from the Z6000 column of the online manual. Defer FP-Z6000 until a matching paginated table is available. The previously researched HTML evidence remains separate.
 - Sony service settings and NEC native status queries do not establish model-specific PJLink features. No inference of freeze exclusion from Class 1 alone. No selection of software, driver or physical shutter is implied.
