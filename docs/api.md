@@ -29,3 +29,7 @@ No registration for reads. The pilot allows up to 60 GET requests, 30 MCP messag
 Deploy the ESM entry point edge/worker.mjs with the modules emitted by `node tools/worker-bundle.mjs`, after applying edge/schema.sql to a private D1 database bound as DB. Use unique rate-limit namespace IDs for READ, RPC, WRITE and BURST with a 60-second period. Install a daily Cron Trigger for retention. Disable invocation and trace logs for paths containing private tracking links. Never expose the database, raw submissions, logs or credentials through static hosting. Rebuild and deploy the snapshot and the site together.
 
 [OpenAPI 3.1 description](https://le-moulin.github.io/OpenAVLibrary/openapi.json) · [Offline bundles](https://github.com/Le-Moulin/OpenAVLibrary/releases)
+
+## Pixel geometry
+
+Projection responses expose `optics.pixelModes` for the primary and alternate output rasters. Each entry gives the oriented `resolution`, pixel count, landscape format label when available, horizontal `ppm` (pixels per metre) and `mm` (millimetres per pixel) for the requested image width. Optical and flux estimates use the primary mode. Look up `inputModes` on the equipment record for selected accepted timings. The absence of a timing is inconclusive.

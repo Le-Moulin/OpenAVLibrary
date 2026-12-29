@@ -23,6 +23,9 @@ Keep a copy of the manifest with your imported files. For an exact snapshot, pin
 | `url`, `checked`, `geometrySource`, `cadUrl` | Public reference, ISO date of review, and optional drawing and external CAD links. |
 | `size`, `weight`, `power` | XYZ dimensions in m, mass in kg, power in W. Y is up. Straight truss spans the X axis. Read `dimensionBasis` when available. |
 | `resolution`, `matrixResolution` | Output raster and physical matrix, width and height in pixels. |
+| `resolutionModes` | Documented output rasters. The list can include the primary raster. |
+| `processingResolution` | Internal video processing raster. |
+| `inputModes`, `inputSource` | Selected accepted signals with `resolution` and documented upper rate `maxHz`. Follow the timing source for connector and colour limits. |
 | `panelSize`, `pitch` | LED cabinet width and height in m, pixel pitch in mm. |
 | `lenses`, `lensProfiles`, `lumens` | Compatible lens IDs, sourced per-lens overrides and luminous flux in lm. Chassis flux and documented pair flux are separate. |
 | `throwRange`, `throwDistance`, `diagonalRange` | Optical distance divided by image width, distance range in m and diagonal range in inches. |

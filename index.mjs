@@ -1,4 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
+import {outputTerms} from './site/pixels.mjs'
+export {raster, outputs, projectedPixels} from './site/pixels.mjs'
 // Pass the JSON from a local release or a user-selected mirror. No network access.
 export function catalog(rows) {
   const index = new Map(rows.map(r => [r.id, r]))
@@ -18,5 +20,5 @@ export function catalog(rows) {
       nominalLumens: body.lumens, pairLumens: profile?.lumens}
   }
   return {get, pair, find:(query='',kind)=>rows.filter(r=>(!kind||r.kind===kind)&&
-    (r.brand+' '+r.model+' '+r.id).toLowerCase().includes(query.trim().toLowerCase()))}
+    (r.brand+' '+r.model+' '+r.id+' '+outputTerms(r)).toLowerCase().includes(query.trim().toLowerCase()))}
 }

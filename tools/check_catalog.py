@@ -154,7 +154,15 @@ def check(rows):
             need(pixels(row["matrixResolution"]), "invalid matrix resolution")
         if "resolutionModes" in row:
             v = row["resolutionModes"]
-            need(isinstance(v,list) and all(pixels(m) for m in v), "invalid alternate resolutions")
+            need(kind=="projector" and isinstance(v,list) and bool(v) and all(pixels(m) for m in v)
+                 and len(set(map(tuple,v)))==len(v), "invalid alternate resolutions")
+        if "processingResolution" in row:
+            need(kind=="projector" and pixels(row["processingResolution"]), "invalid processing resolution")
+        if "inputModes" in row:
+            modes=row["inputModes"]
+            need(kind=="projector" and source_url(row.get("inputSource")) and isinstance(modes,list)
+                 and bool(modes) and all(isinstance(m,dict) and pixels(m.get("resolution"))
+                 and positive(m.get("maxHz")) for m in modes), "invalid input modes")
         if kind in ("projector","lens"):
             z, ratio = row.get("throwRange"), row.get("throwRatio")
             need(vector(z,2) and positive(ratio) and z[0] <= ratio <= z[1], "invalid zoom or initial ratio")

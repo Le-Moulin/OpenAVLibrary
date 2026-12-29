@@ -1,3 +1,4 @@
+import {raster,outputs,outputTerms,projectedPixels} from './pixels.mjs'
 import {localPreferences,apiRoot} from './locale.mjs'
 import { envelopeFor, mountEnvelope } from './envelope.mjs'
 import { t } from './i18n.js'
@@ -8,7 +9,7 @@ const $ = (selector) => document.querySelector(selector)
 const familyList = ['projector', 'lens', 'led', 'truss', 'base', 'accessory']
 const pages = ['catalog', 'detail', 'calculator', 'contribute']
 const state = { family: 'projector', brand: '', query: '', order: 'suggested', limit: 24 }
-const defaultCalc = { by: 'body', body: '', lens: '', width: 6, distance: 12, x: 0, y: 0, efficiency: 100, lock: 'free', orientation: 'landscape' }
+const defaultCalc = { mode:'', by: 'body', body: '', lens: '', width: 6, distance: 12, x: 0, y: 0, efficiency: 100, lock: 'free', orientation: 'landscape' }
 const calc = { ...defaultCalc }
 const collators = { fr: new Intl.Collator('fr', { numeric: true }), en: new Intl.Collator('en', { numeric: true }) }
 const formatters = { fr: new Intl.NumberFormat('fr', { maximumFractionDigits: 3 }), en: new Intl.NumberFormat('en', { maximumFractionDigits: 3 }) }
@@ -43,6 +44,23 @@ const internal = (kind, id, label, klass = 'text-link') =>
 const metric = (name, value) => '<div><dt>' + l(name) + '</dt><dd>' +
   (value === undefined || value === null || value === '' ? '<span class="unknown">' + l('unlisted') + '</span>' : clean(value)) + '</dd></div>'
 const specs = (entries) => '<dl class="specs">' + entries.map(([name, value]) => metric(name, value)).join('') + '</dl>'
+function dimensions(pair, label=true){
+  if(!pair)return null
+  return [label&&raster(pair)?.name,pair.join(' × ')+' px'].filter(Boolean).join(' · ')
+}
+const pixelLink=()=>'<a class="quiet-link" href="./docs.html?lang='+lang+'#calculator/pixels">'+l('pixelHelp')+' ↗</a>'
+function pixelSpecs(item){
+  const r=raster(item.resolution)
+  if(!r)return []
+  return [
+    [item.kind==='led'?'panelRaster':'resolution', dimensions(item.resolution,item.kind!=='led')],
+    ['pixelAspect',r.aspect],['pixelCount',n(r.pixels)+' · '+unit(r.pixels/1e6,'MP')],
+    ...outputs(item).slice(1).map(pair=>['alternate',dimensions(pair)]),
+    ...(item.kind==='projector'?[['matrixResolution',dimensions(item.matrixResolution)]]:[]),
+    ...(item.processingResolution?[['processing',dimensions(item.processingResolution)]]:[]),
+    ...(item.inputModes||[]).map(m=>['signal',dimensions(m.resolution)+' · '+unit(m.maxHz,'Hz')])
+  ]
+}
 const nameOf = (item) => item.brand + ' ' + item.model
 const labelFor = (id) => id === 'all' || familyList.includes(id) ? l(id) : id
 const marketHref = (row) => './market.html?lang=' + lang + (row ? '&id=' + encodeURIComponent(row.id) : '')
@@ -145,6 +163,7 @@ function equipmentTable(items){
     all:['typeShort','specifics','mass']
   }[family]||['sizeShort','mass']
   function cell(row,k) {
+    if(k==='resolutionShort')return outputs(row).map(r=>'<span class="raster">'+r.join(' × ')+(row.kind==='projector'&&raster(r).name?'<small>'+clean(raster(r).name)+'</small>':'')+'</span>').join('')
     const metrics={
       typeShort:row.accessoryType?l(row.accessoryType):labelFor(row.kind),specifics:cardSummary(row)[0],fluxShort:unit(row.lumens,'lm'),
       resolutionShort:vec(row.resolution),mass:unit(row.weight,'kg'),
@@ -155,15 +174,15 @@ function equipmentTable(items){
       length:unit(row.size?.[0],'m'),axis:vec(row.size?.slice(1),'',1000),
       tubeDiameter:unit(row.tubeDiameter*1000,'mm'),sizeShort:vec(row.size,'',1000)
     }
-    return metrics[k]??'—'
+    return clean(metrics[k]??'—')
   }
   return '<table class="inventory"><thead><tr><th>'+l('brandTitle')+'</th><th>'+l('model')+'</th>'+
     cols.map((k,i)=>'<th class="v'+i+'">'+l(k)+'</th>').join('')+'<th class="ref">'+l('reference')+'</th></tr></thead><tbody>'+
     items.map(row=>{
       const source=safeURL(row.url)||safeURL(row.source)
       const short=source?new URL(source).hostname.replace(/^www[.]/,''):''
-      return '<tr><td>'+clean(row.brand)+'</td><td>'+internal('detail',row.id,row.model,'model')+'</td>'+
-        cols.map((k,i)=>'<td class="v'+i+'">'+clean(cell(row,k))+'</td>').join('')+
+      return '<tr><td>'+clean(row.brand)+'</td><td>'+internal('detail',row.id,row.model,'model')+(row.resolution?'<small class="mobile-raster'+(family==='all'?' show-raster':'')+'">'+clean(outputs(row).map(r=>[r.join('×'),row.kind==='projector'&&raster(r).name].filter(Boolean).join(' ')).join(' / '))+'</small>':'')+'</td>'+
+        cols.map((k,i)=>'<td class="v'+i+'">'+cell(row,k)+'</td>').join('')+
         '<td class="ref">'+(source?'<a rel="noopener noreferrer" target="_blank" title="'+clean(short+' · '+row.checked)+'" href="'+clean(source)+'" aria-label="'+clean(l('reference')+' '+nameOf(row))+'">'+clean(row.checked)+' <span>↗</span></a>':'—')+'</td></tr>'
     }).join('')+'</tbody></table>'
 }
@@ -178,7 +197,7 @@ function cardSummary(item) {
 }
 
 function renderResults() {
-  const q = norm(state.query.trim()).split(/\s+/).filter(Boolean)
+  const q = norm(state.query.trim()).replace(/(\d)\s*[x×]\s*(?=\d)/g,'$1x').split(/\s+/).filter(Boolean)
   $('#inventory-title').textContent=state.family==='all'?l('total'):labelFor(state.family)
   const filtered = rows.filter((item) => {
     if($('#has-cad').checked && !item.cadUrl)return false
@@ -187,7 +206,10 @@ function renderResults() {
     if (state.brand && item.brand !== state.brand) return false
     if (!q.length) return true
     const hay = norm([item.brand, item.model, item.id, labelFor(item.kind), item.displayTechnology, item.lightSource,
-      item.environment, item.accessoryType, item.accessoryType && l(item.accessoryType),item.compatibleProjectors?.join(' '), item.resolution?.map(String).join('x'), ...(item.tags ?? [])].join(' '))
+      item.environment, item.accessoryType, item.accessoryType && l(item.accessoryType),item.compatibleProjectors?.join(' '), outputTerms(item), ...(item.tags ?? [])].join(' '))
+    const standards = ['wuxga','wqxga','wxga','uxga','fhd','uhd','1080p','2160p','4k','wquxga']
+    const words=outputTerms(item).toLowerCase().split(' ')
+    if(q.some(term=>(standards.includes(term)||/^\d+x\d+$/.test(term))&&!words.includes(term)))return false
     const compact = hay.replace(/[-_]/g, '')
     return q.every((term) => hay.includes(term) || compact.includes(term.replace(/[-_]/g, '')))
   })
@@ -244,7 +266,7 @@ function renderDetail() {
   }
   const envelope = envelopeFor(item)
   const main = item.kind === 'projector' ? [
-    ['flux', nominalFlux(item.lumens, item.lumensBasis)], ['resolution', vec(item.resolution)], ['matrixResolution', vec(item.matrixResolution)],
+    ['flux', nominalFlux(item.lumens, item.lumensBasis)], ...pixelSpecs(item),
     ['lightSource', item.lightSource], ['displayTechnology', item.displayTechnology], ['inputVoltage', voltage(item.inputVoltage)],
     ...(!item.lenses?.length ? [['throwRange', range(item.throwRange)], ['throwDistance', range(item.throwDistance, 'm')],
       ['diagonalRange', range(item.diagonalRange, l('inches'))]] : [])
@@ -252,7 +274,7 @@ function renderDetail() {
     ['throwRange', range(item.throwRange)], ['throwDistance', range(item.throwDistance, 'm')],
     ['diagonalRange', range(item.diagonalRange, l('inches'))], ['opticalZoom', unit(item.opticalZoom, '×')],
   ] : item.kind === 'led' ? [
-    ['resolution', vec(item.resolution)], ['pitch', unit(item.pitch, 'mm')], ['nits', unit(item.nits, 'cd/m²')],
+    ...pixelSpecs(item), ['pitch', unit(item.pitch, 'mm')], ['nits', unit(item.nits, 'cd/m²')],
     ['refreshRate', unit(item.refreshRate, 'Hz')], ['viewingAngle', vec(item.viewingAngle, '°')],
     ['environment', item.environment], ['inputVoltage', voltage(item.inputVoltage)]
   ] : item.kind === 'truss' ? [['section', section(item.section)], ['tubeDiameter', unit(item.tubeDiameter * 1000, 'mm')]] : []
@@ -287,11 +309,11 @@ function renderDetail() {
     '<div class="actions">' + (item.kind === 'projector' || item.kind === 'lens' ? internal('calculator', item.id, l('useCalculator') + ' ↗', 'button') : '') +
     '<a href="' + marketHref(item) + '" class="button outline">' + l('seePrices') + '</a>' +
     internal('contribute', item.id, l('correction'), 'button outline') + '</div></div><div class="columns"><div>' +
-    (main.length ? '<div class="panel"><h2>' + l('specs') + '</h2>' + specs(main) + '</div>' : '') +
+    (main.length ? '<div class="panel"><h2>' + l('specs') + '</h2>' + specs(main) + (item.inputModes?'<p class="notes">'+l('inputHint')+'</p>':'')+(item.resolution?pixelLink():'') + '</div>' : '') +
     '<div class="panel"><h2>' + l('physical') + '</h2>' + specs(other) + '</div>' +
     (notes ? '<div class="panel"><h2>' + l(notesTitle) + '</h2><p class="notes">' + clean(notes) + '</p></div>' : '') +
     '</div><div><div class="panel"><h2>' + l('sources') + '</h2>' +
-    sourceList([['product', item.url], ['specSource', item.source], ['geomSource', item.geometrySource],
+    sourceList([['product', item.url], ['signalSource',item.inputSource], ['specSource', item.source], ['geomSource', item.geometrySource],
       ['shiftSource', item.shiftSource], ['chartSource', chart?.source], ['cadSource', item.cadUrl],['matchingSource',item.compatibilitySource]]) +
     '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + (envelope ? '<div data-envelope></div>' : '') + frameInfo + compatibility +
     '</div></div></div>'
@@ -318,6 +340,7 @@ function initializeCalculator() {
     if (raw?.trim() && finite(value) && Math.abs(value) < 100000) calc[key] = value
   }
   if (['width', 'distance'].includes(saved.get('lock'))) calc.lock = saved.get('lock')
+  calc.mode=saved.get('mode')||''
   if (saved.get('orientation') === 'portrait') calc.orientation = 'portrait'
   normalizeCalculator()
 }
@@ -368,6 +391,9 @@ function renderCalculator() {
   const selects = (key, label, items, fallback) => '<label class="calc-select">' + l(label) +
     '<select name="' + key + '"' + (!items.length ? ' disabled' : '') + '>' +
     (items.length ? items.map((item) => selectedOption(item.id, nameOf(item), calc[key])).join('') : selectedOption('', fallback, '')) + '</select></label>'
+  const modes=outputs(byId.get(calc.body))
+  if(!modes.some(r=>r.join('x')===calc.mode))calc.mode=modes[0]?.join('x')||''
+  const picker=modes.length>1?'<label class="calc-select">'+l('pixelMode')+'<select name="mode">'+modes.map(r=>selectedOption(r.join('x'),dimensions(r),calc.mode)).join('')+'</select></label>':''
   const chooseBody = selects('body', 'pickBody', choices.bodies, l('noPair'))
   const chooseLens = selects('lens', 'pickLens', choices.lenses, byId.get(calc.body)?.lenses?.length ? l('unlisted') : l('fixed'))
   page.innerHTML = '<div class="inner-page calc-workspace"><div class="calc-title"><h1>' + l('calcTitle') +
@@ -377,7 +403,7 @@ function renderCalculator() {
       '<div class="calc-layout"><form id="calc-form" class="calc-card">' +
       '<section class="calc-section"><div class="calc-section-head"><h2>' + l('calcEquipment') + '</h2>' +
       calcChoice('by', [['body','startBody'],['lens','startLens']], calc.by, 'calcEquipment') + '</div><div class="calc-pair">' +
-      (calc.by === 'lens' ? chooseLens + chooseBody : chooseBody + chooseLens) + '</div></section>' +
+      (calc.by === 'lens' ? chooseLens + chooseBody : chooseBody + chooseLens) + picker + '</div></section>' +
       '<section class="calc-section"><div class="calc-section-head"><h2>' + l('calcGeometry') + '</h2></div>' +
       calcChoice('orientation', [['landscape','calcLandscape','landscape'],['portrait','calcPortrait','portrait']], calc.orientation, 'calcOrientation') +
       '<p id="calc-pivot-note" class="calc-hint" hidden>' + l('calcPivotHelp') + '</p>' +
@@ -441,6 +467,7 @@ function renderCalculatorOutput(refreshZoom = false) {
     for (const key of ['width','distance','x','y','efficiency']) if (finite(calc[key])) params.set(key, calc[key])
     params.set('orientation', calc.orientation)
     params.set('lock', calc.lock)
+    if(calc.mode&&calc.mode!==body.resolution?.join('x'))params.set('mode',calc.mode)
     share.href = href('calculator', (calc.by === 'lens' ? lens : body).id) + '?' + params
   }
 
@@ -478,14 +505,18 @@ function renderCalculatorOutput(refreshZoom = false) {
   const caution = ['epson-eb-pu2213b','epson-eb-pu2113w'].includes(body?.id) && lens?.id === 'epson-elplu03s' && result?.diagonal > 500
     ? '<p class="calc-hint focus-limit">' + external('https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf#page=41', l('focusLimit')) + '</p>' : ''
   const reading = (name, value) => '<div><dt>' + l(name) + '</dt><dd>' + clean(value ?? '—') + '</dd></div>'
+  const px=projectedPixels(body,calc.mode,calc.width,calc.orientation==='portrait')
+  const working=px?[px.name,px.resolution.join('×')].filter(Boolean).join(' · '):null
   out.innerHTML = !result ? '<p class="calc-hint">' + l('noPair') + '</p>' : '<dl class="calc-readings">' +
     reading('calcImage', result.height ? vec([calc.width, result.height], 'm') : null) +
     reading('calcDiagonal', unit(Math.round(result.diagonal), l('inches'))) +
-    reading('calcLux', unit(Math.round(result.lux), 'lx')) + '</dl>' + caution
+    reading('calcLux', unit(Math.round(result.lux), 'lx')) + '</dl>' +
+    (px?'<dl class="calc-readings">'+reading('resolutionShort',working)+reading('density',unit(px.ppm,'px/m'))+reading('projectedPitch',unit(px.mm,'mm'))+'</dl>':'')+
+    (px&&calc.mode!==body.resolution.join('x')?'<p class="calc-hint">'+l('modeHint')+'</p>':'')+pixelLink()+caution
   $('#calc-shift-caption').textContent = result?.shift.polygon && !result.shift.locked
     ? l('calcEnvelopeHelp') : result?.shift.locked ? l('calcFixedShift') : result?.shift.limits ? l('checkShift') : l('calcNoEnvelope')
   $('#calc-details').innerHTML = !result ? '' : specs([
-    ['resolution', vec(result.resolution, 'px')],
+    ['resolution', working], ['pixelCount',unit(px?.pixels,'px')], ['matrixResolution',dimensions(body.matrixResolution)],
     ['nominalDistance', rangeValue(result.distanceRange, 'm')],
     ['nominalWidth', rangeValue(result.widthRange, 'm')],
     ['throwDistance', range(result.distanceLimits, 'm')],
@@ -737,6 +768,7 @@ $('#main').addEventListener('change', (event) => {
   const field = event.target
   if (field.closest('#contribution-form')) draft = { id: route.id, ...Object.fromEntries(new FormData(field.form)) }
   if (!field.closest('#calc-form') || field.tagName !== 'SELECT') return
+  if(field.name==='body')calc.mode=''
   calc[field.name] = field.value
   renderCalculator()
   $('#calc-form [name="' + field.name + '"]').focus({ preventScroll: true })

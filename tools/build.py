@@ -41,7 +41,7 @@ def build(verify):
     files["hardware.json"]=encode(rows)
     frames=encode(accessories)
     manifest={"extensions":{"accessories.json":{"records":len(accessories),"sha256":hashlib.sha256(frames).hexdigest()}},
-        "format":"oavl-1","version":"0.2.1","license":"CC0-1.0","records":len(rows),
+        "format":"oavl-1","version":"0.2.2","license":"CC0-1.0","records":len(rows),
         "sha256":{k:hashlib.sha256(v).hexdigest() for k,v in files.items()}}
     files["manifest.json"]=encode(manifest)
     files["accessories.json"]=frames

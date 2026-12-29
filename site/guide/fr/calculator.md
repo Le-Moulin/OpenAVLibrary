@@ -32,3 +32,25 @@ La zone ombrée du diagramme de décentrement montre la course combinée lorsqu�
 L’éclairement moyen suppose un faisceau uniforme et une image plane perpendiculaire à l’axe. La réflectance, la lumière ambiante, les tirs obliques et le recouvrement demandent des vérifications distinctes. Si le flux du couple n’est pas documenté, le calculateur peut indiquer le flux du châssis à titre de référence et laisse le résultat en lux vide.
 
 Choisissez **Copier le lien** pour partager le couple, la largeur, le recul, l’orientation, la cote fixe, les décentrements et le flux utilisé. Si l’accès au presse-papiers est bloqué, copiez l’URL mise à jour dans la barre d’adresse. Revenez au [catalogue](#catalog) pour comparer les autres couples documentés.
+
+## Définition, résolution et pas de pixel {#pixels}
+
+Pour préparer un média, commencez par le nombre de pixels de l’image affichée. Pour configurer la sortie du serveur, vérifiez aussi les signaux acceptés par le projecteur et le chemin vidéo. Le mot « 4K » seul ne donne ni la hauteur du fichier ni la fréquence disponible.
+
+| Nom courant | Pixels L × H | Mégapixels |
+| --- | --- | --- |
+| WXGA (une variante) | 1280 × 800 | 1,024 |
+| Full HD / FHD | 1920 × 1080 | 2,074 |
+| WUXGA | 1920 × 1200 | 2,304 |
+| WQXGA | 2560 × 1600 | 4,096 |
+| 4K UHD | 3840 × 2160 | 8,294 |
+| 4K 16:10 / WQUXGA | 3840 × 2400 | 9,216 |
+| DCI 4K | 4096 × 2160 | 8,847 |
+
+Ces noms identifient des dimensions. Pour comparer une fiche constructeur avec le catalogue, fiez-vous aux chiffres. Une image UHD de 3840 × 2160 centrée sans redimensionnement dans un cadre de 3840 × 2400 laisse 120 lignes libres en haut et en bas.
+
+Sur le [Barco UDM-4K22](./index.html#detail/barco-udm-4k22), distinguez la matrice physique de 2560 × 1600, le mode de sortie de 3840 × 2400 et le traitement interne de 5120 × 3200. Sur l’[Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b), la réception d’un signal UHD reste compatible avec une matrice WUXGA. Vérifiez le port, la profondeur de couleur et le sous-échantillonnage dans le tableau du fabricant. Les signaux listés dans la fiche constituent une sélection.
+
+[Essayez les deux modes du Barco](./index.html#calculator/barco-udm-4k22?lens=barco-tldplus-1-5-2-1&width=8&distance=14). Divisez la largeur projetée en millimètres par les pixels horizontaux. Sur 8 m, le pas passe de **2,08 mm** à 3840 pixels à **3,125 mm** à 2560 pixels. La densité passe de 480 à 320 px/m. En portrait, le calculateur permute les axes. Ces estimations supposent une image plane et perpendiculaire au tir. La netteté réelle dépend aussi de l’optique, du décalage des pixels et de la mise au point.
+
+Pour un mur LED, multipliez les pixels d’une dalle par le nombre de colonnes et de rangées. Avec 10 × 6 [BP2V2](./index.html#detail/roe-visual-bp2v2) de 176 × 176 pixels, préparez un canevas de **1760 × 1056 pixels** pour 5 × 3 m. Le pas physique annoncé de 2,84 mm est arrondi. Utilisez les pixels par dalle pour paramétrer le processeur.

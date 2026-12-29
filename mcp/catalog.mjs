@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
+import {outputTerms,outputs,projectedPixels} from '../site/pixels.mjs'
 import { catalog } from '../index.mjs'
 import { evaluate } from '../site/optics.mjs'
 
@@ -102,7 +103,7 @@ export class ToolError extends Error {}
 export function createCatalogTools({ hardware, optics, accessories = [] }) {
   const db = validateCatalog({ hardware, optics, accessories })
   const rows = hardware.concat(accessories)
-  const searchIndex = rows.map(row => ({ row, text: normalize(collectText(row).join(' ')), brand: normalize(row.brand) }))
+  const searchIndex = rows.map(row => ({ row, text: normalize(collectText(row).join(' ')+' '+outputTerms(row)), brand: normalize(row.brand) }))
   const links = new Map(rows.map(row => [row.id, []]))
   function connect(a, b, relationship, source) {
     links.get(a.id).push({ equipment: summary(b), relationship, source })
@@ -160,6 +161,7 @@ export function createCatalogTools({ hardware, optics, accessories = [] }) {
       const input = { distance, width, x, y, efficiency, orientation }
       const result = evaluate(pair.body, pair.lens, optics, input)
       if (!result) throw new ToolError('This projector and lens combination is not listed.')
+      result.pixelModes=outputs(pair.body).map(r=>projectedPixels(pair.body,r.join('x'),width,orientation==='portrait'))
       const encoded = JSON.stringify(result, (key, value) => {
         if (typeof value === 'number' && !Number.isFinite(value)) {
           throw new ToolError('The supplied dimensions exceed the calculation range.')

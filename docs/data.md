@@ -8,6 +8,9 @@ Stable IDs are opaque and do not imply that products with the same model name ar
 | url, checked | Public reference and ISO date of review |
 | size, weight, power | Full XYZ dimensions in metres (Y up), kg, W. Straight catalogue truss uses the longitudinal X axis |
 | resolution, matrixResolution | Output raster and physical matrix, width × height in pixels |
+| `resolutionModes` | Documented output rasters. The list can include the primary raster. |
+| `processingResolution` | Internal video processing raster. |
+| `inputModes`, `inputSource` | Selected accepted signals with `resolution` and documented upper rate `maxHz`. Follow the timing source for connector and colour limits. |
 | lenses | Compatible lens IDs on this chassis |
 | lensProfiles | Per-lens overrides, including measured protrusion, nominal pair lumens and coupled shift limits when available |
 | shiftRange, shiftAtLimit | Signed left, right, bottom and top travel in fractions of the full frame. Vertical interval at horizontal limit, respectively |
