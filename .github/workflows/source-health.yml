@@ -17,18 +17,18 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 tools/source_health.py --online --weeks 4 --output health.json
+      - run: python3 tools/source_health.py --online --prioritize --output health.json
       - name: Summarize evidence for review
         run: |
           python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
           report=json.load(open('health.json'))
           print("### Weekly source check")
-          print('\\n```json\\n'+json.dumps(report['summary'],indent=2)+'\\n```')
+          print('```json',json.dumps(report['summary'],indent=2),'```',sep='\n')
           print('Review 404 and 410 responses first. Confirm redirects, blocked responses and timeouts manually before changing sources.')
           PY
       - uses: actions/upload-artifact@v4
         with:
           name: source-health
           path: health.json
-          retention-days: 35
+          retention-days: 90

@@ -254,6 +254,51 @@
     "captured": "2026-08-19",
     "verified": "2026-12-16"
   },
+  "https://ftp.epson.com/drivers/cad_files/h901_outline.dxf": {
+    "archive": "https://web.archive.org/web/20260819115230/https://ftp.epson.com/drivers/cad_files/h901_outline.dxf",
+    "captured": "2026-08-19",
+    "verified": "2026-12-29"
+  },
+  "https://ftp.epson.com/drivers/cad_files/ha33_outline_rev01.dxf": {
+    "archive": "https://web.archive.org/web/20260819134134/https://ftp.epson.com/drivers/cad_files/ha33_outline_rev01.dxf",
+    "captured": "2026-08-19",
+    "verified": "2026-12-29"
+  },
+  "https://ftp.epson.com/drivers/cad_files/ha52_outline_rev01.dxf": {
+    "archive": "https://web.archive.org/web/20260819150533/https://ftp.epson.com/drivers/cad_files/ha52_outline_rev01.dxf",
+    "captured": "2026-08-19",
+    "verified": "2026-12-29"
+  },
+  "https://ftp.epson.com/drivers/cad_files/ha63_outline_02.dxf": {
+    "archive": "https://web.archive.org/web/20260819103405/https://ftp.epson.com/drivers/cad_files/ha63_outline_02.dxf",
+    "captured": "2026-08-19",
+    "verified": "2026-12-29"
+  },
+  "https://ftp.epson.com/drivers/cad_files/hb02_outline_00.dxf": {
+    "archive": "https://web.archive.org/web/20260819153415/https://ftp.epson.com/drivers/cad_files/hb02_outline_00.dxf",
+    "captured": "2026-08-19",
+    "verified": "2026-12-29"
+  },
+  "https://ftp.epson.com/drivers/cad_files/l210s_obj.zip": {
+    "archive": "https://web.archive.org/web/20260819112042/https://ftp.epson.com/drivers/cad_files/l210s_obj.zip",
+    "captured": "2026-08-19",
+    "verified": "2026-12-29"
+  },
+  "https://ftp.epson.com/drivers/cad_files/l630su_l635su_2d_cad_data.dxf": {
+    "archive": "https://web.archive.org/web/20260819102834/https://ftp.epson.com/drivers/cad_files/l630su_l635su_2d_cad_data.dxf",
+    "captured": "2026-08-19",
+    "verified": "2026-12-29"
+  },
+  "https://ftp.epson.com/drivers/cad_files/l730u_l735u_l630u_l530u_l630w_2d_cad_data.dxf": {
+    "archive": "https://web.archive.org/web/20260819155455/https://ftp.epson.com/drivers/cad_files/l730u_l735u_l630u_l530u_l630w_2d_cad_data.dxf",
+    "captured": "2026-08-19",
+    "verified": "2026-12-29"
+  },
+  "https://ftp.epson.com/drivers/cad_files/pq22xx_m15_outline.dxf": {
+    "archive": "https://web.archive.org/web/20260819135944/https://ftp.epson.com/drivers/cad_files/pq22xx_m15_outline.dxf",
+    "captured": "2026-08-19",
+    "verified": "2026-12-29"
+  },
   "https://globaltruss.de/en/F24-100cm/F24100": {
     "archive": "https://web.archive.org/web/20260214051145/https://globaltruss.de/en/F24-100cm/F24100",
     "captured": "2026-02-14",
@@ -344,6 +389,11 @@
     "captured": "2026-05-14",
     "verified": "2026-12-16"
   },
+  "https://tempest.biz/wp-content/uploads/2026/07/Cyclone-2607.pdf": {
+    "archive": "https://web.archive.org/web/20260904143840/https://tempest.biz/wp-content/uploads/2026/07/Cyclone-2607.pdf",
+    "captured": "2026-09-04",
+    "verified": "2026-12-29"
+  },
   "https://theatrixx.com/wp-content/uploads/2022/11/xVision-Nomad-2.6-Indoor-Spec-Sheet.pdf": {
     "archive": "https://web.archive.org/web/20250910050904/https://theatrixx.com/wp-content/uploads/2022/11/xVision-Nomad-2.6-Indoor-Spec-Sheet.pdf",
     "captured": "2025-09-10",
@@ -383,6 +433,11 @@
     "archive": "https://web.archive.org/web/20260513003631/https://www.admiralstaging.com/en-us/baseplate-73cm-for-30-truss-zinc-wavlbp073a",
     "captured": "2026-05-13",
     "verified": "2026-12-16"
+  },
+  "https://www.barco.com/en/product/udm-multifunctional-frame": {
+    "archive": "https://web.archive.org/web/20251012182129/https://www.barco.com/en/product/udm-multifunctional-frame",
+    "captured": "2025-10-12",
+    "verified": "2026-12-29"
   },
   "https://www.barco.com/en/support/spare-parts/r9862001": {
     "archive": "https://web.archive.org/web/20260325215123/https://www.barco.com/en/support/spare-parts/r9862001",
@@ -874,6 +929,11 @@
     "captured": "2026-07-18",
     "verified": "2026-12-16"
   },
+  "https://www.roevisual.com/uploads/files/Product%20File/Ruby/ruby-all-specification.pdf": {
+    "archive": "https://web.archive.org/web/20230609073843/https://www.roevisual.com/uploads/files/Product%20File/Ruby/ruby-all-specification.pdf",
+    "captured": "2023-06-09",
+    "verified": "2026-12-29"
+  },
   "https://www.soundcore.com/products/capsule-3-projectors-d2425": {
     "archive": "https://web.archive.org/web/20261213132702/https://www.soundcore.com/products/capsule-3-projectors-d2425",
     "captured": "2026-12-13",
@@ -892,6 +952,11 @@
   "https://www2.epson.jp/support/manual/data/elp/setup/L61x_L51x_L4xxSpecsheet_JA.pdf": {
     "archive": "https://web.archive.org/web/20251217061221/https://www2.epson.jp/support/manual/data/elp/setup/L61x_L51x_L4xxSpecsheet_JA.pdf",
     "captured": "2025-12-17",
+    "verified": "2026-12-29"
+  },
+  "https://www2.epson.jp/support/manual/data/elp/setup/Specification_EB805Fseries_JA_r100.pdf": {
+    "archive": "https://web.archive.org/web/20240722112626/https://www2.epson.jp/support/manual/data/elp/setup/Specification_EB805Fseries_JA_r100.pdf",
+    "captured": "2024-07-22",
     "verified": "2026-12-29"
   },
   "https://www2.epson.jp/support/manual/data/elp/setup/Specifications_EB-L210SW_JA_Rev1.0.pdf": {

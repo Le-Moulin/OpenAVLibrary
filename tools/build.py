@@ -41,13 +41,15 @@ def build(verify):
     files["hardware.json"]=encode(rows)
     frames=encode(accessories)
     manifest={"extensions":{"accessories.json":{"records":len(accessories),"sha256":hashlib.sha256(frames).hexdigest()}},
-        "format":"oavl-1","version":"0.3.1","license":"CC0-1.0","records":len(rows),
+        "format":"oavl-1","version":"0.3.2","license":"CC0-1.0","records":len(rows),
         "sha256":{k:hashlib.sha256(v).hexdigest() for k,v in files.items()}}
     files["manifest.json"]=encode(manifest)
     files["accessories.json"]=frames
     if not verify:out.mkdir(exist_ok=True,parents=True)
-    for k,data in files.items():
-        dest=out/k
+    notices=b"\n\n".join((ROOT/path).read_bytes() for path in ["NOTICE","LICENSE","licenses/CC0-1.0.txt"])
+    outputs={out/k:data for k,data in files.items()}
+    outputs[out.parent/"NOTICE.txt"]=notices
+    for dest,data in outputs.items():
         if verify:
             if not dest.is_file() or dest.read_bytes()!=data: raise SystemExit("Stale output: "+k)
         else: dest.write_bytes(data)
