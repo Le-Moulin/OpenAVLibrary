@@ -1,0 +1,666 @@
+[
+  {
+    "id": "panasonic-pt-rz890l",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-RZ890L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "checked": "2026-12-29",
+    "lumens": 8500,
+    "lumensBasis": "ISO 21118",
+    "power": 770,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 22.2,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "size": [
+      0.498,
+      0.2,
+      0.538
+    ],
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 2.06,
+    "lenses": [
+      "panasonic-et-dle170",
+      "panasonic-et-dle020",
+      "panasonic-et-dle035",
+      "panasonic-et-dle055",
+      "panasonic-et-dle060",
+      "panasonic-et-dle085",
+      "panasonic-et-dle105",
+      "panasonic-et-dle150",
+      "panasonic-et-dle250",
+      "panasonic-et-dle350",
+      "panasonic-et-dle450"
+    ],
+    "lensProfiles": {
+      "panasonic-et-dle105": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.088,
+        "lensDiameter": 0.14
+      },
+      "panasonic-et-dle150": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.044,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle170": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.043,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle250": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.045,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle350": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.051,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle450": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.095,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle020": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.269,
+        "lensDiameter": 0.17
+      },
+      "panasonic-et-dle055": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.027,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle060": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.104,
+        "lensDiameter": 0.172
+      },
+      "panasonic-et-dle085": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.084,
+        "lensDiameter": 0.14
+      }
+    },
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "dimensionBasis": "overall with feet at shortest position, lens excluded",
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=4",
+    "geometryProfile": {
+      "body": "installation",
+      "footHeight": 0.0205,
+      "lensCenter": [
+        0,
+        0.0155
+      ]
+    },
+    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement."
+  },
+  {
+    "id": "panasonic-pt-rz790l",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-RZ790L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "checked": "2026-12-29",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "power": 630,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 21.3,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "size": [
+      0.498,
+      0.2,
+      0.538
+    ],
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 2.06,
+    "lenses": [
+      "panasonic-et-dle170",
+      "panasonic-et-dle020",
+      "panasonic-et-dle035",
+      "panasonic-et-dle055",
+      "panasonic-et-dle060",
+      "panasonic-et-dle085",
+      "panasonic-et-dle105",
+      "panasonic-et-dle150",
+      "panasonic-et-dle250",
+      "panasonic-et-dle350",
+      "panasonic-et-dle450"
+    ],
+    "lensProfiles": {
+      "panasonic-et-dle105": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.088,
+        "lensDiameter": 0.14
+      },
+      "panasonic-et-dle150": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.044,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle170": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.043,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle250": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.045,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle350": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.051,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle450": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.095,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle020": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.269,
+        "lensDiameter": 0.17
+      },
+      "panasonic-et-dle055": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.027,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle060": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.104,
+        "lensDiameter": 0.172
+      },
+      "panasonic-et-dle085": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.084,
+        "lensDiameter": 0.14
+      }
+    },
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "dimensionBasis": "overall with feet at shortest position, lens excluded",
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=4",
+    "geometryProfile": {
+      "body": "installation",
+      "footHeight": 0.0205,
+      "lensCenter": [
+        0,
+        0.0155
+      ]
+    },
+    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement."
+  },
+  {
+    "id": "panasonic-pt-rz690l",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-RZ690L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "power": 565,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 21.3,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "size": [
+      0.498,
+      0.2,
+      0.538
+    ],
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 2.06,
+    "lenses": [
+      "panasonic-et-dle170",
+      "panasonic-et-dle020",
+      "panasonic-et-dle035",
+      "panasonic-et-dle055",
+      "panasonic-et-dle060",
+      "panasonic-et-dle085",
+      "panasonic-et-dle105",
+      "panasonic-et-dle150",
+      "panasonic-et-dle250",
+      "panasonic-et-dle350",
+      "panasonic-et-dle450"
+    ],
+    "lensProfiles": {
+      "panasonic-et-dle105": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.088,
+        "lensDiameter": 0.14
+      },
+      "panasonic-et-dle150": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.044,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle170": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.043,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle250": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.045,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle350": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.051,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle450": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.095,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle020": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.269,
+        "lensDiameter": 0.17
+      },
+      "panasonic-et-dle055": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.027,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle060": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.104,
+        "lensDiameter": 0.172
+      },
+      "panasonic-et-dle085": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.084,
+        "lensDiameter": 0.14
+      }
+    },
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "dimensionBasis": "overall with feet at shortest position, lens excluded",
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=4",
+    "geometryProfile": {
+      "body": "installation",
+      "footHeight": 0.0205,
+      "lensCenter": [
+        0,
+        0.0155
+      ]
+    },
+    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement."
+  },
+  {
+    "id": "panasonic-et-dle035",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE035",
+    "url": "https://docs.connect.panasonic.com/projector/products/dle035/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "throwModel": "ust",
+    "diagonalRange": [
+      100,
+      350
+    ],
+    "shiftMode": "none",
+    "size": [
+      0.132,
+      0.102,
+      0.311
+    ],
+    "weight": 1.3,
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/dle035/spec/",
+    "notes": "Focale et axe fixes. En WUXGA 16:10, la distance L1 se mesure du miroir à l’écran. Vérifier les distances au châssis et le décalage vertical dans le tableau constructeur."
+  },
+  {
+    "id": "panasonic-et-dle055",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE055",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/et-dle055_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.785,
+      0.785
+    ],
+    "throwRatio": 0.785,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      200
+    ],
+    "shiftMode": "none",
+    "size": [
+      0.095,
+      0.095,
+      0.15
+    ],
+    "weight": 0.8,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/et-dle055_spec_en.pdf#page=1",
+    "notes": "Focale fixe en WUXGA 16:10. Aucun décentrement."
+  },
+  {
+    "id": "panasonic-et-dle060",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE060",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle060_spec_en_1.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.6,
+      0.801
+    ],
+    "throwRatio": 0.7005,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.19,
+      -0.16,
+      0.4
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.172,
+      0.172,
+      0.225
+    ],
+    "weight": 1.3,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle060_spec_en_1.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle085",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE085",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle085_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.782,
+      0.977
+    ],
+    "throwRatio": 0.8795,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.28,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.14,
+      0.14,
+      0.206
+    ],
+    "weight": 1.3,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle085_spec_en.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle105",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE105",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle105_spec_en_1.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.978,
+      1.32
+    ],
+    "throwRatio": 1.149,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.28,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.14,
+      0.14,
+      0.21
+    ],
+    "weight": 1.2,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle105_spec_en_1.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle150",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE150",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle150_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.3,
+      1.89
+    ],
+    "throwRatio": 1.595,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.095,
+      0.095,
+      0.168
+    ],
+    "weight": 1.1,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle150_spec_en.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle250",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE250",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle250_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.27,
+      3.62
+    ],
+    "throwRatio": 2.945,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.095,
+      0.095,
+      0.168
+    ],
+    "weight": 1,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle250_spec_en.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle350",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE350",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle350_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.58,
+      5.45
+    ],
+    "throwRatio": 4.515,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.095,
+      0.095,
+      0.169
+    ],
+    "weight": 1.1,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle350_spec_en.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle450",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE450",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle450_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.36,
+      8.58
+    ],
+    "throwRatio": 6.97,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.095,
+      0.095,
+      0.21
+    ],
+    "weight": 1.3,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle450_spec_en.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  }
+]

@@ -1,0 +1,762 @@
+[
+  {
+    "id": "panasonic-pt-vmz82",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ82",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "checked": "2026-12-29",
+    "lumens": 8000,
+    "lumensBasis": "ISO 21118",
+    "power": 350,
+    "weight": 7.4,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/172455#page=12",
+    "inputSource": "https://pim-api.connect.panasonic.com/mediaStream/172455#page=1",
+    "inputModes": [
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 30
+      }
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz72",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ72",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "checked": "2026-12-29",
+    "lumens": 7300,
+    "lumensBasis": "ISO 21118",
+    "power": 295,
+    "weight": 7.0,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/172437#page=12",
+    "inputSource": "https://pim-api.connect.panasonic.com/mediaStream/172437#page=1",
+    "inputModes": [
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 30
+      }
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz62",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ62",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6500,
+    "lumensBasis": "ISO 21118",
+    "power": 270,
+    "weight": 6.9,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/172435#page=12",
+    "inputSource": "https://pim-api.connect.panasonic.com/mediaStream/172435#page=1",
+    "inputModes": [
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 30
+      }
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz52",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ52",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "power": 250,
+    "weight": 6.4,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz71",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ71",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "power": 375,
+    "weight": 7.0,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz61",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ61",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6200,
+    "lumensBasis": "ISO 21118",
+    "power": 320,
+    "weight": 6.9,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz51",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ51",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "power": 255,
+    "weight": 6.5,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz51s",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ51S",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "power": 255,
+    "weight": 6.5,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz5es",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ5ES",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "power": 220,
+    "weight": 6.1,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.15,
+      0.15,
+      0,
+      0.38
+    ],
+    "throwRatio": 1.36,
+    "throwRange": [
+      1.36,
+      1.64
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/175316#page=11",
+    "inputSource": "https://pim-api.connect.panasonic.com/mediaStream/175316#page=1",
+    "inputModes": [
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 30
+      }
+    ],
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream/175316#page=2",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz41",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ41",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4500,
+    "lumensBasis": "ISO 21118",
+    "power": 255,
+    "weight": 6.5,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmw61",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMW61",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6200,
+    "lumensBasis": "ISO 21118",
+    "power": 315,
+    "weight": 6.9,
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmw51",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMW51",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "power": 250,
+    "weight": 6.5,
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  }
+]

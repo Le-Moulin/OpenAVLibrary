@@ -1,6 +1,6 @@
 {
   "name": "@le-moulin/open-av-library",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "description": "Portable open audiovisual equipment data and lookup helpers",
   "license": "(CC0-1.0 AND Apache-2.0)",
   "type": "module",
@@ -10,6 +10,7 @@
     "./led-wall": "./site/led-wall.mjs",
     "./pixels": "./site/pixels.mjs",
     "./optics": "./site/optics.mjs",
+    "./planning": "./site/planning.mjs",
     "./compact": "./site/compact.mjs",
     "./geometry": "./site/envelope.mjs",
     "./mcp": "./mcp/server.mjs"
@@ -19,6 +20,7 @@
     "site/data",
     "site/envelope.mjs",
     "site/compact.mjs",
+    "site/planning.mjs",
     "site/optics.mjs",
     "site/pixels.mjs",
     "site/led-wall.mjs",

@@ -1,0 +1,530 @@
+[
+  {
+    "id": "panasonic-et-ems650",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMS650",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "throwRatio": 1.725,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emu100",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMU100",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      0.33,
+      0.353
+    ],
+    "throwRatio": 0.3415,
+    "diagonalRange": [
+      100,
+      400
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.2,
+      0.5
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "throwModel": "ust"
+  },
+  {
+    "id": "panasonic-et-emw200",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW200",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      0.48,
+      0.55
+    ],
+    "throwRatio": 0.515,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.19,
+      0.19,
+      -0.4,
+      0.4
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emw300",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW300",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      0.55,
+      0.69
+    ],
+    "throwRatio": 0.62,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emw400",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW400",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      0.69,
+      0.95
+    ],
+    "throwRatio": 0.82,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emw500",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW500",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      0.95,
+      1.36
+    ],
+    "throwRatio": 1.155,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-ems600",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMS600",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "throwRatio": 1.725,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emt700",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMT700",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      2.1,
+      4.14
+    ],
+    "throwRatio": 3.12,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emt750",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMT750",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      2.1,
+      4.14
+    ],
+    "throwRatio": 3.12,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emt800",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMT800",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      4.14,
+      7.4
+    ],
+    "throwRatio": 5.77,
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emt850",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMT850",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      4.14,
+      7.4
+    ],
+    "throwRatio": 5.77,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-pt-mz20kl",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-MZ20KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "lumens": 20000,
+    "lumensBasis": "ANSI",
+    "weight": 23,
+    "power": 1100,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.65,
+      0.211,
+      0.44
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "dimensionBasis": "Feet retracted, excluding protrusions and lens",
+    "lenses": [
+      "panasonic-et-ems650",
+      "panasonic-et-emu100",
+      "panasonic-et-emw200",
+      "panasonic-et-emw300",
+      "panasonic-et-emw400",
+      "panasonic-et-emw500",
+      "panasonic-et-emt750",
+      "panasonic-et-emt850"
+    ],
+    "throwRatio": 1.725,
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "lensProfiles": {
+      "panasonic-et-ems650": {
+        "lumens": 20000,
+        "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/"
+      }
+    },
+    "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+  },
+  {
+    "id": "panasonic-pt-mz17kl",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-MZ17KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "lumens": 16500,
+    "lumensBasis": "ANSI",
+    "weight": 22.5,
+    "power": 950,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.65,
+      0.211,
+      0.44
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "dimensionBasis": "Feet retracted, excluding protrusions and lens",
+    "lenses": [
+      "panasonic-et-ems650",
+      "panasonic-et-emu100",
+      "panasonic-et-emw200",
+      "panasonic-et-emw300",
+      "panasonic-et-emw400",
+      "panasonic-et-emw500",
+      "panasonic-et-ems600",
+      "panasonic-et-emt700",
+      "panasonic-et-emt750",
+      "panasonic-et-emt800",
+      "panasonic-et-emt850"
+    ],
+    "throwRatio": 1.725,
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "lensProfiles": {
+      "panasonic-et-ems650": {
+        "lumens": 16500,
+        "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/"
+      }
+    },
+    "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+  },
+  {
+    "id": "panasonic-pt-mz14kl",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-MZ14KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "lumens": 14000,
+    "lumensBasis": "ANSI",
+    "weight": 22.5,
+    "power": 800,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.65,
+      0.211,
+      0.44
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "dimensionBasis": "Feet retracted, excluding protrusions and lens",
+    "lenses": [
+      "panasonic-et-ems650",
+      "panasonic-et-emu100",
+      "panasonic-et-emw200",
+      "panasonic-et-emw300",
+      "panasonic-et-emw400",
+      "panasonic-et-emw500",
+      "panasonic-et-ems600",
+      "panasonic-et-emt700",
+      "panasonic-et-emt750",
+      "panasonic-et-emt800",
+      "panasonic-et-emt850"
+    ],
+    "throwRatio": 1.725,
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "lensProfiles": {
+      "panasonic-et-ems650": {
+        "lumens": 14000,
+        "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/"
+      }
+    },
+    "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+  },
+  {
+    "id": "panasonic-pt-mz11kl",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-MZ11KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "lumens": 11000,
+    "lumensBasis": "ANSI",
+    "weight": 22.5,
+    "power": 615,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.65,
+      0.211,
+      0.44
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "dimensionBasis": "Feet retracted, excluding protrusions and lens",
+    "lenses": [
+      "panasonic-et-ems650",
+      "panasonic-et-emu100",
+      "panasonic-et-emw200",
+      "panasonic-et-emw300",
+      "panasonic-et-emw400",
+      "panasonic-et-emw500",
+      "panasonic-et-ems600",
+      "panasonic-et-emt700",
+      "panasonic-et-emt750",
+      "panasonic-et-emt800",
+      "panasonic-et-emt850"
+    ],
+    "throwRatio": 1.725,
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "lensProfiles": {
+      "panasonic-et-ems650": {
+        "lumens": 11000,
+        "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/"
+      }
+    },
+    "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+  }
+]

@@ -1,0 +1,551 @@
+[
+  {
+    "id": "panasonic-et-d3les20-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LES20 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1.79,
+      2.59
+    ],
+    "throwRatio": 2.19,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le95-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE95 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.39,
+      0.39
+    ],
+    "throwRatio": 0.39,
+    "diagonalRange": [
+      120,
+      600
+    ],
+    "shiftRange": [
+      -0.21,
+      0.21,
+      0.69,
+      0.84
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "throwModel": "ust"
+  },
+  {
+    "id": "panasonic-et-d3leu100-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEU100 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.397,
+      0.397
+    ],
+    "throwRatio": 0.397,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "throwModel": "ust"
+  },
+  {
+    "id": "panasonic-et-d3lew50-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEW50 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.746,
+      0.746
+    ],
+    "throwRatio": 0.746,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "shiftMode": "none",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le50-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE50 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.746,
+      0.746
+    ],
+    "throwRatio": 0.746,
+    "diagonalRange": [
+      70,
+      1000
+    ]
+  },
+  {
+    "id": "panasonic-et-d3lew300-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEW300 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.825,
+      1
+    ],
+    "throwRatio": 0.9125,
+    "diagonalRange": [
+      70,
+      1000
+    ]
+  },
+  {
+    "id": "panasonic-et-d3lew200-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEW200 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.693,
+      0.913
+    ],
+    "throwRatio": 0.803,
+    "diagonalRange": [
+      70,
+      1000
+    ]
+  },
+  {
+    "id": "panasonic-et-d3lew60-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEW60 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1,
+      1.18
+    ],
+    "throwRatio": 1.09,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.19,
+      0.19,
+      -0.56,
+      0.56
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le6-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE6 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1,
+      1.18
+    ],
+    "throwRatio": 1.09,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.19,
+      0.19,
+      -0.56,
+      0.56
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d3lew10-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEW10 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1.35,
+      1.84
+    ],
+    "throwRatio": 1.595,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le10-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE10 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1.39,
+      1.99
+    ],
+    "throwRatio": 1.69,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le20-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE20 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1.79,
+      2.59
+    ],
+    "throwRatio": 2.19,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d3let30-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LET30 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      2.57,
+      5
+    ],
+    "throwRatio": 3.785,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le30-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE30 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      2.58,
+      5
+    ],
+    "throwRatio": 3.79,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d3let40-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LET40 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      4.94,
+      7.94
+    ],
+    "throwRatio": 6.44,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le40-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE40 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      4.95,
+      7.91
+    ],
+    "throwRatio": 6.43,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d3let80-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LET80 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      7.87,
+      14.8
+    ],
+    "throwRatio": 11.335,
+    "diagonalRange": [
+      70,
+      600
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le8-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE8 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      7.87,
+      14.8
+    ],
+    "throwRatio": 11.335,
+    "diagonalRange": [
+      70,
+      600
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-pt-rq22k",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "size": [
+      0.6,
+      0.307,
+      0.745
+    ],
+    "dimensionBasis": "Feet at minimum, including protrusions",
+    "weight": 54,
+    "resolution": [
+      5120,
+      3200
+    ],
+    "matrixResolution": [
+      2560,
+      1600
+    ],
+    "lumens": 20000,
+    "lumensBasis": "ISO",
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "powerBasis": "maximum",
+    "power": 1650,
+    "lenses": [
+      "panasonic-et-d3les20-rq22k",
+      "panasonic-et-d75le95-rq22k",
+      "panasonic-et-d3leu100-rq22k",
+      "panasonic-et-d3lew50-rq22k",
+      "panasonic-et-d75le50-rq22k",
+      "panasonic-et-d3lew300-rq22k",
+      "panasonic-et-d3lew200-rq22k",
+      "panasonic-et-d3lew60-rq22k",
+      "panasonic-et-d75le6-rq22k",
+      "panasonic-et-d3lew10-rq22k",
+      "panasonic-et-d75le10-rq22k",
+      "panasonic-et-d75le20-rq22k",
+      "panasonic-et-d3let30-rq22k",
+      "panasonic-et-d75le30-rq22k",
+      "panasonic-et-d3let40-rq22k",
+      "panasonic-et-d75le40-rq22k",
+      "panasonic-et-d3let80-rq22k",
+      "panasonic-et-d75le8-rq22k"
+    ],
+    "throwRange": [
+      1.79,
+      2.59
+    ],
+    "throwRatio": 2.19,
+    "notes": "Quad Pixel Drive activé. Flux nominal sous 200–240 V, réduit de moitié environ sous 100–120 V.",
+    "notesEn": "Quad Pixel Drive on. Rated at 200–240 V, about half output at 100–120 V."
+  },
+  {
+    "id": "panasonic-pt-rz21k",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-RZ21K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz21k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz21k/accessories/",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz21k/spec/",
+    "size": [
+      0.598,
+      0.27,
+      0.725
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "weight": 49,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lumens": 20000,
+    "lumensBasis": "ISO",
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "powerBasis": "maximum",
+    "power": 1510,
+    "lenses": [
+      "panasonic-et-d3les20-096",
+      "panasonic-et-d75le6-096",
+      "panasonic-et-d3lew10-096",
+      "panasonic-et-d75le10-096",
+      "panasonic-et-d75le20-096",
+      "panasonic-et-d3let30-096",
+      "panasonic-et-d75le30-096",
+      "panasonic-et-d3let40-096",
+      "panasonic-et-d75le40-096"
+    ],
+    "throwRange": [
+      1.67,
+      2.41
+    ],
+    "throwRatio": 2.04,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "notes": "Sélection d’optiques WUXGA. Flux nominal sous 200–240 V, réduit de moitié environ sous 100–120 V.",
+    "notesEn": "Selected WUXGA lenses. Rated at 200–240 V, about half output at 100–120 V."
+  }
+]

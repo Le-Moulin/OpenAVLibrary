@@ -148,6 +148,9 @@ def check(rows):
         if "shiftRange" in row:
             v = row["shiftRange"]
             need(vector(v,4,number) and v[0] <= v[1] and v[2] <= v[3], "invalid H/V shift limits")
+        if "braceDiameter" in row:
+            need(kind=="truss" and positive(row.get("tubeDiameter")) and positive(row["braceDiameter"])
+                 and row["braceDiameter"]<=row["tubeDiameter"],"invalid truss diagonal diameter")
         if "powerBasis" in row:
             need(positive(row.get("power")) and row["powerBasis"] in ("typical","maximum"), "invalid power basis")
         if "averagePower" in row:

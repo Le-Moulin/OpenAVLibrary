@@ -1598,13 +1598,370 @@
       5.29,
       -7.25
     ],
-    "source": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT-RZ990G_STB_01%28sec%29_4.pdf#page=14",
+    "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=14",
     "aspect": [
       16,
       10
     ],
     "bodies": [
-      "panasonic-pt-rz990l"
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
+    ]
+  },
+  "panasonic-pt-vmz82": {
+    "aspect": [
+      16,
+      10
+    ],
+    "wide": [
+      2.380234,
+      -2.94
+    ],
+    "tele": [
+      3.836162,
+      -3.19
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/172455#page=12"
+  },
+  "panasonic-pt-vmz72": {
+    "aspect": [
+      16,
+      10
+    ],
+    "wide": [
+      2.380234,
+      -2.94
+    ],
+    "tele": [
+      3.836162,
+      -3.19
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/172437#page=12"
+  },
+  "panasonic-pt-vmz62": {
+    "aspect": [
+      16,
+      10
+    ],
+    "wide": [
+      2.380234,
+      -2.94
+    ],
+    "tele": [
+      3.836162,
+      -3.19
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/172435#page=12"
+  },
+  "panasonic-pt-vmz71": {
+    "aspect": [
+      16,
+      10
+    ],
+    "wide": [
+      2.380234,
+      -2.94
+    ],
+    "tele": [
+      3.836162,
+      -3.19
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39"
+  },
+  "panasonic-pt-vmz61": {
+    "aspect": [
+      16,
+      10
+    ],
+    "wide": [
+      2.380234,
+      -2.94
+    ],
+    "tele": [
+      3.836162,
+      -3.19
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39"
+  },
+  "panasonic-pt-vmz51": {
+    "aspect": [
+      16,
+      10
+    ],
+    "wide": [
+      2.380234,
+      -2.94
+    ],
+    "tele": [
+      3.836162,
+      -3.19
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39"
+  },
+  "panasonic-pt-vmz51s": {
+    "aspect": [
+      16,
+      10
+    ],
+    "wide": [
+      2.380234,
+      -2.94
+    ],
+    "tele": [
+      3.836162,
+      -3.19
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39"
+  },
+  "panasonic-pt-vmz5es": {
+    "aspect": [
+      16,
+      10
+    ],
+    "wide": [
+      2.949956,
+      -2.65
+    ],
+    "tele": [
+      3.558794,
+      -2.64
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/175316#page=11"
+  },
+  "panasonic-pt-vmz41": {
+    "aspect": [
+      16,
+      10
+    ],
+    "wide": [
+      2.380234,
+      -2.94
+    ],
+    "tele": [
+      3.836162,
+      -3.19
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39"
+  },
+  "panasonic-pt-vmw61": {
+    "aspect": [
+      16,
+      10
+    ],
+    "wide": [
+      2.380234,
+      -2.94
+    ],
+    "tele": [
+      3.836162,
+      -3.19
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39"
+  },
+  "panasonic-pt-vmw51": {
+    "aspect": [
+      16,
+      10
+    ],
+    "wide": [
+      2.380234,
+      -2.94
+    ],
+    "tele": [
+      3.836162,
+      -3.19
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39"
+  },
+  "panasonic-et-dle105": {
+    "wide": [
+      2.17,
+      -5.11
+    ],
+    "tele": [
+      2.91,
+      -4.72
+    ],
+    "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=14",
+    "aspect": [
+      16,
+      10
+    ],
+    "bodies": [
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
+    ]
+  },
+  "panasonic-et-dle150": {
+    "wide": [
+      2.86,
+      -5.4
+    ],
+    "tele": [
+      4.13,
+      -4.98
+    ],
+    "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=14",
+    "aspect": [
+      16,
+      10
+    ],
+    "bodies": [
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
+    ]
+  },
+  "panasonic-et-dle250": {
+    "wide": [
+      5,
+      -8
+    ],
+    "tele": [
+      7.89,
+      -7.92
+    ],
+    "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=14",
+    "aspect": [
+      16,
+      10
+    ],
+    "bodies": [
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
+    ]
+  },
+  "panasonic-et-dle350": {
+    "wide": [
+      7.87,
+      -13.51
+    ],
+    "tele": [
+      11.9,
+      -13.46
+    ],
+    "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=14",
+    "aspect": [
+      16,
+      10
+    ],
+    "bodies": [
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
+    ]
+  },
+  "panasonic-et-dle450": {
+    "wide": [
+      11.92,
+      -30.17
+    ],
+    "tele": [
+      18.85,
+      -29.91
+    ],
+    "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=14",
+    "aspect": [
+      16,
+      10
+    ],
+    "bodies": [
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
+    ]
+  },
+  "panasonic-et-dle035": {
+    "wide": [
+      0.81,
+      0.47
+    ],
+    "tele": [
+      0.81,
+      0.47
+    ],
+    "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=14",
+    "aspect": [
+      16,
+      10
+    ],
+    "bodies": [
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
+    ]
+  },
+  "panasonic-et-dle055": {
+    "wide": [
+      1.75,
+      -4.76
+    ],
+    "tele": [
+      1.75,
+      -4.76
+    ],
+    "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=14",
+    "aspect": [
+      16,
+      10
+    ],
+    "bodies": [
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
+    ]
+  },
+  "panasonic-et-dle060": {
+    "wide": [
+      1.36,
+      -5.49
+    ],
+    "tele": [
+      1.79,
+      -5.18
+    ],
+    "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=14",
+    "aspect": [
+      16,
+      10
+    ],
+    "bodies": [
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
+    ]
+  },
+  "panasonic-et-dle085": {
+    "wide": [
+      1.74,
+      -4.71
+    ],
+    "tele": [
+      2.16,
+      -4.42
+    ],
+    "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=14",
+    "aspect": [
+      16,
+      10
+    ],
+    "bodies": [
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
     ]
   }
 }

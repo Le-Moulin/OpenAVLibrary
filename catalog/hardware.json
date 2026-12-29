@@ -10162,7 +10162,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L025",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       0.25,
       0.29,
@@ -10171,7 +10171,9 @@
     "weight": 2.5,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l029",
@@ -10179,7 +10181,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L029",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       0.29,
       0.29,
@@ -10188,7 +10190,9 @@
     "weight": 2.7,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l050",
@@ -10196,7 +10200,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L050",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       0.5,
       0.29,
@@ -10205,7 +10209,9 @@
     "weight": 3.9,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l071",
@@ -10213,7 +10219,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L071",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       0.71,
       0.29,
@@ -10222,7 +10228,9 @@
     "weight": 5.1,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l100",
@@ -10230,7 +10238,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L100",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       1,
       0.29,
@@ -10239,7 +10247,9 @@
     "weight": 6.8,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l200",
@@ -10247,7 +10257,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L200",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       2,
       0.29,
@@ -10256,7 +10266,9 @@
     "weight": 12.5,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l250",
@@ -10264,7 +10276,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L250",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       2.5,
       0.29,
@@ -10273,7 +10285,9 @@
     "weight": 15.3,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l300",
@@ -10281,7 +10295,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L300",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       3,
       0.29,
@@ -10290,7 +10304,9 @@
     "weight": 18.2,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "absen-k1-5-v3-1000-250-mm",
@@ -14962,7 +14978,7 @@
     "model": "ET-D75LE6 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 1.012,
     "throwRange": [
       0.924,
@@ -14974,7 +14990,8 @@
       -0.44,
       0.44
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d3lew600-096",
@@ -15004,7 +15021,7 @@
     "model": "ET-D3LEW10 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 1.49,
     "throwRange": [
       1.26,
@@ -15016,7 +15033,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d75le10-096",
@@ -15025,7 +15043,7 @@
     "model": "ET-D75LE10 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 1.485,
     "throwRange": [
       1.3,
@@ -15037,7 +15055,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d3les20-096",
@@ -15046,7 +15065,7 @@
     "model": "ET-D3LES20 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 2.04,
     "throwRange": [
       1.67,
@@ -15058,7 +15077,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d75le20-096",
@@ -15067,7 +15087,7 @@
     "model": "ET-D75LE20 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 2.04,
     "throwRange": [
       1.67,
@@ -15079,7 +15099,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d3let30-096",
@@ -15088,7 +15109,7 @@
     "model": "ET-D3LET30 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 3.53,
     "throwRange": [
       2.4,
@@ -15100,7 +15121,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d75le30-096",
@@ -15109,7 +15131,7 @@
     "model": "ET-D75LE30 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 3.53,
     "throwRange": [
       2.4,
@@ -15121,7 +15143,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d3let40-096",
@@ -15130,7 +15153,7 @@
     "model": "ET-D3LET40 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 6.01,
     "throwRange": [
       4.61,
@@ -15142,7 +15165,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d75le40-096",
@@ -15151,7 +15175,7 @@
     "model": "ET-D75LE40 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 6,
     "throwRange": [
       4.62,
@@ -15163,7 +15187,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d3let80-096",

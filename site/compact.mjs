@@ -6,8 +6,9 @@ const ids = /^epson-eb-l(890e|895e|690e|890u|895u|790u|690u|690se|695se)$/
 const unit=v=>{const n=Math.hypot(...v);return v.map(x=>x/n)}
 const cross=([x,y,z],[a,b,c])=>[y*c-z*b,z*a-x*c,x*b-y*a]
 const minus=(p,q)=>p.map((x,i)=>x-q[i])
+export const hasCompactModel=item=>ids.test(item?.id)
 export function compactModel(item){
-  if(!ids.test(item.id))return null
+  if(!hasCompactModel(item))return null
   const short=item.id.endsWith('se')
   const h=short?151:138, front=short?64:36, optic=78
   const points=[], normals=[], colors=[]
@@ -83,12 +84,18 @@ export function compactGLB(mesh){
   const min=[Infinity,Infinity,Infinity],max=min.map(()=>-Infinity)
   mesh.points.forEach((v,i)=>{min[i%3]=Math.min(min[i%3],Math.fround(v));max[i%3]=Math.max(max[i%3],Math.fround(v))})
   const doc={asset:{version:'2.0',generator:'Open AV Library'},scene:0,scenes:[{nodes:[0]}],
-    nodes:[{mesh:0,name:mesh.id,extras:{source:mesh.source,units:'m',bodyFrontZ:0,detail:'Approximate planning geometry, not a mounting drawing'}}],
+    nodes:[{mesh:0,name:mesh.id,extras:{source:mesh.source,units:'m',bodyFrontZ:0,catalogId:mesh.id,kind:mesh.kind,lensId:mesh.lensId,lensSource:mesh.lensSource,detail:'Approximate planning geometry, not a mounting drawing'}}],
     meshes:[{primitives:[{attributes:{POSITION:0,NORMAL:1,COLOR_0:2},material:0}]}],
     materials:[{pbrMetallicRoughness:{metallicFactor:0,roughnessFactor:.72}}],
     buffers:[{byteLength:3*bytes}],
     bufferViews:[0,1,2].map(i=>({buffer:0,byteOffset:i*bytes,byteLength:bytes,target:34962})),
     accessors:[0,1,2].map(i=>({bufferView:i,componentType:5126,count,type:'VEC3',...(i?{}:{min,max})}))}
+  if(mesh.lensCenter){
+    doc.nodes[0].children=[1,2]
+    doc.nodes[0].extras.checked=mesh.checked
+    doc.nodes.push({name:'Lens centre at housing front',translation:[...mesh.lensCenter,0]},
+      {name:'Lens front at nominal position',translation:[...mesh.lensCenter,-mesh.front/1000]})
+  }
   const text=new TextEncoder().encode(JSON.stringify(doc)),len=Math.ceil(text.length/4)*4
   const raw=new Uint8Array(28+len+3*bytes),view=new DataView(raw.buffer)
   for(const [i,x] of [0x46546c67,2,raw.length,len,0x4e4f534a].entries())view.setUint32(4*i,x,true)
@@ -105,9 +112,13 @@ export function drawCompact(ctx,mesh,rotate,w,h,dpr){
   const {points,normals,colors,front}=mesh
   const image=ctx.createImageData(ctx.canvas.width,ctx.canvas.height)
   const {width:W,height:H,data}=image,zbuf=new Float32Array(W*H).fill(-Infinity)
-  const scale=Math.min((w-42)/.55,(h-40)/.48)*dpr
+  const [dx,dy,dz]=mesh.dimensions.map(value=>value/1000)
+  const center=dz/2-front/1000
+  const axes=[[dx,0,0],[0,dy,0],[0,0,dz]].map(rotate)
+  const span=i=>axes.reduce((sum,v)=>sum+Math.abs(v[i]),0)
+  const scale=Math.min((w-32)/span(0),(h-32)/span(1))*dpr
   function map(i){
-    const [x,y,z]=rotate([points[i],points[i+1],points[i+2]-(.304-front/1000)/2])
+    const [x,y,z]=rotate([points[i],points[i+1]-(mesh.offsetY||0),points[i+2]-center])
     return [W/2+x*scale,H/2-y*scale,z]
   }
   for(let i=0;i<points.length;i+=9){

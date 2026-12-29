@@ -28,6 +28,7 @@ export const labels = {
   calculator: ['Calculateur', 'Calculator', "Calculadora", "Rechner"],
   market: ['Prix', 'Prices', "Precios", "Preise"],
   contribute: ['Contribuer', 'Contribute', "Contribuir", "Mitwirken"],
+  hasModel: ["Modèle 3D","3D model","Modelo 3D","3D-Modell"],
   docs: ['Documentation','Documentation', "Documentación", "Dokumentation"], hasSize:['Dimensions disponibles','With dimensions', "Con dimensiones", "Mit Abmessungen"],hasCad:['Lien CAO','CAD link', "Enlace CAD", "CAD-Link"],
   date:['Vérifié le','Checked', "Fecha de verificación", "Geprüft am"], brandTitle:['Fabricant','Manufacturer', "Fabricante", "Hersteller"],fluxShort:['Flux','Output', "Flujo", "Lichtstrom"],mass:['Masse','Mass', "Masa", "Masse"],
   sizeShort:['Dimensions (mm)','Dimensions (mm)', "Dimensiones (mm)", "Abmessungen (mm)"],specifics:['Données','Specifications', "Especificaciones", "Technische Daten"],

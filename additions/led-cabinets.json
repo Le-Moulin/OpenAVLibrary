@@ -1,0 +1,498 @@
+[
+  {
+    "id": "roe-visual-coral-cob-0-9",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 0.9",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 0.9375,
+    "nits": 1000,
+    "resolution": [
+      640,
+      720
+    ],
+    "weight": 14,
+    "power": 160,
+    "panelSize": [
+      0.6,
+      0.675
+    ],
+    "size": [
+      0.6,
+      0.675,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 80,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/36"
+  },
+  {
+    "id": "roe-visual-coral-cob-0-9-half",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 0.9 Half",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 0.9375,
+    "nits": 1000,
+    "resolution": [
+      640,
+      360
+    ],
+    "weight": 8.1,
+    "power": 80,
+    "panelSize": [
+      0.6,
+      0.3375
+    ],
+    "size": [
+      0.6,
+      0.3375,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 40,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/36"
+  },
+  {
+    "id": "roe-visual-coral-cob-1-2",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 1.2",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 1.25,
+    "nits": 1000,
+    "resolution": [
+      480,
+      540
+    ],
+    "weight": 14,
+    "power": 160,
+    "panelSize": [
+      0.6,
+      0.675
+    ],
+    "size": [
+      0.6,
+      0.675,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 80,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/27"
+  },
+  {
+    "id": "roe-visual-coral-cob-1-2-half",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 1.2 Half",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 1.25,
+    "nits": 1000,
+    "resolution": [
+      480,
+      270
+    ],
+    "weight": 8.1,
+    "power": 80,
+    "panelSize": [
+      0.6,
+      0.3375
+    ],
+    "size": [
+      0.6,
+      0.3375,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 40,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/27"
+  },
+  {
+    "id": "roe-visual-coral-cob-1-5",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 1.5",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 1.5625,
+    "nits": 1000,
+    "resolution": [
+      384,
+      432
+    ],
+    "weight": 14,
+    "power": 160,
+    "panelSize": [
+      0.6,
+      0.675
+    ],
+    "size": [
+      0.6,
+      0.675,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 80,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/27"
+  },
+  {
+    "id": "roe-visual-coral-cob-1-5-half",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 1.5 Half",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 1.5625,
+    "nits": 1000,
+    "resolution": [
+      384,
+      216
+    ],
+    "weight": 8.1,
+    "power": 80,
+    "panelSize": [
+      0.6,
+      0.3375
+    ],
+    "size": [
+      0.6,
+      0.3375,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 40,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/27"
+  },
+  {
+    "id": "roe-visual-opal-1-2i-300-600",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Opal 1.2i · 300 × 600 mm",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Opal/opal-indoor-brochure-preview-may-10-2022.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 1.25,
+    "nits": 600,
+    "resolution": [
+      240,
+      480
+    ],
+    "weight": 5.17,
+    "power": 140,
+    "panelSize": [
+      0.3,
+      0.6
+    ],
+    "size": [
+      0.3,
+      0.6,
+      0.058
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Opal/opal-indoor-brochure-preview-may-10-2022.pdf#page=1",
+    "averagePower": 75,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Poids et profondeur du panneau seul ; les cadres porteurs sont distincts."
+  },
+  {
+    "id": "roe-visual-opal-1-2i-300-300",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Opal 1.2i · 300 × 300 mm",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Opal/opal-indoor-brochure-preview-may-10-2022.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 1.25,
+    "nits": 600,
+    "resolution": [
+      240,
+      240
+    ],
+    "weight": 2.36,
+    "power": 90,
+    "panelSize": [
+      0.3,
+      0.3
+    ],
+    "size": [
+      0.3,
+      0.3,
+      0.058
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Opal/opal-indoor-brochure-preview-may-10-2022.pdf#page=1",
+    "averagePower": 45,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Poids et profondeur du panneau seul ; les cadres porteurs sont distincts."
+  },
+  {
+    "id": "roe-visual-jasper-2-6",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Jasper 2.6",
+    "url": "https://www.roevisual.com/uploads/files/Downloads/jasper-spec-04-nov-2020.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 2.6,
+    "nits": 1500,
+    "resolution": [
+      192,
+      192
+    ],
+    "weight": 7.5,
+    "power": 190,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.06
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Downloads/jasper-spec-04-nov-2020.pdf#page=1",
+    "averagePower": 95.0,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor"
+  },
+  {
+    "id": "roe-visual-jasper-3-9",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Jasper 3.9",
+    "url": "https://www.roevisual.com/uploads/files/Downloads/jasper-spec-04-nov-2020.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 3.91,
+    "nits": 1400,
+    "resolution": [
+      128,
+      128
+    ],
+    "weight": 7.5,
+    "power": 160,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.06
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Downloads/jasper-spec-04-nov-2020.pdf#page=1",
+    "averagePower": 80.0,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor"
+  },
+  {
+    "id": "roe-visual-bp2",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "BP2",
+    "url": "https://www.roevisual.com/uploads/Images/Products/Black%20Pearl/black-pearl-brochure-8-mar-2021.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 2.84,
+    "nits": 1500,
+    "resolution": [
+      176,
+      176
+    ],
+    "weight": 9.35,
+    "power": 160,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.09
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/Images/Products/Black%20Pearl/black-pearl-brochure-8-mar-2021.pdf#page=1",
+    "averagePower": 80.0,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Première génération, distincte de BP2V2."
+  },
+  {
+    "id": "roe-visual-bp3",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "BP3",
+    "url": "https://www.roevisual.com/uploads/Images/Products/Black%20Pearl/black-pearl-brochure-8-mar-2021.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 3.91,
+    "nits": 1500,
+    "resolution": [
+      128,
+      128
+    ],
+    "weight": 8.7,
+    "power": 170,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.09
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/Images/Products/Black%20Pearl/black-pearl-brochure-8-mar-2021.pdf#page=1",
+    "averagePower": 85.0,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Première génération, distincte de BP2V2."
+  },
+  {
+    "id": "roe-visual-sapphire-sp1-5",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Sapphire SP1.5",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Sapphire/sapphire-brochure-6-july-2021.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 1.54,
+    "nits": 800,
+    "resolution": [
+      320,
+      180
+    ],
+    "weight": 4.5,
+    "power": 100,
+    "panelSize": [
+      0.4944,
+      0.2781
+    ],
+    "size": [
+      0.4944,
+      0.2781,
+      0.086
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Sapphire/sapphire-brochure-6-july-2021.pdf#page=1",
+    "averagePower": 50,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Panneau seul ; les cadres porteurs et leur poids sont distincts. La fiche indique 1,54 mm dans le tableau et 1,55 mm dans le texte.",
+    "scanRatio": "1/20"
+  },
+  {
+    "id": "absen-nt1-9-v2-500-500-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "NT1.9 V2 · 500 × 500 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/04/NT-V2-Series-Specifications-2025-04-28-NT-V2-Series-Specifications-2025-04-28.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 1.95,
+    "nits": 1000,
+    "resolution": [
+      256,
+      256
+    ],
+    "weight": 7.1,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.075
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/04/NT-V2-Series-Specifications-2025-04-28-NT-V2-Series-Specifications-2025-04-28.pdf#page=1",
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "scanRatio": "1/16",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  }
+]
