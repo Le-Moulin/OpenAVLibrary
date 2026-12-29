@@ -345,7 +345,10 @@ function formatFixed(value) {
 
 let releaseEnvelope
 
+let detailEvents
 function renderDetail() {
+  detailEvents?.abort()
+  detailEvents=new AbortController()
   releaseEnvelope?.()
   releaseEnvelope = undefined
   const item = byId.get(route.id)
@@ -385,13 +388,20 @@ function renderDetail() {
     item.modelFiles.map(f=>'<li>'+external(f.url,f.format+' · '+f.label)+'<small>'+l(f.scope)+'</small></li>').join('')+
     '</ul><p class="notes calc-note">'+l('sourceInfo')+'</p></div>':''
   const chart = item.kind === 'projector' ? chartFor(item, undefined, charts) : charts[item.id]
+  const pairSearch=localString(item.kind==='projector'
+    ?['Filtrer les optiques','Filter lenses','Filtrar objetivos','Objektive filtern']
+    :['Filtrer les projecteurs','Filter projectors','Filtrar proyectores','Projektoren filtern'],lang)
   const compatibility = item.kind === 'projector' || item.kind === 'lens' ?
-    '<div class="panel"><h2>' + l(item.kind === 'lens' ? 'bodyList' : 'lensList') + '</h2>' +
+    '<div class="panel compatibility"><h2>' + l(item.kind === 'lens' ? 'bodyList' : 'lensList') + (compatible.length?' · <span role="status" id="pair-count">'+compatible.length+'</span>':'') + '</h2>' +
+    (compatible.length>8?'<input type="search" id="pair-search" aria-label="'+pairSearch+'" placeholder="'+pairSearch+'">':'') +
     (compatible.length ? compatible.map((part) => {
       const pair = item.kind === 'lens' ? part.lensProfiles?.[item.id] : item.lensProfiles?.[part.id]
       const lens = item.kind === 'lens' ? item : part
-      return '<div class="link-row">' + internal('detail', part.id, nameOf(part)) +
-        '<span>' + clean([range(lens.throwRange), unit(pair?.lumens, 'lm')].filter(Boolean).join(' · ')) + '</span></div>'
+      const body=item.kind==='projector'?item:part
+      const action=localString(['Calculer','Calculate','Calcular','Berechnen'],lang)
+      const config=href('calculator',body.id)+'?lens='+encodeURIComponent(lens.id)
+      return '<div class="link-row pair-row">' + internal('detail', part.id, nameOf(part)) +
+        '<span>' + clean([range(lens.throwRange), unit(pair?.lumens, 'lm')].filter(Boolean).join(' · ')) + '</span><a class="pair-action" href="'+config+'" aria-label="'+clean(action+' · '+body.model+' + '+lens.model)+'">'+action+' <span aria-hidden="true">→</span></a></div>'
     }).join('') : '<p class="notes">' + l(item.kind === 'projector' && !item.lenses?.length ? (item.lensConfiguration==='supplied'?'supplied':'fixed') : 'noCompatible') + '</p>') + '</div>' : ''
   const englishNotes = item.notesEn ?? wording.en?.[item.notes]
   const nativeNotes = lang === 'fr' ? item.notes : lang === 'en' ? englishNotes : wording[lang]?.[item.notes]
@@ -416,7 +426,7 @@ function renderDetail() {
     (main.length ? '<div class="panel"><h2>' + l('specs') + '</h2>' + specs(main) + (item.inputModes?'<p class="notes">'+l('inputHint')+'</p>':'')+(item.resolution?pixelLink():'') + '</div>' : '') +
     '<div class="panel"><h2>' + l('physical') + '</h2>' + specs(other) + '</div>' +
     (notes ? '<div class="panel"><h2>' + l(notesTitle) + '</h2><p class="notes" lang="' + notesLang + '">' + clean(notes) + '</p></div>' : '') +
-    '</div><div>'+
+    compatibility+frameInfo+installs+'</div><div>'+
     photos+(envelope ? '<div data-envelope></div>' : '')+
     controlReference(controlData,item.id,lang,clean)+
     '<div class="panel product-tools"><a href="'+marketHref(item)+'">'+l('relatedPrice')+' →</a>'+
@@ -425,9 +435,32 @@ function renderDetail() {
     '<div class="panel"><h2>' + l('sources') + '</h2>' +
     sourceList([['product', item.url],['saleStatus',item.lifecycleSource],['makerPhotos',item.photoPage], ['signalSource',item.inputSource], ['specSource', item.source], ['geomSource', item.geometrySource],
       ['shiftSource', item.shiftSource], ['chartSource', chart?.source], [item.cadScope==='assembly'?'mountedPlan':'cadSource',item.modelFiles?.some(f=>f.url===item.cadUrl)?null:item.cadUrl],['mountedPlan',item.mountSource],['matchingSource',item.compatibilitySource]]) +
-    '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + files + installs + frameInfo + compatibility +
+    '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + files +
     '</div></div></div>'
   if(photos)photoTools(target.querySelector('.product-photos'),item,lang,photoKeys)
+  const search=target.querySelector('#pair-search')
+  if(search){
+    const normalize=s=>s.toLowerCase().replace(/[-_ .]/g,'')
+    const pairs=[...target.querySelectorAll('.pair-row')].map(row=>[row,normalize(row.firstElementChild.textContent)])
+    search.oninput=()=>{
+      const q=normalize(search.value)
+      let count=0
+      for(const [row,key] of pairs){
+        row.hidden=!key.includes(q)
+        if(!row.hidden)count++
+      }
+      target.querySelector('#pair-count').textContent=count
+    }
+  }
+  const picture=target.querySelector('.product-photos')
+  if(picture){
+    const columns=target.querySelector('.columns')
+    const home=picture.parentElement
+    const compact=matchMedia('(max-width:760px)')
+    const place=()=>{if(compact.matches)columns.before(picture);else home.prepend(picture)}
+    place()
+    compact.addEventListener('change',place,{signal:detailEvents.signal})
+  }
   const menu=target.querySelector('.file-menu')
   const formats=menu.querySelectorAll('[data-export]')
   const close=()=>{menu.open=false;menu.querySelector('summary').focus()}
@@ -855,6 +888,7 @@ async function submitContribution(event) {
 
 function render() {
   $('dialog.equipment-picker[open]')?.close()
+  if(route.page!=='detail')detailEvents?.abort()
   highlight(route.page==='calculator'?'toolbox':route.page==='detail'?'catalog':route.page)
   for (const page of pages) $('#' + page + '-page').hidden = page !== route.page
   if(route.page==='calculator'&&byId.get(route.id)?.inventoryOnly){

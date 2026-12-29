@@ -5,14 +5,29 @@
 <title>API &amp; MCP · Open AV Library</title>
 <link rel="stylesheet" href="./style.css">
 <style>
-main{max-width:920px;margin:auto;padding:36px 20px}
-h1{font-size:25px;letter-spacing:-.03em}
-h2{font-size:16px;margin:26px 0 9px}
+main{max-width:1080px;margin:auto;padding:36px 20px}
+h1{font-size:28px;letter-spacing:-.03em;margin:0 0 24px}
+h2{font-size:18px;letter-spacing:-.02em;margin:0}
 p{margin:8px 0;color:var(--soft)}
-main a{color:var(--violet-dark);text-decoration:underline;text-underline-offset:3px}
-code{display:block;padding:12px;background:#f4f6f9;overflow-wrap:anywhere;font-size:13px}
-li{padding-block:5px}
-ul{padding-inline-start:18px}
+main a{color:var(--violet-dark);text-underline-offset:3px}
+main a:hover,main a:focus-visible{text-decoration:underline}
+section.connect-mcp{padding:22px;margin:0;min-width:0}
+.api-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.api-grid section{display:flex;flex-direction:column}
+.api-grid p{font-size:14px;min-height:44px}
+.api-grid .agent-endpoint{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+main .api-grid .agent-endpoint input{font-size:12px;width:100%;padding:10px 8px}
+.api-grid .agent-endpoint button{padding:9px 12px;font-size:13px}
+.api-grid .connect-links{display:grid;gap:0;justify-items:start}
+.connect-links>a,.connect-links>span{display:flex;align-items:center;min-height:36px}
+.api-grid .connect-links>a:after{content:"→";padding-left:6px}
+.guide-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:13px}
+.guide-row a{font-weight:600}
+.datasets{margin-top:30px}
+.datasets div{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.datasets a{border:1px solid var(--line);border-radius:6px;padding:9px 13px;font-size:13px}
+@media(max-width:970px){.api-grid{grid-template-columns:1fr}.api-grid p{min-height:0}}
+@media(max-width:510px){main{padding:24px 15px}section.connect-mcp{padding:16px}.api-grid .agent-endpoint{grid-template-columns:1fr}main .api-grid .agent-endpoint input{font-size:clamp(11px,3.55vw,14px)}.connect-links>a,.connect-links>span{min-height:44px}}
 </style>
 <script type="module" src="./api.js"></script>
 <link rel="stylesheet" href="./assistant.css">
@@ -21,21 +36,29 @@ ul{padding-inline-start:18px}
 <header class="top" data-section="developers"></header>
 <main>
 <h1>API &amp; MCP</h1>
+<div class="api-grid">
 <section class="connect-mcp">
 <h2 data-i="assistantSetup"></h2>
 <p data-i="remoteSetup"></p>
-<div class="agent-endpoint"><input id="endpoint" aria-label="MCP" readonly value="https://api.openavlibrary.org/mcp"><button class="button" type="button" id="copyEndpoint" data-i="copyAddress"></button></div>
+<div class="agent-endpoint" aria-live="polite"><input id="endpoint" aria-label="MCP" readonly value="https://api.openavlibrary.org/mcp"><button class="button" type="button" id="copyEndpoint" data-i="copyAddress"></button></div>
 <div class="connect-links"><span id="example"></span><a href="./docs.html#mcp/widget" data-i="widget" data-localized-link></a><a href="./docs.html#mcp/local" data-i="localSetup" data-localized-link></a></div>
+<div class="guide-row"><a href="./docs.html#mcp" data-i="mcpGuide" data-localized-link>MCP guide</a></div>
 </section>
-<p><a href="./docs.html#api" data-i="httpGuide" data-localized-link>HTTP guide</a> · <a href="./docs.html#mcp" data-i="mcpGuide" data-localized-link>MCP guide</a></p>
-<p data-i="publicReads">Public reads without a key. For bulk integration, download the data or run the local server.</p>
-<h2>HTTP · JSON</h2><p><a href="./openapi.json">OpenAPI 3.1</a></p>
-<code>https://api.openavlibrary.org/v1</code>
-<ul>
-<li><a href="https://api.openavlibrary.org/v1/equipment?kind=projector&amp;brand=Epson&amp;limit=5" data-i="findProjectors">Search for projectors</a></li>
-<li><a href="https://api.openavlibrary.org/v1/equipment/epson-elpmb59/compatibility" data-i="frameCompatibility">List compatible projectors for a frame</a></li>
-<li><a href="https://api.openavlibrary.org/v1/projection?projectorId=epson-eb-pu2213b&amp;lensId=epson-elplu03s&amp;width=15.4&amp;distance=7.7" data-i="checkProjection">Check a projection at 7.70 m</a></li>
-</ul>
-<h2><a href="./docs.html#api/responses" data-i="limits" data-localized-link>Cache and limits</a></h2>
-<p><a href="./data/manifest.json" data-i="manifest">Manifest</a> · <a href="./data/hardware.json" data-i="calcEquipment">Equipment</a> · <a href="./data/accessories.json" data-i="accessory">Accessories</a> · <a href="./data/optics.json" data-i="formulas">Optics</a> · <a href="./docs.html#data/files" data-localized-link data-i="downloads">Data guide</a></p>
+<section class="connect-mcp">
+<h2>API HTTP · JSON</h2>
+<p data-i="publicReads"></p>
+<div class="agent-endpoint" aria-live="polite"><input id="httpEndpoint" aria-label="API HTTP" readonly value="https://api.openavlibrary.org/v1"><button class="button" type="button" id="copyHttp" data-i="copyAddress"></button></div>
+<div class="connect-links">
+<a href="https://api.openavlibrary.org/v1/equipment?kind=projector&amp;brand=Epson&amp;limit=5" data-i="findProjectors">Search for projectors</a>
+<a href="https://api.openavlibrary.org/v1/equipment/epson-elpmb59/compatibility" data-i="frameCompatibility">List compatible projectors for a frame</a>
+<a href="https://api.openavlibrary.org/v1/projection?projectorId=epson-eb-pu2213b&amp;lensId=epson-elplu03s&amp;width=15.4&amp;distance=7.7" data-i="checkProjection">Check a projection at 7.70 m</a>
+</div>
+<div class="guide-row"><a href="./docs.html#api" data-i="httpGuide" data-localized-link>HTTP guide</a>
+<a href="./openapi.json">OpenAPI 3.1</a>
+<a href="./docs.html#api/responses" data-i="limits" data-localized-link>Cache and limits</a></div>
+</section>
+</div>
+<section class="datasets"><h2 data-i="offline"></h2>
+<div><a href="./data/manifest.json" data-i="manifest">Manifest</a><a href="./data/hardware.json" data-i="calcEquipment">Equipment</a><a href="./data/accessories.json" data-i="accessory">Accessories</a><a href="./data/optics.json" data-i="formulas">Optics</a><a href="./docs.html#data/files" data-localized-link data-i="downloads">Data guide</a></div>
+</section>
 </main></body></html>

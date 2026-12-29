@@ -55,7 +55,7 @@ export function photoTools(container,item,lang,keys){
  const message=document.createElement('p');message.setAttribute('role','status')
  const change=document.createElement('button'),remove=document.createElement('button')
  const info=document.createElement('small')
- info.textContent=tr('Photo privée, enregistrée dans ce navigateur uniquement.','Private photo, stored only in this browser.','Foto privada, guardada solo en este navegador.','Privates Foto, nur in diesem Browser gespeichert.')
+ info.textContent=tr('Dans ce navigateur uniquement.','Saved in this browser only.','Solo en este navegador.','Nur in diesem Browser gespeichert.')
  change.className=remove.className='quiet-link'
  remove.textContent=tr('Retirer','Remove','Quitar','Entfernen')
  const box=document.createElement('div')
@@ -64,7 +64,7 @@ export function photoTools(container,item,lang,keys){
    const has=keys.has(item.id)
    box.replaceChildren()
    remove.hidden=!has
-   box.hidden=!has&&(!externalPhotosEnabled()||!Object.hasOwn(publicPhotos,item.id))
+   box.hidden=!has&&(!Object.hasOwn(publicPhotos,item.id)||(!publicPhotos[item.id][0].local&&!externalPhotosEnabled()))
    if(!has&&!box.hidden){
      box.innerHTML=photoMarkup(item,lang,true)
      loadPublicPhotos(box)

@@ -19,6 +19,8 @@ Fotos erscheinen im Katalog und im Vergleich. „Serie“ kennzeichnet ein gemei
 
 ## Eintrag lesen {#record}
 
+Mit **Berechnen** neben dem passenden Objektiv oder Projektor öffnen Sie den Rechner mit beiden Modellen.
+
 Mit **Mit Projektionsdaten** lassen sich Teilprofile ausblenden. Sie enthalten einen Herstellerlink und können ergänzt werden. Für Berechnungen sind sie gesperrt. Eingestellte Modelle können im Verleih bleiben.
 
 Unter **PJLink** stehen Funktionen und Quellen. Fehlt der Abschnitt, steht die Prüfung noch aus. Die Seite sendet keine Steuerbefehle.

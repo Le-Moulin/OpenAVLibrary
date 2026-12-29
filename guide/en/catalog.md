@@ -19,6 +19,8 @@ Photos appear in the catalogue and comparator. “Series” marks a shared illus
 
 ## Read the record {#record}
 
+Select **Calculate** beside a compatible lens or projector to load both models together.
+
 Choose **With projection data** to hide partial projector records. A partial record links to the manufacturer and accepts corrections. It cannot be used for a projection. A discontinued model may still be rented.
 
 Open **PJLink** on a supported record to review each function and its source. A missing section means that no review is available. The website sends no control commands.

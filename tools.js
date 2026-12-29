@@ -2,17 +2,22 @@
 import {preview} from './tool-art.mjs'
 import {projects,directoryGroups} from './directory.mjs'
 import './navigation.mjs'
-import {localPreferences,localString,mountLanguage,withLanguage} from './locale.mjs'
+import {localPreferences,localString,markets,mountLanguage,withLanguage} from './locale.mjs'
 import {t as shared} from './i18n.js'
 const $=id=>document.getElementById(id)
 const {lang}=localPreferences()
+const country=new URLSearchParams(location.search).get('country')
 const t=(...values)=>localString(values,lang)
-const url=href=>withLanguage(href,lang,location.href)
+function url(href){
+ const target=new URL(withLanguage(href,lang,location.href))
+ if(country&&Object.hasOwn(markets,country))target.searchParams.set('country',country)
+ return target.href
+}
 document.documentElement.lang=lang
-for(const key of ['studio','contribute'])$(key).textContent=shared(key,lang)
+$('studio').textContent=shared('studio',lang)
 for(const a of document.querySelectorAll('main a[href^="./"]'))a.href=url(a.href)
 mountLanguage($('language'),lang,(_,next)=>location.assign(next))
-$('title').textContent=t('Outils du catalogue','Catalogue tools','Herramientas del catálogo','Katalogwerkzeuge')
+$('title').textContent=shared('toolbox',lang)
 document.title=$('title').textContent+' · Open AV Library'
 function card(key,href,title,description,action,tag){
  const a=document.createElement('a')
@@ -30,24 +35,23 @@ function card(key,href,title,description,action,tag){
  }
  $('utilities').append(a)
 }
-card('projection','./#calculator',
- t('Calculateur de projection','Projection calculator','Calculadora de proyección','Projektionsrechner'),
- t('Choisissez une optique et vérifiez le recul et le décentrement disponibles.','Choose a lens and check throw distance and available shift.','Elige una óptica y comprueba la distancia y el desplazamiento disponible.','Objektiv auswählen, Abstand und verfügbaren Lens-Shift prüfen.'),
+card('projection','./#calculator',shared('calcTitle',lang),
+ t('Recul et décentrement selon l’optique.','Throw distance and shift for a given lens.','Distancia y desplazamiento según la óptica.','Abstand und Lens-Shift je Objektiv.'),
  t('Calculer le recul','Calculate throw','Calcular la distancia','Abstand berechnen'))
 card('finder','./find.html',shared('finder',lang),
- t('Indiquez le recul et la largeur d’image, puis comparez jusqu’à quatre configurations.','Enter throw and image width to compare up to four setups.','Introduce la distancia y el ancho para comparar hasta cuatro configuraciones.','Abstand und Bildbreite eingeben und bis zu vier Kombinationen vergleichen.'),
- t('Comparer les configurations','Compare setups','Buscar y comparar','Suchen und vergleichen'))
+ t('Comparez jusqu’à quatre options selon le recul et la largeur d’image.','Up to four setups for the same throw and image width.','Hasta cuatro opciones para la misma distancia y anchura de imagen.','Bis zu vier Kombinationen bei gleichem Abstand und gleicher Bildbreite.'),
+ t('Comparer','Compare','Comparar','Vergleichen'))
 card('rack','./rack.html',shared('systems',lang),
- t('Assemblez un rack, reliez les prises et exportez votre liste de câbles.','Assemble a rack, connect sockets and export a cable list.','Monta un rack, conecta las tomas y exporta la lista de cables.','Rack bestücken, Buchsen verbinden und Kabelliste exportieren.'),
+ t('Reliez les prises et exportez la liste des câbles.','Connect ports and export the cable list.','Conecta los puertos y exporta la lista de cables.','Buchsen verbinden und Kabelliste exportieren.'),
  t('Configurer un rack','Build a rack','Configurar un rack','Rack planen'),t('Prototype','Prototype','Prototipo','Prototyp'))
 card('market','./market.html',
  t('Repères de prix','Price reference','Referencias de precios','Preisübersicht'),
- t('Recherchez un modèle et consultez les prix relevés dans votre pays.','Find a model and check reported prices in your country.','Busca un modelo y consulta los precios registrados en tu país.','Modell suchen und gemeldete Preise in Ihrem Land prüfen.'),
+ t('Prix relevés par modèle et par pays.','Reported prices by model and country.','Precios registrados por modelo y país.','Gemeldete Preise nach Modell und Land.'),
  t('Consulter les prix','Check prices','Consultar precios','Preise ansehen'))
-$('external').textContent=t('Logiciels complémentaires','Related software','Software complementario','Ergänzende Software')
+$('external').textContent=shared('projects',lang)
 for(const {mode,items} of directoryGroups(projects)){
  const h=document.createElement('h3')
- h.textContent=mode==='direct'?t('Utilisent OAVL','Built with OAVL','Usan OAVL','Mit OAVL entwickelt'):t('Compatibles avec les exports OAVL','Compatible with OAVL exports','Compatibles con las exportaciones de OAVL','Import von OAVL-Dateien')
+ h.textContent=mode==='direct'?t('Utilisent OAVL','Built with OAVL','Usan OAVL','Mit OAVL entwickelt'):t('Import de fichiers OAVL','Import from OAVL files','Importación de archivos de OAVL','Import von OAVL-Dateien')
  $('list').append(h)
  for(const project of items){
    const row=document.createElement('div')
@@ -58,11 +62,11 @@ for(const {mode,items} of directoryGroups(projects)){
    name.append(license)
    desc.textContent=localString(project.description,lang)
    link.href=project.guide
-   link.textContent=t('Mode d’emploi','Instructions','Instrucciones','Anleitung')+' ↗'
+   link.textContent=t('Guide d’import','Import guide','Guía de importación','Importanleitung')+' ↗'
    link.setAttribute('aria-label',link.textContent+' · '+project.name)
    const upstream=document.createElement('a')
    upstream.href=project.home
-   upstream.textContent=shared('openApp',lang)+' ↗'
+   upstream.textContent=(project.home.startsWith('https://github.com/')?'GitHub':t('Ouvrir','Open app','Abrir','Öffnen'))+' ↗'
    upstream.setAttribute('aria-label',upstream.textContent+' · '+project.name)
    const actions=document.createElement('div')
    actions.className='handoff'
@@ -71,9 +75,10 @@ for(const {mode,items} of directoryGroups(projects)){
    $('list').append(row)
  }
 }
-$('suggest').textContent=t('Proposer un projet sur GitHub ↗','Submit a project on GitHub ↗','Proponer un proyecto en GitHub ↗','Projekt auf GitHub vorschlagen ↗')
-$('rules').textContent=t('Critères de référencement','Listing criteria','Criterios de inclusión','Aufnahmekriterien')
-$('help').textContent=t('Enrichir la bibliothèque','Improve the library','Mejorar la biblioteca','Bibliothek ergänzen')
+$('suggest').textContent=t('Proposer sur GitHub ↗','Suggest on GitHub ↗','Proponer en GitHub ↗','Auf GitHub vorschlagen ↗')
+$('rules').textContent=t('Critères de sélection','Listing criteria','Criterios de selección','Aufnahmekriterien')+' ↗'
+$('help').textContent=shared('contribute',lang)
+$('contribute').textContent=t('Proposer un appareil','Suggest equipment','Proponer un equipo','Gerät vorschlagen')
 function showDirectory(){
  const dedicated=location.pathname==='/projects'||location.hash==='#projects'
  $('local').hidden=dedicated

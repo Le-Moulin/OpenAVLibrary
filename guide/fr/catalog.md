@@ -19,6 +19,8 @@ Les photos apparaissent dans le catalogue et le comparateur. « Série » indiqu
 
 ## Lire une fiche {#record}
 
+Utilisez **Calculer** sur la ligne de l’optique ou du projecteur compatible pour ouvrir le calculateur avec les deux modèles sélectionnés.
+
 Cochez **Avec données de projection** pour masquer les fiches partielles. Une fiche partielle renvoie vers le fabricant et peut être complétée. Elle est exclue des calculs. Un modèle arrêté peut rester disponible en location.
 
 Ouvrez **PJLink** sur une fiche documentée pour vérifier chaque fonction et sa source. Une section absente signifie que le modèle reste à étudier. Le site n’envoie aucune commande.

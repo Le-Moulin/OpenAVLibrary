@@ -10,7 +10,7 @@
 .tool .art{position:relative;display:grid;place-items:center;height:162px;background-color:var(--bg);background-image:radial-gradient(#41577420 .75px,transparent 1px);background-size:14px 14px}
 .tool svg{width:100%;height:148px}
 .tool .copy{display:flex;flex-direction:column;flex:1;padding:19px 21px}
-.tool h2{font-size:19px}
+.tool h2{font-size:19px;line-height:1.25;text-wrap:balance;overflow-wrap:anywhere}
 .tool p{color:var(--soft);line-height:1.55;margin:6px 0 20px}
 .launch{margin-top:auto;color:var(--accent);font-weight:600}
 .badge{position:absolute;top:10px;left:10px;line-height:1;padding:5px 8px;background:#fff;color:var(--accent);border-radius:5px;font-size:11px;font-weight:600}
@@ -22,7 +22,7 @@
 #projects{margin-block:42px}
 #list h3{font-size:14px;color:var(--soft);font-weight:400;margin:5px 0 15px}
 #list .entry+h3{margin-top:24px}
-.entry{display:grid;grid-template-columns:29% 1fr auto;align-items:center;gap:14px;padding:17px 0;border-top:1px solid var(--line);font-size:14px}
+.entry{display:grid;grid-template-columns:27% 1fr auto;align-items:center;gap:14px;padding:17px 0;border-top:1px solid var(--line);font-size:14px}
 .entry strong{font-weight:600}
 .entry small{display:inline-block;font-size:11px;font-weight:500;color:var(--soft);margin-left:8px;background:#f2f5f8;padding:2px 6px;border-radius:4px}
 .entry span{color:var(--soft)}
@@ -47,7 +47,10 @@
  .tool p{font-size:13px;margin:6px 0 12px;line-height:1.4}
  .tool .launch{font-size:13px}
  .badge{top:6px;left:6px;font-size:10px}
- .entry{gap:6px}
+ .entry{gap:6px;padding-block:14px 8px}
+ .handoff a,.directory .actions a,.directory #returnTools:not([hidden]){display:inline-flex;align-items:center;min-height:40px}
+ .directory .actions{gap:4px 20px}
+ .directory #returnTools:not([hidden]){margin-bottom:12px}
  #projects{margin-block:30px}
  .directory h1{margin-bottom:15px}
 }
