@@ -2,7 +2,7 @@
 
 Prüfen Sie, ob Projektor und Objektiv aus der vorgesehenen Position ein ebenes Bild ausfüllen können. Der [Rechner](./index.html#calculator) prüft Projektionsabstand und Objektivverschiebung getrennt und schätzt bei bekanntem Lichtstrom die mittlere Beleuchtungsstärke.
 
-[Projektoren suchen und vergleichen](./find.html?lang=de&width=15.4&distance=7.7)
+[Projektionsvergleich](./find.html?lang=de&width=15.4&distance=7.7)
 
 ## Projektion einrichten {#setup}
 

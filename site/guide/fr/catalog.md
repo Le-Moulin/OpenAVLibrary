@@ -11,6 +11,10 @@ Utilisez le [catalogue](./index.html#catalog) pour identifier une variante préc
 
 Dans la famille Vidéoprojecteurs, choisissez **Flux décroissant** pour trier les châssis selon leur flux nominal. Utilisez **Afficher la suite** pour voir les résultats suivants. Pour partager une variante précise, transmettez l’adresse de sa fiche, par exemple [Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b).
 
+Les filtres de projection combinent source lumineuse, technologie de matrice, définition de sortie, format, flux et masse. Le rapport cible doit appartenir à la plage d’au moins une optique documentée. Un statut inconnu ne confirme pas la disponibilité.
+
+L’icône photo ouvre la page du fabricant, parfois commune à une série. Votre propre photo reste dans ce navigateur et apparaît dans le catalogue et le comparatif. Retirez-la depuis la fiche.
+
 ## Lire une fiche {#record}
 
 Cochez **Avec données de projection** pour masquer les fiches partielles. Une fiche partielle renvoie vers le fabricant et peut être complétée. Elle est exclue des calculs. Un modèle arrêté peut rester disponible en location.

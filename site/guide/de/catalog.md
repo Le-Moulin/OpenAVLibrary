@@ -11,6 +11,10 @@ Im [Katalog](./index.html#catalog) finden Sie genaue Modellvarianten, können ko
 
 Wählen Sie unter Projektoren **Höchster Lichtstrom**, um nach Nennlichtstrom des Gehäuses zu sortieren. Mit **Weitere Geräte anzeigen** erweitern Sie die Liste. Teilen Sie die URL des Eintrags, wenn es auf die genaue Variante ankommt, etwa [Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b).
 
+Die Filter kombinieren Lichtquelle, Bildchip, Ausgabeauflösung, Format, Lichtstrom und Masse. Das Projektionsverhältnis muss im Bereich mindestens eines dokumentierten Objektivs liegen. Ein unbekannter Status bestätigt keine Verfügbarkeit.
+
+Das Fotosymbol öffnet die Herstellerseite, teilweise für eine ganze Serie. Eigene Fotos bleiben in diesem Browser und erscheinen im Katalog und im Vergleich. Im Eintrag können Sie das Foto entfernen.
+
 ## Eintrag lesen {#record}
 
 Mit **Mit Projektionsdaten** lassen sich Teilprofile ausblenden. Sie enthalten einen Herstellerlink und können ergänzt werden. Für Berechnungen sind sie gesperrt. Eingestellte Modelle können im Verleih bleiben.

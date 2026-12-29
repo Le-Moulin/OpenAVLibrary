@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
+import {matchesTech,technicalLine,technologyControls} from './projector-filters.mjs'
 import {outputs,raster} from './pixels.mjs'
 import {localString} from './locale.mjs'
 
@@ -55,10 +56,10 @@ export function indexEquipment(items,{partner,lensBodies}){
 }
 const decimal=value=>Number(String(value).replace(',','.'))
 const includes=(range,ratio)=>range&&range[0]<=ratio&&ratio<=range[1]
-export function searchEquipment(index,{query='',brand,minimum,maximum,resolution,ratio,lifecycle}){
+export function searchEquipment(index,{query='',brand,minimum,maximum,resolution,ratio,lifecycle,sourceType,matrixType}){
   const words=query.trim().split(/\s+/).map(normalize).filter(Boolean)
   return index.filter(({item,text,status,modes,ranges})=>
-    (!brand||item.brand===brand)&&(!lifecycle||status===lifecycle)&&
+    matchesTech(item,sourceType,matrixType)&&(!brand||item.brand===brand)&&(!lifecycle||status===lifecycle)&&
     (!minimum||item.lumens>=Number(minimum))&&(!maximum||item.lumens<=Number(maximum))&&
     (!resolution||modes.includes(resolution))&&(!ratio||ranges?.some(r=>includes(r,decimal(ratio))))&&
     words.every(word=>text.includes(word)))
@@ -97,7 +98,7 @@ export function openEquipment({key,items,partner,lensBodies,calc,lang,l,n,clean,
         aria-label="${t('search')}" placeholder="${t('search')}" autofocus>
       <div class="equipment-filters">
         ${select('brand','brand',brands)}
-        ${key==='body'?select('resolution','resolutionShort',modes,modeName)+number('minimum')+number('maximum'):number('ratio')}
+        ${key==='body'?select('resolution','resolutionShort',modes,modeName)+number('minimum')+number('maximum')+technologyControls(lang):number('ratio')}
         ${index.some(r=>r.status!=='unknown')?select('lifecycle','lifecycle',['current','discontinued','unknown'].filter(v=>index.some(r=>r.status===v)),t):''}
       </div>
     </form>
@@ -119,6 +120,7 @@ export function openEquipment({key,items,partner,lensBodies,calc,lang,l,n,clean,
       const selected=item.id===calc[key]
       const ratio=filters.ratio?ranges.find(r=>includes(r,decimal(filters.ratio))):ranges?.[0]
       const details=[]
+      if(technicalLine(item,lang))details.push(technicalLine(item,lang))
       if(modes.length)details.push(modes.map(modeName).join(' / '))
       if(ratio)details.push(ranges.length>1&&!filters.ratio?t('more'):ratioText(ratio))
       if(status!=='unknown')details.push(t(status))
