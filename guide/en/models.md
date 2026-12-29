@@ -7,7 +7,7 @@ Bring equipment into a venue plan at the right scale, then reserve space for len
 | Resource | What it contains |
 | --- | --- |
 | **3D clearance envelope** | A rectangular volume built from the full dimensions in the record. It needs three positive dimensions, a dated record and a reference. Use the record’s dimension basis to see what the volume includes. |
-| **3D model** | A more detailed planning mesh for selected compact Epson EB-L projectors, including the lens projection. The housing, vents, feet and connectors are approximate. |
+| **3D model** | Planning meshes for supported projectors, LED cabinets and straight trusses. Dimensions follow the linked references. Details such as vents, rear frames and bracing are schematic. |
 | **Manufacturer CAD file** | An external file or download page under **Sources** when available. Verify the exact variant, units, drawing revision and terms of reuse. Some links cover a whole series. |
 
 Drag the preview to rotate it, or focus it and use the arrow keys. Press `Home` or choose **Reset view** to return to the initial view. If the record has neither a complete volume nor a model, check the manufacturer’s drawing.
@@ -31,3 +31,11 @@ Place the accessory and projector as separate objects. The envelope represents t
 For a straight truss section, local `X` is longitudinal. The [Prolyte VER-H30V-L025](./index.html#detail/prolyte-ver-h30v-l025) envelope is 250 mm along `X` with a nominal 290 × 290 mm cross-section. Place [base plates](./index.html#detail/global-truss-f14base) separately and use the exact series, connectors and supplier drawings to check the assembled geometry. Use the manufacturer’s load tables and the project’s rigging design for capacity and mounting decisions.
 
 LED panel dimensions describe cabinet width and height. The envelope adds cabinet depth. For a test layout, place four [ROE Visual BP2V2](./index.html#detail/roe-visual-bp2v2) cabinets across by two high. At 500 × 500 mm and 176 × 176 px per cabinet, the nominal array is **2 × 1 m** and **704 × 352 px**, with 90 mm of cabinet depth. Check the accumulated footprint including mounting, rear access and cable clearance. Consult the cabinet and processor specifications for a usable build.
+
+## Fit a lens and export the assembly {#fitted}
+
+Use the **3D model** filter on desktop. On the [Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b), choose **ELPLU03S** under **Fitted lens**. The 492 mm housing plus 60 mm of protrusion gives 552 mm in depth. Compare the body envelope and the fitted model before exporting. Changing the lens here affects the preview and GLB only.
+
+Only compatible lenses with a documented projection beyond the housing and diameter appear in the 3D selector. Folded optics need separate drawings. The model uses the nominal position without optical shift. The centre marker is a mechanical reference. Check the throw datum in the lens chart.
+
+Try the [triangular truss](./index.html#detail/prolyte-h30d-l200) and [LED cabinet](./index.html#detail/roe-visual-bp2v2). The truss uses the published section and main tube diameter. Bracing layout and rear cabinet details are illustrative. Obtain assembly drawings and load data separately.

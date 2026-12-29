@@ -50,3 +50,6 @@
   border-radius:50%;
 }
 .volume-point.lens::before {background:#2057bb}
+.volume-lens {display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:12px;margin:12px 0 4px;font-size:13px;color:var(--volume-ink)}
+.volume-lens select {max-width:100%;font-size:14px}
+.volume-lens+.quiet-link {font-size:12px}

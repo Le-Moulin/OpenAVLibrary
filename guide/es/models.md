@@ -7,7 +7,7 @@ Incorpora equipos a escala al plano del recinto y reserva espacio para objetivos
 | Recurso | Contenido |
 | --- | --- |
 | **Volumen exterior 3D** | Prisma rectangular construido con las dimensiones completas de la ficha. Requiere tres dimensiones positivas, una ficha con fecha y una referencia. Consulta la base de las medidas para saber qué incluye el volumen. |
-| **Modelo 3D** | Malla más detallada para planificar con determinados proyectores Epson EB-L compactos, con el saliente del objetivo. La carcasa, las rejillas, las patas y los conectores son aproximados. |
+| **Modelo 3D** | Mallas de planificación para determinados proyectores, paneles LED y tramos rectos de truss. Las dimensiones proceden de las fuentes enlazadas. Las rejillas, los bastidores y las diagonales son esquemáticos. |
 | **Archivo CAD del fabricante** | Archivo externo o página de descarga en **Fuentes**, si existe. Revisa la variante exacta, las unidades, la revisión del plano y las condiciones de reutilización. Algunos enlaces abarcan toda una serie. |
 
 Arrastra la vista previa para girarla o selecciónala y usa las flechas del teclado. Pulsa `Home` (Inicio) o elige **Restablecer vista** para volver a la posición inicial. Si la ficha carece de un volumen completo y de un modelo, consulta el plano del fabricante.
@@ -31,3 +31,11 @@ Coloca el accesorio y el proyector como objetos separados. El volumen representa
 En un tramo recto de truss, el eje local `X` es longitudinal. El volumen del [Prolyte VER-H30V-L025](./index.html#detail/prolyte-ver-h30v-l025) mide 250 mm en `X` y su sección nominal es de 290 × 290 mm. Coloca las [placas de base](./index.html#detail/global-truss-f14base) por separado y comprueba la geometría del conjunto con la serie, los conectores y los planos del proveedor correspondiente. Usa las tablas de carga del fabricante y el proyecto de rigging para decidir la capacidad y el montaje.
 
 Las dimensiones del panel LED corresponden al ancho y alto del módulo. El volumen añade su profundidad. Como ejemplo, coloca cuatro módulos [ROE Visual BP2V2](./index.html#detail/roe-visual-bp2v2) de ancho por dos de alto. Con 500 × 500 mm y 176 × 176 px por módulo, la pantalla nominal mide **2 × 1 m** y **704 × 352 px**, con 90 mm de profundidad de módulo. Revisa el espacio total, incluidos montaje, acceso trasero y paso de cables. Consulta las especificaciones del módulo y del procesador para preparar el montaje.
+
+## Montar un objetivo y exportar el conjunto {#fitted}
+
+En el ordenador, activa el filtro **Modelo 3D**. En el [Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b), elige **ELPLU03S** en **Objetivo montado**. Los 492 mm del cuerpo y los 60 mm que sobresale el objetivo suman 552 mm de profundidad. Compara el volumen del cuerpo y el modelo equipado antes de exportar. La selección solo modifica la vista y el GLB.
+
+El selector 3D incluye objetivos compatibles con diámetro y saliente documentados. Las ópticas con espejo requieren planos específicos. Se representa la posición nominal sin desplazamiento óptico. La marca central es una referencia mecánica. Comprueba el origen de la distancia de proyección en la tabla del fabricante.
+
+Prueba el [truss triangular](./index.html#detail/prolyte-h30d-l200) y el [panel LED](./index.html#detail/roe-visual-bp2v2). La sección y el diámetro de los tubos principales siguen la ficha técnica. Las diagonales y la parte posterior del panel son ilustrativas. Consulta por separado los planos de montaje y las tablas de cargas.

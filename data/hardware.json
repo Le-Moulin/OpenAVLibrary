@@ -10162,7 +10162,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L025",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       0.25,
       0.29,
@@ -10171,7 +10171,9 @@
     "weight": 2.5,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l029",
@@ -10179,7 +10181,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L029",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       0.29,
       0.29,
@@ -10188,7 +10190,9 @@
     "weight": 2.7,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l050",
@@ -10196,7 +10200,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L050",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       0.5,
       0.29,
@@ -10205,7 +10209,9 @@
     "weight": 3.9,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l071",
@@ -10213,7 +10219,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L071",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       0.71,
       0.29,
@@ -10222,7 +10228,9 @@
     "weight": 5.1,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l100",
@@ -10230,7 +10238,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L100",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       1,
       0.29,
@@ -10239,7 +10247,9 @@
     "weight": 6.8,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l200",
@@ -10247,7 +10257,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L200",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       2,
       0.29,
@@ -10256,7 +10266,9 @@
     "weight": 12.5,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l250",
@@ -10264,7 +10276,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L250",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       2.5,
       0.29,
@@ -10273,7 +10285,9 @@
     "weight": 15.3,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "prolyte-ver-h30v-l300",
@@ -10281,7 +10295,7 @@
     "brand": "Prolyte",
     "model": "VER-H30V-L300",
     "url": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "size": [
       3,
       0.29,
@@ -10290,7 +10304,9 @@
     "weight": 18.2,
     "dimensionBasis": "nominal",
     "section": "square",
-    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length"
+    "geometrySource": "https://www.prolyte.com/products/aluminium-truss/square-truss/verto-truss/verto-truss-length",
+    "tubeDiameter": 0.048,
+    "braceDiameter": 0.016
   },
   {
     "id": "absen-k1-5-v3-1000-250-mm",
@@ -14962,7 +14978,7 @@
     "model": "ET-D75LE6 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 1.012,
     "throwRange": [
       0.924,
@@ -14974,7 +14990,8 @@
       -0.44,
       0.44
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d3lew600-096",
@@ -15004,7 +15021,7 @@
     "model": "ET-D3LEW10 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 1.49,
     "throwRange": [
       1.26,
@@ -15016,7 +15033,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d75le10-096",
@@ -15025,7 +15043,7 @@
     "model": "ET-D75LE10 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 1.485,
     "throwRange": [
       1.3,
@@ -15037,7 +15055,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d3les20-096",
@@ -15046,7 +15065,7 @@
     "model": "ET-D3LES20 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 2.04,
     "throwRange": [
       1.67,
@@ -15058,7 +15077,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d75le20-096",
@@ -15067,7 +15087,7 @@
     "model": "ET-D75LE20 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 2.04,
     "throwRange": [
       1.67,
@@ -15079,7 +15099,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d3let30-096",
@@ -15088,7 +15109,7 @@
     "model": "ET-D3LET30 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 3.53,
     "throwRange": [
       2.4,
@@ -15100,7 +15121,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d75le30-096",
@@ -15109,7 +15131,7 @@
     "model": "ET-D75LE30 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 3.53,
     "throwRange": [
       2.4,
@@ -15121,7 +15143,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d3let40-096",
@@ -15130,7 +15153,7 @@
     "model": "ET-D3LET40 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 6.01,
     "throwRange": [
       4.61,
@@ -15142,7 +15165,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Séries PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K, PT-RQ35K2 et PT-RQ45K. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d75le40-096",
@@ -15151,7 +15175,7 @@
     "model": "ET-D75LE40 · 0,96″",
     "url": "https://docs.connect.panasonic.com/projector/products/rq35k/options/",
     "source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/",
-    "checked": "2026-12-16",
+    "checked": "2026-12-29",
     "throwRatio": 6,
     "throwRange": [
       4.62,
@@ -15163,7 +15187,8 @@
       -0.55,
       0.55
     ],
-    "notes": "Série PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables."
+    "notes": "Séries PT-RZ21K et PT-RQ35K2. Rapport sur matrice 0,96″ au format 16/10. Les butées de chaque axe ne sont pas forcément cumulables.",
+    "notesEn": "0.96-inch, 16:10 profile. Includes PT-RZ21K. Check the combined shift envelope for the selected chassis."
   },
   {
     "id": "panasonic-et-d3let80-096",
@@ -30847,7 +30872,16 @@
     "throwRatio": 2.06,
     "lenses": [
       "panasonic-et-dle170",
-      "panasonic-et-dle020"
+      "panasonic-et-dle020",
+      "panasonic-et-dle035",
+      "panasonic-et-dle055",
+      "panasonic-et-dle060",
+      "panasonic-et-dle085",
+      "panasonic-et-dle105",
+      "panasonic-et-dle150",
+      "panasonic-et-dle250",
+      "panasonic-et-dle350",
+      "panasonic-et-dle450"
     ],
     "lightSource": "Laser",
     "displayTechnology": "1-chip DLP",
@@ -30864,23 +30898,69 @@
     "shiftConvention": "full",
     "shiftMode": "motorized",
     "dimensionBasis": "overall with feet at shortest position, lens excluded",
-    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/PT-RZ990G_STB_01%28sec%29.pdf#page=4",
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=4",
     "geometryProfile": {
-      "body": "installation"
+      "body": "installation",
+      "footHeight": 0.0205,
+      "lensCenter": [
+        0,
+        0.0155
+      ]
     },
     "lensProfiles": {
+      "panasonic-et-dle105": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=6",
+        "lensLength": 0.088,
+        "lensDiameter": 0.14
+      },
+      "panasonic-et-dle150": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=6",
+        "lensLength": 0.044,
+        "lensDiameter": 0.095
+      },
       "panasonic-et-dle170": {
-        "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle170_spec_en.pdf#page=2",
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=6",
         "lensLength": 0.043,
         "lensDiameter": 0.095
       },
+      "panasonic-et-dle250": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=6",
+        "lensLength": 0.045,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle350": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=6",
+        "lensLength": 0.051,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle450": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=6",
+        "lensLength": 0.095,
+        "lensDiameter": 0.095
+      },
       "panasonic-et-dle020": {
-        "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/PT-RZ990G_STB_01%28sec%29.pdf#page=6",
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=6",
         "lensLength": 0.269,
         "lensDiameter": 0.17
+      },
+      "panasonic-et-dle055": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=6",
+        "lensLength": 0.027,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle060": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=6",
+        "lensLength": 0.104,
+        "lensDiameter": 0.172
+      },
+      "panasonic-et-dle085": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197269#page=6",
+        "lensLength": 0.084,
+        "lensDiameter": 0.14
       }
     },
-    "notes": "Châssis nu. Flux nominal 9 400 lm en mode Normal, également publié en ANSI. Mesure au centre : 10 000 lm. Puissance maximale : 880 W. Le décentrement dépend de l’optique et les maxima par axe ne se cumulent pas nécessairement."
+    "notes": "Châssis nu. Flux nominal 9 400 lm en mode Normal, également publié en ANSI. Mesure au centre : 10 000 lm. Puissance maximale : 880 W. Le décentrement dépend de l’optique et les maxima par axe ne se cumulent pas nécessairement.",
+    "powerBasis": "maximum"
   },
   {
     "id": "panasonic-et-dle170",
@@ -30907,7 +30987,15 @@
     ],
     "weight": 0.9,
     "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle170_spec_en.pdf#page=1",
-    "notes": "Rapport en WUXGA 16:10. Masse reprise de la fiche spécifique DLE170G_STB_03 de décembre 2024. L’optique est l’équivalent de celle livrée avec le PT-RZ990 sans suffixe L."
+    "notes": "Rapport en WUXGA 16:10. Masse reprise de la fiche spécifique DLE170G_STB_03 de décembre 2024. L’optique est l’équivalent de celle livrée avec le PT-RZ990 sans suffixe L.",
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized"
   },
   {
     "id": "panasonic-et-dle020",
@@ -31267,6 +31355,3003 @@
     "geometrySource": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LH856UST/UM_EN_230915095213.pdf#page=21",
     "notesEn": "Dimensions follow the drawing on page 21. The product page reverses height and depth. Maximum 200 W, typical 170 W at 110 V. The manual qualifies the nominal mass as excluding the lens. Verify installed mass and the throw datum.",
     "powerBasis": "maximum"
+  },
+  {
+    "id": "roe-visual-coral-cob-0-9",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 0.9",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 0.9375,
+    "nits": 1000,
+    "resolution": [
+      640,
+      720
+    ],
+    "weight": 14,
+    "power": 160,
+    "panelSize": [
+      0.6,
+      0.675
+    ],
+    "size": [
+      0.6,
+      0.675,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 80,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/36"
+  },
+  {
+    "id": "roe-visual-coral-cob-0-9-half",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 0.9 Half",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 0.9375,
+    "nits": 1000,
+    "resolution": [
+      640,
+      360
+    ],
+    "weight": 8.1,
+    "power": 80,
+    "panelSize": [
+      0.6,
+      0.3375
+    ],
+    "size": [
+      0.6,
+      0.3375,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 40,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/36"
+  },
+  {
+    "id": "roe-visual-coral-cob-1-2",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 1.2",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 1.25,
+    "nits": 1000,
+    "resolution": [
+      480,
+      540
+    ],
+    "weight": 14,
+    "power": 160,
+    "panelSize": [
+      0.6,
+      0.675
+    ],
+    "size": [
+      0.6,
+      0.675,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 80,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/27"
+  },
+  {
+    "id": "roe-visual-coral-cob-1-2-half",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 1.2 Half",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 1.25,
+    "nits": 1000,
+    "resolution": [
+      480,
+      270
+    ],
+    "weight": 8.1,
+    "power": 80,
+    "panelSize": [
+      0.6,
+      0.3375
+    ],
+    "size": [
+      0.6,
+      0.3375,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 40,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/27"
+  },
+  {
+    "id": "roe-visual-coral-cob-1-5",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 1.5",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 1.5625,
+    "nits": 1000,
+    "resolution": [
+      384,
+      432
+    ],
+    "weight": 14,
+    "power": 160,
+    "panelSize": [
+      0.6,
+      0.675
+    ],
+    "size": [
+      0.6,
+      0.675,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 80,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/27"
+  },
+  {
+    "id": "roe-visual-coral-cob-1-5-half",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Coral COB 1.5 Half",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 1.5625,
+    "nits": 1000,
+    "resolution": [
+      384,
+      216
+    ],
+    "weight": 8.1,
+    "power": 80,
+    "panelSize": [
+      0.6,
+      0.3375
+    ],
+    "size": [
+      0.6,
+      0.3375,
+      0.063
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Coral/coral-cob-brochure-july-16-2024.pdf#page=4",
+    "averagePower": 40,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "notes": "Fiche constructeur 2024 : les caractéristiques sont indicatives.",
+    "scanRatio": "1/27"
+  },
+  {
+    "id": "roe-visual-opal-1-2i-300-600",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Opal 1.2i · 300 × 600 mm",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Opal/opal-indoor-brochure-preview-may-10-2022.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 1.25,
+    "nits": 600,
+    "resolution": [
+      240,
+      480
+    ],
+    "weight": 5.17,
+    "power": 140,
+    "panelSize": [
+      0.3,
+      0.6
+    ],
+    "size": [
+      0.3,
+      0.6,
+      0.058
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Opal/opal-indoor-brochure-preview-may-10-2022.pdf#page=1",
+    "averagePower": 75,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Poids et profondeur du panneau seul ; les cadres porteurs sont distincts."
+  },
+  {
+    "id": "roe-visual-opal-1-2i-300-300",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Opal 1.2i · 300 × 300 mm",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Opal/opal-indoor-brochure-preview-may-10-2022.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 1.25,
+    "nits": 600,
+    "resolution": [
+      240,
+      240
+    ],
+    "weight": 2.36,
+    "power": 90,
+    "panelSize": [
+      0.3,
+      0.3
+    ],
+    "size": [
+      0.3,
+      0.3,
+      0.058
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Opal/opal-indoor-brochure-preview-may-10-2022.pdf#page=1",
+    "averagePower": 45,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Poids et profondeur du panneau seul ; les cadres porteurs sont distincts."
+  },
+  {
+    "id": "roe-visual-jasper-2-6",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Jasper 2.6",
+    "url": "https://www.roevisual.com/uploads/files/Downloads/jasper-spec-04-nov-2020.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 2.6,
+    "nits": 1500,
+    "resolution": [
+      192,
+      192
+    ],
+    "weight": 7.5,
+    "power": 190,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.06
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Downloads/jasper-spec-04-nov-2020.pdf#page=1",
+    "averagePower": 95.0,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor"
+  },
+  {
+    "id": "roe-visual-jasper-3-9",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Jasper 3.9",
+    "url": "https://www.roevisual.com/uploads/files/Downloads/jasper-spec-04-nov-2020.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 3.91,
+    "nits": 1400,
+    "resolution": [
+      128,
+      128
+    ],
+    "weight": 7.5,
+    "power": 160,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.06
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Downloads/jasper-spec-04-nov-2020.pdf#page=1",
+    "averagePower": 80.0,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      160,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor"
+  },
+  {
+    "id": "roe-visual-bp2",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "BP2",
+    "url": "https://www.roevisual.com/uploads/Images/Products/Black%20Pearl/black-pearl-brochure-8-mar-2021.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 2.84,
+    "nits": 1500,
+    "resolution": [
+      176,
+      176
+    ],
+    "weight": 9.35,
+    "power": 160,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.09
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/Images/Products/Black%20Pearl/black-pearl-brochure-8-mar-2021.pdf#page=1",
+    "averagePower": 80.0,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Première génération, distincte de BP2V2."
+  },
+  {
+    "id": "roe-visual-bp3",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "BP3",
+    "url": "https://www.roevisual.com/uploads/Images/Products/Black%20Pearl/black-pearl-brochure-8-mar-2021.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 3.91,
+    "nits": 1500,
+    "resolution": [
+      128,
+      128
+    ],
+    "weight": 8.7,
+    "power": 170,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.09
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/Images/Products/Black%20Pearl/black-pearl-brochure-8-mar-2021.pdf#page=1",
+    "averagePower": 85.0,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Première génération, distincte de BP2V2."
+  },
+  {
+    "id": "roe-visual-sapphire-sp1-5",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Sapphire SP1.5",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Sapphire/sapphire-brochure-6-july-2021.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 1.54,
+    "nits": 800,
+    "resolution": [
+      320,
+      180
+    ],
+    "weight": 4.5,
+    "power": 100,
+    "panelSize": [
+      0.4944,
+      0.2781
+    ],
+    "size": [
+      0.4944,
+      0.2781,
+      0.086
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Sapphire/sapphire-brochure-6-july-2021.pdf#page=1",
+    "averagePower": 50,
+    "powerBasis": "maximum",
+    "viewingAngle": [
+      140,
+      140
+    ],
+    "refreshRate": 3840,
+    "environment": "indoor",
+    "notes": "Panneau seul ; les cadres porteurs et leur poids sont distincts. La fiche indique 1,54 mm dans le tableau et 1,55 mm dans le texte.",
+    "scanRatio": "1/20"
+  },
+  {
+    "id": "absen-nt1-9-v2-500-500-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "NT1.9 V2 · 500 × 500 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/04/NT-V2-Series-Specifications-2025-04-28-NT-V2-Series-Specifications-2025-04-28.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 1.95,
+    "nits": 1000,
+    "resolution": [
+      256,
+      256
+    ],
+    "weight": 7.1,
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.075
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/04/NT-V2-Series-Specifications-2025-04-28-NT-V2-Series-Specifications-2025-04-28.pdf#page=1",
+    "viewingAngle": [
+      160,
+      160
+    ],
+    "refreshRate": 7680,
+    "environment": "indoor",
+    "scanRatio": "1/16",
+    "inputVoltage": [
+      100,
+      240
+    ]
+  },
+  {
+    "id": "panasonic-et-ems650",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMS650",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "throwRatio": 1.725,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emu100",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMU100",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      0.33,
+      0.353
+    ],
+    "throwRatio": 0.3415,
+    "diagonalRange": [
+      100,
+      400
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.2,
+      0.5
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "throwModel": "ust"
+  },
+  {
+    "id": "panasonic-et-emw200",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW200",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      0.48,
+      0.55
+    ],
+    "throwRatio": 0.515,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.19,
+      0.19,
+      -0.4,
+      0.4
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emw300",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW300",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      0.55,
+      0.69
+    ],
+    "throwRatio": 0.62,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emw400",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW400",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      0.69,
+      0.95
+    ],
+    "throwRatio": 0.82,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emw500",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW500",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      0.95,
+      1.36
+    ],
+    "throwRatio": 1.155,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-ems600",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMS600",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "throwRatio": 1.725,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emt700",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMT700",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      2.1,
+      4.14
+    ],
+    "throwRatio": 3.12,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emt750",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMT750",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      2.1,
+      4.14
+    ],
+    "throwRatio": 3.12,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emt800",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMT800",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      4.14,
+      7.4
+    ],
+    "throwRatio": 5.77,
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-emt850",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMT850",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "throwRange": [
+      4.14,
+      7.4
+    ],
+    "throwRatio": 5.77,
+    "diagonalRange": [
+      80,
+      600
+    ],
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-pt-mz20kl",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-MZ20KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "lumens": 20000,
+    "lumensBasis": "ANSI",
+    "weight": 23,
+    "power": 1100,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.65,
+      0.211,
+      0.44
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "dimensionBasis": "Feet retracted, excluding protrusions and lens",
+    "lenses": [
+      "panasonic-et-ems650",
+      "panasonic-et-emu100",
+      "panasonic-et-emw200",
+      "panasonic-et-emw300",
+      "panasonic-et-emw400",
+      "panasonic-et-emw500",
+      "panasonic-et-emt750",
+      "panasonic-et-emt850"
+    ],
+    "throwRatio": 1.725,
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "lensProfiles": {
+      "panasonic-et-ems650": {
+        "lumens": 20000,
+        "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/"
+      }
+    },
+    "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+  },
+  {
+    "id": "panasonic-pt-mz17kl",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-MZ17KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "lumens": 16500,
+    "lumensBasis": "ANSI",
+    "weight": 22.5,
+    "power": 950,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.65,
+      0.211,
+      0.44
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "dimensionBasis": "Feet retracted, excluding protrusions and lens",
+    "lenses": [
+      "panasonic-et-ems650",
+      "panasonic-et-emu100",
+      "panasonic-et-emw200",
+      "panasonic-et-emw300",
+      "panasonic-et-emw400",
+      "panasonic-et-emw500",
+      "panasonic-et-ems600",
+      "panasonic-et-emt700",
+      "panasonic-et-emt750",
+      "panasonic-et-emt800",
+      "panasonic-et-emt850"
+    ],
+    "throwRatio": 1.725,
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "lensProfiles": {
+      "panasonic-et-ems650": {
+        "lumens": 16500,
+        "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/"
+      }
+    },
+    "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+  },
+  {
+    "id": "panasonic-pt-mz14kl",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-MZ14KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "lumens": 14000,
+    "lumensBasis": "ANSI",
+    "weight": 22.5,
+    "power": 800,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.65,
+      0.211,
+      0.44
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "dimensionBasis": "Feet retracted, excluding protrusions and lens",
+    "lenses": [
+      "panasonic-et-ems650",
+      "panasonic-et-emu100",
+      "panasonic-et-emw200",
+      "panasonic-et-emw300",
+      "panasonic-et-emw400",
+      "panasonic-et-emw500",
+      "panasonic-et-ems600",
+      "panasonic-et-emt700",
+      "panasonic-et-emt750",
+      "panasonic-et-emt800",
+      "panasonic-et-emt850"
+    ],
+    "throwRatio": 1.725,
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "lensProfiles": {
+      "panasonic-et-ems650": {
+        "lumens": 14000,
+        "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/"
+      }
+    },
+    "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+  },
+  {
+    "id": "panasonic-pt-mz11kl",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-MZ11KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz20k/options/",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "lumens": 11000,
+    "lumensBasis": "ANSI",
+    "weight": 22.5,
+    "power": 615,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.65,
+      0.211,
+      0.44
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "dimensionBasis": "Feet retracted, excluding protrusions and lens",
+    "lenses": [
+      "panasonic-et-ems650",
+      "panasonic-et-emu100",
+      "panasonic-et-emw200",
+      "panasonic-et-emw300",
+      "panasonic-et-emw400",
+      "panasonic-et-emw500",
+      "panasonic-et-ems600",
+      "panasonic-et-emt700",
+      "panasonic-et-emt750",
+      "panasonic-et-emt800",
+      "panasonic-et-emt850"
+    ],
+    "throwRatio": 1.725,
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "lensProfiles": {
+      "panasonic-et-ems650": {
+        "lumens": 11000,
+        "source": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/"
+      }
+    },
+    "notes": "Flux en mode Normal avec ET-EMS650. Dimensions avec pieds au minimum, hors saillies et objectif.",
+    "notesEn": "Normal mode with ET-EMS650. Feet at minimum, excluding protrusions and lens."
+  },
+  {
+    "id": "panasonic-et-d3les20-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LES20 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1.79,
+      2.59
+    ],
+    "throwRatio": 2.19,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le95-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE95 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.39,
+      0.39
+    ],
+    "throwRatio": 0.39,
+    "diagonalRange": [
+      120,
+      600
+    ],
+    "shiftRange": [
+      -0.21,
+      0.21,
+      0.69,
+      0.84
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "throwModel": "ust"
+  },
+  {
+    "id": "panasonic-et-d3leu100-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEU100 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.397,
+      0.397
+    ],
+    "throwRatio": 0.397,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "throwModel": "ust"
+  },
+  {
+    "id": "panasonic-et-d3lew50-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEW50 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.746,
+      0.746
+    ],
+    "throwRatio": 0.746,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "shiftMode": "none",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le50-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE50 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.746,
+      0.746
+    ],
+    "throwRatio": 0.746,
+    "diagonalRange": [
+      70,
+      1000
+    ]
+  },
+  {
+    "id": "panasonic-et-d3lew300-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEW300 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.825,
+      1
+    ],
+    "throwRatio": 0.9125,
+    "diagonalRange": [
+      70,
+      1000
+    ]
+  },
+  {
+    "id": "panasonic-et-d3lew200-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEW200 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      0.693,
+      0.913
+    ],
+    "throwRatio": 0.803,
+    "diagonalRange": [
+      70,
+      1000
+    ]
+  },
+  {
+    "id": "panasonic-et-d3lew60-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEW60 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1,
+      1.18
+    ],
+    "throwRatio": 1.09,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.19,
+      0.19,
+      -0.56,
+      0.56
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le6-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE6 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1,
+      1.18
+    ],
+    "throwRatio": 1.09,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.19,
+      0.19,
+      -0.56,
+      0.56
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d3lew10-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LEW10 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1.35,
+      1.84
+    ],
+    "throwRatio": 1.595,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le10-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE10 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1.39,
+      1.99
+    ],
+    "throwRatio": 1.69,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le20-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE20 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      1.79,
+      2.59
+    ],
+    "throwRatio": 2.19,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d3let30-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LET30 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      2.57,
+      5
+    ],
+    "throwRatio": 3.785,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le30-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE30 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      2.58,
+      5
+    ],
+    "throwRatio": 3.79,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d3let40-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LET40 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      4.94,
+      7.94
+    ],
+    "throwRatio": 6.44,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le40-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE40 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      4.95,
+      7.91
+    ],
+    "throwRatio": 6.43,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d3let80-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3LET80 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      7.87,
+      14.8
+    ],
+    "throwRatio": 11.335,
+    "diagonalRange": [
+      70,
+      600
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-et-d75le8-rq22k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE8 · PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "throwRange": [
+      7.87,
+      14.8
+    ],
+    "throwRatio": 11.335,
+    "diagonalRange": [
+      70,
+      600
+    ],
+    "shiftRange": [
+      -0.29,
+      0.29,
+      -0.59,
+      0.59
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full"
+  },
+  {
+    "id": "panasonic-pt-rq22k",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-RQ22K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq22k/accessories/",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rq22k/spec/",
+    "size": [
+      0.6,
+      0.307,
+      0.745
+    ],
+    "dimensionBasis": "Feet at minimum, including protrusions",
+    "weight": 54,
+    "resolution": [
+      5120,
+      3200
+    ],
+    "matrixResolution": [
+      2560,
+      1600
+    ],
+    "lumens": 20000,
+    "lumensBasis": "ISO",
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "powerBasis": "maximum",
+    "power": 1650,
+    "lenses": [
+      "panasonic-et-d3les20-rq22k",
+      "panasonic-et-d75le95-rq22k",
+      "panasonic-et-d3leu100-rq22k",
+      "panasonic-et-d3lew50-rq22k",
+      "panasonic-et-d75le50-rq22k",
+      "panasonic-et-d3lew300-rq22k",
+      "panasonic-et-d3lew200-rq22k",
+      "panasonic-et-d3lew60-rq22k",
+      "panasonic-et-d75le6-rq22k",
+      "panasonic-et-d3lew10-rq22k",
+      "panasonic-et-d75le10-rq22k",
+      "panasonic-et-d75le20-rq22k",
+      "panasonic-et-d3let30-rq22k",
+      "panasonic-et-d75le30-rq22k",
+      "panasonic-et-d3let40-rq22k",
+      "panasonic-et-d75le40-rq22k",
+      "panasonic-et-d3let80-rq22k",
+      "panasonic-et-d75le8-rq22k"
+    ],
+    "throwRange": [
+      1.79,
+      2.59
+    ],
+    "throwRatio": 2.19,
+    "notes": "Quad Pixel Drive activé. Flux nominal sous 200–240 V, réduit de moitié environ sous 100–120 V.",
+    "notesEn": "Quad Pixel Drive on. Rated at 200–240 V, about half output at 100–120 V."
+  },
+  {
+    "id": "panasonic-pt-rz21k",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-RZ21K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz21k/spec/",
+    "checked": "2026-12-29",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz21k/accessories/",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz21k/spec/",
+    "size": [
+      0.598,
+      0.27,
+      0.725
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "weight": 49,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lumens": 20000,
+    "lumensBasis": "ISO",
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "powerBasis": "maximum",
+    "power": 1510,
+    "lenses": [
+      "panasonic-et-d3les20-096",
+      "panasonic-et-d75le6-096",
+      "panasonic-et-d3lew10-096",
+      "panasonic-et-d75le10-096",
+      "panasonic-et-d75le20-096",
+      "panasonic-et-d3let30-096",
+      "panasonic-et-d75le30-096",
+      "panasonic-et-d3let40-096",
+      "panasonic-et-d75le40-096"
+    ],
+    "throwRange": [
+      1.67,
+      2.41
+    ],
+    "throwRatio": 2.04,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "notes": "Sélection d’optiques WUXGA. Flux nominal sous 200–240 V, réduit de moitié environ sous 100–120 V.",
+    "notesEn": "Selected WUXGA lenses. Rated at 200–240 V, about half output at 100–120 V."
+  },
+  {
+    "id": "panasonic-pt-rz890l",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-RZ890L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "checked": "2026-12-29",
+    "lumens": 8500,
+    "lumensBasis": "ISO 21118",
+    "power": 770,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 22.2,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "size": [
+      0.498,
+      0.2,
+      0.538
+    ],
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 2.06,
+    "lenses": [
+      "panasonic-et-dle170",
+      "panasonic-et-dle020",
+      "panasonic-et-dle035",
+      "panasonic-et-dle055",
+      "panasonic-et-dle060",
+      "panasonic-et-dle085",
+      "panasonic-et-dle105",
+      "panasonic-et-dle150",
+      "panasonic-et-dle250",
+      "panasonic-et-dle350",
+      "panasonic-et-dle450"
+    ],
+    "lensProfiles": {
+      "panasonic-et-dle105": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.088,
+        "lensDiameter": 0.14
+      },
+      "panasonic-et-dle150": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.044,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle170": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.043,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle250": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.045,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle350": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.051,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle450": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.095,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle020": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.269,
+        "lensDiameter": 0.17
+      },
+      "panasonic-et-dle055": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.027,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle060": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.104,
+        "lensDiameter": 0.172
+      },
+      "panasonic-et-dle085": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=6",
+        "lensLength": 0.084,
+        "lensDiameter": 0.14
+      }
+    },
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "dimensionBasis": "overall with feet at shortest position, lens excluded",
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/197268#page=4",
+    "geometryProfile": {
+      "body": "installation",
+      "footHeight": 0.0205,
+      "lensCenter": [
+        0,
+        0.0155
+      ]
+    },
+    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement."
+  },
+  {
+    "id": "panasonic-pt-rz790l",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-RZ790L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "checked": "2026-12-29",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "power": 630,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 21.3,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "size": [
+      0.498,
+      0.2,
+      0.538
+    ],
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 2.06,
+    "lenses": [
+      "panasonic-et-dle170",
+      "panasonic-et-dle020",
+      "panasonic-et-dle035",
+      "panasonic-et-dle055",
+      "panasonic-et-dle060",
+      "panasonic-et-dle085",
+      "panasonic-et-dle105",
+      "panasonic-et-dle150",
+      "panasonic-et-dle250",
+      "panasonic-et-dle350",
+      "panasonic-et-dle450"
+    ],
+    "lensProfiles": {
+      "panasonic-et-dle105": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.088,
+        "lensDiameter": 0.14
+      },
+      "panasonic-et-dle150": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.044,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle170": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.043,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle250": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.045,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle350": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.051,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle450": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.095,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle020": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.269,
+        "lensDiameter": 0.17
+      },
+      "panasonic-et-dle055": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.027,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle060": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.104,
+        "lensDiameter": 0.172
+      },
+      "panasonic-et-dle085": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=6",
+        "lensLength": 0.084,
+        "lensDiameter": 0.14
+      }
+    },
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "dimensionBasis": "overall with feet at shortest position, lens excluded",
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/197267#page=4",
+    "geometryProfile": {
+      "body": "installation",
+      "footHeight": 0.0205,
+      "lensCenter": [
+        0,
+        0.0155
+      ]
+    },
+    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement."
+  },
+  {
+    "id": "panasonic-pt-rz690l",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-RZ690L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz990/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "power": 565,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "weight": 21.3,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "size": [
+      0.498,
+      0.2,
+      0.538
+    ],
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 2.06,
+    "lenses": [
+      "panasonic-et-dle170",
+      "panasonic-et-dle020",
+      "panasonic-et-dle035",
+      "panasonic-et-dle055",
+      "panasonic-et-dle060",
+      "panasonic-et-dle085",
+      "panasonic-et-dle105",
+      "panasonic-et-dle150",
+      "panasonic-et-dle250",
+      "panasonic-et-dle350",
+      "panasonic-et-dle450"
+    ],
+    "lensProfiles": {
+      "panasonic-et-dle105": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.088,
+        "lensDiameter": 0.14
+      },
+      "panasonic-et-dle150": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.044,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle170": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.043,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle250": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.045,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle350": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.051,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle450": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.095,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle020": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.269,
+        "lensDiameter": 0.17
+      },
+      "panasonic-et-dle055": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.027,
+        "lensDiameter": 0.095
+      },
+      "panasonic-et-dle060": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.104,
+        "lensDiameter": 0.172
+      },
+      "panasonic-et-dle085": {
+        "source": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=6",
+        "lensLength": 0.084,
+        "lensDiameter": 0.14
+      }
+    },
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "dimensionBasis": "overall with feet at shortest position, lens excluded",
+    "geometrySource": "https://bizpartner.panasonic.net/public/ppr/file_view/197266#page=4",
+    "geometryProfile": {
+      "body": "installation",
+      "footHeight": 0.0205,
+      "lensCenter": [
+        0,
+        0.0155
+      ]
+    },
+    "notes": "Châssis nu, pieds au plus court. Flux nominal en mode Normal. Décentrement depuis l’origine du porte-objectif, selon l’optique. Les maxima des deux axes ne se cumulent pas nécessairement."
+  },
+  {
+    "id": "panasonic-et-dle035",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE035",
+    "url": "https://docs.connect.panasonic.com/projector/products/dle035/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "throwModel": "ust",
+    "diagonalRange": [
+      100,
+      350
+    ],
+    "shiftMode": "none",
+    "size": [
+      0.132,
+      0.102,
+      0.311
+    ],
+    "weight": 1.3,
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/dle035/spec/",
+    "notes": "Focale et axe fixes. En WUXGA 16:10, la distance L1 se mesure du miroir à l’écran. Vérifier les distances au châssis et le décalage vertical dans le tableau constructeur."
+  },
+  {
+    "id": "panasonic-et-dle055",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE055",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/et-dle055_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.785,
+      0.785
+    ],
+    "throwRatio": 0.785,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      200
+    ],
+    "shiftMode": "none",
+    "size": [
+      0.095,
+      0.095,
+      0.15
+    ],
+    "weight": 0.8,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/et-dle055_spec_en.pdf#page=1",
+    "notes": "Focale fixe en WUXGA 16:10. Aucun décentrement."
+  },
+  {
+    "id": "panasonic-et-dle060",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE060",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle060_spec_en_1.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.6,
+      0.801
+    ],
+    "throwRatio": 0.7005,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.19,
+      -0.16,
+      0.4
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.172,
+      0.172,
+      0.225
+    ],
+    "weight": 1.3,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle060_spec_en_1.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle085",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE085",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle085_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.782,
+      0.977
+    ],
+    "throwRatio": 0.8795,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.28,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.14,
+      0.14,
+      0.206
+    ],
+    "weight": 1.3,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle085_spec_en.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle105",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE105",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle105_spec_en_1.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.978,
+      1.32
+    ],
+    "throwRatio": 1.149,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.28,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.14,
+      0.14,
+      0.21
+    ],
+    "weight": 1.2,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle105_spec_en_1.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle150",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE150",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle150_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.3,
+      1.89
+    ],
+    "throwRatio": 1.595,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.095,
+      0.095,
+      0.168
+    ],
+    "weight": 1.1,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle150_spec_en.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle250",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE250",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle250_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.27,
+      3.62
+    ],
+    "throwRatio": 2.945,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.095,
+      0.095,
+      0.168
+    ],
+    "weight": 1,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle250_spec_en.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle350",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE350",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle350_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.58,
+      5.45
+    ],
+    "throwRatio": 4.515,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.095,
+      0.095,
+      0.169
+    ],
+    "weight": 1.1,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle350_spec_en.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-et-dle450",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE450",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle450_spec_en.pdf#page=1",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz990/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.36,
+      8.58
+    ],
+    "throwRatio": 6.97,
+    "throwModel": "normal",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "shiftMode": "motorized",
+    "size": [
+      0.095,
+      0.095,
+      0.21
+    ],
+    "weight": 1.3,
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle450_spec_en.pdf#page=1",
+    "notes": "Rapport WUXGA 16:10 pour la série PT-RZ990. Les limites de décentrement sont données séparément pour chaque axe."
+  },
+  {
+    "id": "panasonic-pt-vmz82",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ82",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "checked": "2026-12-29",
+    "lumens": 8000,
+    "lumensBasis": "ISO 21118",
+    "power": 350,
+    "weight": 7.4,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/172455#page=12",
+    "inputSource": "https://pim-api.connect.panasonic.com/mediaStream/172455#page=1",
+    "inputModes": [
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 30
+      }
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz72",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ72",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "checked": "2026-12-29",
+    "lumens": 7300,
+    "lumensBasis": "ISO 21118",
+    "power": 295,
+    "weight": 7.0,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/172437#page=12",
+    "inputSource": "https://pim-api.connect.panasonic.com/mediaStream/172437#page=1",
+    "inputModes": [
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 30
+      }
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz62",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ62",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6500,
+    "lumensBasis": "ISO 21118",
+    "power": 270,
+    "weight": 6.9,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/172435#page=12",
+    "inputSource": "https://pim-api.connect.panasonic.com/mediaStream/172435#page=1",
+    "inputModes": [
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 30
+      }
+    ],
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz52",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ52",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "power": 250,
+    "weight": 6.4,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz82/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz71",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ71",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "power": 375,
+    "weight": 7.0,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz61",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ61",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6200,
+    "lumensBasis": "ISO 21118",
+    "power": 320,
+    "weight": 6.9,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz51",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ51",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "power": 255,
+    "weight": 6.5,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz51s",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ51S",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "power": 255,
+    "weight": 6.5,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz5es",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ5ES",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "power": 220,
+    "weight": 6.1,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.15,
+      0.15,
+      0,
+      0.38
+    ],
+    "throwRatio": 1.36,
+    "throwRange": [
+      1.36,
+      1.64
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://pim-api.connect.panasonic.com/mediaStream/175316#page=11",
+    "inputSource": "https://pim-api.connect.panasonic.com/mediaStream/175316#page=1",
+    "inputModes": [
+      {
+        "resolution": [
+          4096,
+          2160
+        ],
+        "maxHz": 30
+      }
+    ],
+    "geometrySource": "https://pim-api.connect.panasonic.com/mediaStream/175316#page=2",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmz41",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMZ41",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 4500,
+    "lumensBasis": "ISO 21118",
+    "power": 255,
+    "weight": 6.5,
+    "resolution": [
+      1920,
+      1200
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WUXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmw61",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMW61",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 6200,
+    "lumensBasis": "ISO 21118",
+    "power": 315,
+    "weight": 6.9,
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-vmw51",
+    "kind": "projector",
+    "brand": "Panasonic",
+    "model": "PT-VMW51",
+    "url": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "checked": "2026-12-29",
+    "lumens": 5200,
+    "lumensBasis": "ISO 21118",
+    "power": 250,
+    "weight": 6.5,
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.399,
+      0.133,
+      0.348
+    ],
+    "dimensionBasis": "W × H × D with feet at shortest position",
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "shiftRange": [
+      -0.2,
+      0.2,
+      0,
+      0.44
+    ],
+    "throwRatio": 1.09,
+    "throwRange": [
+      1.09,
+      1.77
+    ],
+    "throwModel": "normal",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "tags": [
+      "portable",
+      "16:10",
+      "WXGA",
+      "built-in zoom"
+    ],
+    "source": "https://ap.pnd.panasonic.com/sites/default/files/media/document/2026-03/vmz71_manual_en.pdf#page=39",
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/vmz71/spec/",
+    "notesEn": "Built-in manual optical zoom. Lens shift limits are stated for desktop placement. Power in Normal mode at 200–240 V.",
+    "notes": "Zoom optique manuel intégré. Décentrement en pose au sol. Puissance en mode Normal sous 200–240 V."
   },
   {
     "id": "roe-visual-rb1-2",

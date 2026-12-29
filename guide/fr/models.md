@@ -7,7 +7,7 @@ Placez le matériel à l’échelle dans un plan de salle, puis réservez l’es
 | Ressource | Contenu |
 | --- | --- |
 | **Gabarit d’encombrement 3D** | Volume rectangulaire construit à partir des cotes de la fiche. Il nécessite trois dimensions positives, une fiche datée et une référence. Consultez la base des dimensions pour savoir ce que le volume inclut. |
-| **Modèle 3D** | Maillage d’implantation plus détaillé pour certains projecteurs compacts Epson EB-L, avec le débord de l’optique. Le boîtier, les grilles, les pieds et les connecteurs sont indicatifs. |
+| **Modèle 3D** | Maillages d’implantation pour certains projecteurs, dalles LED et ponts droits. Les dimensions suivent les références citées. Grilles, dos des dalles et diagonales restent schématiques. |
 | **Fichier CAO constructeur** | Fichier externe ou page de téléchargement dans **Sources** lorsque disponible. Vérifiez la variante, les unités, la révision du plan et les conditions de réutilisation. Certains liens concernent une gamme entière. |
 
 Faites glisser la vue pour la tourner, ou donnez-lui le focus et utilisez les flèches. Appuyez sur `Home` ou choisissez **Vue initiale** pour la rétablir. Si la fiche ne propose ni volume complet ni modèle, consultez le plan constructeur.
@@ -31,3 +31,11 @@ Placez l’accessoire et le projecteur comme deux objets séparés. Le gabarit i
 Sur une structure droite, l’axe `X` suit la longueur. Le gabarit du [Prolyte VER-H30V-L025](./index.html#detail/prolyte-ver-h30v-l025) mesure 250 mm selon `X`, pour une section nominale de 290 × 290 mm. Placez les [embases](./index.html#detail/global-truss-f14base) séparément et vérifiez la géométrie assemblée à partir de la série, des liaisons et des plans du fournisseur. Pour les décisions de charge et d’accroche, utilisez les tableaux constructeur et l’étude de structure du projet.
 
 Les dimensions de dalle LED donnent la largeur et la hauteur du cabinet. Le gabarit y ajoute la profondeur. Pour une implantation d’essai, placez quatre [ROE Visual BP2V2](./index.html#detail/roe-visual-bp2v2) en largeur et deux en hauteur. À 500 × 500 mm et 176 × 176 px par dalle, l’ensemble nominal mesure **2 × 1 m** pour **704 × 352 px**, avec 90 mm de profondeur de cabinet. Ajoutez la fixation, l’accès arrière et le passage des câbles à l’encombrement. Vérifiez le montage avec les spécifications des dalles et du processeur.
+
+## Monter une optique et exporter l’ensemble {#fitted}
+
+Sur ordinateur, activez le filtre **Modèle 3D**. Sur l’[Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b), choisissez **ELPLU03S** dans **Objectif monté**. Le boîtier de 492 mm et la saillie de 60 mm donnent une profondeur de 552 mm. Comparez le gabarit du boîtier et le modèle équipé avant export. Ce choix modifie uniquement la vue et le GLB.
+
+Le sélecteur 3D propose les optiques compatibles dont la saillie et le diamètre sont documentés et dont la forme se prête au modèle. Les optiques à miroir nécessitent des plans spécifiques. La position est nominale, sans décentrement. Le repère de centre est mécanique. Vérifiez le point de départ du recul dans l’abaque.
+
+Essayez le [pont triangulaire](./index.html#detail/prolyte-h30d-l200) et la [dalle LED](./index.html#detail/roe-visual-bp2v2). Le pont reprend la section et le diamètre des tubes principaux. Les diagonales et le dos des dalles sont indicatifs. Consultez séparément les plans de montage et les tableaux de charge.

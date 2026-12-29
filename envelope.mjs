@@ -1,6 +1,8 @@
-import {compactModel,compactGLB,drawCompact} from './compact.mjs'
+import {compactGLB,drawCompact} from './compact.mjs'
+import {planningModel,fittedLenses} from './planning.mjs'
 const languageText = {
   fr: {
+    trussInfo: "Treillis indicatif. Vérifier les diagonales et raccords sur le plan fabricant.", ledInfo: "Dimensions de la dalle. Châssis arrière schématique.", lensChoice: "Objectif monté", lensRef: "Source de l’optique", onlyEnvelope: "Gabarit seul", tubeInfo: "Modèle indicatif. Dimensions hors raccords, sans validation de charge.",
     volume: 'Gabarit d’encombrement 3D',
     volumeInfo: 'Volume simplifié aux cotes du catalogue.',
     volumeHelp: 'Rotation par glissement ou avec les flèches.',
@@ -13,6 +15,7 @@ const languageText = {
     modelInfo: 'Objectif inclus. Formes et grilles indicatives.'
   },
   en: {
+    trussInfo: "Illustrative bracing. Check webbing and connectors on the manufacturer drawing.", ledInfo: "Cabinet dimensions. Rear frame is schematic.", lensChoice: "Fitted lens", lensRef: "Lens reference", onlyEnvelope: "Envelope only", tubeInfo: "Illustrative tube. Excludes connectors and load ratings.",
     volume: '3D clearance envelope',
     volumeInfo: 'Simplified volume from catalogue dimensions.',
     volumeHelp: 'Drag to rotate. Use the arrow keys to rotate and Home to return to the initial view.',
@@ -25,6 +28,7 @@ const languageText = {
     modelInfo: 'Lens included. Housing details and vents are approximate.'
   },
   es: {
+    trussInfo: "Celosía orientativa. Comprueba diagonales y uniones en el plano del fabricante.", ledInfo: "Dimensiones del panel. Bastidor posterior esquemático.", lensChoice: "Objetivo montado", lensRef: "Fuente del objetivo", onlyEnvelope: "Solo volumen", tubeInfo: "Tubo orientativo. Sin conectores ni cálculo de cargas.",
     volume: 'Volumen exterior 3D',
     volumeInfo: 'Volumen simplificado según las cotas del catálogo.',
     volumeHelp: 'Arrastra o usa las flechas para girar. Pulsa Inicio para volver a la vista inicial.',
@@ -37,6 +41,7 @@ const languageText = {
     modelInfo: 'Incluye la óptica. Las formas y rejillas son aproximadas.'
   },
   de: {
+    trussInfo: "Diagonalen schematisch. Streben und Verbinder anhand der Herstellerzeichnung prüfen.", ledInfo: "Modulabmessungen. Rückrahmen schematisch.", lensChoice: "Montiertes Objektiv", lensRef: "Objektivdaten", onlyEnvelope: "Nur Hüllkörper", tubeInfo: "Schematisches Rohr ohne Verbinder und Traglastangaben.",
     volume: '3D-Hüllkörper',
     volumeInfo: 'Vereinfachter Hüllkörper nach Katalogmaßen.',
     volumeHelp: 'Zum Drehen ziehen oder die Pfeiltasten verwenden. Pos1 setzt die Ansicht zurück.',
@@ -174,7 +179,7 @@ function drawLine(ctx, a, b) {
 function drawEnvelope(canvas, envelope, angles, labels, mesh) {
   const { width, height } = canvas.getBoundingClientRect()
   if (!(width > 0 && height > 0)) return
-  const density = Math.min(2, window.devicePixelRatio || 1)
+  const density = mesh?2:Math.min(2, window.devicePixelRatio || 1)
   canvas.width = Math.round(width * density)
   canvas.height = Math.round(height * density)
   const ctx = canvas.getContext('2d')
@@ -235,7 +240,7 @@ function drawEnvelope(canvas, envelope, angles, labels, mesh) {
   }
 }
 
-export function mountEnvelope(root, envelope, language) {
+export function mountEnvelope(root, envelope, language, item=envelope, lookup=new Map()) {
   const languageLabels = languageText[language] ?? languageText.fr
   const translate = (key) => languageLabels[key]
   const stylesheet = new URL('./volume.css', import.meta.url)
@@ -291,10 +296,10 @@ export function mountEnvelope(root, envelope, language) {
     panel.insertBefore(references, panel.querySelector('.volume-controls'))
   }
   const canvas = panel.querySelector('canvas')
-  const home = { yaw: .65, pitch: .47 }
+  const home = item.kind==='truss'?{yaw:.38,pitch:.42}:item.kind==='led'?{yaw:2.55,pitch:.28}:{yaw:.65,pitch:.47}
   let angles = { ...home }
   let pointer
-  const model=compactModel({...envelope,geometrySource:envelope.source})
+  let model=planningModel({...item,geometrySource:envelope.source})
   let detailed=!!model
   const draw = () => drawEnvelope(canvas, envelope, angles, labels, detailed?model:null)
   if(model){
@@ -303,14 +308,40 @@ export function mountEnvelope(root, envelope, language) {
     toggle.className='button small outline'
     toggle.type='button'
     panel.querySelector('.volume-controls').append(toggle)
+    const lensBox=document.createElement('label')
+    const select=document.createElement('select')
+    const link=document.createElement('a')
+    if(model.lensId){
+      lensBox.className='volume-lens'
+      lensBox.append(translate('lensChoice'),select)
+      for(const id of fittedLenses(item)){
+        select.add(new Option(lookup.get(id)?.model||id,id))
+      }
+      select.value=model.lensId
+      link.className='quiet-link'
+      link.textContent=translate('lensRef')+' ↗'
+      link.target='_blank'
+      link.rel='noopener noreferrer'
+      canvas.before(lensBox,link)
+      select.onchange=()=>{
+        model=planningModel(item,select.value)
+        update()
+      }
+    }
     const update=()=>{
       const mode=translate('model')
       title.textContent=detailed?mode:translate('volume')
       canvas.setAttribute('aria-label',title.textContent)
-      toggle.textContent=detailed?translate('body'):mode
-      note.textContent=translate(detailed?'modelInfo':'volumeInfo')
+      toggle.textContent=detailed?translate(model.kind==='projector'||model.kind==='compact'?'body':'onlyEnvelope'):mode
+      const info=model.kind==='truss'?(item.section==='tube'?'tubeInfo':'trussInfo'):model.kind==='led'?'ledInfo':'modelInfo'
+      note.textContent=translate(detailed?info:'volumeInfo')
+      if(model.lensId){
+        select.disabled=!detailed
+        link.hidden=!detailed
+        link.href=publicSource({url:model.lensSource})||envelope.source
+      }
       panel.querySelector('[data-download-volume]').textContent=translate(detailed?'modelDownload':'volumeDownload')
-      dims.querySelectorAll('dd')[2].textContent=(detailed?mm(model.dimensions[2]/1000):mm(envelope.size[2]))+' mm'
+      dims.querySelectorAll('dd').forEach((el,i)=>{el.textContent=mm(detailed?model.dimensions[i]/1000:envelope.size[i])+' mm'})
       draw()
     }
     toggle.onclick=()=>{detailed=!detailed;update()}
@@ -358,7 +389,7 @@ export function mountEnvelope(root, envelope, language) {
     const url = URL.createObjectURL(new Blob([detailed?compactGLB(model):envelopeGLB(envelope)], { type: 'model/gltf-binary' }))
     const link = document.createElement('a')
     link.href = url
-    link.download = envelope.id + (detailed?'-model.glb':'-envelope.glb')
+    link.download = envelope.id + (detailed&&model.lensId?'-'+model.lensId:'') + (detailed?'-model.glb':'-envelope.glb')
     document.body.append(link)
     link.click()
     link.remove()

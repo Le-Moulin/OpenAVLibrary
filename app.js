@@ -1,3 +1,4 @@
+import {hasPlanningModel} from './planning.mjs'
 import {ledWall} from './led-wall.mjs'
 import {snapshot} from './archives.mjs'
 let archiveIndex={}
@@ -211,6 +212,7 @@ function renderResults() {
   const q = norm(state.query.trim()).replace(/(\d)\s*[x×]\s*(?=\d)/g,'$1x').split(/\s+/).filter(Boolean)
   $('#inventory-title').textContent=state.family==='all'?l('total'):labelFor(state.family)
   const filtered = rows.filter((item) => {
+    if($('#has-model').checked && !hasPlanningModel(item))return false
     if($('#has-cad').checked && !item.cadUrl)return false
     if($('#has-size').checked && !item.size)return false
     if (state.family !== 'all' && item.kind !== state.family) return false
@@ -346,7 +348,7 @@ function renderDetail() {
       ['shiftSource', item.shiftSource], ['chartSource', chart?.source], ['cadSource', item.cadUrl],['matchingSource',item.compatibilitySource]]) +
     '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + (envelope ? '<div data-envelope></div>' : '') + frameInfo + compatibility +
     '</div></div></div>'
-  if (envelope) releaseEnvelope = mountEnvelope(target.querySelector('[data-envelope]'), envelope, lang)
+  if (envelope) releaseEnvelope = mountEnvelope(target.querySelector('[data-envelope]'), envelope, lang, item, byId)
 }
 
 const sorted = (items) => [...items].sort((a,b) => collators[lang].compare(nameOf(a), nameOf(b)))
@@ -737,7 +739,7 @@ $('#families').addEventListener('click',e=>{
   if(button) {chooseFamily(button.dataset.family);$('#families [aria-pressed=true]').focus({preventScroll:true})}
 })
 $('#mobile-family').onchange=e=>chooseFamily(e.target.value)
-for(const key of ['has-size','has-cad'])$('#'+key).onchange=renderResults
+for(const key of ['has-size','has-cad','has-model'])$('#'+key).onchange=renderResults
 document.addEventListener('keydown',e=>{
   if(route.page==='catalog'&&e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.matches('input,textarea,select')){
     e.preventDefault();$('#query').focus()

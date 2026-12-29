@@ -7,7 +7,7 @@ Platzieren Sie die Geräte maßstabsgetreu im Raumplan und berücksichtigen Sie 
 | Ressource | Inhalt |
 | --- | --- |
 | **3D-Hüllkörper** | Quader aus den vollständigen Abmessungen des Eintrags. Dafür sind drei positive Maße, ein Prüfdatum und eine Referenz erforderlich. Aus dem Maßbezug im Eintrag geht hervor, was der Hüllkörper umfasst. |
-| **3D-Modell** | Detaillierteres Planungsmodell für ausgewählte kompakte Epson EB-L-Projektoren, einschließlich des Objektivüberstands. Gehäuse, Lüftungsschlitze, Füße und Anschlüsse sind angenähert. |
+| **3D-Modell** | Planungsmodelle für ausgewählte Projektoren, LED-Module und gerade Traversen. Maße nach den angegebenen Quellen. Lüftung, Rückrahmen und Diagonalen sind schematisch. |
 | **CAD-Datei des Herstellers** | Externe Datei oder Downloadseite unter **Quellen**, sofern vorhanden. Prüfen Sie die genaue Variante, die Maßeinheit, den Zeichnungsstand und die Bedingungen für die Weiterverwendung. Manche Links beziehen sich auf eine ganze Baureihe. |
 
 Ziehen Sie die Vorschau zum Drehen oder aktivieren Sie sie und verwenden Sie die Pfeiltasten. Mit `Home` (Pos1) oder **Ansicht zurücksetzen** kehren Sie zur Ausgangsansicht zurück. Falls im Eintrag weder ein vollständiger Hüllkörper noch ein Modell verfügbar ist, prüfen Sie die Herstellerzeichnung.
@@ -31,3 +31,11 @@ Platzieren Sie Zubehör und Projektor als separate Objekte. Der Hüllkörper zei
 Bei geraden Traversensegmenten verläuft die lokale `X`-Achse in Längsrichtung. Der Hüllkörper des [Prolyte VER-H30V-L025](./index.html#detail/prolyte-ver-h30v-l025) ist entlang `X` 250 mm lang und hat einen Nennquerschnitt von 290 × 290 mm. Platzieren Sie [Bodenplatten](./index.html#detail/global-truss-f14base) separat. Prüfen Sie die Geometrie des Aufbaus mit der richtigen Baureihe, den Verbindern und den Lieferantenzeichnungen. Nutzen Sie für Tragfähigkeit und Montage die Lasttabellen des Herstellers und die Riggingplanung des Projekts.
 
 Die LED-Panelmaße geben Breite und Höhe des Moduls an. Der Hüllkörper ergänzt seine Tiefe. Platzieren Sie probeweise vier [ROE Visual BP2V2](./index.html#detail/roe-visual-bp2v2) nebeneinander und zwei übereinander. Bei 500 × 500 mm und 176 × 176 px je Modul ergeben sich **2 × 1 m** und **704 × 352 px** bei 90 mm Modultiefe. Prüfen Sie den gesamten Platzbedarf einschließlich Montage, Wartungszugang auf der Rückseite und Kabeln. Ziehen Sie für die Ausführung die Spezifikationen von Modulen und Prozessor heran.
+
+## Objektiv wählen und Baugruppe exportieren {#fitted}
+
+Verwenden Sie am Desktop den Filter **3D-Modell**. Wählen Sie beim [Epson EB-PU2213B](./index.html#detail/epson-eb-pu2213b) unter **Montiertes Objektiv** das **ELPLU03S**. Die Gehäusetiefe von 492 mm und der Überstand von 60 mm ergeben 552 mm. Vergleichen Sie vor dem Export Hüllkörper und Modell. Die Auswahl betrifft nur Vorschau und GLB.
+
+Die 3D-Auswahl umfasst passende Objektive mit dokumentiertem Überstand und Durchmesser. Spiegeloptiken benötigen eigene Zeichnungen. Die Nennlage ist ohne Lens Shift dargestellt. Die Mittelmarkierung ist mechanisch. Prüfen Sie den Bezugspunkt für den Projektionsabstand im Datenblatt.
+
+Beispiele sind die [Dreipunkttraverse](./index.html#detail/prolyte-h30d-l200) und das [LED-Modul](./index.html#detail/roe-visual-bp2v2). Querschnitt und Gurtrohrdurchmesser folgen dem Datenblatt. Diagonalen und Modulrückseiten sind schematisch. Montagepläne und Lasttabellen gesondert prüfen.
