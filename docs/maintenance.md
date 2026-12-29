@@ -45,6 +45,8 @@ Only distribute files covered by the [project notices](../NOTICE) or separately 
 
 ## Refresh price indices
 
+Use the [optional private research CLI](research.md) to discover candidate offers with your own API key. It is independent of the public website and the scheduled link checker.
+
 Keep dealer URLs, amounts, quotes and source verification evidence in private storage. Use authorized feeds or individual current offers. Record the manufacturer SKU, variant, country, currency, tax treatment, availability and observation date. Exclude ambiguous listings, services, shipping and bundles. Reject a previously seen price with a new date unless the listing was checked again.
 
 [Review observations](../server/README.md) before publication. Group domains by independent commercial organization. Recalculate listings weekly and check the oldest included date. Use monthly review for quotes and paid purchases. Expiry applies even when the job does not run. The eligibility rules are in [market.py](../server/market.py).
