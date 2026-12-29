@@ -24,7 +24,7 @@ Clonez ou extrayez le dépôt et utilisez Node.js 22 ou une version ultérieure.
   "mcpServers": {
     "open-av-library": {
       "command": "node",
-      "args": ["/chemin/absolu/vers/OpenAVLibrary/mcp/stdio.mjs"]
+      "args": ["/absolute/path/to/OpenAVLibrary/mcp/stdio.mjs"]
     }
   }
 }
