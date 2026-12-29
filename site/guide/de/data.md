@@ -2,6 +2,25 @@
 
 Die veröffentlichten UTF-8-JSON-Dateien eignen sich für Offline-Kataloge, Sammelimporte und reproduzierbare Berechnungen. Die technischen Daten stehen unter CC0-1.0. Behalten Sie stabile Kennungen bei und speichern Sie Ihre Projektdaten getrennt. [Versionsmanifest](./data/manifest.json) · [Markierte Releases](https://github.com/Le-Moulin/OpenAVLibrary/releases)
 
+## Integration auswählen {#integrate}
+
+Für einzelne Abfragen nutzen Sie die [öffentliche API](#api/first-request) ohne Schlüssel. Für ein Plugin liefern Sie eine feste Version der benötigten [JSON-Dateien](#data/files) mit. Für lokale Berechnungen gibt es [JavaScript-Module](#data/verify), für Assistenten [MCP](#mcp).
+
+Freie und proprietäre Software kann die technischen Daten unter CC0 nutzen. Bei Weitergabe von Apache-2.0-Code sind Lizenz und relevante Hinweise beizulegen und geänderte Dateien zu kennzeichnen. Externe Medien und Preisdaten sind ausgenommen. Für die öffentliche API gibt es keine Verfügbarkeitsgarantie. [NOTICE](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/NOTICE) · [Apache-2.0](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/LICENSE)
+
+## Offline-Import testen {#offline}
+
+Speichern Sie [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/515236635708f9d817229c84343dd6a610eb3d53/examples/import_catalog.py) im aktuellen Arbeitsverzeichnis. Dieses Beispiel benötigt Python ab 3.11 ohne Zusatzpakete. Es prüft das Archiv und liest nur Manifest und Hauptkatalog. Erwartet werden Version 0.7.0 und 789 Einträge.
+
+~~~sh
+curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip -o data.zip
+python3 import_catalog.py data.zip 9d2049d349ab84fd27b6e4f36f3c99297eae86dcef3e8920410f17a2ee001f65
+~~~
+
+## Ein bestehendes Projekt aktualisieren {#upgrade}
+
+Speichern Sie die unveränderte ID und Version im Projekt. Halten Sie lokale Messungen getrennt. Prüfen Sie entfernte IDs und Änderungen vor dem Wechsel. Ignorieren Sie unbekannte optionale Felder und lehnen Sie unbekannte Formate ab. Bewahren Sie das vorige ZIP auf. Ergänzen Sie den Python-Befehl um --previous ALT.zip SHA256 für einen Vergleich des Hauptkatalogs. Prüfen Sie Erweiterungen separat.
+
 ## Dateien eines Datenstands {#files}
 
 | Datei | Inhalt |

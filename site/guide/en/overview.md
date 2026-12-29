@@ -13,6 +13,8 @@ First visit? [Try a projection on an 8 m screen](#start/try) by moving the proje
 
 ## Reuse the data {#integrate}
 
+Building a product? See [integration options and commercial use](#data/integrate).
+
 [Download the catalogue](#data/files) to work offline, [query the API](#api) from an application, [connect an assistant via MCP](#mcp) or [host your own instance](#hosting).
 
 ## Contribute to the project {#community}

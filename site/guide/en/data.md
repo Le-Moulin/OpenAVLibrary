@@ -2,6 +2,25 @@
 
 Use the published UTF-8 JSON files for an offline catalogue, bulk import or repeatable calculations. Technical data are available under CC0-1.0. Preserve stable IDs and keep your own project data separate. [Release manifest](./data/manifest.json) · [Tagged releases](https://github.com/Le-Moulin/OpenAVLibrary/releases)
 
+## Choose an integration {#integrate}
+
+For occasional searches, try the [public API](#api/first-request) without a key. For a plugin, ship a versioned JSON snapshot. Include only the [files](#data/files) your application needs. To calculate locally, use the [JavaScript modules](#data/verify). For assistants, choose [MCP](#mcp).
+
+Open-source and proprietary products can use the technical data under CC0. Redistributing Apache-2.0 code requires the licence, relevant notices and identification of modified files. Third-party media and market feeds remain separate. The public API has no uptime guarantee. [NOTICE](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/NOTICE) · [Apache-2.0](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/LICENSE)
+
+## Try an offline import {#offline}
+
+Save [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/515236635708f9d817229c84343dd6a610eb3d53/examples/import_catalog.py) beside your terminal’s working files. The example uses Python 3.11+ with no dependencies. It checks the archive and reads only the manifest and hardware. Expect version 0.7.0 and 789 records.
+
+~~~sh
+curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip -o data.zip
+python3 import_catalog.py data.zip 9d2049d349ab84fd27b6e4f36f3c99297eae86dcef3e8920410f17a2ee001f65
+~~~
+
+## Upgrade an existing project {#upgrade}
+
+Store the opaque ID and version with the design. Keep local measurements separate. Review missing IDs and changed values before switching. Ignore unfamiliar optional fields and stop on unknown formats. Keep the previous ZIP for rollback. Run the example with --previous OLD.zip SHA256 to compare hardware only. Check optional extensions separately.
+
 ## Snapshot files {#files}
 
 | File | Contents |

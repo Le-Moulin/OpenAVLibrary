@@ -1,16 +1,25 @@
 # Open AV Library
 
-[Handbook](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=en) · [French](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=fr) · [Spanish](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=es) · [German](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=de) · [HTTP API](https://le-moulin.github.io/OpenAVLibrary/docs.html#api) · [MCP, remote and offline](https://le-moulin.github.io/OpenAVLibrary/docs.html#mcp) · [Projector frames and enclosures](docs/accessories.md) · [Moderation](edge/review.md)
+**Build AV tools without maintaining your own equipment catalogue.** Open AV Library (OAVL) provides sourced technical data for projectors, lenses, LED cabinets and stage hardware. Use a single record, ship an offline catalogue or run the calculation tools yourself.
 
-[Catalog in English](https://le-moulin.github.io/OpenAVLibrary/?lang=en) · [French](https://le-moulin.github.io/OpenAVLibrary/?lang=fr) · [Spanish](https://le-moulin.github.io/OpenAVLibrary/?lang=es) · [German](https://le-moulin.github.io/OpenAVLibrary/?lang=de) · [Fields and units](https://le-moulin.github.io/OpenAVLibrary/docs.html#data/fields) · [Contribution guide](CONTRIBUTING.md) · [Contribution and price service](server/README.md)
+[Browse equipment](https://le-moulin.github.io/OpenAVLibrary/) · [Integration guide](https://le-moulin.github.io/OpenAVLibrary/docs.html#data/integrate) · [Releases](https://github.com/Le-Moulin/OpenAVLibrary/releases) · [Report a correction](CONTRIBUTING.md)
 
-An open equipment catalog for projection and live events. Look up projectors, lenses, LED panels, truss, bases, frames and enclosures. Compare documented matches and explore projection geometry. The technical catalog and calculator run from a local checkout without an account or a vendor API.
+## Choose an integration
 
-The site remembers the language and market you select in your browser. A language or market specified in the URL takes precedence. The site uses browser language and region settings as defaults and does not use IP lookup or geolocation to choose either setting. A language alone does not determine the market.
+| You need | Start here | Runtime dependency |
+| --- | --- | --- |
+| One lookup in a web app | [Try a real API response](https://oavl.moulin-club.workers.dev/v1/equipment/epson-eb-pu2213b) · [OpenAPI](site/openapi.json) | HTTPS, no key, [usage limits](https://le-moulin.github.io/OpenAVLibrary/docs.html#api) |
+| Equipment search in a desktop app or plugin | [Download a data release](https://github.com/Le-Moulin/OpenAVLibrary/releases) and read `hardware.json` · [Python example](examples/import_catalog.py) | Any JSON reader, offline |
+| Lens selection or projection planning | [JavaScript example](#download-the-data) · [Fields and units](https://le-moulin.github.io/OpenAVLibrary/docs.html#data/fields) | Local ES modules, no registry or service |
+| An assistant or a shared internal service | [Local or hosted MCP](https://le-moulin.github.io/OpenAVLibrary/docs.html#mcp) · [Self-hosting](https://le-moulin.github.io/OpenAVLibrary/docs.html#hosting) | Choose your own infrastructure or the public endpoint |
 
-Browse [related open-source projects and technical references](docs/resources.md) for multi-projector blending, LED layouts, fixture definitions, scene exchange and 3D validation.
+## Can I ship this in my product?
 
-[Export a projector and lens library for Blend Calc](docs/blend-calc.md) · [Equipment sheets](https://le-moulin.github.io/OpenAVLibrary/docs.html#catalog/sheet) · [Compare hosting options](docs/hosting.md) · [Source checks and price updates](docs/maintenance.md)
+Yes, including in commercial and closed-source software. The [technical data](licenses/CC0-1.0.txt) are CC0. Credit is welcome. If you redistribute our [Apache-2.0 code](LICENSE), include the licence, preserve applicable notices from [NOTICE](NOTICE) and mark modified files. Third-party photos, manuals, trademarks, CAD files and market feeds are outside this grant.
+
+Le Moulin Computer Club maintains the catalogue. Our aim is to let tools share verifiable equipment facts while each project keeps control of its own measurements, prices and customer files. Contributions are optional. [Inspect a source conflict](docs/upstream.md) or [review the validation workflow](https://github.com/Le-Moulin/OpenAVLibrary/actions/workflows/validate.yml).
+
+**For production**, pin a release and store the equipment ID and version with each design. Review changes before upgrading. The public service has no guaranteed uptime. The project is still pre-1.0. Check the [upgrade procedure](https://le-moulin.github.io/OpenAVLibrary/docs.html#data/upgrade) before adopting a new snapshot.
 
 ## Download the data
 
@@ -57,7 +66,7 @@ python3 -m unittest discover -s server
 node --test tools/*.test.mjs edge/*.test.mjs
 ```
 
-Technical data use [CC0-1.0](licenses/CC0-1.0.txt) and code uses [Apache-2.0](LICENSE). Product names, cited documents and third-party resources remain with their respective owners. See [NOTICE](NOTICE). Maintained by Le Moulin Computer Club.
+[Handbook](https://le-moulin.github.io/OpenAVLibrary/docs.html) · [Blend Calc export](docs/blend-calc.md) · [Related projects](docs/resources.md) · [Hosting options](docs/hosting.md) · [Maintenance](docs/maintenance.md) · [Moderation](edge/review.md) · [Frames and enclosures](docs/accessories.md)
 
 ## Equipment planning
 

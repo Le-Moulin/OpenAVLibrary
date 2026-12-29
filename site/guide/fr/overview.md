@@ -13,6 +13,8 @@ Première visite ? [Essayez une projection sur un écran de 8 m](#start/try) en 
 
 ## Réutiliser les données {#integrate}
 
+Vous développez un logiciel ? Consultez les [options d’intégration et les usages commerciaux](#data/integrate).
+
 [Télécharger le catalogue](#data/files) pour travailler hors ligne, [interroger l’API](#api) depuis un logiciel, [connecter un assistant via MCP](#mcp) ou [héberger sa propre instance](#hosting).
 
 ## Participer au projet {#community}
