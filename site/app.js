@@ -381,6 +381,7 @@ function normalizeCalculator() {
 }
 
 const calcIcons = {
+  record: '<path stroke-linejoin="round" d="M4 2h8l4 4v12H4zM12 2v5h4M7 10h6m-6 4h6"/>',
   link: '<path d="M9 10.5l4-4a2.5 2.5 0 0 1 3.5 3.5l-3.1 3.1M11 9.5l-4 4a2.5 2.5 0 0 1-3.5-3.5l3.1-3.1"/>',
   landscape: '<rect x="3" y="5" width="14" height="10" rx="1"/>',
   portrait: '<rect x="5" y="3" width="10" height="14" rx="1"/>'
@@ -406,9 +407,17 @@ function calcField(key, label, units, min, max, step) {
 function renderCalculator() {
   const page = $('#calculator-page')
   const choices = normalizeCalculator()
-  const selects = (key, label, items, fallback) => '<label class="calc-select">' + l(label) +
-    '<select name="' + key + '"' + (!items.length ? ' disabled' : '') + '>' +
-    (items.length ? items.map((item) => selectedOption(item.id, nameOf(item), calc[key])).join('') : selectedOption('', fallback, '')) + '</select></label>'
+  const selects = (key, label, items, fallback) => {
+    const current = byId.get(calc[key])
+    const caption = current ? clean(l('viewRecord') + ' · ' + nameOf(current) + ' (' + l('newTab') + ')') : ''
+    const record = current ? '<a class="calc-record" target="_blank" rel="noopener noreferrer" href="' +
+      clean(withLanguage(href('detail', current.id), lang, location.href)) + '" title="' + caption + '" aria-label="' + caption + '">' +
+      calcIcon('record') + l('viewRecord') + '<span aria-hidden="true">↗</span></a>' : ''
+    return '<div class="calc-device"><label class="calc-select">' + l(label) +
+      '<select name="' + key + '"' + (!items.length ? ' disabled' : '') + '>' +
+      (items.length ? items.map((item) => selectedOption(item.id, nameOf(item), calc[key])).join('') : selectedOption('', fallback, '')) +
+      '</select></label>' + record + '</div>'
+  }
   const modes=outputs(byId.get(calc.body))
   if(!modes.some(r=>r.join('x')===calc.mode))calc.mode=modes[0]?.join('x')||''
   const picker=modes.length>1?'<label class="calc-select">'+l('pixelMode')+'<select name="mode">'+modes.map(r=>selectedOption(r.join('x'),dimensions(r),calc.mode)).join('')+'</select></label>':''
@@ -548,7 +557,7 @@ function renderCalculatorOutput(refreshZoom = false) {
     (result.fixedZoom || !result.chart && !result.ratio ? '' : ' ' + l('calcZoomModel')) + ' ' + l('luxHelp') +
     (result.shift.interpolated ? ' ' + l('coupledShift') : '') + '</p>' + sourceList([
     ['chartSource', result.chart?.source], [lens ? 'pairSource' : 'specSource', result.specification], ['shiftSource', result.shiftSource]
-  ]) + '<div class="actions">' + [body,lens].filter(Boolean).map((part) => internal('detail', part.id, nameOf(part) + ' ↗', 'button small outline')).join('') + '</div>'
+  ])
   paintCalc($('#calc-diagram'), options, status, result)
   paintShift($('#calc-shift-diagram'), options, result)
 }

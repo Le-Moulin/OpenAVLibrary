@@ -1,6 +1,8 @@
 import {localString} from './locale.mjs'
 
 export const labels = {
+  viewRecord:['Voir la fiche','View record','Ver ficha','Zum Produkt'],
+  newTab:['nouvel onglet','new tab','pestaña nueva','neuer Tab'],
   source3D:['Fichier 3D externe','External 3D file','Archivo 3D externo','Externe 3D-Datei'],
   sourceInfo:['Fichiers externes. Vérifiez la variante et les conditions du fournisseur.','External files. Check the variant and provider terms.','Archivos externos. Comprueba la variante y las condiciones del proveedor.','Externe Dateien. Variante und Nutzungsbedingungen prüfen.'],
   assembly:['Ensemble monté','Assembly','Conjunto montado','Baugruppe'],
