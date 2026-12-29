@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
-import {localPreferences,localString,mountLanguage,withLanguage} from './locale.mjs'
+import {navigation} from './navigation.mjs'
+import {localPreferences,localString,mountLanguage} from './locale.mjs'
 import {t as shared} from './i18n.js'
 import {connections,checkRoute,layout,checkLayout} from './patch.mjs'
 const $=id=>document.getElementById(id)
@@ -20,8 +21,8 @@ for(const d of catalog)$('device').add(new Option(name(d)+(d.partNumber?' · '+d
 if(extra)$('device').value=id
 function translate(){
   document.documentElement.lang=lang
-  for(const a of document.querySelectorAll('header a'))a.href=withLanguage(a.href,lang,location.href)
-  const labels={catalog:shared('catalog',lang),rackLink:shared('systems',lang),photo:shared('studio',lang),
+  navigation(lang)
+  const labels={
     open:t('Ouvrir','Open','Abrir','Öffnen'),title:shared('systems',lang),add:t('Ajouter','Add','Añadir','Hinzufügen'),
     lead:t('Exemple modifiable · Ordre logique, prises sans position mesurée. Enregistrez en JSON avant de quitter.',
       'Editable example · Logical order, sockets without measured positions. Save JSON before leaving.',

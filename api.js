@@ -1,3 +1,4 @@
+import {navigation} from './navigation.mjs'
 import {localPreferences,localString,mountLanguage,withLanguage} from './locale.mjs'
 import {t} from './i18n.js'
 
@@ -18,9 +19,9 @@ const labels={
 
 function render(lang){
   document.documentElement.lang=lang
-  document.getElementById('navigation').setAttribute('aria-label',t('navigation',lang))
+  navigation(lang)
   for(const e of document.querySelectorAll('[data-i]'))e.textContent=localString(labels[e.dataset.i],lang)??t(e.dataset.i,lang)
-  for(const a of document.querySelectorAll('.top a, [data-localized-link]'))a.href=withLanguage(a.href,lang)
+  for(const a of document.querySelectorAll('[data-localized-link]'))a.href=withLanguage(a.href,lang)
   mountLanguage(document.getElementById('language'),lang,(next,url)=>{
     history.replaceState(null,'',url)
     render(next)
