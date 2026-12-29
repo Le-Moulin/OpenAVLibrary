@@ -1,0 +1,941 @@
+[
+  {
+    "id": "barco-clm-hd8",
+    "brand": "Barco",
+    "model": "CLM HD8",
+    "url": "https://assets.barco.com/m/5a2ef9e103918fad/original/CLM-HD8-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 7500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Lamp",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.692,
+      0.293,
+      0.442
+    ],
+    "weight": 30,
+    "power": 1600,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-clm-hd8-ratio-1",
+      "barco-clm-hd8-ratio-2",
+      "barco-clm-hd8-ratio-3",
+      "barco-clm-hd8-ratio-4"
+    ],
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "inputVoltage": "url",
+      "lifecycle": "https://www.barco.com/en/support/clm-hd8"
+    },
+    "geometrySource": "https://assets.barco.com/m/5a2ef9e103918fad/original/CLM-HD8-en-Spec-sheet.pdf",
+    "notesEn": "Select the installed lens from the documented subset. CLD zoom ratios from the model sheet. No lens order codes are implied."
+  },
+  {
+    "id": "barco-f90-4k13",
+    "brand": "Barco",
+    "model": "F90-4K13",
+    "url": "https://assets.barco.com/m/f6c435ab5ccf2fb/original/F90-4K13-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 10500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.575,
+      0.295,
+      0.73
+    ],
+    "weight": 44.5,
+    "power": 2180,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-fldplus-4k-r9801230",
+      "barco-fldplus-4k-r9801226",
+      "barco-fldplus-4k-r9801295"
+    ],
+    "throwRange": [
+      1.2,
+      1.7
+    ],
+    "throwRatio": 1.2,
+    "inputVoltage": [
+      110,
+      240
+    ],
+    "matrixResolution": [
+      2560,
+      1600
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "matrixResolution": "url",
+      "lifecycle": "https://www.barco.com/en/support/f90-4k13"
+    },
+    "geometrySource": "https://assets.barco.com/m/f6c435ab5ccf2fb/original/F90-4K13-en-Spec-sheet.pdf",
+    "source": "https://www.barco.com/en/support/spare-parts/R9801230",
+    "notesEn": "Select the installed lens from the documented subset. The F70 profiles share the same F90 ratios on the lens data sheets. Published output was measured on axis at wide angle with R9801216."
+  },
+  {
+    "id": "barco-f90-w13",
+    "brand": "Barco",
+    "model": "F90-W13",
+    "url": "https://assets.barco.com/m/22a444c20b81d7c9/original/F90-W13-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 12000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.575,
+      0.295,
+      0.73
+    ],
+    "weight": 44.5,
+    "power": 2180,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-fldplus-w-r9801230",
+      "barco-fldplus-w-r9801226",
+      "barco-fldplus-w-r9801295"
+    ],
+    "throwRange": [
+      1.12,
+      1.58
+    ],
+    "throwRatio": 1.12,
+    "inputVoltage": [
+      110,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "lifecycle": "https://www.barco.com/en/support/f90-w13"
+    },
+    "geometrySource": "https://assets.barco.com/m/22a444c20b81d7c9/original/F90-W13-en-Spec-sheet.pdf",
+    "source": "https://www.barco.com/en/support/spare-parts/R9801230",
+    "notesEn": "Select the installed lens from the documented subset. The F70 profiles share the same F90 ratios on the lens data sheets. Published output was measured on axis at wide angle with R9801214."
+  },
+  {
+    "id": "barco-g60-w7",
+    "brand": "Barco",
+    "model": "G60-W7",
+    "url": "https://assets.barco.com/m/52ef5d491942b3f9/original/G60-W7-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 6300,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.484,
+      0.195,
+      0.529
+    ],
+    "weight": 16.9,
+    "power": 600,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-g-r9832755",
+      "barco-g-r9832781",
+      "barco-g-r9832756",
+      "barco-g-r9832778"
+    ],
+    "throwRange": [
+      0.95,
+      1.22
+    ],
+    "throwRatio": 0.95,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "Excluding feet",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "lifecycle": "https://www.barco.com/en/support/g60-w7"
+    },
+    "geometrySource": "https://assets.barco.com/m/52ef5d491942b3f9/original/G60-W7-en-Spec-sheet.pdf",
+    "source": "https://www.barco.com/en/support/spare-parts/r9832755",
+    "notesEn": "Select the installed lens from the documented subset. Mass excludes the lens."
+  },
+  {
+    "id": "barco-g60-w8",
+    "brand": "Barco",
+    "model": "G60-W8",
+    "url": "https://assets.barco.com/m/1844d09350b6803d/original/G60-W8-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7300,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.484,
+      0.195,
+      0.529
+    ],
+    "weight": 17.4,
+    "power": 730,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-g-r9832755",
+      "barco-g-r9832781",
+      "barco-g-r9832756",
+      "barco-g-r9832778"
+    ],
+    "throwRange": [
+      0.95,
+      1.22
+    ],
+    "throwRatio": 0.95,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "Excluding feet",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "lifecycle": "https://www.barco.com/en/support/g60-w8"
+    },
+    "geometrySource": "https://assets.barco.com/m/1844d09350b6803d/original/G60-W8-en-Spec-sheet.pdf",
+    "source": "https://www.barco.com/en/support/spare-parts/r9832755",
+    "notesEn": "Select the installed lens from the documented subset. Mass excludes the lens."
+  },
+  {
+    "id": "barco-g60-w10",
+    "brand": "Barco",
+    "model": "G60-W10",
+    "url": "https://assets.barco.com/m/688b6f176daaf70c/original/G60-W10-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 9000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.484,
+      0.195,
+      0.529
+    ],
+    "weight": 22.7,
+    "power": 1080,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-g-r9832755",
+      "barco-g-r9832781",
+      "barco-g-r9832756",
+      "barco-g-r9832778"
+    ],
+    "throwRange": [
+      0.95,
+      1.22
+    ],
+    "throwRatio": 0.95,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "Excluding feet",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "lifecycle": "https://www.barco.com/en/support/g60-w10"
+    },
+    "geometrySource": "https://assets.barco.com/m/688b6f176daaf70c/original/G60-W10-en-Spec-sheet.pdf",
+    "source": "https://www.barco.com/en/support/spare-parts/r9832755",
+    "notesEn": "Select the installed lens from the documented subset. Mass excludes the lens."
+  },
+  {
+    "id": "barco-hdf-w22",
+    "brand": "Barco",
+    "model": "HDF-W22",
+    "url": "https://assets.barco.com/m/58be6625f9c25166/original/HDF-W22-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 20000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Xenon lamp",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.707,
+      0.548,
+      1.025
+    ],
+    "weight": 99,
+    "power": 4000,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-hdf-w22-ratio-1",
+      "barco-hdf-w22-ratio-2",
+      "barco-hdf-w22-ratio-3",
+      "barco-hdf-w22-ratio-4",
+      "barco-hdf-w22-ratio-5",
+      "barco-hdf-w22-ratio-6",
+      "barco-hdf-w22-ratio-7",
+      "barco-hdf-w22-ratio-8",
+      "barco-hdf-w22-ratio-9"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "inputVoltage": [
+      200,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "inputVoltage": "url",
+      "lifecycle": "https://www.barco.com/en/support/hdf-w22"
+    },
+    "geometrySource": "https://assets.barco.com/m/58be6625f9c25166/original/HDF-W22-en-Spec-sheet.pdf",
+    "notesEn": "Select the installed lens from the documented subset. Model-specific TLD+ ranges only. The manufacturer does not identify order codes in this table."
+  },
+  {
+    "id": "barco-hdf-w26",
+    "brand": "Barco",
+    "model": "HDF-W26",
+    "url": "https://assets.barco.com/m/273c7956d48d2426/original/HDF-W26-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 24000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Xenon lamp",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.707,
+      0.548,
+      1.025
+    ],
+    "weight": 99,
+    "power": 4550,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-hdf-w26-ratio-1",
+      "barco-hdf-w26-ratio-2",
+      "barco-hdf-w26-ratio-3",
+      "barco-hdf-w26-ratio-4",
+      "barco-hdf-w26-ratio-5",
+      "barco-hdf-w26-ratio-6",
+      "barco-hdf-w26-ratio-7",
+      "barco-hdf-w26-ratio-8",
+      "barco-hdf-w26-ratio-9"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "inputVoltage": [
+      200,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "inputVoltage": "url",
+      "lifecycle": "https://www.barco.com/en/support/hdf-w26"
+    },
+    "geometrySource": "https://assets.barco.com/m/273c7956d48d2426/original/HDF-W26-en-Spec-sheet.pdf",
+    "notesEn": "Select the installed lens from the documented subset. Model-specific TLD+ ranges only. The manufacturer does not identify order codes in this table."
+  },
+  {
+    "id": "barco-hdf-w30-flex",
+    "brand": "Barco",
+    "model": "HDF-W30 FLEX",
+    "url": "https://assets.barco.com/m/37e26d132fd4e9f4/original/HDF-W30-FLEX-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 28000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Xenon lamp",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.707,
+      0.548,
+      1.025
+    ],
+    "weight": 99,
+    "power": 4800,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-hdf-w30-flex-ratio-1",
+      "barco-hdf-w30-flex-ratio-2",
+      "barco-hdf-w30-flex-ratio-3",
+      "barco-hdf-w30-flex-ratio-4",
+      "barco-hdf-w30-flex-ratio-5",
+      "barco-hdf-w30-flex-ratio-6",
+      "barco-hdf-w30-flex-ratio-7",
+      "barco-hdf-w30-flex-ratio-8",
+      "barco-hdf-w30-flex-ratio-9"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "inputVoltage": [
+      200,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "inputVoltage": "url",
+      "lifecycle": "https://www.barco.com/en/support/hdf-w30-flex"
+    },
+    "geometrySource": "https://assets.barco.com/m/37e26d132fd4e9f4/original/HDF-W30-FLEX-en-Spec-sheet.pdf",
+    "notesEn": "Select the installed lens from the documented subset. Model-specific TLD+ ranges only. The manufacturer does not identify order codes in this table."
+  },
+  {
+    "id": "barco-hdx-w14",
+    "brand": "Barco",
+    "model": "HDX-W14",
+    "url": "https://assets.barco.com/m/2c2d514ee689bba9/original/HDX-W14-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 13000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Xenon lamp",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.475,
+      0.382,
+      0.725
+    ],
+    "weight": 50,
+    "power": 2600,
+    "lenses": [
+      "barco-hdx-w14-ratio-1",
+      "barco-hdx-w14-ratio-2",
+      "barco-hdx-w14-ratio-3",
+      "barco-hdx-w14-ratio-4",
+      "barco-hdx-w14-ratio-5",
+      "barco-hdx-w14-ratio-6",
+      "barco-hdx-w14-ratio-7",
+      "barco-hdx-w14-ratio-8",
+      "barco-hdx-w14-ratio-9"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/hdx-w14"
+    },
+    "geometrySource": "https://assets.barco.com/m/2c2d514ee689bba9/original/HDX-W14-en-Spec-sheet.pdf",
+    "notesEn": "Select the installed lens from the documented subset. Model-specific TLD+ ranges only. The manufacturer does not identify order codes in this table."
+  },
+  {
+    "id": "barco-hdq-2k40",
+    "brand": "Barco",
+    "model": "HDQ-2K40",
+    "url": "https://assets.barco.com/m/1512f0b6b196e1bd/original/HDQ-2K40-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 37000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Xenon lamp",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      1.025,
+      0.9,
+      1.32
+    ],
+    "weight": 210,
+    "power": 8000,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-hdq-2k40-ratio-1",
+      "barco-hdq-2k40-ratio-2",
+      "barco-hdq-2k40-ratio-3",
+      "barco-hdq-2k40-ratio-4",
+      "barco-hdq-2k40-ratio-5"
+    ],
+    "throwRange": [
+      1.45,
+      1.8
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.barco.com/en/support/hdq-2k40"
+    },
+    "geometrySource": "https://assets.barco.com/m/1512f0b6b196e1bd/original/HDQ-2K40-en-Spec-sheet.pdf",
+    "notesEn": "Select the installed lens from the documented subset. The last zoom entry has inconsistent punctuation and is omitted."
+  },
+  {
+    "id": "barco-xdl-4k30",
+    "brand": "Barco",
+    "model": "XDL-4K30",
+    "url": "https://assets.barco.com/m/1a138f358a245564/original/XDL-4K30-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 29700,
+    "lumensBasis": "ANSI",
+    "lightSource": "RGB Laser",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.744,
+      0.706,
+      1.445
+    ],
+    "weight": 200,
+    "power": 3500,
+    "lenses": [
+      "barco-xdl-4k30-ratio-1",
+      "barco-xdl-4k30-ratio-2",
+      "barco-xdl-4k30-ratio-3",
+      "barco-xdl-4k30-ratio-4",
+      "barco-xdl-4k30-ratio-5"
+    ],
+    "throwRange": [
+      1.13,
+      1.72
+    ],
+    "throwRatio": 1.13,
+    "dimensionBasis": "With feet, without lens",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "dimensionBasis": "url",
+      "lifecycle": "https://www.barco.com/en/support/xdl-4k30"
+    },
+    "geometrySource": "https://assets.barco.com/m/1a138f358a245564/original/XDL-4K30-en-Spec-sheet.pdf",
+    "notesEn": "Select the installed lens from the documented subset. High-contrast lens subset. ANSI output is the projector rating. Power is for the projector at full 2D laser output. Mass and power exclude one required chiller."
+  },
+  {
+    "id": "barco-xdl-4k60",
+    "brand": "Barco",
+    "model": "XDL-4K60",
+    "url": "https://assets.barco.com/m/6e6883186a975e7e/original/XDL-4K60-en-Spec-sheet.pdf",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 59200,
+    "lumensBasis": "ANSI",
+    "lightSource": "RGB Laser",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.744,
+      0.706,
+      1.445
+    ],
+    "weight": 235,
+    "power": 6700,
+    "lenses": [
+      "barco-xdl-4k60-ratio-1",
+      "barco-xdl-4k60-ratio-2",
+      "barco-xdl-4k60-ratio-3",
+      "barco-xdl-4k60-ratio-4",
+      "barco-xdl-4k60-ratio-5"
+    ],
+    "throwRange": [
+      1.13,
+      1.72
+    ],
+    "throwRatio": 1.13,
+    "dimensionBasis": "With feet, without lens",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "dimensionBasis": "url",
+      "lifecycle": "https://www.barco.com/en/support/xdl-4k60"
+    },
+    "geometrySource": "https://assets.barco.com/m/6e6883186a975e7e/original/XDL-4K60-en-Spec-sheet.pdf",
+    "notesEn": "Select the installed lens from the documented subset. High-contrast lens subset. ANSI output is the projector rating. Power is for the projector at full 2D laser output. Mass and power exclude two required chillers."
+  },
+  {
+    "id": "barco-dp2k-32b",
+    "brand": "Barco",
+    "model": "DP2K-32B",
+    "url": "https://assets.barco.com/m/16a53f04b61e1bed/original/DP2K-32B-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 33000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Xenon lamp",
+    "size": [
+      0.754,
+      0.604,
+      1.129
+    ],
+    "weight": 140,
+    "lenses": [
+      "barco-dp2k-32b-ratio-1",
+      "barco-dp2k-32b-ratio-2",
+      "barco-dp2k-32b-ratio-3",
+      "barco-dp2k-32b-ratio-4",
+      "barco-dp2k-32b-ratio-5",
+      "barco-dp2k-32b-ratio-6"
+    ],
+    "throwRange": [
+      1.82,
+      2.86
+    ],
+    "throwRatio": 1.82,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "geometrySource": "https://assets.barco.com/m/16a53f04b61e1bed/original/DP2K-32B-en-Spec-sheet.pdf#page=2",
+    "source": "https://www.barco.com/en/product/dp2k-32b",
+    "notesEn": "Select the installed lens from the documented subset. B lenses for the 1.2-inch DMD. Light output is for the factory-installed 6.5 kW lamp."
+  },
+  {
+    "id": "barco-f80-4k9",
+    "brand": "Barco",
+    "model": "F80-4K9",
+    "url": "https://assets.barco.com/m/6b8dd8ccefc7b8d4/original/F80-4K9-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 8500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.48,
+      0.227,
+      0.68
+    ],
+    "weight": 25.5,
+    "power": 1100,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-gld-r9801722",
+      "barco-gld-r9801724",
+      "barco-gld-r9801720"
+    ],
+    "throwRange": [
+      1,
+      1.35
+    ],
+    "throwRatio": 1,
+    "matrixResolution": [
+      2716,
+      1600
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "matrixResolution": "url",
+      "inputVoltage": "url"
+    },
+    "geometrySource": "https://assets.barco.com/m/6b8dd8ccefc7b8d4/original/F80-4K9-en-Spec-sheet.pdf#page=2",
+    "source": "https://www.barco.com/en/support/spare-parts/r9801722",
+    "notesEn": "Select the installed lens from the documented subset. Only for the 0.67-inch WQXGA+ revision. The older 0.64-inch F80 uses different effective ratios."
+  },
+  {
+    "id": "barco-f80-q7",
+    "brand": "Barco",
+    "model": "F80-Q7",
+    "url": "https://assets.barco.com/m/43d960912dd355f8/original/F80-Q7-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      2716,
+      1600
+    ],
+    "lumens": 6600,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.48,
+      0.227,
+      0.68
+    ],
+    "weight": 25.5,
+    "power": 850,
+    "powerBasis": "maximum",
+    "lenses": [
+      "barco-gld-r9801722",
+      "barco-gld-r9801724",
+      "barco-gld-r9801720"
+    ],
+    "throwRange": [
+      1,
+      1.35
+    ],
+    "throwRatio": 1,
+    "matrixResolution": [
+      2716,
+      1600
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "matrixResolution": "url",
+      "inputVoltage": "url"
+    },
+    "geometrySource": "https://assets.barco.com/m/43d960912dd355f8/original/F80-Q7-en-Spec-sheet.pdf#page=2",
+    "source": "https://www.barco.com/en/support/spare-parts/r9801722",
+    "notesEn": "Select the installed lens from the documented subset. Only for the 0.67-inch WQXGA+ revision. The older 0.64-inch F80 uses different effective ratios."
+  }
+]

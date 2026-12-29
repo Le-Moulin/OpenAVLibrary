@@ -1,0 +1,605 @@
+[
+  {
+    "id": "sony-vpl-cwz10",
+    "brand": "Sony",
+    "model": "VPL-CWZ10",
+    "url": "https://pro.sony/s3/2020/02/14134136/BP000908_VPS_VPL-CWZ10-CXZ10_Leaflet_EN.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.29,
+      2.07
+    ],
+    "throwRatio": 1.29,
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.371,
+      0.1,
+      0.3193
+    ],
+    "weight": 5.7,
+    "power": 342,
+    "dimensionBasis": "Excluding protrusions",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "opticalZoom": 1.6,
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true",
+    "notesEn": "Standard mode at 100–120 V. At 220–240 V the draw is 326 W. The fixed offset is not a lens shift.",
+    "geometrySource": "https://pro.sony/s3/2020/02/14134136/BP000908_VPS_VPL-CWZ10-CXZ10_Leaflet_EN.pdf#page=2",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "opticalZoom": "url",
+      "diagonalRange": "url",
+      "lifecycle": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true",
+      "lifecycleSource": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true"
+    }
+  },
+  {
+    "id": "sony-vpl-ew575",
+    "brand": "Sony",
+    "model": "VPL-EW575",
+    "url": "https://pro.sony/s3/2019/08/06083533/Corporate-and-Education-brochure_April-2019_web-version.pdf#page=23",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4300,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.1,
+      1.79
+    ],
+    "throwRatio": 1.1,
+    "lightSource": "Lamp",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.365,
+      0.0962,
+      0.252
+    ],
+    "weight": 4.1,
+    "power": 332,
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "notesEn": "High lamp mode at 100–120 V.",
+    "geometrySource": "https://pro.sony/s3/2019/08/06083533/Corporate-and-Education-brochure_April-2019_web-version.pdf#page=23",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-phz50",
+    "brand": "Sony",
+    "model": "VPL-PHZ50",
+    "url": "https://pro.sony/s3/2021/03/23135726/VPL-PHZ5060-Brochure-EN.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 5000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.23,
+      1.97
+    ],
+    "throwRatio": 1.23,
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.422,
+      0.1,
+      0.333
+    ],
+    "weight": 6.6,
+    "power": 440,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "opticalZoom": 1.6,
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "dimensionBasis": "Excluding dust filter and protrusions",
+    "shiftRange": [
+      -0.15,
+      0.15,
+      -0.35,
+      0.55
+    ],
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true",
+    "notesEn": "Standard mode at 100–120 V. At 220–240 V the draw is 418 W.",
+    "geometrySource": "https://pro.sony/s3/2021/03/23135726/VPL-PHZ5060-Brochure-EN.pdf#page=2",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "opticalZoom": "url",
+      "diagonalRange": "url",
+      "dimensionBasis": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url",
+      "lifecycle": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true",
+      "lifecycleSource": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true"
+    }
+  },
+  {
+    "id": "sony-vpl-phz60",
+    "brand": "Sony",
+    "model": "VPL-PHZ60",
+    "url": "https://pro.sony/s3/2021/03/23135726/VPL-PHZ5060-Brochure-EN.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.23,
+      1.97
+    ],
+    "throwRatio": 1.23,
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.422,
+      0.1,
+      0.333
+    ],
+    "weight": 7,
+    "power": 440,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "opticalZoom": 1.6,
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "dimensionBasis": "Excluding dust filter and protrusions",
+    "shiftRange": [
+      -0.15,
+      0.15,
+      -0.35,
+      0.55
+    ],
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true",
+    "notesEn": "Standard mode at 100–120 V. At 220–240 V the draw is 418 W.",
+    "geometrySource": "https://pro.sony/s3/2021/03/23135726/VPL-PHZ5060-Brochure-EN.pdf#page=2",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "opticalZoom": "url",
+      "diagonalRange": "url",
+      "dimensionBasis": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url",
+      "lifecycle": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true",
+      "lifecycleSource": "https://pro.sony/ue_US/products/laser-projectors?discontinued=true"
+    }
+  },
+  {
+    "id": "sony-vpl-hw45es",
+    "brand": "Sony",
+    "model": "VPL-HW45ES",
+    "url": "https://pro.sony/s3/2018/06/21124425/VPL-HW45_65ES_Datasheet_EN.pdf#page=4",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 1800,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.36,
+      2.16
+    ],
+    "throwRatio": 1.36,
+    "lightSource": "Lamp",
+    "displayTechnology": "SXRD",
+    "size": [
+      0.407,
+      0.179,
+      0.464
+    ],
+    "weight": 9,
+    "power": 310,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "opticalZoom": 1.6,
+    "shiftRange": [
+      -0.25,
+      0.25,
+      -0.71,
+      0.71
+    ],
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "notesEn": "Manual zoom and lens shift. The lamp alone is rated at 215 W.",
+    "geometrySource": "https://pro.sony/s3/2018/06/21124425/VPL-HW45_65ES_Datasheet_EN.pdf#page=4",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-hw65es",
+    "brand": "Sony",
+    "model": "VPL-HW65ES",
+    "url": "https://pro.sony/s3/2018/06/21124425/VPL-HW45_65ES_Datasheet_EN.pdf#page=4",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 1800,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.36,
+      2.16
+    ],
+    "throwRatio": 1.36,
+    "lightSource": "Lamp",
+    "displayTechnology": "SXRD",
+    "size": [
+      0.407,
+      0.179,
+      0.464
+    ],
+    "weight": 9,
+    "power": 310,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "opticalZoom": 1.6,
+    "shiftRange": [
+      -0.25,
+      0.25,
+      -0.71,
+      0.71
+    ],
+    "shiftMode": "manual",
+    "shiftConvention": "full",
+    "notesEn": "Manual zoom and lens shift. The lamp alone is rated at 215 W.",
+    "geometrySource": "https://pro.sony/s3/2018/06/21124425/VPL-HW45_65ES_Datasheet_EN.pdf#page=4",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-xw7000es",
+    "brand": "Sony",
+    "model": "VPL-XW7000ES",
+    "url": "https://pro.sony/s3/2022/04/21094715/73942.008-SONY-XW7000-Projector-Data-SheetMR.pdf#page=4",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 3200,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.35,
+      2.84
+    ],
+    "throwRatio": 1.35,
+    "lightSource": "Laser",
+    "displayTechnology": "SXRD",
+    "size": [
+      0.46,
+      0.21,
+      0.517
+    ],
+    "weight": 14,
+    "power": 420,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "opticalZoom": 2.1,
+    "shiftMode": "motorized",
+    "shiftRange": [
+      -0.36,
+      0.36,
+      -0.85,
+      0.85
+    ],
+    "shiftConvention": "full",
+    "notesEn": "Motorized zoom. Throw ratios apply to a 16:9 image.",
+    "geometrySource": "https://pro.sony/s3/2022/04/21094715/73942.008-SONY-XW7000-Projector-Data-SheetMR.pdf#page=4",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "opticalZoom": "url",
+      "shiftMode": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-vz1000es",
+    "brand": "Sony",
+    "model": "VPL-VZ1000ES",
+    "url": "https://pro.sony/s3/2020/07/24133804/Range-Guide-Visualisation-and-Simulation-Projectors.pdf#page=4",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2500,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      0.22,
+      0.22
+    ],
+    "throwRatio": 0.22,
+    "lightSource": "Laser",
+    "displayTechnology": "SXRD",
+    "size": [
+      0.925,
+      0.2185,
+      0.4938
+    ],
+    "weight": 35,
+    "power": 435,
+    "dimensionBasis": "Including side covers",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      80,
+      120
+    ],
+    "notesEn": "Nominal ultra-short-throw ratio only. The small powered zoom adjustment has no published ratio endpoints. Verify clearance on the installation drawing.",
+    "geometrySource": "https://pro.sony/s3/2020/07/24133804/Range-Guide-Visualisation-and-Simulation-Projectors.pdf#page=4",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-vw5000es",
+    "brand": "Sony",
+    "model": "VPL-VW5000ES",
+    "url": "https://pro.sony/s3/cms-static-content/uploadfile/27/1237495215727.pdf#page=41",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.27,
+      2.73
+    ],
+    "throwRatio": 1.27,
+    "lightSource": "Laser",
+    "displayTechnology": "SXRD",
+    "size": [
+      0.55,
+      0.262,
+      0.88
+    ],
+    "weight": 43,
+    "power": 1200,
+    "lenses": [
+      "sony-vpll-z7013",
+      "sony-vpll-z7008"
+    ],
+    "powerBasis": "maximum",
+    "dimensionBasis": "Including bundled VPLL-Z7013",
+    "notesEn": "The first lens is supplied. Dimensions and mass include the VPLL-Z7013. Ratios refer to the full panel. Europe and China require 220–240 V.",
+    "geometrySource": "https://pro.sony/s3/cms-static-content/uploadfile/27/1237495215727.pdf#page=41",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "lenses": "url",
+      "powerBasis": "url",
+      "dimensionBasis": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-vw1025es",
+    "brand": "Sony",
+    "model": "VPL-VW1025ES",
+    "url": "https://www.sony.com/electronics/support/televisions-projectors-projectors/vpl-vw1025es/specifications",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2200,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.27,
+      2.73
+    ],
+    "throwRatio": 1.27,
+    "lightSource": "Laser",
+    "displayTechnology": "SXRD",
+    "size": [
+      0.56,
+      0.223,
+      0.496
+    ],
+    "weight": 22,
+    "power": 490,
+    "lenses": [
+      "sony-vpll-z7013",
+      "sony-vpll-z7008"
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "notesEn": "The first lens is supplied. Full-panel ratios follow the joint VW890ES and VW1025ES operating manual. Do not mix with the different ratios on the US support page.",
+    "geometrySource": "https://pro.sony/s3/2022/02/24122324/Operating-Instructions-VW890ES-EN.pdf#page=40",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "source",
+      "weight": "source",
+      "power": "source",
+      "lenses": "source",
+      "inputVoltage": "source",
+      "dimensionBasis": "source"
+    },
+    "source": "https://pro.sony/s3/2022/02/24122324/Operating-Instructions-VW890ES-EN.pdf#page=40"
+  }
+]

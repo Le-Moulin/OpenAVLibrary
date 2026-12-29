@@ -1,0 +1,382 @@
+[
+  {
+    "id": "christie-captiva-dhd400s",
+    "brand": "Christie",
+    "model": "Captiva DHD400S",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/captiva-dhd400s/",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3100,
+    "lumensBasis": "ANSI",
+    "displayTechnology": "1-chip DLP",
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwRatio": 0.25,
+    "lifecycle": "discontinued",
+    "lightSource": "Laser phosphor",
+    "size": [
+      0.383,
+      0.103,
+      0.31
+    ],
+    "weight": 5.5,
+    "dimensionBasis": "Excluding feet",
+    "power": 335,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      80,
+      100
+    ],
+    "notesEn": "Fixed ultra-short-throw lens. Check the installation drawing for wall clearance.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url"
+    },
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/captiva-dhd400s/"
+  },
+  {
+    "id": "christie-lw401",
+    "brand": "Christie",
+    "model": "LW401",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-lw401/",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "displayTechnology": "3LCD",
+    "lenses": [
+      "christie-lw401-zoom-15-22",
+      "christie-lw401-121-111104-xx",
+      "christie-lw401-121-113106-xx",
+      "christie-lw401-121-114107-xx",
+      "christie-lw401-121-115108-xx"
+    ],
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "throwRatio": 1.5,
+    "lifecycle": "discontinued",
+    "lightSource": "Lamp",
+    "size": [
+      0.498,
+      0.147,
+      0.476
+    ],
+    "dimensionBasis": "With standard lens",
+    "weight": 8.5,
+    "power": 375,
+    "notesEn": "The first profile is the supplied zoom. Mass and dimensions include that lens. Power at 100–120 V drops to 355 W at 220–240 V.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lifecycle": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "power": "url"
+    },
+    "source": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/christie-lw401/"
+  },
+  {
+    "id": "christie-lw551i",
+    "brand": "Christie",
+    "model": "LW551i",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-lw551i/",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 5500,
+    "lumensBasis": "ANSI",
+    "displayTechnology": "3LCD",
+    "lenses": [
+      "christie-lw551i-121-113106-xx",
+      "christie-lw551i-121-111104-xx",
+      "christie-lw551i-zoom-12-18",
+      "christie-lw551i-121-114107-xx",
+      "christie-lw551i-121-115108-xx"
+    ],
+    "throwRange": [
+      1.5,
+      3
+    ],
+    "throwRatio": 1.5,
+    "lifecycle": "discontinued",
+    "lightSource": "Lamp",
+    "size": [
+      0.498,
+      0.147,
+      0.476
+    ],
+    "dimensionBasis": "With standard lens",
+    "weight": 8.9,
+    "power": 480,
+    "notesEn": "The first profile is the supplied zoom. Mass and dimensions include that lens. Power at 100–120 V drops to 455 W at 220–240 V.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lifecycle": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "power": "url"
+    },
+    "source": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/christie-lw551i/"
+  },
+  {
+    "id": "christie-dwu1075-gs",
+    "brand": "Christie",
+    "model": "DWU1075-GS",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu1075-gs/",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 9500,
+    "lumensBasis": "ANSI",
+    "displayTechnology": "1-chip DLP",
+    "lenses": [
+      "christie-dwu1075-gs-140-131106-xx",
+      "christie-dwu1075-gs-140-143109-xx",
+      "christie-dwu1075-gs-140-119102-xx",
+      "christie-dwu1075-gs-140-101103-xx",
+      "christie-dwu1075-gs-140-102104-xx",
+      "christie-dwu1075-gs-140-107109-xx"
+    ],
+    "throwRange": [
+      1.22,
+      1.52
+    ],
+    "throwRatio": 1.22,
+    "lifecycle": "discontinued",
+    "lightSource": "Laser phosphor",
+    "size": [
+      0.555,
+      0.19,
+      0.48
+    ],
+    "weight": 24.9,
+    "dimensionBasis": "Excluding feet and lens",
+    "power": 1070,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "notesEn": "Choose the installed zoom. Nominal ratios only. For installation, use the model-specific equations measured from the front foot center. Power is for normal mode. Mass excludes the lens.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lifecycle": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "power": "url",
+      "inputVoltage": "url"
+    },
+    "source": "https://www.christiedigital.com/globalassets/resources/public/020-102672-04-Christie-LIT-TECH-REF-DWU1075-GS-LTR.pdf",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu1075-gs/"
+  },
+  {
+    "id": "panasonic-pt-dx610",
+    "brand": "Panasonic",
+    "model": "PT-DX610",
+    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/WORLD_EXPO_MILANO_2015.pdf#page=15",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 6500,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "1-chip DLP",
+    "lenses": [
+      "panasonic-et-dle150-dx610",
+      "panasonic-et-dle055-dx610",
+      "panasonic-et-dle085-dx610",
+      "panasonic-et-dle250-dx610",
+      "panasonic-et-dle350-dx610",
+      "panasonic-et-dle450-dx610"
+    ],
+    "throwRange": [
+      1.34,
+      1.95
+    ],
+    "throwRatio": 1.34,
+    "notesEn": "Select the installed lens. Only Group B lenses explicitly listed for the PT-DX610 are included. Ratios use the 4:3 XGA column. The manufacturer does not state a photometric standard in this lineup.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle150_spec_en.pdf#page=1"
+  },
+  {
+    "id": "barco-f80-q9",
+    "brand": "Barco",
+    "model": "F80-Q9",
+    "url": "https://assets.barco.com/m/56c81483e737d9e4/original/F80-Q9-en-Spec-sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      2716,
+      1600
+    ],
+    "lumens": 8500,
+    "lumensBasis": "ANSI",
+    "displayTechnology": "1-chip DLP",
+    "lenses": [
+      "barco-f80-q9-r9802241",
+      "barco-f80-q9-r9801211",
+      "barco-f80-q9-r9801249",
+      "barco-f80-q9-r9802237"
+    ],
+    "throwRange": [
+      2.25,
+      3.3
+    ],
+    "throwRatio": 2.25,
+    "lightSource": "Laser phosphor",
+    "power": 1100,
+    "powerBasis": "maximum",
+    "size": [
+      0.48,
+      0.227,
+      0.68
+    ],
+    "weight": 25.5,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "notesEn": "Only revision R90059461 with the 0.67-inch WQXGA+ chip. Adapter R98014421 is required for every listed lens. Select the installed lens. The older 0.64-inch F80-Q9 is excluded.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lightSource": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "inputVoltage": "url"
+    },
+    "source": "https://lenscalculator.barco.com/",
+    "geometrySource": "https://assets.barco.com/m/56c81483e737d9e4/original/F80-Q9-en-Spec-sheet.pdf#page=2"
+  },
+  {
+    "id": "barco-udx-u45lc",
+    "brand": "Barco",
+    "model": "UDX-U45LC",
+    "url": "https://assets.barco.com/m/2a75d778f87718fb/original/UDX-U45LC-en-Spec-sheet.pdf#page=3",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      1600,
+      1200
+    ],
+    "lumens": 39500,
+    "lumensBasis": "ANSI",
+    "displayTechnology": "3-chip DLP",
+    "lenses": [
+      "barco-tldplus-r9801414-ux",
+      "barco-tldplus-r9862001-ux",
+      "barco-tldplus-r9862005-ux",
+      "barco-tldplus-r9862020-ux",
+      "barco-tldplus-r9862030-ux",
+      "barco-tldplus-r9862040-ux",
+      "barco-tldplus-r9829997-ux"
+    ],
+    "throwRange": [
+      1.04,
+      1.49
+    ],
+    "throwRatio": 1.04,
+    "lightSource": "Laser phosphor",
+    "power": 3750,
+    "powerBasis": "maximum",
+    "size": [
+      0.66,
+      0.35,
+      0.83
+    ],
+    "weight": 92,
+    "notesEn": "Use the nominal UX ranges listed for R9009760. The manufacturer calculator applies additional distance corrections. Verify the exact throw there before installation. Full power requires 200–240 V.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lenses": "source",
+      "throwRange": "https://www.barco.com/en/support/spare-parts/r9801414",
+      "throwRatio": "https://www.barco.com/en/support/spare-parts/r9801414",
+      "lightSource": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url"
+    },
+    "source": "https://lenscalculator.barco.com/",
+    "geometrySource": "https://assets.barco.com/m/2a75d778f87718fb/original/UDX-U45LC-en-Spec-sheet.pdf#page=3"
+  }
+]

@@ -1,0 +1,607 @@
+[
+  {
+    "id": "digital-projection-e-vision-8000i-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision 8000i WU",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12005",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.digitalprojection.com/projector-spec-new.php?id=12005",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7200,
+    "lumensBasis": "ANSI",
+    "lenses": [
+      "digital-projection-e-vision-8000i-wu-124-318",
+      "digital-projection-e-vision-8000i-wu-124-319",
+      "digital-projection-e-vision-8000i-wu-124-320",
+      "digital-projection-e-vision-8000i-wu-124-321",
+      "digital-projection-e-vision-8000i-wu-124-322",
+      "digital-projection-e-vision-8000i-wu-124-323",
+      "digital-projection-e-vision-8000i-wu-124-446"
+    ],
+    "throwRange": [
+      0.368,
+      0.39
+    ],
+    "throwRatio": 0.368,
+    "size": [
+      0.5,
+      0.218,
+      0.598
+    ],
+    "lightSource": "Laser Phosphor",
+    "weight": 27.5,
+    "power": 442,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "powerBasis": "typical",
+    "geometrySource": "https://www.digitalprojection.com/projector-spec-new.php?id=12005",
+    "notesEn": "Configuration 123-532. Typical power at 110 V in Normal mode. Shift limits are per axis. The optimized focus ranges are not hard limits.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "size": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-10000i-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision 10000i WU",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12000",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.digitalprojection.com/projector-spec-new.php?id=12000",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 9000,
+    "lumensBasis": "ANSI",
+    "lenses": [
+      "digital-projection-e-vision-10000i-wu-124-318",
+      "digital-projection-e-vision-10000i-wu-124-319",
+      "digital-projection-e-vision-10000i-wu-124-320",
+      "digital-projection-e-vision-10000i-wu-124-321",
+      "digital-projection-e-vision-10000i-wu-124-322",
+      "digital-projection-e-vision-10000i-wu-124-323",
+      "digital-projection-e-vision-10000i-wu-124-446"
+    ],
+    "throwRange": [
+      0.368,
+      0.39
+    ],
+    "throwRatio": 0.368,
+    "size": [
+      0.5,
+      0.218,
+      0.598
+    ],
+    "lightSource": "Laser Phosphor",
+    "weight": 27.5,
+    "power": 587,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "powerBasis": "typical",
+    "geometrySource": "https://www.digitalprojection.com/projector-spec-new.php?id=12000",
+    "notesEn": "Configuration 123-528. Typical power at 110 V in Normal mode. Shift limits are per axis. The optimized focus ranges are not hard limits.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "size": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-13500i-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision 13500i WU",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12003",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.digitalprojection.com/projector-spec-new.php?id=12003",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 11700,
+    "lumensBasis": "ANSI",
+    "lenses": [
+      "digital-projection-e-vision-13500i-wu-124-318",
+      "digital-projection-e-vision-13500i-wu-124-319",
+      "digital-projection-e-vision-13500i-wu-124-320",
+      "digital-projection-e-vision-13500i-wu-124-321",
+      "digital-projection-e-vision-13500i-wu-124-322",
+      "digital-projection-e-vision-13500i-wu-124-323",
+      "digital-projection-e-vision-13500i-wu-124-446"
+    ],
+    "throwRange": [
+      0.31,
+      0.33
+    ],
+    "throwRatio": 0.31,
+    "size": [
+      0.5,
+      0.218,
+      0.598
+    ],
+    "lightSource": "Laser Phosphor",
+    "weight": 27.5,
+    "power": 583,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "geometrySource": "https://www.digitalprojection.com/projector-spec-new.php?id=12003",
+    "notesEn": "Configuration 123-526. Normal power at 240 V. Shift limits are per axis. The optimized focus ranges are not hard limits.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "size": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "power": "url",
+      "inputVoltage": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-16000i-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision 16000i WU",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12010",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.digitalprojection.com/projector-spec-new.php?id=12010",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 14500,
+    "lumensBasis": "ANSI",
+    "lenses": [
+      "digital-projection-e-vision-16000i-wu-124-318",
+      "digital-projection-e-vision-16000i-wu-124-319",
+      "digital-projection-e-vision-16000i-wu-124-320",
+      "digital-projection-e-vision-16000i-wu-124-321",
+      "digital-projection-e-vision-16000i-wu-124-322",
+      "digital-projection-e-vision-16000i-wu-124-323",
+      "digital-projection-e-vision-16000i-wu-124-446"
+    ],
+    "throwRange": [
+      0.31,
+      0.33
+    ],
+    "throwRatio": 0.31,
+    "size": [
+      0.5,
+      0.218,
+      0.598
+    ],
+    "lightSource": "Laser Phosphor",
+    "weight": 29.4,
+    "power": 900,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "powerBasis": "typical",
+    "geometrySource": "https://www.digitalprojection.com/projector-spec-new.php?id=12010",
+    "notesEn": "Configuration 123-522. Typical power at 110 V in Normal mode. Shift limits are per axis. The optimized focus ranges are not hard limits.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "size": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-24000i-wu",
+    "brand": "Digital Projection",
+    "model": "E-Vision 24000i WU",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12025",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.digitalprojection.com/projector-spec-new.php?id=12025",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 20000,
+    "lumensBasis": "ANSI",
+    "lenses": [
+      "digital-projection-e-vision-24000i-wu-124-318",
+      "digital-projection-e-vision-24000i-wu-124-319",
+      "digital-projection-e-vision-24000i-wu-124-320",
+      "digital-projection-e-vision-24000i-wu-124-321",
+      "digital-projection-e-vision-24000i-wu-124-322",
+      "digital-projection-e-vision-24000i-wu-124-323",
+      "digital-projection-e-vision-24000i-wu-124-446"
+    ],
+    "throwRange": [
+      0.31,
+      0.33
+    ],
+    "throwRatio": 0.31,
+    "size": [
+      0.5,
+      0.218,
+      0.598
+    ],
+    "lightSource": "Laser Phosphor",
+    "weight": 30,
+    "power": 1100,
+    "inputVoltage": [
+      110,
+      240
+    ],
+    "powerBasis": "typical",
+    "geometrySource": "https://www.digitalprojection.com/projector-spec-new.php?id=12025",
+    "notesEn": "Configuration 124-359. Typical power at 110 V in Normal mode. Shift limits are per axis. The optimized focus ranges are not hard limits. Mass excludes the lens.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "size": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-4k-uhd",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 4K-UHD",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=860",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.digitalprojection.com/projector-spec-new.php?id=860",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 7000,
+    "lumensBasis": "ANSI",
+    "lenses": [
+      "digital-projection-e-vision-laser-4k-uhd-117-341",
+      "digital-projection-e-vision-laser-4k-uhd-115-339",
+      "digital-projection-e-vision-laser-4k-uhd-112-499",
+      "digital-projection-e-vision-laser-4k-uhd-112-500",
+      "digital-projection-e-vision-laser-4k-uhd-112-501",
+      "digital-projection-e-vision-laser-4k-uhd-112-502",
+      "digital-projection-e-vision-laser-4k-uhd-112-503",
+      "digital-projection-e-vision-laser-4k-uhd-112-504"
+    ],
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "size": [
+      0.5,
+      0.2185,
+      0.5983
+    ],
+    "lightSource": "Laser Phosphor",
+    "weight": 28.15,
+    "power": 950,
+    "geometrySource": "https://www.digitalprojection.com/projector-spec-new.php?id=860",
+    "notesEn": "Black 118-150 in 4K-UHD mode only. Do not apply to other brightness or contrast variants. Power at 220 V.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "size": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-8500",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 8500",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2023/10/Ausschreibungstext-Digital-Projection-EV-8500-v2.doc",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/E-Vision%20Laser%207500%208500%20Series/E-Vision%20Laser%207500%208500%2010K%20Series%20User%20Manual.pdf#page=107",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 8500,
+    "lumensBasis": "ANSI",
+    "lenses": [
+      "digital-projection-e-vision-laser-8500-117-341",
+      "digital-projection-e-vision-laser-8500-115-339",
+      "digital-projection-e-vision-laser-8500-112-499",
+      "digital-projection-e-vision-laser-8500-112-500",
+      "digital-projection-e-vision-laser-8500-112-501",
+      "digital-projection-e-vision-laser-8500-112-502",
+      "digital-projection-e-vision-laser-8500-112-503",
+      "digital-projection-e-vision-laser-8500-112-504"
+    ],
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "size": [
+      0.5,
+      0.203,
+      0.605
+    ],
+    "weight": 28,
+    "geometrySource": "https://www.digitalprojection.com/wp-content/uploads/2023/10/Ausschreibungstext-Digital-Projection-EV-8500-v2.doc",
+    "notesEn": "Configuration 116-284. Measure from the outer lens end. Dimensions and weight exclude the lens. Review the guide for the short zoom restrictions.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "digital-projection-highlite-laser-4k-uhd",
+    "brand": "Digital Projection",
+    "model": "HIGHlite Laser 4K-UHD",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2023/10/Ausschreibungstext-Digital-Projection-HL-Laser-4K.doc",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/Highlite-Laser-4K/HL-Laser-4K-User-Guides.pdf#page=107",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 12500,
+    "lumensBasis": "ISO",
+    "lenses": [
+      "digital-projection-highlite-laser-4k-uhd-110-808",
+      "digital-projection-highlite-laser-4k-uhd-119-011",
+      "digital-projection-highlite-laser-4k-uhd-110-809",
+      "digital-projection-highlite-laser-4k-uhd-110-803",
+      "digital-projection-highlite-laser-4k-uhd-112-878",
+      "digital-projection-highlite-laser-4k-uhd-113-852",
+      "digital-projection-highlite-laser-4k-uhd-110-806",
+      "digital-projection-highlite-laser-4k-uhd-110-807"
+    ],
+    "throwRange": [
+      0.77,
+      0.77
+    ],
+    "throwRatio": 0.77,
+    "size": [
+      0.585,
+      0.307,
+      0.97
+    ],
+    "matrixResolution": [
+      1920,
+      1080
+    ],
+    "weight": 70,
+    "geometrySource": "https://www.digitalprojection.com/wp-content/uploads/2023/10/Ausschreibungstext-Digital-Projection-HL-Laser-4K.doc",
+    "notesEn": "Configuration 118-081. Ratios require full chip width. Dimensions exclude lens, cover and handles. Weight excludes lens.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "size": "url",
+      "matrixResolution": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "digital-projection-insight-dual-laser-4k",
+    "brand": "Digital Projection",
+    "model": "INSIGHT Dual Laser 4K",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2023/10/Ausschreibungstext-Digital-Projection-Insight-Dual-Laser-4-K-60Hz.doc",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/INSIGHT%20Dual%20Laser%204K%20Series/INSIGHT-Dual-Laser-4K-Series-User-Manual-Rev-A.pdf#page=70",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 27000,
+    "lumensBasis": "manufacturer",
+    "lenses": [
+      "digital-projection-insight-dual-laser-4k-117-310",
+      "digital-projection-insight-dual-laser-4k-115-627",
+      "digital-projection-insight-dual-laser-4k-115-630",
+      "digital-projection-insight-dual-laser-4k-115-632"
+    ],
+    "throwRange": [
+      0.93,
+      0.93
+    ],
+    "throwRatio": 0.93,
+    "size": [
+      0.722,
+      0.479,
+      1.003
+    ],
+    "weight": 100,
+    "geometrySource": "https://www.digitalprojection.com/wp-content/uploads/2023/10/Ausschreibungstext-Digital-Projection-Insight-Dual-Laser-4-K-60Hz.doc",
+    "notesEn": "60 Hz version 118-530 only. Measurements exclude the lens. The minimum focus distance depends on zoom position.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-laser-21000-wu",
+    "brand": "Digital Projection",
+    "model": "M-Vision Laser 21000 WU",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2023/10/Ausschreibungstext-Digital-Projection-MV-21K.doc",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/M-Vision%20Laser%2021000/M-Vision%20Laser%2021000%20WU%20Important%20Information%20119-675A%20EN.pdf#page=23",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 21000,
+    "lumensBasis": "ISO",
+    "lenses": [
+      "digital-projection-m-vision-laser-21000-wu-ratio-416-696"
+    ],
+    "throwRange": [
+      4.16,
+      6.96
+    ],
+    "throwRatio": 4.16,
+    "notesEn": "Original 119-673, excluding the II version. Only the 4.16–6.96 lens named in the hood instructions is covered. Check installation requirements in the guide. Published dimensions and masses conflict and are omitted.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    }
+  },
+  {
+    "id": "digital-projection-satellite-highlite-4k-uhd",
+    "brand": "Digital Projection",
+    "model": "Satellite HIGHlite 4K-UHD",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2024/01/Digital-Projection-Satellite-Highlite-4K-UHD-Spec-Sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.digitalprojection.com/wp-content/uploads/2024/01/Digital-Projection-Satellite-Highlite-4K-UHD-Spec-Sheet.pdf#page=3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 9000,
+    "lumensBasis": "ISO",
+    "lenses": [
+      "digital-projection-satellite-highlite-4k-uhd-122-817",
+      "digital-projection-satellite-highlite-4k-uhd-122-818",
+      "digital-projection-satellite-highlite-4k-uhd-122-819",
+      "digital-projection-satellite-highlite-4k-uhd-122-820"
+    ],
+    "throwRange": [
+      0.83,
+      1.21
+    ],
+    "throwRatio": 0.83,
+    "weight": 19,
+    "matrixResolution": [
+      1920,
+      1080
+    ],
+    "notesEn": "4K head 122-235 with a dedicated MLS 10000 and control module. The 19 kg mass is for the head alone. Do not apply the output rating when sharing the source.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "weight": "source",
+      "matrixResolution": "url"
+    }
+  },
+  {
+    "id": "digital-projection-satellite-insight-4k-hfr-360",
+    "brand": "Digital Projection",
+    "model": "Satellite INSIGHT 4K HFR 360",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2024/02/Digital-Projection-Insight-HFR-360-Spec-Sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.digitalprojection.com/wp-content/uploads/2024/02/Digital-Projection-Insight-HFR-360-Spec-Sheet.pdf#page=3",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 40000,
+    "lumensBasis": "max.",
+    "lenses": [
+      "digital-projection-satellite-insight-4k-hfr-360-117-310",
+      "digital-projection-satellite-insight-4k-hfr-360-115-627",
+      "digital-projection-satellite-insight-4k-hfr-360-115-630",
+      "digital-projection-satellite-insight-4k-hfr-360-115-632"
+    ],
+    "throwRange": [
+      0.93,
+      0.93
+    ],
+    "throwRatio": 0.93,
+    "weight": 46,
+    "size": [
+      0.43,
+      0.47,
+      0.45
+    ],
+    "dimensionBasis": "Projection head only",
+    "geometrySource": "https://www.digitalprojection.com/wp-content/uploads/2024/02/Digital-Projection-Insight-HFR-360-Spec-Sheet.pdf#page=3",
+    "notesEn": "Upper endpoint of the published 10,000–40,000 lumen system range. Select this record only for the 40,000 lumen configuration. Head 120-888 only for mass and dimensions. Ratios apply to native 4096 × 2160, not cropped UHD. The manufacturer gives a 2% lens ratio tolerance.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "weight": "source",
+      "size": "source",
+      "dimensionBasis": "source"
+    }
+  }
+]

@@ -1,0 +1,1705 @@
+[
+  {
+    "id": "jvc-dla-np5",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-NP5",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 1900,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Lamp",
+    "size": [
+      0.5,
+      0.234,
+      0.495
+    ],
+    "weight": 19.2,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 420,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.33971907,
+      2.73284887
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        3.05,
+        -4.0
+      ],
+      "tele": [
+        6.1857142857,
+        -5.1428571429
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.33971907,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-nx5",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-NX5",
+    "url": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=80",
+    "checked": "2026-12-29",
+    "source": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=84",
+    "geometrySource": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=80",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 1800,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Lamp",
+    "size": [
+      0.5,
+      0.234,
+      0.495
+    ],
+    "weight": 19.6,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 400,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.33971907,
+      2.73284887
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        3.05,
+        -4.0
+      ],
+      "tele": [
+        6.1857142857,
+        -5.1428571429
+      ],
+      "source": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=84"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.33971907,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-nx7",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-NX7",
+    "url": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=80",
+    "checked": "2026-12-29",
+    "source": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=84",
+    "geometrySource": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=80",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 1900,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Lamp",
+    "size": [
+      0.5,
+      0.234,
+      0.495
+    ],
+    "weight": 19.8,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 400,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.33971907,
+      2.73284887
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        3.05,
+        -4.0
+      ],
+      "tele": [
+        6.1857142857,
+        -5.1428571429
+      ],
+      "source": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=84"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.33971907,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-nx9",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-NX9",
+    "url": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=80",
+    "checked": "2026-12-29",
+    "source": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=82",
+    "geometrySource": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=80",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2200,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Lamp",
+    "size": [
+      0.5,
+      0.234,
+      0.518
+    ],
+    "weight": 21.8,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 400,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.25960298,
+      2.5681658
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        2.9083333333,
+        -7.5
+      ],
+      "tele": [
+        5.8541666667,
+        -8.25
+      ],
+      "source": "https://manuals.jvckenwood.com/download/files/B5A-2809-61.pdf#page=82"
+    },
+    "diagonalRange": [
+      60,
+      300
+    ],
+    "throwRatio": 1.25960298,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-nz500",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-NZ500",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYynxikirg.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYtyfklfol.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYynxikirg.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2000,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.45,
+      0.181,
+      0.479
+    ],
+    "weight": 14.6,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 280,
+    "opticalZoom": 1.6,
+    "throwRange": [
+      1.25960298,
+      2.02960763
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        2.8785714286,
+        -4.7142857143
+      ],
+      "tele": [
+        4.6071428571,
+        -4.4285714286
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYtyfklfol.php"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.25960298,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-nz7",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-NZ7",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2200,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.5,
+      0.234,
+      0.505
+    ],
+    "weight": 22.5,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 420,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.33971907,
+      2.73284887
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        3.05,
+        -4.0
+      ],
+      "tele": [
+        6.1857142857,
+        -5.1428571429
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.33971907,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-nz700",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-NZ700",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYynxikirg.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYtyfklfol.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYynxikirg.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2300,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.45,
+      0.181,
+      0.479
+    ],
+    "weight": 14.8,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 280,
+    "opticalZoom": 1.6,
+    "throwRange": [
+      1.25960298,
+      2.02960763
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        2.8785714286,
+        -4.7142857143
+      ],
+      "tele": [
+        4.6071428571,
+        -4.4285714286
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYtyfklfol.php"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.25960298,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-nz8",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-NZ8",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2500,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.5,
+      0.234,
+      0.505
+    ],
+    "weight": 23.1,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 440,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.33971907,
+      2.73284887
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        3.05,
+        -4.0
+      ],
+      "tele": [
+        6.1857142857,
+        -5.1428571429
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.33971907,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-nz800",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-NZ800",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYluuurxqi.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYroqhcrgo.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYluuurxqi.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2700,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.5,
+      0.234,
+      0.505
+    ],
+    "weight": 23.1,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 440,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.33971907,
+      2.73284887
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        3.05,
+        -4.0
+      ],
+      "tele": [
+        6.1857142857,
+        -5.1428571429
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYroqhcrgo.php"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.33971907,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-nz9",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-NZ9",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 3000,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.5,
+      0.234,
+      0.528
+    ],
+    "weight": 25.3,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 440,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.25960298,
+      2.5681658
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        2.9083333333,
+        -7.5
+      ],
+      "tele": [
+        5.8541666667,
+        -8.25
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php"
+    },
+    "diagonalRange": [
+      60,
+      300
+    ],
+    "throwRatio": 1.25960298,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-nz900",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-NZ900",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYluuurxqi.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYroqhcrgo.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYluuurxqi.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 3300,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.5,
+      0.234,
+      0.528
+    ],
+    "weight": 25.3,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 440,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.25960298,
+      2.5681658
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        2.9125,
+        -8.75
+      ],
+      "tele": [
+        5.8541666667,
+        -8.25
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYroqhcrgo.php"
+    },
+    "diagonalRange": [
+      60,
+      300
+    ],
+    "throwRatio": 1.25960298,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-rs1000",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-RS1000",
+    "url": "https://uk.jvc.com/pro/projectors/reference-series/DLA-RS1000/",
+    "checked": "2026-12-29",
+    "geometrySource": "https://uk.jvc.com/pro/projectors/reference-series/DLA-RS1000/",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 1800,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.4,
+      2.8
+    ],
+    "displayTechnology": "D-ILA",
+    "lightSource": "Lamp",
+    "size": [
+      0.5,
+      0.234,
+      0.495
+    ],
+    "weight": 19.6,
+    "power": 400,
+    "throwRatio": 1.4,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Nominal zoom range at the wide end. Verify the projection distance for the selected screen format. The resolution describes the native panel."
+  },
+  {
+    "id": "jvc-dla-rs1100",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-RS1100",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 1900,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Lamp",
+    "size": [
+      0.5,
+      0.234,
+      0.495
+    ],
+    "weight": 19.2,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 420,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.33971907,
+      2.73284887
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        3.05,
+        -4.0
+      ],
+      "tele": [
+        6.1857142857,
+        -5.1428571429
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.33971907,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-rs1200",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-RS1200",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYynxikirg.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYtyfklfol.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYynxikirg.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2000,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.45,
+      0.181,
+      0.479
+    ],
+    "weight": 14.6,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 280,
+    "opticalZoom": 1.6,
+    "throwRange": [
+      1.25960298,
+      2.02960763
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        2.8785714286,
+        -4.7142857143
+      ],
+      "tele": [
+        4.6071428571,
+        -4.4285714286
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYtyfklfol.php"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.25960298,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-rs2000",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-RS2000",
+    "url": "https://uk.jvc.com/pro/projectors/reference-series/DLA-RS2000/",
+    "checked": "2026-12-29",
+    "geometrySource": "https://uk.jvc.com/pro/projectors/reference-series/DLA-RS2000/",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 1900,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.4,
+      2.8
+    ],
+    "displayTechnology": "D-ILA",
+    "lightSource": "Lamp",
+    "size": [
+      0.5,
+      0.234,
+      0.495
+    ],
+    "weight": 19.6,
+    "power": 400,
+    "throwRatio": 1.4,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Nominal zoom range at the wide end. Verify the projection distance for the selected screen format. The resolution describes the native panel."
+  },
+  {
+    "id": "jvc-dla-rs2100",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-RS2100",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2200,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.5,
+      0.234,
+      0.505
+    ],
+    "weight": 22.5,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 420,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.33971907,
+      2.73284887
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        3.05,
+        -4.0
+      ],
+      "tele": [
+        6.1857142857,
+        -5.1428571429
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.33971907,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-rs2200",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-RS2200",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYynxikirg.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYtyfklfol.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYynxikirg.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2300,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.45,
+      0.181,
+      0.479
+    ],
+    "weight": 14.8,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 280,
+    "opticalZoom": 1.6,
+    "throwRange": [
+      1.25960298,
+      2.02960763
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        2.8785714286,
+        -4.7142857143
+      ],
+      "tele": [
+        4.6071428571,
+        -4.4285714286
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4685-en/BONDSYtyfklfol.php"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.25960298,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-rs3000",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-RS3000",
+    "url": "https://uk.jvc.com/pro/projectors/reference-series/DLA-RS3000/",
+    "checked": "2026-12-29",
+    "geometrySource": "https://uk.jvc.com/pro/projectors/reference-series/DLA-RS3000/",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2200,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.4,
+      2.8
+    ],
+    "displayTechnology": "D-ILA",
+    "lightSource": "Lamp",
+    "size": [
+      0.5,
+      0.234,
+      0.518
+    ],
+    "weight": 21.8,
+    "power": 400,
+    "throwRatio": 1.4,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Nominal zoom range at the wide end. Verify the projection distance for the selected screen format. The resolution describes the native panel."
+  },
+  {
+    "id": "jvc-dla-rs3200",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-RS3200",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYluuurxqi.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYroqhcrgo.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYluuurxqi.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 2700,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.5,
+      0.234,
+      0.505
+    ],
+    "weight": 23.1,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 440,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.33971907,
+      2.73284887
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        3.05,
+        -4.0
+      ],
+      "tele": [
+        6.1857142857,
+        -5.1428571429
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYroqhcrgo.php"
+    },
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "throwRatio": 1.33971907,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-rs4100",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-RS4100",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYbbcnbioy.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 3000,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.5,
+      0.234,
+      0.528
+    ],
+    "weight": 25.3,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 440,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.25960298,
+      2.5681658
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        2.9083333333,
+        -7.5
+      ],
+      "tele": [
+        5.8541666667,
+        -8.25
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-3961-01/GBLESYzrgpyiag.php"
+    },
+    "diagonalRange": [
+      60,
+      300
+    ],
+    "throwRatio": 1.25960298,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-rs4200",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-RS4200",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYluuurxqi.php",
+    "checked": "2026-12-29",
+    "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYroqhcrgo.php",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYluuurxqi.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 3300,
+    "lumensBasis": "manufacturer",
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.5,
+      0.234,
+      0.528
+    ],
+    "weight": 25.3,
+    "dimensionBasis": "Including feet",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 440,
+    "opticalZoom": 2,
+    "throwRange": [
+      1.25960298,
+      2.5681658
+    ],
+    "throwChart": {
+      "aspect": [
+        4096,
+        2160
+      ],
+      "wide": [
+        2.9125,
+        -8.75
+      ],
+      "tele": [
+        5.8541666667,
+        -8.25
+      ],
+      "source": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-4578-01/GOUMSYroqhcrgo.php"
+    },
+    "diagonalRange": [
+      60,
+      300
+    ],
+    "throwRatio": 1.25960298,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "opticalZoom": "url",
+      "throwRange": "source",
+      "throwChart": "source",
+      "diagonalRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source"
+    },
+    "notesEn": "Full 4096 × 2160 panel. Reference ratios use the 100-inch row in the JVC 17:9 table. The distance equations interpolate its first and last metric rows. Check the original table for installation.",
+    "throwRangeBasis": "Distance divided by active image width at 100 inches in the full-panel table"
+  },
+  {
+    "id": "jvc-dla-rs4500",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "DLA-RS4500",
+    "url": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-2008-09en/BONDSYdajsqvzr.php",
+    "checked": "2026-12-29",
+    "geometrySource": "https://manual3.jvckenwood.com/projector/mobile/dla/b5a-2008-09en/BONDSYdajsqvzr.php",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "matrixResolution": [
+      4096,
+      2160
+    ],
+    "lumens": 3000,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.4,
+      2.8
+    ],
+    "displayTechnology": "D-ILA",
+    "lightSource": "Laser",
+    "size": [
+      0.5,
+      0.235,
+      0.72
+    ],
+    "weight": 37.5,
+    "power": 750,
+    "throwRatio": 1.4,
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Nominal zoom range at the wide end. Verify the projection distance for the selected screen format. The resolution describes the native panel."
+  },
+  {
+    "id": "jvc-lx-nz3b",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "LX-NZ3B",
+    "url": "https://assets.jvc.com/Home_Theater/Prior%20Models/2021_Product_Line/Sales%20Documents/LX-NZ3_Sell_Sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 3000,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.36,
+      2.18
+    ],
+    "opticalZoom": 1.6,
+    "weight": 6.3,
+    "lightSource": "Laser",
+    "throwRatio": 1.36,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "opticalZoom": "url",
+      "weight": "url",
+      "lightSource": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Maximum light output. Published B/W series zoom starts at the wide end. Resolution is the projected image format."
+  },
+  {
+    "id": "jvc-lx-uh1b",
+    "kind": "projector",
+    "brand": "JVC",
+    "model": "LX-UH1B",
+    "url": "https://assets.jvc.com/Home_Theater/Prior%20Models/2021_Product_Line/Sales%20Documents/LX-UH1_Sell_Sheet.pdf#page=2",
+    "checked": "2026-12-29",
+    "geometrySource": "https://assets.jvc.com/Home_Theater/Prior%20Models/2021_Product_Line/Sales%20Documents/LX-UH1_Sell_Sheet.pdf#page=2",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 2000,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.36,
+      2.18
+    ],
+    "opticalZoom": 1.6,
+    "weight": 4.627,
+    "lightSource": "Lamp",
+    "size": [
+      0.33274,
+      0.13462,
+      0.33274
+    ],
+    "dimensionBasis": "Including feet and lens",
+    "throwRatio": 1.36,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "opticalZoom": "url",
+      "weight": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Maximum light output. Published B/W series zoom starts at the wide end. Resolution is the projected image format."
+  }
+]

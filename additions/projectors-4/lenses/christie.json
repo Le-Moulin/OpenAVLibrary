@@ -1,0 +1,6110 @@
+[
+  {
+    "id": "christie-crimson-hd25-ratio-1p4-1p8",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD25 · 1.4–1.8:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd25-ratio-1p16-1p49",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD25 · 1.16–1.49:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd25-ratio-1p8-2p6",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD25 · 1.8–2.6:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd25-ratio-2p6-4p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD25 · 2.6–4.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.6,
+      4.1
+    ],
+    "throwRatio": 2.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd25-ratio-4p1-6p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD25 · 4.1–6.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.1,
+      6.9
+    ],
+    "throwRatio": 4.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd25-ratio-6p9-10p4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD25 · 6.9–10.4:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.9,
+      10.4
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd25-ratio-0p67",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD25 · 0.67:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd25-ratio-1p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD25 · 1.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.1,
+      1.1
+    ],
+    "throwRatio": 1.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd25-ratio-0p37",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD25 · 0.37:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned.",
+    "throwModel": "ust"
+  },
+  {
+    "id": "christie-crimson-hd25-ratio-0p8-1p16",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD25 · 0.8–1.16:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu25-ratio-1p4-1p8",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU25 · 1.4–1.8:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu25-ratio-1p16-1p49",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU25 · 1.16–1.49:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu25-ratio-1p8-2p6",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU25 · 1.8–2.6:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu25-ratio-2p6-4p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU25 · 2.6–4.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.6,
+      4.1
+    ],
+    "throwRatio": 2.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu25-ratio-4p1-6p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU25 · 4.1–6.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.1,
+      6.9
+    ],
+    "throwRatio": 4.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu25-ratio-6p9-10p4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU25 · 6.9–10.4:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.9,
+      10.4
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu25-ratio-0p67",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU25 · 0.67:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu25-ratio-1p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU25 · 1.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.1,
+      1.1
+    ],
+    "throwRatio": 1.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu25-ratio-0p37",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU25 · 0.37:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned.",
+    "throwModel": "ust"
+  },
+  {
+    "id": "christie-crimson-wu25-ratio-0p8-1p16",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU25 · 0.8–1.16:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd-hs-ratio-1p5-2",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD-HS · 1.5–2:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd-hs-ratio-1p2-1p5",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD-HS · 1.2–1.5:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd-hs-ratio-2-4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD-HS · 2–4:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.0,
+      4.0
+    ],
+    "throwRatio": 2.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd-hs-ratio-4-7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD-HS · 4–7:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.0,
+      7.0
+    ],
+    "throwRatio": 4.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd-hs-ratio-0p84-1p02",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD-HS · 0.84–1.02:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.84,
+      1.02
+    ],
+    "throwRatio": 0.84,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd-hs-ratio-1p02-1p36",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD-HS · 1.02–1.36:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.02,
+      1.36
+    ],
+    "throwRatio": 1.02,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu-hs-ratio-1p5-2",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU-HS · 1.5–2:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu-hs-ratio-1p2-1p5",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU-HS · 1.2–1.5:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu-hs-ratio-2-4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU-HS · 2–4:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.0,
+      4.0
+    ],
+    "throwRatio": 2.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu-hs-ratio-4-7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU-HS · 4–7:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.0,
+      7.0
+    ],
+    "throwRatio": 4.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu-hs-ratio-0p84-1p02",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU-HS · 0.84–1.02:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.84,
+      1.02
+    ],
+    "throwRatio": 0.84,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu-hs-ratio-1p02-1p36",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU-HS · 1.02–1.36:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.02,
+      1.36
+    ],
+    "throwRatio": 1.02,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dhd600-g-ratio-1p22-1p52",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DHD600-G · 1.22–1.52:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dhd600-g/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.22,
+      1.52
+    ],
+    "throwRatio": 1.22,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dhd600-g-ratio-1p22-1p53",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DHD600-G · 1.22–1.53:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dhd600-g/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.22,
+      1.53
+    ],
+    "throwRatio": 1.22,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dhd600-g-ratio-2p9-5p5",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DHD600-G · 2.9–5.5:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dhd600-g/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.9,
+      5.5
+    ],
+    "throwRatio": 2.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dhd600-g-ratio-1p52-2p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DHD600-G · 1.52–2.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dhd600-g/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.52,
+      2.89
+    ],
+    "throwRatio": 1.52,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dhd600-g-ratio-0p95-1p22",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DHD600-G · 0.95–1.22:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dhd600-g/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.95,
+      1.22
+    ],
+    "throwRatio": 0.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dwu850-gs-ratio-1p22-1p52",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU850-GS · 1.22–1.52:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu850-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.22,
+      1.52
+    ],
+    "throwRatio": 1.22,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dwu850-gs-ratio-0p75-0p95",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU850-GS · 0.75–0.95:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu850-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.75,
+      0.95
+    ],
+    "throwRatio": 0.75,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dwu850-gs-ratio-0p95-1p22",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU850-GS · 0.95–1.22:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu850-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.95,
+      1.22
+    ],
+    "throwRatio": 0.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dwu850-gs-ratio-1p52-2p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU850-GS · 1.52–2.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu850-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.52,
+      2.89
+    ],
+    "throwRatio": 1.52,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dwu850-gs-ratio-2p9-5p5",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU850-GS · 2.9–5.5:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu850-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.9,
+      5.5
+    ],
+    "throwRatio": 2.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dwu850-gs-ratio-0p36",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU850-GS · 0.36:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu850-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.36,
+      0.36
+    ],
+    "throwRatio": 0.36,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned.",
+    "throwModel": "ust"
+  },
+  {
+    "id": "christie-mirage-304k-ratio-1p13-1p31",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 304K · 1.13–1.31:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.31
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-304k-ratio-1p31-1p63",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 304K · 1.31–1.63:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.63
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-304k-ratio-1p63-2p17",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 304K · 1.63–2.17:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.17
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-304k-ratio-1p98-2p71",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 304K · 1.98–2.71:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.98,
+      2.71
+    ],
+    "throwRatio": 1.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-304k-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 304K · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-304k-ratio-3p89-5p43",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 304K · 3.89–5.43:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-304k-ratio-5p43-7p69",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 304K · 5.43–7.69:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.43,
+      7.69
+    ],
+    "throwRatio": 5.43,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-304k-ratio-0p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 304K · 0.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.72,
+      0.72
+    ],
+    "throwRatio": 0.72,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-304k-ratio-0p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 304K · 0.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.9,
+      0.9
+    ],
+    "throwRatio": 0.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-4k25-ratio-1p13-1p31",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 4K25 · 1.13–1.31:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.31
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-4k25-ratio-1p31-1p63",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 4K25 · 1.31–1.63:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.63
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-4k25-ratio-1p63-2p17",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 4K25 · 1.63–2.17:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.17
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-4k25-ratio-1p98-2p71",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 4K25 · 1.98–2.71:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.98,
+      2.71
+    ],
+    "throwRatio": 1.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-4k25-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 4K25 · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-4k25-ratio-3p89-5p43",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 4K25 · 3.89–5.43:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-4k25-ratio-5p43-7p69",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 4K25 · 5.43–7.69:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.43,
+      7.69
+    ],
+    "throwRatio": 5.43,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-4k25-ratio-0p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage 4K25 · 0.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.72,
+      0.72
+    ],
+    "throwRatio": 0.72,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadie-4k45-ratio-1p13-1p31",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadie 4K45 · 1.13–1.31:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.31
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadie-4k45-ratio-1p31-1p63",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadie 4K45 · 1.31–1.63:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.63
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadie-4k45-ratio-1p63-2p17",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadie 4K45 · 1.63–2.17:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.17
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadie-4k45-ratio-1p98-2p71",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadie 4K45 · 1.98–2.71:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.98,
+      2.71
+    ],
+    "throwRatio": 1.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadie-4k45-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadie 4K45 · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadie-4k45-ratio-3p89-5p43",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadie 4K45 · 3.89–5.43:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadie-4k45-ratio-5p43-7p69",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadie 4K45 · 5.43–7.69:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.43,
+      7.69
+    ],
+    "throwRatio": 5.43,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadie-4k45-ratio-0p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadie 4K45 · 0.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.72,
+      0.72
+    ],
+    "throwRatio": 0.72,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadie-4k45-ratio-1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadie 4K45 · 1:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.0,
+      1.0
+    ],
+    "throwRatio": 1.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadster-hd10k-m-ratio-1p4-1p8",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadster HD10K-M · 1.4–1.8:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadster-hd10k-m-ratio-1p16-1p49",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadster HD10K-M · 1.16–1.49:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadster-hd10k-m-ratio-1p8-2p6",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadster HD10K-M · 1.8–2.6:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadster-hd10k-m-ratio-2p6-4p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadster HD10K-M · 2.6–4.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.6,
+      4.1
+    ],
+    "throwRatio": 2.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadster-hd10k-m-ratio-4p1-6p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadster HD10K-M · 4.1–6.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.1,
+      6.9
+    ],
+    "throwRatio": 4.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadster-hd10k-m-ratio-6p9-10p4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadster HD10K-M · 6.9–10.4:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.9,
+      10.4
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadster-hd10k-m-ratio-0p67",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadster HD10K-M · 0.67:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-roadster-hd10k-m-ratio-1p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Roadster HD10K-M · 1.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.1,
+      1.1
+    ],
+    "throwRatio": 1.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2208-ratio-1p33-2p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2208 · 1.33–2.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2208-ratio-1p2-1p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2208 · 1.2–1.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.72
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2208-ratio-1p62-2p7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2208 · 1.62–2.7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.62,
+      2.7
+    ],
+    "throwRatio": 1.62,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2208-ratio-2p09-3p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2208 · 2.09–3.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.09,
+      3.9
+    ],
+    "throwRatio": 2.09,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2208-lp-ratio-1p33-2p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2208-LP · 1.33–2.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208-lp/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2208-lp-ratio-1p2-1p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2208-LP · 1.2–1.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208-lp/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.72
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2208-lp-ratio-1p62-2p7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2208-LP · 1.62–2.7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208-lp/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.62,
+      2.7
+    ],
+    "throwRatio": 1.62,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2208-lp-ratio-2p09-3p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2208-LP · 2.09–3.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208-lp/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.09,
+      3.9
+    ],
+    "throwRatio": 2.09,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2210-108-319104",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2210 · 108-319104",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2210/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.05,
+      1.05
+    ],
+    "throwRatio": 1.05,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2210-108-321107",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2210 · 108-321107",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2210/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.75,
+      2.4
+    ],
+    "throwRatio": 1.75,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2210-108-322108",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2210 · 108-322108",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2210/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.4,
+      3.9
+    ],
+    "throwRatio": 2.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2210-108-327103",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2210 · 108-327103",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2210/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.39,
+      1.9
+    ],
+    "throwRatio": 1.39,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2210-108-328104",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2210 · 108-328104",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2210/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.9,
+      3.0
+    ],
+    "throwRatio": 1.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2210-108-350109",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2210 · 108-350109",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2210/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.75
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2215-ratio-1p5-2p2",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2215 · 1.5–2.2:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2215/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2215-ratio-1p05",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2215 · 1.05:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2215/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.05,
+      1.05
+    ],
+    "throwRatio": 1.05,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2215-ratio-1p2-1p75",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2215 · 1.2–1.75:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2215/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.75
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2215-ratio-1p39-1p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2215 · 1.39–1.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2215/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.39,
+      1.9
+    ],
+    "throwRatio": 1.39,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2215-ratio-1p75-2p4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2215 · 1.75–2.4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2215/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.75,
+      2.4
+    ],
+    "throwRatio": 1.75,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2215-ratio-1p9-3",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2215 · 1.9–3:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2215/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.9,
+      3.0
+    ],
+    "throwRatio": 1.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2215-ratio-2p4-3p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2215 · 2.4–3.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2215/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.4,
+      3.9
+    ],
+    "throwRatio": 2.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2220-ratio-1p25-1p83",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2220 · 1.25–1.83:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.25,
+      1.83
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2220-ratio-1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2220 · 1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.0,
+      1.0
+    ],
+    "throwRatio": 1.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2220-ratio-1p45-2p05",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2220 · 1.45–2.05:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.05
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2220-ratio-1p6-2p4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2220 · 1.6–2.4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.6,
+      2.4
+    ],
+    "throwRatio": 1.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2220-ratio-1p8-3",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2220 · 1.8–3:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.8,
+      3.0
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2220-ratio-2p15-3p6",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2220 · 2.15–3.6:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.15,
+      3.6
+    ],
+    "throwRatio": 2.15,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2220-ratio-3-4p3",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2220 · 3–4.3:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.0,
+      4.3
+    ],
+    "throwRatio": 3.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2230-ratio-1p25-1p83",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2230 · 1.25–1.83:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.25,
+      1.83
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2230-ratio-1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2230 · 1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.0,
+      1.0
+    ],
+    "throwRatio": 1.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2230-ratio-1p45-2p05",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2230 · 1.45–2.05:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.05
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2230-ratio-1p6-2p4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2230 · 1.6–2.4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.6,
+      2.4
+    ],
+    "throwRatio": 1.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2230-ratio-1p8-3",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2230 · 1.8–3:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.8,
+      3.0
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2230-ratio-2p15-3p6",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2230 · 2.15–3.6:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.15,
+      3.6
+    ],
+    "throwRatio": 2.15,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2230-ratio-3-4p3",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2230 · 3–4.3:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.0,
+      4.3
+    ],
+    "throwRatio": 3.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2306-rgbe-ratio-1p33-2p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2306-RGBe · 1.33–2.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2306-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2306-rgbe-ratio-1p2-1p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2306-RGBe · 1.2–1.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2306-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.72
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2306-rgbe-ratio-1p62-2p7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2306-RGBe · 1.62–2.7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2306-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.62,
+      2.7
+    ],
+    "throwRatio": 1.62,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2306-rgbe-ratio-2p09-3p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2306-RGBe · 2.09–3.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2306-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.09,
+      3.9
+    ],
+    "throwRatio": 2.09,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2308-ratio-1p33-2p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2308 · 1.33–2.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2308-ratio-1p2-1p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2308 · 1.2–1.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.72
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2308-ratio-1p62-2p7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2308 · 1.62–2.7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.62,
+      2.7
+    ],
+    "throwRatio": 1.62,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2308-ratio-2p09-3p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2308 · 2.09–3.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.09,
+      3.9
+    ],
+    "throwRatio": 2.09,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2308-rgbe-ratio-1p33-2p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2308-RGBe · 1.33–2.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2308-rgbe-ratio-1p2-1p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2308-RGBe · 1.2–1.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.72
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2308-rgbe-ratio-1p62-2p7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2308-RGBe · 1.62–2.7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.62,
+      2.7
+    ],
+    "throwRatio": 1.62,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2308-rgbe-ratio-2p09-3p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2308-RGBe · 2.09–3.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.09,
+      3.9
+    ],
+    "throwRatio": 2.09,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2309-rgb-ratio-1p33-2p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2309-RGB · 1.33–2.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2309-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2309-rgb-ratio-1p2-1p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2309-RGB · 1.2–1.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2309-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.72
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2309-rgb-ratio-1p62-2p7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2309-RGB · 1.62–2.7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2309-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.62,
+      2.7
+    ],
+    "throwRatio": 1.62,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2309-rgb-ratio-2p09-3p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2309-RGB · 2.09–3.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2309-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.09,
+      3.9
+    ],
+    "throwRatio": 2.09,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2310-rgbe-ratio-1p33-2p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2310-RGBe · 1.33–2.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2310-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2310-rgbe-ratio-1p2-1p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2310-RGBe · 1.2–1.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2310-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.72
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2310-rgbe-ratio-1p62-2p7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2310-RGBe · 1.62–2.7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2310-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.62,
+      2.7
+    ],
+    "throwRatio": 1.62,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2310-rgbe-ratio-2p09-3p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2310-RGBe · 2.09–3.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2310-rgbe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.09,
+      3.9
+    ],
+    "throwRatio": 2.09,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2315-rgb-ratio-1p5-2p2",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2315-RGB · 1.5–2.2:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2315-rgb-ratio-1p05",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2315-RGB · 1.05:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.05,
+      1.05
+    ],
+    "throwRatio": 1.05,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2315-rgb-ratio-1p2-1p75",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2315-RGB · 1.2–1.75:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.75
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2315-rgb-ratio-1p39-1p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2315-RGB · 1.39–1.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.39,
+      1.9
+    ],
+    "throwRatio": 1.39,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2315-rgb-ratio-1p75-2p4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2315-RGB · 1.75–2.4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.75,
+      2.4
+    ],
+    "throwRatio": 1.75,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2315-rgb-ratio-1p9-3",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2315-RGB · 1.9–3:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.9,
+      3.0
+    ],
+    "throwRatio": 1.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2315-rgb-ratio-2p4-3p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2315-RGB · 2.4–3.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.4,
+      3.9
+    ],
+    "throwRatio": 2.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2320-rgb-ratio-1p5-2p2",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2320-RGB · 1.5–2.2:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2320-rgb-ratio-1p05",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2320-RGB · 1.05:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.05,
+      1.05
+    ],
+    "throwRatio": 1.05,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2320-rgb-ratio-1p2-1p75",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2320-RGB · 1.2–1.75:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.75
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2320-rgb-ratio-1p39-1p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2320-RGB · 1.39–1.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.39,
+      1.9
+    ],
+    "throwRatio": 1.39,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2320-rgb-ratio-1p75-2p4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2320-RGB · 1.75–2.4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.75,
+      2.4
+    ],
+    "throwRatio": 1.75,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2320-rgb-ratio-1p9-3",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2320-RGB · 1.9–3:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.9,
+      3.0
+    ],
+    "throwRatio": 1.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2320-rgb-ratio-2p4-3p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2320-RGB · 2.4–3.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.4,
+      3.9
+    ],
+    "throwRatio": 2.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2415-xe-108-319104",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2415-Xe · 108-319104",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2415-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.05,
+      1.05
+    ],
+    "throwRatio": 1.05,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2415-xe-108-350109",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2415-Xe · 108-350109",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2415-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.75
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2415-xe-108-327103",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2415-Xe · 108-327103",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2415-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.39,
+      1.9
+    ],
+    "throwRatio": 1.39,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2415-xe-108-329105",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2415-Xe · 108-329105",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2415-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2415-xe-108-321107",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2415-Xe · 108-321107",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2415-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.75,
+      2.4
+    ],
+    "throwRatio": 1.75,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2415-xe-108-328104",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2415-Xe · 108-328104",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2415-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.9,
+      3.0
+    ],
+    "throwRatio": 1.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2415-xe-108-322108",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2415-Xe · 108-322108",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2415-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.4,
+      3.9
+    ],
+    "throwRatio": 2.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp2420-xe-ratio-1p25-1p83",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2420-Xe · 1.25–1.83:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.25,
+      1.83
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2420-xe-ratio-1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2420-Xe · 1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.0,
+      1.0
+    ],
+    "throwRatio": 1.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2420-xe-ratio-1p45-2p05",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2420-Xe · 1.45–2.05:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.05
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2420-xe-ratio-1p6-2p4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2420-Xe · 1.6–2.4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.6,
+      2.4
+    ],
+    "throwRatio": 1.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2420-xe-ratio-1p8-3",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2420-Xe · 1.8–3:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.8,
+      3.0
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2420-xe-ratio-2p15-3p6",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2420-Xe · 2.15–3.6:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.15,
+      3.6
+    ],
+    "throwRatio": 2.15,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp2420-xe-ratio-3-4p3",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP2420-Xe · 3–4.3:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.0,
+      4.3
+    ],
+    "throwRatio": 3.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4220-108-342100",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4220 · 108-342100",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4220-108-335102",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4220 · 108-335102",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.85
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4220-108-336103",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4220 · 108-336103",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4220-108-337104",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4220 · 108-337104",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.71
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4220-108-338105",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4220 · 108-338105",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4220-108-278101",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4220 · 108-278101",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4220-108-279101",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4220 · 108-279101",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4220-108-280101",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4220 · 108-280101",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4220/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.98,
+      7.69
+    ],
+    "throwRatio": 4.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4230-108-342100",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4230 · 108-342100",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4230-108-335102",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4230 · 108-335102",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.85
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4230-108-336103",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4230 · 108-336103",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4230-108-337104",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4230 · 108-337104",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.71
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4230-108-338105",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4230 · 108-338105",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4230-108-278101",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4230 · 108-278101",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4230-108-279101",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4230 · 108-279101",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4230-108-280101",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4230 · 108-280101",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4230/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.98,
+      7.69
+    ],
+    "throwRatio": 4.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp42lh-ratio-1p45-2p17",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP42LH · 1.45–2.17:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp42lh-ratio-1p13-1p66",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP42LH · 1.13–1.66:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp42lh-ratio-1p31-1p85",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP42LH · 1.31–1.85:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.85
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp42lh-ratio-1p63-2p71",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP42LH · 1.63–2.71:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.71
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp42lh-ratio-1p95-3p26",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP42LH · 1.95–3.26:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp42lh-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP42LH · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp42lh-ratio-3p89-5p43",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP42LH · 3.89–5.43:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp42lh-ratio-4p98-7p69",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP42LH · 4.98–7.69:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.98,
+      7.69
+    ],
+    "throwRatio": 4.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp42lh-ratio-0p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP42LH · 0.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.9,
+      0.9
+    ],
+    "throwRatio": 0.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4315-rgb-ratio-1p45-2p17",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4315-RGB · 1.45–2.17:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4315-rgb-ratio-1p13-1p66",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4315-RGB · 1.13–1.66:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4315-rgb-ratio-1p31-1p85",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4315-RGB · 1.31–1.85:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.85
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4315-rgb-ratio-1p63-2p71",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4315-RGB · 1.63–2.71:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.71
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4315-rgb-ratio-1p95-3p26",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4315-RGB · 1.95–3.26:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4315-rgb-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4315-RGB · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4315-rgb-ratio-3p89-5p43",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4315-RGB · 3.89–5.43:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4315-rgb-ratio-4p98-7p69",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4315-RGB · 4.98–7.69:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4315-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.98,
+      7.69
+    ],
+    "throwRatio": 4.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4320-rgb-ratio-1p45-2p17",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4320-RGB · 1.45–2.17:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4320-rgb-ratio-1p13-1p66",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4320-RGB · 1.13–1.66:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4320-rgb-ratio-1p31-1p85",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4320-RGB · 1.31–1.85:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.85
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4320-rgb-ratio-1p63-2p71",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4320-RGB · 1.63–2.71:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.71
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4320-rgb-ratio-1p95-3p26",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4320-RGB · 1.95–3.26:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4320-rgb-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4320-RGB · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4320-rgb-ratio-3p89-5p43",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4320-RGB · 3.89–5.43:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4320-rgb-ratio-4p98-7p69",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4320-RGB · 4.98–7.69:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4320-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.98,
+      7.69
+    ],
+    "throwRatio": 4.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4325-rgb-ratio-1p45-2p17",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4325-RGB · 1.45–2.17:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4325-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4325-rgb-ratio-1p13-1p66",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4325-RGB · 1.13–1.66:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4325-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4325-rgb-ratio-1p31-1p85",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4325-RGB · 1.31–1.85:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4325-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.85
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4325-rgb-ratio-1p63-2p71",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4325-RGB · 1.63–2.71:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4325-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.71
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4325-rgb-ratio-1p95-3p26",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4325-RGB · 1.95–3.26:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4325-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4325-rgb-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4325-RGB · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4325-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4325-rgb-ratio-3p89-5p43",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4325-RGB · 3.89–5.43:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4325-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4325-rgb-ratio-4p98-7p69",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4325-RGB · 4.98–7.69:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4325-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.98,
+      7.69
+    ],
+    "throwRatio": 4.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4330-rgb-ratio-1p45-2p17",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4330-RGB · 1.45–2.17:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4330-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4330-rgb-ratio-1p13-1p66",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4330-RGB · 1.13–1.66:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4330-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4330-rgb-ratio-1p31-1p85",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4330-RGB · 1.31–1.85:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4330-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.85
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4330-rgb-ratio-1p63-2p71",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4330-RGB · 1.63–2.71:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4330-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.71
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4330-rgb-ratio-1p95-3p26",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4330-RGB · 1.95–3.26:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4330-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4330-rgb-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4330-RGB · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4330-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4330-rgb-ratio-3p89-5p43",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4330-RGB · 3.89–5.43:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4330-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4330-rgb-ratio-4p98-7p69",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4330-RGB · 4.98–7.69:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4330-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.98,
+      7.69
+    ],
+    "throwRatio": 4.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4420-xe-108-342100",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4420-Xe · 108-342100",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4420-xe-108-335102",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4420-Xe · 108-335102",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.85
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4420-xe-108-336103",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4420-Xe · 108-336103",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4420-xe-108-337104",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4420-Xe · 108-337104",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.71
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4420-xe-108-338105",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4420-Xe · 108-338105",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4420-xe-108-278101",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4420-Xe · 108-278101",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4420-xe-108-279101",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4420-Xe · 108-279101",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4420-xe-108-280101",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4420-Xe · 108-280101",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4420-xe/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.98,
+      7.69
+    ],
+    "throwRatio": 4.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4430-rgb-ratio-1p45-2p17",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4430-RGB · 1.45–2.17:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4430-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4430-rgb-ratio-1p13-1p66",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4430-RGB · 1.13–1.66:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4430-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4430-rgb-ratio-1p31-1p85",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4430-RGB · 1.31–1.85:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4430-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.85
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4430-rgb-ratio-1p63-2p71",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4430-RGB · 1.63–2.71:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4430-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.71
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4430-rgb-ratio-1p95-3p26",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4430-RGB · 1.95–3.26:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4430-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4430-rgb-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4430-RGB · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4430-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4430-rgb-ratio-3p89-5p43",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4430-RGB · 3.89–5.43:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4430-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4430-rgb-ratio-4p98-7p69",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4430-RGB · 4.98–7.69:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4430-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.98,
+      7.69
+    ],
+    "throwRatio": 4.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-cp4440-rgb-108-342100",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4440-RGB · 108-342100",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4440-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4440-rgb-108-335102",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4440-RGB · 108-335102",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4440-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.85
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4440-rgb-108-336103",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4440-RGB · 108-336103",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4440-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4440-rgb-108-337104",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4440-RGB · 108-337104",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4440-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.71
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4440-rgb-108-338105",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4440-RGB · 108-338105",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4440-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4440-rgb-108-278101",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4440-RGB · 108-278101",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4440-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4450-rgb-108-342100",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4450-RGB · 108-342100",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4450-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4450-rgb-108-335102",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4450-RGB · 108-335102",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4450-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.85
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4450-rgb-108-336103",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4450-RGB · 108-336103",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4450-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4450-rgb-108-337104",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4450-RGB · 108-337104",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4450-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.63,
+      2.71
+    ],
+    "throwRatio": 1.63,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4450-rgb-108-338105",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4450-RGB · 108-338105",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4450-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-cp4450-rgb-108-278101",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "CP4450-RGB · 108-278101",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4450-rgb/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-crimson-hd31-ratio-1p4-1p8",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD31 · 1.4–1.8:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd31-ratio-1p16-1p49",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD31 · 1.16–1.49:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd31-ratio-1p8-2p6",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD31 · 1.8–2.6:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd31-ratio-2p6-4p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD31 · 2.6–4.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.6,
+      4.1
+    ],
+    "throwRatio": 2.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd31-ratio-4p1-6p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD31 · 4.1–6.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.1,
+      6.9
+    ],
+    "throwRatio": 4.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd31-ratio-6p9-10p4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD31 · 6.9–10.4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.9,
+      10.4
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd31-ratio-0p67",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD31 · 0.67:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd31-ratio-1p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD31 · 1.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.1,
+      1.1
+    ],
+    "throwRatio": 1.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-hd31-ratio-0p37",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD31 · 0.37:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned.",
+    "throwModel": "ust"
+  },
+  {
+    "id": "christie-crimson-hd31-ratio-0p8-1p16",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson HD31 · 0.8–1.16:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu31-ratio-1p4-1p8",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU31 · 1.4–1.8:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu31-ratio-1p16-1p49",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU31 · 1.16–1.49:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu31-ratio-1p8-2p6",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU31 · 1.8–2.6:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.8,
+      2.6
+    ],
+    "throwRatio": 1.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu31-ratio-2p6-4p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU31 · 2.6–4.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.6,
+      4.1
+    ],
+    "throwRatio": 2.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu31-ratio-4p1-6p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU31 · 4.1–6.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.1,
+      6.9
+    ],
+    "throwRatio": 4.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu31-ratio-6p9-10p4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU31 · 6.9–10.4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      6.9,
+      10.4
+    ],
+    "throwRatio": 6.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu31-ratio-0p67",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU31 · 0.67:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.67,
+      0.67
+    ],
+    "throwRatio": 0.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu31-ratio-1p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU31 · 1.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.1,
+      1.1
+    ],
+    "throwRatio": 1.1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-crimson-wu31-ratio-0p37",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU31 · 0.37:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned.",
+    "throwModel": "ust"
+  },
+  {
+    "id": "christie-crimson-wu31-ratio-0p8-1p16",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Crimson WU31 · 0.8–1.16:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd2-hs-ratio-1p5-2",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD2-HS · 1.5–2:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13hd2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd2-hs-ratio-1p2-1p5",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD2-HS · 1.2–1.5:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13hd2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd2-hs-ratio-2-4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD2-HS · 2–4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13hd2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.0,
+      4.0
+    ],
+    "throwRatio": 2.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd2-hs-ratio-4-7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD2-HS · 4–7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13hd2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.0,
+      7.0
+    ],
+    "throwRatio": 4.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd2-hs-ratio-0p84-1p02",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD2-HS · 0.84–1.02:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13hd2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.84,
+      1.02
+    ],
+    "throwRatio": 0.84,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13hd2-hs-ratio-1p02-1p36",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13HD2-HS · 1.02–1.36:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13hd2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.02,
+      1.36
+    ],
+    "throwRatio": 1.02,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu2-hs-ratio-1p5-2",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU2-HS · 1.5–2:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13wu2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu2-hs-ratio-1p2-1p5",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU2-HS · 1.2–1.5:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13wu2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu2-hs-ratio-2-4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU2-HS · 2–4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13wu2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.0,
+      4.0
+    ],
+    "throwRatio": 2.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu2-hs-ratio-4-7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU2-HS · 4–7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13wu2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.0,
+      7.0
+    ],
+    "throwRatio": 4.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu2-hs-ratio-0p84-1p02",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU2-HS · 0.84–1.02:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13wu2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.84,
+      1.02
+    ],
+    "throwRatio": 0.84,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu2-hs-ratio-1p02-1p36",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU2-HS · 1.02–1.36:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13wu2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.02,
+      1.36
+    ],
+    "throwRatio": 1.02,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d13wu2-hs-ratio-0p38",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D13WU2-HS · 0.38:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13wu2-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned.",
+    "throwModel": "ust"
+  },
+  {
+    "id": "christie-d16wu-hs-ratio-1p5-2",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D16WU-HS · 1.5–2:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d16wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d16wu-hs-ratio-1p2-1p5",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D16WU-HS · 1.2–1.5:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d16wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d16wu-hs-ratio-2-4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D16WU-HS · 2–4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d16wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.0,
+      4.0
+    ],
+    "throwRatio": 2.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d16wu-hs-ratio-4-7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D16WU-HS · 4–7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d16wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.0,
+      7.0
+    ],
+    "throwRatio": 4.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d16wu-hs-ratio-0p84-1p02",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D16WU-HS · 0.84–1.02:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d16wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.84,
+      1.02
+    ],
+    "throwRatio": 0.84,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d16wu-hs-ratio-1p02-1p36",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D16WU-HS · 1.02–1.36:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d16wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.02,
+      1.36
+    ],
+    "throwRatio": 1.02,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d16wu-hs-ratio-0p38",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D16WU-HS · 0.38:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d16wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned.",
+    "throwModel": "ust"
+  },
+  {
+    "id": "christie-d20hd-hs-ratio-1p5-2",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20HD-HS · 1.5–2:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20hd-hs-ratio-1p2-1p5",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20HD-HS · 1.2–1.5:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20hd-hs-ratio-2-4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20HD-HS · 2–4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.0,
+      4.0
+    ],
+    "throwRatio": 2.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20hd-hs-ratio-4-7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20HD-HS · 4–7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.0,
+      7.0
+    ],
+    "throwRatio": 4.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20hd-hs-ratio-0p84-1p02",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20HD-HS · 0.84–1.02:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.84,
+      1.02
+    ],
+    "throwRatio": 0.84,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20hd-hs-ratio-1p02-1p36",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20HD-HS · 1.02–1.36:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.02,
+      1.36
+    ],
+    "throwRatio": 1.02,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20hd-hs-ratio-0p38",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20HD-HS · 0.38:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20hd-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned.",
+    "throwModel": "ust"
+  },
+  {
+    "id": "christie-d20wu-hs-ratio-1p5-2",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20WU-HS · 1.5–2:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20wu-hs-ratio-1p2-1p5",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20WU-HS · 1.2–1.5:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20wu-hs-ratio-2-4",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20WU-HS · 2–4:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.0,
+      4.0
+    ],
+    "throwRatio": 2.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20wu-hs-ratio-4-7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20WU-HS · 4–7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.0,
+      7.0
+    ],
+    "throwRatio": 4.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20wu-hs-ratio-0p84-1p02",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20WU-HS · 0.84–1.02:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.84,
+      1.02
+    ],
+    "throwRatio": 0.84,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20wu-hs-ratio-1p02-1p36",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20WU-HS · 1.02–1.36:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.02,
+      1.36
+    ],
+    "throwRatio": 1.02,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-d20wu-hs-ratio-0p38",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "D20WU-HS · 0.38:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20wu-hs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned.",
+    "throwModel": "ust"
+  },
+  {
+    "id": "christie-dwu630-gs-ratio-1p22-1p52",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU630-GS · 1.22–1.52:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-dwu630-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.22,
+      1.52
+    ],
+    "throwRatio": 1.22,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dwu630-gs-ratio-0p75-0p95",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU630-GS · 0.75–0.95:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-dwu630-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.75,
+      0.95
+    ],
+    "throwRatio": 0.75,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dwu630-gs-ratio-0p95-1p22",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU630-GS · 0.95–1.22:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-dwu630-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.95,
+      1.22
+    ],
+    "throwRatio": 0.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dwu630-gs-ratio-1p52-2p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU630-GS · 1.52–2.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-dwu630-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.52,
+      2.89
+    ],
+    "throwRatio": 1.52,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dwu630-gs-ratio-2p9-5p5",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU630-GS · 2.9–5.5:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-dwu630-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.9,
+      5.5
+    ],
+    "throwRatio": 2.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-dwu630-gs-ratio-0p36",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "DWU630-GS · 0.36:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-dwu630-gs/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.36,
+      0.36
+    ],
+    "throwRatio": 0.36,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned.",
+    "throwModel": "ust"
+  },
+  {
+    "id": "christie-eclipse-ratio-1p13-1p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Eclipse · 1.13–1.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-eclipse/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.72
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-eclipse-ratio-1p35-1p84",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Eclipse · 1.35–1.84:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-eclipse/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.35,
+      1.84
+    ],
+    "throwRatio": 1.35,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-eclipse-ratio-1p45-2p1",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Eclipse · 1.45–2.1:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-eclipse/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.1
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-eclipse-ratio-1p65-2p7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Eclipse · 1.65–2.7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-eclipse/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.65,
+      2.7
+    ],
+    "throwRatio": 1.65,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-eclipse-g3-ratio-1p95-3p26",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Eclipse G3 · 1.95–3.26:1",
+    "url": "https://www.christiedigital.com/products/projectors/all-projectors/eclipse-g3/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-eclipse-g3-ratio-0p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Eclipse G3 · 0.72:1",
+    "url": "https://www.christiedigital.com/products/projectors/all-projectors/eclipse-g3/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.72,
+      0.72
+    ],
+    "throwRatio": 0.72,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-eclipse-g3-ratio-0p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Eclipse G3 · 0.9:1",
+    "url": "https://www.christiedigital.com/products/projectors/all-projectors/eclipse-g3/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.9,
+      0.9
+    ],
+    "throwRatio": 0.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-eclipse-g3-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Eclipse G3 · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/projectors/all-projectors/eclipse-g3/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-ratio-1p45-2p17",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST · 1.45–2.17:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-ratio-0p38",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST · 0.38:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-ratio-0p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST · 0.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.72,
+      0.72
+    ],
+    "throwRatio": 0.72,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-ratio-0p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST · 0.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.9,
+      0.9
+    ],
+    "throwRatio": 0.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-ratio-1p13-1p66",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST · 1.13–1.66:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-ratio-1p31-1p63",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST · 1.31–1.63:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.63
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-ratio-1p95-3p26",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST · 1.95–3.26:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-ratio-1p99-2p71",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST · 1.99–2.71:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.99,
+      2.71
+    ],
+    "throwRatio": 1.99,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-ratio-3p89-5p43",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST · 3.89–5.43:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-ratio-4p98-7p69",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST · 4.98–7.69:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.98,
+      7.69
+    ],
+    "throwRatio": 4.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-6p-ratio-1p45-2p17",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST-6P · 1.45–2.17:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-6p-ratio-0p38",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST-6P · 0.38:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-6p-ratio-0p72",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST-6P · 0.72:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.72,
+      0.72
+    ],
+    "throwRatio": 0.72,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-6p-ratio-0p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST-6P · 0.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.9,
+      0.9
+    ],
+    "throwRatio": 0.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-6p-ratio-1p13-1p66",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST-6P · 1.13–1.66:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-6p-ratio-1p31-1p63",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST-6P · 1.31–1.63:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.31,
+      1.63
+    ],
+    "throwRatio": 1.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-6p-ratio-1p95-3p26",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST-6P · 1.95–3.26:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-6p-ratio-1p99-2p71",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST-6P · 1.99–2.71:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.99,
+      2.71
+    ],
+    "throwRatio": 1.99,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-6p-ratio-2p71-3p89",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST-6P · 2.71–3.89:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.71,
+      3.89
+    ],
+    "throwRatio": 2.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-6p-ratio-3p89-5p43",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST-6P · 3.89–5.43:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.43
+    ],
+    "throwRatio": 3.89,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-mirage-sst-6p-ratio-4p98-7p69",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Mirage SST-6P · 4.98–7.69:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.98,
+      7.69
+    ],
+    "throwRatio": 4.98,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-solaria-one-108-461102-xx",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Solaria One · 108-461102-XX",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one2/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.09,
+      3.9
+    ],
+    "throwRatio": 2.09,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "christie-solaria-one-plus-ratio-1p2-1p7",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Solaria One+ · 1.2–1.7:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.2,
+      1.7
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-solaria-one-plus-ratio-1p34-1p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Solaria One+ · 1.34–1.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.34,
+      1.9
+    ],
+    "throwRatio": 1.34,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-solaria-one-plus-ratio-1p5-2p15",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Solaria One+ · 1.5–2.15:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.15
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-solaria-one-plus-ratio-1p7-2p55",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Solaria One+ · 1.7–2.55:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.7,
+      2.55
+    ],
+    "throwRatio": 1.7,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  },
+  {
+    "id": "christie-solaria-one-plus-ratio-2-3p9",
+    "kind": "lens",
+    "brand": "Christie",
+    "model": "Solaria One+ · 2–3.9:1",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.0,
+      3.9
+    ],
+    "throwRatio": 2.0,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Projector-specific nominal ratio. No order code is assigned."
+  }
+]

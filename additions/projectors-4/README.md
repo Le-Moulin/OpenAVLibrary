@@ -1,0 +1,15 @@
+# Fourth projector batch
+
+From the repository root, run `python3 tools/build.py --check` to validate the combined catalogue and its checksums.
+
+[Projector records](full/) and [optical profiles](lenses/) use the preceding batch’s evidence format. Resolve each entry in `factSources` as a direct URL or as a pointer to the row's `url` or `source`. Check the projector and the selected profile together. A profile can describe a single documented optical range even when its order code is unknown.
+
+## Calculation scope
+
+Use `catalog().pair()` to resolve the selected lens before calling `evaluate()` or `solveZoom()`. The first range on an interchangeable-lens chassis satisfies the existing data contract. It does not establish that the optic is supplied. Some lists cover only the verified options. For example, the PowerLite Pro G6970WU record covers the [ELPLM05 option](https://epson.com/Accessories/Projector-Accessories/Middle-Throw-Zoom-Lens-%232/p/V12H004M05). Its standard lens has conflicting documentation.
+
+- For the [NEC M series](https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131) and three Epson models, `throwRangeBasis` marks calculated reference ratios. Divide each published 100-inch distance by the corresponding image width. NEC publishes that width. Epson width is calculated from the diagonal and active aspect ratio.
+- The inline `throwChart` uses distance in centimetres and diagonal in inches. For each endpoint it stores the slope and intercept of the straight line through the first and last published rows at the active format. Checks against all native table rows found differences of at most 2 mm for NEC and under 9 mm for Epson. These are interpolation residuals, not installation tolerances. The Epson sources are the [1770W](https://files.support.epson.com/pdf/pl1750/pl175000ug.pdf#page=27), [992F](https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=34) and [Home Cinema 2350](https://files.support.epson.com/docid/cpd6/cpd62284.pdf#page=26) manuals.
+- The [Ricoh PJ WXL4760](https://www.ricoh.co.jp/-/Media/Ricoh/Sites/co_jp/projector/support/technical/data/WXL4760_spec.pdf#page=5) uses the manufacturer's 16:10 equation directly. Divide the diagonal in inches by 89.110 for optical distance in metres. Only the separate-dongle version of the [Yaber K2s](https://www.yaber.com/products/k2s-smart-projector) is covered. Its linked manual confirms 1.54:1. Another configuration on the same page lists 1.3:1.
+- The [Satellite INSIGHT HFR 360](https://www.digitalprojection.com/wp-content/uploads/2024/02/Digital-Projection-Insight-HFR-360-Spec-Sheet.pdf#page=2) record represents the 40,000 lumen upper endpoint, using native 4096 × 2160 ratios. Mass and size describe the head alone. Do not assign the rating to every light-source combination.
+- The `manufacturer` basis does not assert an ANSI or ISO measurement. Read the notes for cinema color space, lamp, cooling and output conditions. Combined shift limits and lens-specific flux remain unknown unless documented. Do not substitute center brightness for area-averaged flux.

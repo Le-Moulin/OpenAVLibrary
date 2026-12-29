@@ -74,7 +74,7 @@ function render() {
   check('zoom',o.zoom)
   check('shift',o.shift?.status)
   const r = o.distanceRange
-  text('range','Throw at this width · '+(Array.isArray(r) && r.length===2 ?
+  text('range','Throw at this width · '+(o.noThrow ? 'No overlap' : Array.isArray(r) && r.length===2 ?
     r[0] > r[1] ? 'No overlap' : lengthLabel(r[0])+' – '+lengthLabel(r[1]) : 'Unverified'))
   text('offset','Shift · X '+num(i.x*100)+'%, Y '+num(i.y*100)+'% (right and up positive)')
   const px = o.selectedPixels

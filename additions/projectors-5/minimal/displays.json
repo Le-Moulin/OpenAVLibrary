@@ -1,0 +1,75 @@
+[
+  {
+    "id": "philips-picopix-maxtv",
+    "brand": "Philips",
+    "model": "PicoPix MaxTV",
+    "checked": "2026-12-29",
+    "url": "https://www.usa.philips.com/c-p/PPX720_INT/picopix-maxtv-mobile-projector",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "philips-screeneo-s6",
+    "brand": "Philips",
+    "model": "Screeneo S6",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20230928/b562fe284e7f4eb98120b08b017890fb.pdf#page=3",
+    "resolution": [
+      3840,
+      2160
+    ]
+  },
+  {
+    "id": "lg-gru510n",
+    "brand": "LG",
+    "model": "GRU510N",
+    "checked": "2026-12-29",
+    "url": "https://www.lg.com/us/projectors/lg-gru510n-4k-laser-projector",
+    "resolution": [
+      3840,
+      2160
+    ]
+  },
+  {
+    "id": "lg-hu85la",
+    "brand": "LG",
+    "model": "HU85LA",
+    "checked": "2026-12-29",
+    "url": "https://www.lg.com/us/newsroom/media-entertainment/lg-launches-first-ultra-short-throw-4k-uhd-cinebeam-laser-projector?f-ec_category_3=Lifestyle+Products%2CProjectors%2CTVs"
+  },
+  {
+    "id": "tcl-a1",
+    "brand": "TCL",
+    "model": "A1",
+    "checked": "2026-12-29",
+    "url": "https://www.tcl.com/global/en/projectors/a1",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "tcl-a1s",
+    "brand": "TCL",
+    "model": "A1s",
+    "checked": "2026-12-29",
+    "url": "https://support.tcl.com/en_US/common-questions-proj/tcl-a1s-bright-big-screen-entertainment-",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "tcl-playcube",
+    "brand": "TCL",
+    "model": "PlayCube",
+    "checked": "2026-12-29",
+    "url": "https://www.tcl.com/global/en/projectors/playcube",
+    "resolution": [
+      1920,
+      1080
+    ]
+  }
+]

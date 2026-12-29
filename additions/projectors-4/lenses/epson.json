@@ -1,0 +1,120 @@
+[
+  {
+    "id": "epson-elplm08-pro-l1100u",
+    "kind": "lens",
+    "brand": "Epson",
+    "model": "ELPLM08 · Pro L1100U/L1200U/L1300U/L1405U",
+    "url": "https://epson.com/faq/SPT_V11H735020~faq-300005",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      2.32
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-elplm08-pro-l10-wuxga",
+    "kind": "lens",
+    "brand": "Epson",
+    "model": "ELPLM08 · Pro L1060U/L1070U/L1075U",
+    "url": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1060U-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement/p/V11H941020",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "opticalZoom": 1.6,
+    "shiftRange": [
+      -0.3,
+      0.3,
+      -0.67,
+      0.67
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "epson-elplm15-pro-l1715snl",
+    "kind": "lens",
+    "brand": "Epson",
+    "model": "ELPLM15 · Pro L1715SNL",
+    "url": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1715SNL-SXGA%2B-3LCD-Laser-Projector-Without-Lens/p/V11H890820",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-elplm15-pro-l12000qnl",
+    "kind": "lens",
+    "brand": "Epson",
+    "model": "ELPLM15 · Pro L12000QNL/L12002QNL",
+    "url": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L12000QNL-Native-4K-3LCD-Laser-Projector-Without-Lens/p/V11H832820",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.57,
+      2.47
+    ],
+    "throwRatio": 1.57,
+    "opticalZoom": 1.6,
+    "shiftRange": [
+      -0.16,
+      0.16,
+      -0.58,
+      0.58
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "epson-elplm05-pro-g-wuxga",
+    "kind": "lens",
+    "brand": "Epson",
+    "model": "ELPLM05 · PowerLite Pro G WUXGA",
+    "url": "https://epson.com/Accessories/Projector-Accessories/Middle-Throw-Zoom-Lens-%232/p/V12H004M05",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.18,
+      5.03
+    ],
+    "throwRatio": 3.18,
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "opticalZoom": 1.53,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url"
+    }
+  }
+]

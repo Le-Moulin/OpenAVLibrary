@@ -25,10 +25,13 @@ test('third batch promotes existing IDs once and exercises each supported optica
   const promoted = new Set(bodies.map(r => r.id))
   assert.equal(bodies.length, promoted.size)
   assert.ok(bodies.length > 0)
-  assert.deepEqual(remaining, [
+  const later = new Set([4,5].flatMap(n => batch('projectors-'+n+'/full')).map(row=>row.id))
+  const original = [
     ...batch('inventory'),
     ...batch('projectors-2/minimal').filter(r => !promoted.has(r.id)),
-  ])
+  ]
+  assert.deepEqual(remaining, [...original.filter(r=>!later.has(r.id)), ...batch('projectors-5/minimal')])
+  for (const row of original.filter(r=>later.has(r.id))) assert.equal(db.get(row.id).model,row.model)
   for (const row of remaining) assert.equal(db.get(row.id), undefined)
   for (const row of batch('projectors-2/full')) assert.deepEqual(db.get(row.id), row)
   for (const body of bodies) {
@@ -54,9 +57,9 @@ test('third batch promotes existing IDs once and exercises each supported optica
     }
   }
   assert.equal(db.get('christie-matrix-4000').lumens, 5200)
-  assert.equal(db.get('christie-roadster-hd10k-m'), undefined)
+  assert.equal(db.get('christie-roadster-hd10k-m').lenses.length, 8)
   assert.equal(db.get('christie-roadster-hd20k-j').lumens, 18000)
-  assert.equal(db.get('epson-powerlite-pro-g6970wu'), undefined)
+  assert.deepEqual(db.get('epson-powerlite-pro-g6970wu').lenses, ['epson-elplm05-pro-g-wuxga'])
   assert.equal(db.get('viewsonic-ls832wu').throwDistance, undefined)
   assert.equal(db.get('digital-projection-titan-laser-33000-4k-uhd').lumens, 31000)
   assert.equal(db.get('digital-projection-titan-laser-26000-4k-uhd').lumens, 25000)

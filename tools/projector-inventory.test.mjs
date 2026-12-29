@@ -14,8 +14,14 @@ test('each new integrated or supplied optical range round-trips at a supported d
   for (const body of bodies) {
     const [w, h] = body.resolution
     const [lo, hi] = body.diagonalRange ?? [100, 100]
-    const width = (lo + hi) / 2 * .0254 * w / Math.hypot(w, h)
     for (const zoom of [0, 1]) {
+      // At a given zoom only part of the stated image range may fit the throw limits.
+      const widthAt = inches => inches * .0254 * w / Math.hypot(w, h)
+      const widthFor = distance => solveZoom(body, null, charts, { lock: 'distance', distance, zoom }).width
+      const min = body.throwDistance ? Math.max(widthAt(lo), widthFor(body.throwDistance[0])) : widthAt(lo)
+      const max = body.throwDistance ? Math.min(widthAt(hi), widthFor(body.throwDistance[1])) : widthAt(hi)
+      assert.ok(min <= max, body.id)
+      const width = (min + max) / 2
       const { distance } = solveZoom(body, null, charts, { lock: 'width', width, zoom })
       const inverse = solveZoom(body, null, charts, { lock: 'distance', distance, zoom })
       assert.ok(Math.abs(inverse.width - width) < 1e-8, body.id)

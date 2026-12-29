@@ -242,7 +242,7 @@ function equipmentTable(items){
     if(k==='resolutionShort'&&!row.resolution)return '—'
     if(k==='resolutionShort')return outputs(row).map(r=>'<span class="raster">'+r.join(' × ')+(row.kind==='projector'&&raster(r).name?'<small>'+clean(raster(r).name)+'</small>':'')+'</span>').join('')
     const metrics={
-      typeShort:row.accessoryType?l(row.accessoryType):labelFor(row.kind),specifics:cardSummary(row)[0],fluxShort:unit(row.lumens,'lm'),
+      typeShort:row.accessoryType?l(row.accessoryType):labelFor(row.kind),specifics:cardSummary(row)[0],fluxShort:unit(row.lumens,row.lumensBasis==='LED'?'lm LED':'lm'),
       resolutionShort:vec(row.resolution),mass:unit(row.weight,'kg'),
       ratios:row.lenses?.length?n(row.lenses.length)+' '+(lang==='de'?l('lens'):l('lens').toLocaleLowerCase(lang)):range(row.throwRange),
       fitting:row.compatibleProjectors?.length||lensBodies.get(row.id)?.length,shiftH:range(row.shiftRange?.slice(0,2),'%',100),
@@ -698,7 +698,7 @@ function renderCalculatorOutput(refreshZoom = false) {
     const value = calc[key]
     updateCalcField(key, value, {active: !!result, locked: result?.shift.locked,
       min: Math.min(bounds[0], finite(value) ? value : 0), max: Math.max(bounds[1], finite(value) ? value : 0), band,
-      note: band ? l('calcAllowed') + ' ' + rangeValue(band, '%') : result?.shift.limits ? l('nonePossible') : l('unknownShift')})
+      note: band ? l('calcAllowed') + ' ' + rangeValue(band, '%') : result?.shift.limits ? l('nonePossible') : ''})
   }
   updateCalcField('efficiency', calc.efficiency, {active: true, min: 0, max: 100})
 
@@ -721,6 +721,8 @@ function renderCalculatorOutput(refreshZoom = false) {
     reading('calcLux', unit(Math.round(result.lux), 'lx')) + '</dl>' +
     (px?'<dl class="calc-readings">'+reading('resolutionShort',working)+reading('density',unit(px.ppm,'px/m'))+reading('projectedPitch',unit(px.mm,'mm'))+'</dl>':'')+
     (px&&calc.mode!==body.resolution.join('x')?'<p class="calc-hint">'+l('modeHint')+'</p>':'')+pixelLink()+caution
+  $('#calc-shift-caption').hidden=!result?.shift.limits
+  $('#calc-shift-diagram').hidden=!result?.shift.limits
   $('#calc-shift-caption').textContent = result?.shift.polygon && !result.shift.locked
     ? l('calcEnvelopeHelp') : result?.shift.locked ? l('calcFixedShift') : result?.shift.limits ? l('checkShift') : l('calcNoEnvelope')
   $('#calc-details').innerHTML = !result ? '' : specs([
@@ -742,7 +744,7 @@ function renderCalculatorOutput(refreshZoom = false) {
     ['chartSource', result.chart?.source], [lens ? 'pairSource' : 'specSource', result.specification], ['shiftSource', result.shiftSource]
   ])
   paintCalc($('#calc-diagram'), options, status, result)
-  paintShift($('#calc-shift-diagram'), options, result)
+  if(result?.shift.limits)paintShift($('#calc-shift-diagram'), options, result)
 }
 
 function applyCalcInput(key, value) {

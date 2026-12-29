@@ -1,0 +1,471 @@
+[
+  {
+    "id": "christie-lw401-zoom-15-22",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "LW401 · 1.5–2.2:1",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRatio": 1.5,
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    },
+    "notesEn": "Nominal zoom profile only. The brochure and online accessory list disagree on the order code."
+  },
+  {
+    "id": "christie-lw401-121-111104-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "LW401 · 121-111104-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRatio": 1,
+    "throwRange": [
+      1,
+      1
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "christie-lw401-121-113106-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "LW401 · 121-113106-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRatio": 1.9,
+    "throwRange": [
+      1.9,
+      3.8
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "christie-lw401-121-114107-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "LW401 · 121-114107-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRatio": 3.6,
+    "throwRange": [
+      3.6,
+      6.1
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "christie-lw401-121-115108-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "LW401 · 121-115108-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRatio": 6,
+    "throwRange": [
+      6,
+      10.3
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "christie-lw551i-121-113106-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "LW551i · 121-113106-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRatio": 1.5,
+    "throwRange": [
+      1.5,
+      3
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "christie-lw551i-121-111104-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "LW551i · 121-111104-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRatio": 0.8,
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "christie-lw551i-zoom-12-18",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "LW551i · 1.2–1.8:1",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRatio": 1.2,
+    "throwRange": [
+      1.2,
+      1.8
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    },
+    "notesEn": "Nominal zoom profile only. The brochure and online accessory list disagree on the order code."
+  },
+  {
+    "id": "christie-lw551i-121-114107-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "LW551i · 121-114107-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRatio": 2.8,
+    "throwRange": [
+      2.8,
+      4.9
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "christie-lw551i-121-115108-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "LW551i · 121-115108-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/christie-lw401-lwu421-lw551i-lwu501i-brochure.pdf#page=2",
+    "checked": "2026-12-29",
+    "throwRatio": 4.9,
+    "throwRange": [
+      4.9,
+      8.3
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "christie-dwu1075-gs-140-131106-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "DWU1075-GS · 140-131106-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-102672-04-Christie-LIT-TECH-REF-DWU1075-GS-LTR.pdf",
+    "checked": "2026-12-29",
+    "throwRatio": 1.22,
+    "throwRange": [
+      1.22,
+      1.52
+    ],
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "christie-dwu1075-gs-140-143109-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "DWU1075-GS · 140-143109-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-102672-04-Christie-LIT-TECH-REF-DWU1075-GS-LTR.pdf",
+    "checked": "2026-12-29",
+    "throwRatio": 0.65,
+    "throwRange": [
+      0.65,
+      0.75
+    ],
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "christie-dwu1075-gs-140-119102-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "DWU1075-GS · 140-119102-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-102672-04-Christie-LIT-TECH-REF-DWU1075-GS-LTR.pdf",
+    "checked": "2026-12-29",
+    "throwRatio": 0.75,
+    "throwRange": [
+      0.75,
+      0.95
+    ],
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "christie-dwu1075-gs-140-101103-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "DWU1075-GS · 140-101103-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-102672-04-Christie-LIT-TECH-REF-DWU1075-GS-LTR.pdf",
+    "checked": "2026-12-29",
+    "throwRatio": 0.95,
+    "throwRange": [
+      0.95,
+      1.22
+    ],
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "christie-dwu1075-gs-140-102104-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "DWU1075-GS · 140-102104-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-102672-04-Christie-LIT-TECH-REF-DWU1075-GS-LTR.pdf",
+    "checked": "2026-12-29",
+    "throwRatio": 1.52,
+    "throwRange": [
+      1.52,
+      2.92
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "christie-dwu1075-gs-140-107109-xx",
+    "brand": "Christie",
+    "kind": "lens",
+    "model": "DWU1075-GS · 140-107109-XX",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-102672-04-Christie-LIT-TECH-REF-DWU1075-GS-LTR.pdf",
+    "checked": "2026-12-29",
+    "throwRatio": 2.9,
+    "throwRange": [
+      2.9,
+      5.5
+    ],
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-dle150-dx610",
+    "brand": "Panasonic",
+    "kind": "lens",
+    "model": "ET-DLE150 · PT-DX610 XGA",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle150_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "throwRatio": 1.34,
+    "throwRange": [
+      1.34,
+      1.95
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-dle055-dx610",
+    "brand": "Panasonic",
+    "kind": "lens",
+    "model": "ET-DLE055 · PT-DX610 XGA",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle055_spec_en_0.pdf#page=1",
+    "checked": "2026-12-29",
+    "throwRatio": 0.813,
+    "throwRange": [
+      0.813,
+      0.813
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-dle085-dx610",
+    "brand": "Panasonic",
+    "kind": "lens",
+    "model": "ET-DLE085 · PT-DX610 XGA",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-dle085_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "throwRatio": 0.81,
+    "throwRange": [
+      0.81,
+      1.01
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-dle250-dx610",
+    "brand": "Panasonic",
+    "kind": "lens",
+    "model": "ET-DLE250 · PT-DX610 XGA",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle250_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "throwRatio": 2.35,
+    "throwRange": [
+      2.35,
+      3.75
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-dle350-dx610",
+    "brand": "Panasonic",
+    "kind": "lens",
+    "model": "ET-DLE350 · PT-DX610 XGA",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle350_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "throwRatio": 3.7,
+    "throwRange": [
+      3.7,
+      5.64
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-dle450-dx610",
+    "brand": "Panasonic",
+    "kind": "lens",
+    "model": "ET-DLE450 · PT-DX610 XGA",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-03/et-dle450_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "throwRatio": 5.55,
+    "throwRange": [
+      5.55,
+      8.88
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "barco-f80-q9-r9802241",
+    "brand": "Barco",
+    "kind": "lens",
+    "model": "F80-Q9 0.67 in · R9802241 · adapter R98014421",
+    "url": "https://www.barco.com/en/support/spare-parts/R9802241",
+    "checked": "2026-12-29",
+    "throwRatio": 2.25,
+    "throwRange": [
+      2.25,
+      3.3
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "barco-f80-q9-r9801211",
+    "brand": "Barco",
+    "kind": "lens",
+    "model": "F80-Q9 0.67 in · R9801211 · adapter R98014421",
+    "url": "https://www.barco.com/en/support/spare-parts/R9801211",
+    "checked": "2026-12-29",
+    "throwRatio": 3.3,
+    "throwRange": [
+      3.3,
+      6.08
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "barco-f80-q9-r9801249",
+    "brand": "Barco",
+    "kind": "lens",
+    "model": "F80-Q9 0.67 in · R9801249 · adapter R98014421",
+    "url": "https://www.barco.com/en/support/spare-parts/r9801249",
+    "checked": "2026-12-29",
+    "throwRatio": 5.37,
+    "throwRange": [
+      5.37,
+      9.19
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  },
+  {
+    "id": "barco-f80-q9-r9802237",
+    "brand": "Barco",
+    "kind": "lens",
+    "model": "F80-Q9 0.67 in · R9802237 · adapter R98014421",
+    "url": "https://www.barco.com/en/support/spare-parts/R9802237",
+    "checked": "2026-12-29",
+    "throwRatio": 9.19,
+    "throwRange": [
+      9.19,
+      12.73
+    ],
+    "factSources": {
+      "throwRatio": "url",
+      "throwRange": "url"
+    }
+  }
+]

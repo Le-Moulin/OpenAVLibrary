@@ -19,7 +19,9 @@ export function matrixType(item){
 export function technicalLine(item,lang){
   if(item?.kind!=='projector')return ''
   const source={'Laser Phosphor':'Laser phosphor','RGB Laser':'RGB laser'}[item.lightSource]||item.lightSource
-  return [source,item.displayTechnology].filter(Boolean).map(val=>equipmentTerm(val,lang)).join(' · ')
+  const info=[source,item.displayTechnology].filter(Boolean).map(val=>equipmentTerm(val,lang))
+  if(item.id==='yaber-k2s')info.push(localString(['Clé TV séparée','Separate TV dongle','Adaptador TV externo','Externer TV-Stick'],lang)+' · '+new Intl.NumberFormat(lang).format(1.54)+':1')
+  return info.join(' · ')
 }
 export function matchesTech(item,source,matrix){
   if(!source&&!matrix)return true

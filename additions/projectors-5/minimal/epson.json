@@ -1,0 +1,67 @@
+[
+  {
+    "id": "epson-home-cinema-1100",
+    "brand": "Epson",
+    "model": "Home Cinema 1100",
+    "url": "https://epson.com/For-Home/Projectors/Home-Cinema/Home-Cinema-1100-3LCD-Wireless-1080p-Projector/p/V11HB61020",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "epson-ef-30",
+    "brand": "Epson",
+    "model": "EF-30",
+    "url": "https://epson.com/For-Home/Projectors/Streaming-Entertainment/EF-30-Smart-Personal-Projector/p/V11HC43920",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "epson-powerlite-1290",
+    "brand": "Epson",
+    "model": "PowerLite 1290",
+    "url": "https://epson.com/For-Work/Projectors/Meeting-Room/PowerLite-1290-Full-HD-1080p-Meeting-Room-Projector-with-Built-in-Wireless-and-Miracast/p/V11HB59220",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "epson-powerlite-994f",
+    "brand": "Epson",
+    "model": "PowerLite 994F",
+    "url": "https://epson.com/For-Work/Projectors/Meeting-Room/PowerLite-994F-Full-HD-1080p-Classroom-Projector-with-Built-in-Wireless/p/V11HB60020",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "epson-powerlite-l320fg",
+    "brand": "Epson",
+    "model": "PowerLite L320FG",
+    "url": "https://epson.com/For-Work/Projectors/Meeting-Room/PowerLite-L320FG-4%2C600-Lumen-Full-HD-3LCD-Laser-Projector/p/V11HC45020",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "epson-home-cinema-ls5000",
+    "brand": "Epson",
+    "model": "Home Cinema LS5000",
+    "url": "https://epson.com/For-Home/Projectors/Home-Cinema/Home-Cinema-LS5000-4K-HDR-Laser-Projector/p/V11HC39020",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "epson-home-cinema-ls6000",
+    "brand": "Epson",
+    "model": "Home Cinema LS6000",
+    "url": "https://epson.com/For-Home/Projectors/Home-Cinema/Home-Cinema-LS6000-4K-HDR-Laser-Projector/p/V11HC38020",
+    "checked": "2026-12-29"
+  }
+]

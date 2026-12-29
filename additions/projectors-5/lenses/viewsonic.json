@@ -1,0 +1,53 @@
+[
+  {
+    "id": "viewsonic-pro10100-len-008",
+    "brand": "ViewSonic",
+    "model": "Pro10100 · LEN-008",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PRO10100",
+    "kind": "lens",
+    "throwRange": [
+      0.99,
+      1.26
+    ],
+    "throwRatio": 0.99,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pro10100-len-009",
+    "brand": "ViewSonic",
+    "model": "Pro10100 · LEN-009",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PRO10100",
+    "kind": "lens",
+    "throwRange": [
+      1.26,
+      1.58
+    ],
+    "throwRatio": 1.26,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pro10100-len-010",
+    "brand": "ViewSonic",
+    "model": "Pro10100 · LEN-010",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PRO10100",
+    "kind": "lens",
+    "throwRange": [
+      1.58,
+      3.0
+    ],
+    "throwRatio": 1.58,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  }
+]

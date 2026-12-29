@@ -1,0 +1,1734 @@
+[
+  {
+    "id": "infocus-in1034",
+    "brand": "InFocus",
+    "model": "IN1034",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lightSource": "Lamp",
+    "weight": 3.3,
+    "throwRange": [
+      1.48,
+      1.78
+    ],
+    "throwRatio": 1.48,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in1044",
+    "brand": "InFocus",
+    "model": "IN1044",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lightSource": "Lamp",
+    "weight": 3.3,
+    "throwRange": [
+      1.34,
+      2.22
+    ],
+    "throwRatio": 1.34,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in1026",
+    "brand": "InFocus",
+    "model": "IN1026",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en",
+    "kind": "projector",
+    "lumens": 4200,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "weight": 3.3,
+    "throwRange": [
+      1.48,
+      1.78
+    ],
+    "throwRatio": 1.48,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in1036",
+    "brand": "InFocus",
+    "model": "IN1036",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "weight": 3.3,
+    "throwRange": [
+      1.37,
+      1.65
+    ],
+    "throwRatio": 1.37,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in1046",
+    "brand": "InFocus",
+    "model": "IN1046",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "weight": 3.3,
+    "throwRange": [
+      1.26,
+      2.09
+    ],
+    "throwRatio": 1.26,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in1029",
+    "brand": "InFocus",
+    "model": "IN1029",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en",
+    "kind": "projector",
+    "lumens": 4200,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Lamp",
+    "weight": 3.3,
+    "throwRange": [
+      1.37,
+      1.65
+    ],
+    "throwRatio": 1.37,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in1039",
+    "brand": "InFocus",
+    "model": "IN1039",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en",
+    "kind": "projector",
+    "lumens": 4200,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Lamp",
+    "weight": 3.3,
+    "throwRange": [
+      1.26,
+      2.09
+    ],
+    "throwRatio": 1.26,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in1049",
+    "brand": "InFocus",
+    "model": "IN1049",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Lamp",
+    "weight": 3.3,
+    "throwRange": [
+      1.37,
+      1.65
+    ],
+    "throwRatio": 1.37,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in1059",
+    "brand": "InFocus",
+    "model": "IN1059",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Lamp",
+    "weight": 3.3,
+    "throwRange": [
+      1.26,
+      2.09
+    ],
+    "throwRatio": 1.26,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl2156",
+    "brand": "InFocus",
+    "model": "INL2156",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-superior-series/?lang=en",
+    "kind": "projector",
+    "lumens": 4500,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Laser",
+    "weight": 4.6,
+    "throwRange": [
+      1.19,
+      1.54
+    ],
+    "throwRatio": 1.19,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl2166",
+    "brand": "InFocus",
+    "model": "INL2166",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-superior-series/?lang=en",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Laser",
+    "weight": 4.6,
+    "throwRange": [
+      1.19,
+      1.54
+    ],
+    "throwRatio": 1.19,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl2158",
+    "brand": "InFocus",
+    "model": "INL2158",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-superior-series/?lang=en",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "weight": 4.6,
+    "throwRange": [
+      1.21,
+      1.59
+    ],
+    "throwRatio": 1.21,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl2168",
+    "brand": "InFocus",
+    "model": "INL2168",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-superior-series/?lang=en",
+    "kind": "projector",
+    "lumens": 4500,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "weight": 4.6,
+    "throwRange": [
+      1.21,
+      1.59
+    ],
+    "throwRatio": 1.21,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl2159",
+    "brand": "InFocus",
+    "model": "INL2159",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-superior-series/?lang=en",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "weight": 4.6,
+    "throwRange": [
+      1.21,
+      1.59
+    ],
+    "throwRatio": 1.21,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl2169",
+    "brand": "InFocus",
+    "model": "INL2169",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-superior-series/?lang=en",
+    "kind": "projector",
+    "lumens": 4500,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "weight": 4.6,
+    "throwRange": [
+      1.21,
+      1.59
+    ],
+    "throwRatio": 1.21,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl144",
+    "brand": "InFocus",
+    "model": "INL144",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-core-series/?lang=en",
+    "kind": "projector",
+    "lumens": 3100,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lightSource": "Laser",
+    "weight": 3.9,
+    "throwRange": [
+      1.49,
+      1.93
+    ],
+    "throwRatio": 1.49,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl154",
+    "brand": "InFocus",
+    "model": "INL154",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-core-series/?lang=en",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lightSource": "Laser",
+    "weight": 3.9,
+    "throwRange": [
+      1.49,
+      1.93
+    ],
+    "throwRatio": 1.49,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl146",
+    "brand": "InFocus",
+    "model": "INL146",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-core-series/?lang=en",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Laser",
+    "weight": 3.9,
+    "throwRange": [
+      1.19,
+      1.54
+    ],
+    "throwRatio": 1.19,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl156",
+    "brand": "InFocus",
+    "model": "INL156",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-core-series/?lang=en",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Laser",
+    "weight": 3.9,
+    "throwRange": [
+      1.19,
+      1.54
+    ],
+    "throwRatio": 1.19,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl148",
+    "brand": "InFocus",
+    "model": "INL148",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-core-series/?lang=en",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "weight": 3.9,
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl158",
+    "brand": "InFocus",
+    "model": "INL158",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/quantum-laser-core-series/?lang=en",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "weight": 3.9,
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl164",
+    "brand": "InFocus",
+    "model": "INL164",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/core-ii/?lang=en",
+    "kind": "projector",
+    "lumens": 4100,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lightSource": "Laser",
+    "weight": 2.9,
+    "throwRange": [
+      1.94,
+      2.16
+    ],
+    "throwRatio": 1.94,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl174",
+    "brand": "InFocus",
+    "model": "INL174",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/core-ii/?lang=en",
+    "kind": "projector",
+    "lumens": 4100,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lightSource": "Laser",
+    "weight": 2.9,
+    "throwRange": [
+      1.94,
+      2.16
+    ],
+    "throwRatio": 1.94,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl166",
+    "brand": "InFocus",
+    "model": "INL166",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/core-ii/?lang=en",
+    "kind": "projector",
+    "lumens": 4200,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Laser",
+    "weight": 2.9,
+    "throwRange": [
+      1.54,
+      1.72
+    ],
+    "throwRatio": 1.54,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl176",
+    "brand": "InFocus",
+    "model": "INL176",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/core-ii/?lang=en",
+    "kind": "projector",
+    "lumens": 4200,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Laser",
+    "weight": 2.9,
+    "throwRange": [
+      1.54,
+      1.72
+    ],
+    "throwRatio": 1.54,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl168",
+    "brand": "InFocus",
+    "model": "INL168",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/core-ii/?lang=en",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "weight": 2.9,
+    "throwRange": [
+      1.48,
+      1.62
+    ],
+    "throwRatio": 1.48,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl178",
+    "brand": "InFocus",
+    "model": "INL178",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/core-ii/?lang=en",
+    "kind": "projector",
+    "lumens": 4200,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "weight": 2.9,
+    "throwRange": [
+      1.48,
+      1.62
+    ],
+    "throwRatio": 1.48,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl4128",
+    "brand": "InFocus",
+    "model": "INL4128",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/datasheet/inl4128/",
+    "kind": "projector",
+    "lumens": 5600,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "weight": 5.5,
+    "throwRange": [
+      1.4,
+      2.24
+    ],
+    "throwRatio": 1.4,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-inl4129",
+    "brand": "InFocus",
+    "model": "INL4129",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/datasheet/inl4129/",
+    "kind": "projector",
+    "lumens": 5600,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "weight": 5.5,
+    "throwRange": [
+      1.4,
+      2.24
+    ],
+    "throwRatio": 1.4,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in1089sl",
+    "brand": "InFocus",
+    "model": "IN1089SL",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/datasheet/in1089sl/",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "weight": 4.4,
+    "throwRange": [
+      1.4,
+      2.24
+    ],
+    "throwRatio": 1.4,
+    "notesEn": "Manufacturer rating with no photometric standard stated.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in1106sl",
+    "brand": "InFocus",
+    "model": "IN1106SL",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/datasheet/in1106sl/",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Laser",
+    "weight": 2.8,
+    "throwRange": [
+      1.54,
+      1.72
+    ],
+    "throwRatio": 1.54,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in1108sl",
+    "brand": "InFocus",
+    "model": "IN1108SL",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/datasheet/in1108sl/",
+    "kind": "projector",
+    "lumens": 4300,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "weight": 2.8,
+    "throwRange": [
+      1.48,
+      1.62
+    ],
+    "throwRatio": 1.48,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in5009",
+    "brand": "InFocus",
+    "model": "IN5009",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/datasheet/in5009/",
+    "kind": "projector",
+    "lumens": 10000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "weight": 24.0,
+    "lenses": [
+      "infocus-in5009-lens-111",
+      "infocus-in5009-lens-112",
+      "infocus-in5009-lens-113",
+      "infocus-in5009-lens-114"
+    ],
+    "throwRange": [
+      1.46,
+      2.95
+    ],
+    "throwRatio": 1.46,
+    "notesEn": "Select a lens for the native 16:10 image. The rated output is for LENS-111 at wide angle in Boost mode. Other positions and lenses deliver less light.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://cdn.infocus.com/2026/03/IN5009-Lenses.pdf#page=1"
+  },
+  {
+    "id": "infocus-in6009",
+    "brand": "InFocus",
+    "model": "IN6009",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/datasheet/in6009/",
+    "kind": "projector",
+    "lumens": 8500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "weight": 10.0,
+    "lenses": [
+      "infocus-in6009-lens-101",
+      "infocus-in6009-lens-102",
+      "infocus-in6009-lens-103",
+      "infocus-in6009-lens-104"
+    ],
+    "throwRange": [
+      1.5,
+      3
+    ],
+    "throwRatio": 1.5,
+    "notesEn": "Select a lens for the native 16:10 image.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://cdn.infocus.com/2026/03/IN6009-Lenses.pdf#page=1"
+  },
+  {
+    "id": "infocus-in1108st",
+    "brand": "InFocus",
+    "model": "IN1108ST",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/in1108st",
+    "kind": "projector",
+    "lumens": 3800,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "weight": 3.1,
+    "throwRange": [
+      0.5,
+      0.5
+    ],
+    "throwRatio": 0.5,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "infocus-in2009ut",
+    "brand": "InFocus",
+    "model": "IN2009UT",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2025/10/IN2009UT_EN_DS_V2.pdf#page=2",
+    "kind": "projector",
+    "lumens": 4100,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "throwRatio": 0.235,
+    "throwRange": [
+      0.235,
+      0.235
+    ],
+    "throwModel": "ust",
+    "notesEn": "Nominal optical ratio. Check the mounting datum separately.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRatio": "url",
+      "throwRange": "url",
+      "throwModel": "url"
+    }
+  },
+  {
+    "id": "infocus-in134",
+    "brand": "InFocus",
+    "model": "IN134",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 4000,
+    "lumensBasis": "standard",
+    "displayTechnology": "DLP",
+    "lightSource": "Lamp",
+    "throwRange": [
+      1.94074393,
+      2.16184134
+    ],
+    "throwRatio": 1.94074393,
+    "diagonalRange": [
+      40.0,
+      250.0
+    ],
+    "throwRangeBasis": "Published distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        3.947619048,
+        0.095238095
+      ],
+      "tele": [
+        4.395238095,
+        0.19047619
+      ],
+      "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=19"
+    },
+    "notesEn": "Standard-mode output. Reference ratios calculated at 100 inches. Distance equations interpolate the outermost rows with complete optical data. The diagonal interval is limited to these rows.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=19"
+  },
+  {
+    "id": "infocus-in136",
+    "brand": "InFocus",
+    "model": "IN136",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4000,
+    "lumensBasis": "standard",
+    "displayTechnology": "DLP",
+    "lightSource": "Lamp",
+    "throwRange": [
+      1.54601842,
+      1.71779825
+    ],
+    "throwRatio": 1.54601842,
+    "diagonalRange": [
+      40.0,
+      250.0
+    ],
+    "throwRangeBasis": "Published distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        3.323809524,
+        0.047619048
+      ],
+      "tele": [
+        3.704761905,
+        -0.19047619
+      ],
+      "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=19"
+    },
+    "notesEn": "Standard-mode output. Reference ratios calculated at 100 inches. Distance equations interpolate the outermost rows with complete optical data. The diagonal interval is limited to these rows.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=19"
+  },
+  {
+    "id": "infocus-in138hd",
+    "brand": "InFocus",
+    "model": "IN138HD",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4000,
+    "lumensBasis": "standard",
+    "displayTechnology": "DLP",
+    "lightSource": "Lamp",
+    "throwRange": [
+      1.12473034,
+      1.46802152
+    ],
+    "throwRatio": 1.12473034,
+    "diagonalRange": [
+      40.0,
+      250.0
+    ],
+    "throwRangeBasis": "Published distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        2.485714286,
+        0.571428571
+      ],
+      "tele": [
+        3.247619048,
+        0.095238095
+      ],
+      "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=20"
+    },
+    "notesEn": "Standard-mode output. Reference ratios calculated at 100 inches. Distance equations interpolate the outermost rows with complete optical data. The diagonal interval is limited to these rows.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=20"
+  },
+  {
+    "id": "infocus-in134st",
+    "brand": "InFocus",
+    "model": "IN134ST",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 4000,
+    "lumensBasis": "standard",
+    "displayTechnology": "DLP",
+    "lightSource": "Lamp",
+    "throwRange": [
+      0.61907275,
+      0.61907275
+    ],
+    "throwRatio": 0.61907275,
+    "diagonalRange": [
+      31.9,
+      303.1
+    ],
+    "throwRangeBasis": "Published distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        1.257374631,
+        -0.110250737
+      ],
+      "tele": [
+        1.257374631,
+        -0.110250737
+      ],
+      "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=20"
+    },
+    "notesEn": "Standard-mode output. Reference ratios calculated at 100 inches. Distance equations interpolate the outermost rows with complete optical data. The diagonal interval is limited to these rows.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=20"
+  },
+  {
+    "id": "infocus-in136st",
+    "brand": "InFocus",
+    "model": "IN136ST",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4000,
+    "lumensBasis": "standard",
+    "displayTechnology": "DLP",
+    "lightSource": "Lamp",
+    "throwRange": [
+      0.51998217,
+      0.51998217
+    ],
+    "throwRatio": 0.51998217,
+    "diagonalRange": [
+      35.6,
+      303.0
+    ],
+    "throwRangeBasis": "Published distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        1.121914734,
+        0.059835453
+      ],
+      "tele": [
+        1.121914734,
+        0.059835453
+      ],
+      "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=21"
+    },
+    "notesEn": "Standard-mode output. Reference ratios calculated at 100 inches. Distance equations interpolate the outermost rows with complete optical data. The diagonal interval is limited to these rows.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=21"
+  },
+  {
+    "id": "infocus-in138hdst",
+    "brand": "InFocus",
+    "model": "IN138HDST",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4000,
+    "lumensBasis": "standard",
+    "displayTechnology": "DLP",
+    "lightSource": "Lamp",
+    "throwRange": [
+      0.49686882,
+      0.49686882
+    ],
+    "throwRatio": 0.49686882,
+    "diagonalRange": [
+      36.2,
+      307.8
+    ],
+    "throwRangeBasis": "Published distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        1.104565538,
+        0.014727541
+      ],
+      "tele": [
+        1.104565538,
+        0.014727541
+      ],
+      "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=21"
+    },
+    "notesEn": "Standard-mode output. Reference ratios calculated at 100 inches. Distance equations interpolate the outermost rows with complete optical data. The diagonal interval is limited to these rows.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=21"
+  },
+  {
+    "id": "infocus-in2134",
+    "brand": "InFocus",
+    "model": "IN2134",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 4500,
+    "lumensBasis": "standard",
+    "displayTechnology": "DLP",
+    "lightSource": "Lamp",
+    "throwRange": [
+      1.47398273,
+      1.9260041
+    ],
+    "throwRatio": 1.47398273,
+    "diagonalRange": [
+      40.0,
+      250.0
+    ],
+    "throwRangeBasis": "Published distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        3.004761905,
+        -0.19047619
+      ],
+      "tele": [
+        3.914285714,
+        0.428571429
+      ],
+      "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=22"
+    },
+    "notesEn": "Standard-mode output. Reference ratios calculated at 100 inches. Distance equations interpolate the outermost rows with complete optical data. The diagonal interval is limited to these rows.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=22"
+  },
+  {
+    "id": "infocus-in2136",
+    "brand": "InFocus",
+    "model": "IN2136",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4500,
+    "lumensBasis": "standard",
+    "displayTechnology": "DLP",
+    "lightSource": "Lamp",
+    "throwRange": [
+      1.17924528,
+      1.54137572
+    ],
+    "throwRatio": 1.17924528,
+    "diagonalRange": [
+      40.0,
+      250.0
+    ],
+    "throwRangeBasis": "Published distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.538095238,
+        0.476190476
+      ],
+      "tele": [
+        3.314285714,
+        0.428571429
+      ],
+      "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=22"
+    },
+    "notesEn": "Standard-mode output. Reference ratios calculated at 100 inches. Distance equations interpolate the outermost rows with complete optical data. The diagonal interval is limited to these rows.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=22"
+  },
+  {
+    "id": "infocus-in2138hd",
+    "brand": "InFocus",
+    "model": "IN2138HD",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4500,
+    "lumensBasis": "standard",
+    "displayTechnology": "DLP",
+    "lightSource": "Lamp",
+    "throwRange": [
+      1.12473034,
+      1.46802152
+    ],
+    "throwRatio": 1.12473034,
+    "diagonalRange": [
+      50.0,
+      250.0
+    ],
+    "throwRangeBasis": "Published distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        2.49,
+        -0.5
+      ],
+      "tele": [
+        3.25,
+        -0.5
+      ],
+      "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=23"
+    },
+    "notesEn": "Standard-mode output. Reference ratios calculated at 100 inches. Distance equations interpolate the outermost rows with complete optical data. The diagonal interval is limited to these rows.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://cdn.infocus.com/2020/01/UM_IN13X_IN13XST_IN213X_English.pdf#page=23"
+  },
+  {
+    "id": "infocus-inl3148hd",
+    "brand": "InFocus",
+    "model": "INL3148HD",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 5500,
+    "lumensBasis": "standard",
+    "displayTechnology": "DLP",
+    "lightSource": "Laser",
+    "throwRange": [
+      1.40026668,
+      2.24042669
+    ],
+    "throwRatio": 1.40026668,
+    "diagonalRange": [
+      20.0,
+      300.0
+    ],
+    "throwRangeBasis": "Published distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        3.1,
+        -0.0
+      ],
+      "tele": [
+        4.960714286,
+        -0.214285714
+      ],
+      "source": "https://cdn.infocus.com/2020/01/UM_INL3148HD-INL3149WU-English.pdf#page=51"
+    },
+    "notesEn": "Standard-mode output. Reference ratios calculated at 100 inches. Distance equations interpolate the outermost rows with complete optical data. The diagonal interval is limited to these rows.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://cdn.infocus.com/2020/01/UM_INL3148HD-INL3149WU-English.pdf#page=51"
+  },
+  {
+    "id": "infocus-inl3149wu",
+    "brand": "InFocus",
+    "model": "INL3149WU",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 5500,
+    "lumensBasis": "standard",
+    "displayTechnology": "DLP",
+    "lightSource": "Laser",
+    "throwRange": [
+      1.40209479,
+      2.23778042
+    ],
+    "throwRatio": 1.40209479,
+    "diagonalRange": [
+      21.0,
+      302.0
+    ],
+    "throwRangeBasis": "Published distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        3.017793594,
+        -0.37366548
+      ],
+      "tele": [
+        4.825622776,
+        -0.338078292
+      ],
+      "source": "https://cdn.infocus.com/2020/01/UM_INL3148HD-INL3149WU-English.pdf#page=52"
+    },
+    "notesEn": "Standard-mode output. Reference ratios calculated at 100 inches. Distance equations interpolate the outermost rows with complete optical data. The diagonal interval is limited to these rows.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://cdn.infocus.com/2020/01/UM_INL3148HD-INL3149WU-English.pdf#page=52"
+  }
+]

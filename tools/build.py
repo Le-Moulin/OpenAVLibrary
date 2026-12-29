@@ -1,7 +1,7 @@
 """Generate the portable OAVL release, without a network or project files."""
 import argparse, hashlib, json
 from pathlib import Path
-from projector_inventory import load_batches, validate_batch, check_lenses
+from projector_inventory import batch_stages, validate_batch, check_lenses
 from check_catalog import check, references, source_url, vector, positive, identifiers_ok
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -17,13 +17,13 @@ def build(verify):
             rows.extend(read(path))
     accessories=read(ROOT/"additions"/"accessories.json")
     try:
-        minimal, full, lenses = load_batches(ROOT/"additions")
-        validate_batch(rows + accessories, minimal, full)
-        check_lenses(rows + accessories, minimal + full, full, lenses)
+        for minimal, full, lenses in batch_stages(ROOT/"additions"):
+            validate_batch(rows + accessories, minimal, full)
+            check_lenses(rows + accessories, minimal, full, lenses)
+            rows.extend(full)
+            rows.extend(lenses)
     except ValueError as error:
         raise SystemExit(str(error)) from error
-    rows.extend(full)
-    rows.extend(lenses)
     # Keep the 0.1 hardware contract readable by existing applications.
     known={r["id"]:r["kind"] for r in rows}
     for item in accessories:
@@ -51,7 +51,7 @@ def build(verify):
     files["hardware.json"]=encode(rows)
     frames=encode(accessories)
     manifest={"extensions":{"accessories.json":{"records":len(accessories),"sha256":hashlib.sha256(frames).hexdigest()}},
-        "format":"oavl-1","version":"0.8.1","license":"CC0-1.0","records":len(rows),
+        "format":"oavl-1","version":"0.9.0-rc.1","license":"CC0-1.0","records":len(rows),
         "sha256":{k:hashlib.sha256(v).hexdigest() for k,v in files.items()}}
     systems=out/"systems.json"
     modules=read(systems)

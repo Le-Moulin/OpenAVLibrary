@@ -100,16 +100,22 @@ export function evaluate(body, lens, charts, { distance, width, x = 0, y = 0, ef
   const { optic, pair, aspect, nativeScale, diagonal, diagonalLimits, distanceLimits, inchesPerMetre, ratio, chart, rules } = model
   const dimOK = Number.isFinite(width) && width > 0 && Number.isFinite(distance) && distance > 0
   const rawDistance = rules && width > 0 ? rules.map(([m, b]) => m * width + b) : undefined
-  const distanceRange = rawDistance && distanceLimits
+  const clipped = rawDistance && distanceLimits
     ? [Math.max(rawDistance[0], distanceLimits[0]), Math.min(rawDistance[1], distanceLimits[1])] : rawDistance
-  const widthRange = rules && distance > 0 ? rules.slice().reverse().map(([m, b]) => (distance - b) / m) : undefined
+  // The documented throw limit can exclude every zoom setting at this width.
+  // Collapse floating-point noise at endpoints, but never publish reversed bounds.
+  const noThrow = clipped && clipped[0] > clipped[1] + 1e-9
+  const distanceRange = !clipped || noThrow ? undefined : [clipped[0], Math.max(...clipped)]
+  let widthRange = rules && distance > 0 ? rules.slice().reverse().map(([m, b]) => (distance - b) / m) : undefined
   if (widthRange) {
     widthRange[0] = Math.max(0, widthRange[0], diagonalLimits && inchesPerMetre ? diagonalLimits[0] / inchesPerMetre : 0)
     widthRange[1] = Math.min(widthRange[1], diagonalLimits && inchesPerMetre ? diagonalLimits[1] / inchesPerMetre : Infinity)
+    if (widthRange[0] > widthRange[1] + 1e-9) widthRange = undefined
+    else widthRange[1] = Math.max(...widthRange)
   }
   const invalidDistance = distanceLimits && distance > 0 && !inside(distance, distanceLimits)
   const invalidWidth = diagonalLimits && diagonal && !inside(diagonal, diagonalLimits)
-  const zoom = !dimOK ? 'dimensions' : invalidDistance ? 'distance' : invalidWidth ? 'diagonal' : !distanceRange ? 'unknown' :
+  const zoom = !dimOK ? 'dimensions' : invalidDistance ? 'distance' : invalidWidth ? 'diagonal' : noThrow ? 'distance' : !distanceRange ? 'unknown' :
     inside(distance, distanceRange) ? 'fit' : distance < distanceRange[0] ? 'near' : 'far'
   const zoomSpan = rawDistance ? rawDistance[1] - rawDistance[0] : undefined
   const zoomPosition = zoomSpan > 1e-7 && dimOK ? (distance - rawDistance[0]) / zoomSpan : undefined
@@ -122,9 +128,12 @@ export function evaluate(body, lens, charts, { distance, width, x = 0, y = 0, ef
   const height = width > 0 && aspect ? width * (orientation === 'portrait' ? 1 / aspect : aspect) : undefined
   const resolution = validPair(body.resolution) && orientation === 'portrait' ? body.resolution.slice().reverse() : body.resolution
   const area = height ? width * height : undefined
-  const lux = area && Number.isFinite(publishedFlux) && Number.isFinite(efficiency) ? publishedFlux * efficiency / area : undefined
+  // LED lumen ratings describe perceived brightness and cannot yield illuminance.
+  const lux = body.lumensBasis !== 'LED' && area && Number.isFinite(publishedFlux) && Number.isFinite(efficiency)
+    ? publishedFlux * efficiency / area : undefined
   return {
     chart, mechanical: !!distanceLimits, ratio, distanceRange, widthRange, distanceLimits, diagonalLimits,
+    ...(noThrow ? { noThrow: true } : {}),
     zoom, zoomPosition, fixedZoom, shift, fixedShift, height, area, diagonal, resolution, publishedFlux, referenceFlux, lux,
     effectiveRatio: dimOK && nativeScale ? distance / (width / nativeScale) : undefined,
     power: pair?.power ?? body.power,

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "casio-xj-a252",
+    "brand": "Casio",
+    "model": "XJ-A252",
+    "checked": "2026-12-29",
+    "url": "https://casio.jp/projector/products/xj_a252/spec/",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "DLP",
+    "lumens": 3000,
+    "lumensBasis": "JIS X 6911:2003",
+    "power": 165,
+    "size": [
+      0.297,
+      0.043,
+      0.21
+    ],
+    "weight": 2.3,
+    "opticalZoom": 2,
+    "diagonalRange": [
+      40,
+      200
+    ],
+    "throwRange": [
+      1.11889245,
+      2.20528594
+    ],
+    "throwRatio": 1.11889245,
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.44375,
+        -2.75
+      ],
+      "tele": [
+        4.775,
+        -3.0
+      ],
+      "source": "https://casio.jp/projector/products/xj_a252/spec/"
+    },
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "dimensionBasis": "Including protrusions",
+    "geometrySource": "https://casio.jp/projector/products/xj_a252/spec/",
+    "notesEn": "Japanese specification. Bright mode with Eco off for power. Reference ratios calculated at 100 inches. Interpolation covers only rows with distances at both zoom endpoints. The 300-inch row omits the telephoto distance.",
+    "factSources": {
+      "resolution": "url",
+      "displayTechnology": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "power": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwChart": "url",
+      "throwRangeBasis": "url",
+      "dimensionBasis": "url"
+    },
+    "source": "https://casio.jp/projector/products/xj_a252/spec/"
+  },
+  {
+    "id": "casio-xj-m141",
+    "brand": "Casio",
+    "model": "XJ-M141",
+    "checked": "2026-12-29",
+    "url": "https://casio.jp/projector/products/xj_m141/spec/",
+    "kind": "projector",
+    "resolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "DLP",
+    "lumens": 2500,
+    "lumensBasis": "JIS X 6911:2003",
+    "power": 165,
+    "size": [
+      0.311,
+      0.084,
+      0.244
+    ],
+    "weight": 3.9,
+    "opticalZoom": 1.5,
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "throwRange": [
+      1.67322835,
+      2.4261811
+    ],
+    "throwRatio": 1.67322835,
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        3.4269230769,
+        -3.0769230769
+      ],
+      "tele": [
+        4.9653846154,
+        -3.6153846154
+      ],
+      "source": "https://casio.jp/projector/products/xj_m141/spec/"
+    },
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "dimensionBasis": "Including protrusions",
+    "geometrySource": "https://casio.jp/projector/products/xj_m141/spec/",
+    "notesEn": "Japanese specification. Bright mode with Eco off for power. Reference ratios calculated at 100 inches. Interpolation covers only rows with distances at both zoom endpoints.",
+    "factSources": {
+      "resolution": "url",
+      "displayTechnology": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "power": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwChart": "url",
+      "throwRangeBasis": "url",
+      "dimensionBasis": "url"
+    },
+    "source": "https://casio.jp/projector/products/xj_m141/spec/"
+  },
+  {
+    "id": "casio-xj-m251",
+    "brand": "Casio",
+    "model": "XJ-M251",
+    "checked": "2026-12-29",
+    "url": "https://casio.jp/projector/products/xj_m251/spec/",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "DLP",
+    "lumens": 3000,
+    "lumensBasis": "JIS X 6911:2003",
+    "power": 180,
+    "size": [
+      0.311,
+      0.084,
+      0.244
+    ],
+    "weight": 3.9,
+    "opticalZoom": 1.5,
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "throwRange": [
+      1.33709969,
+      1.94065163
+    ],
+    "throwRatio": 1.33709969,
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.9076923077,
+        -3.3076923077
+      ],
+      "tele": [
+        4.2153846154,
+        -3.6153846154
+      ],
+      "source": "https://casio.jp/projector/products/xj_m251/spec/"
+    },
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "dimensionBasis": "Including protrusions",
+    "geometrySource": "https://casio.jp/projector/products/xj_m251/spec/",
+    "notesEn": "Japanese specification. Bright mode with Eco off for power. Reference ratios calculated at 100 inches. Interpolation covers only rows with distances at both zoom endpoints.",
+    "factSources": {
+      "resolution": "url",
+      "displayTechnology": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "power": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwChart": "url",
+      "throwRangeBasis": "url",
+      "dimensionBasis": "url"
+    },
+    "source": "https://casio.jp/projector/products/xj_m251/spec/"
+  },
+  {
+    "id": "casio-xj-v1",
+    "brand": "Casio",
+    "model": "XJ-V1",
+    "checked": "2026-12-29",
+    "url": "https://casio.jp/projector/products/v1/spec/",
+    "kind": "projector",
+    "resolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "DLP",
+    "lumens": 2700,
+    "lumensBasis": "JIS X 6911:2003",
+    "power": 150,
+    "size": [
+      0.2695,
+      0.0885,
+      0.2695
+    ],
+    "weight": 2.8,
+    "opticalZoom": 1.1,
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "throwRange": [
+      1.51082677,
+      1.67814961
+    ],
+    "throwRatio": 1.51082677,
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        3.2,
+        -13.0
+      ],
+      "tele": [
+        3.5423076923,
+        -13.6923076923
+      ],
+      "source": "https://casio.jp/projector/products/v1/spec/"
+    },
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "geometrySource": "https://casio.jp/projector/products/v1/spec/",
+    "notesEn": "Japanese specification. Bright mode with Eco off for power. Reference ratios calculated at 100 inches. Interpolation covers only rows with distances at both zoom endpoints.",
+    "factSources": {
+      "resolution": "url",
+      "displayTechnology": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "power": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwChart": "url",
+      "throwRangeBasis": "url"
+    },
+    "source": "https://casio.jp/projector/products/v1/spec/"
+  },
+  {
+    "id": "casio-xj-v2",
+    "brand": "Casio",
+    "model": "XJ-V2",
+    "checked": "2026-12-29",
+    "url": "https://casio.jp/projector/products/xj_v2/spec/",
+    "kind": "projector",
+    "resolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "DLP",
+    "lumens": 3000,
+    "lumensBasis": "JIS X 6911:2003",
+    "power": 165,
+    "size": [
+      0.2695,
+      0.0885,
+      0.2695
+    ],
+    "weight": 2.9,
+    "opticalZoom": 1.1,
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "throwRange": [
+      1.51082677,
+      1.67814961
+    ],
+    "throwRatio": 1.51082677,
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        3.2,
+        -13.0
+      ],
+      "tele": [
+        3.5423076923,
+        -13.6923076923
+      ],
+      "source": "https://casio.jp/projector/products/xj_v2/spec/"
+    },
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "geometrySource": "https://casio.jp/projector/products/xj_v2/spec/",
+    "notesEn": "Japanese specification. Bright mode with Eco off for power. Reference ratios calculated at 100 inches. Interpolation covers only rows with distances at both zoom endpoints.",
+    "factSources": {
+      "resolution": "url",
+      "displayTechnology": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "power": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwChart": "url",
+      "throwRangeBasis": "url"
+    },
+    "source": "https://casio.jp/projector/products/xj_v2/spec/"
+  }
+]

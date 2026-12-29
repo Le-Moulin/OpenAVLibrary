@@ -1,0 +1,1879 @@
+[
+  {
+    "id": "asus-f1",
+    "brand": "ASUS",
+    "model": "F1",
+    "checked": "2026-12-29",
+    "url": "https://www.asus.com/au/displays-desktops/projectors/entertainment/f1/techspec/",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.asus.com/au/displays-desktops/projectors/entertainment/f1/techspec/",
+    "kind": "projector",
+    "lumens": 1200,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "lightSource": "LED",
+    "size": [
+      0.25,
+      0.075,
+      0.21
+    ],
+    "weight": 1.8,
+    "power": 100,
+    "powerBasis": "maximum",
+    "diagonalRange": [
+      25,
+      210
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "Native raster. The projection offset is fixed."
+  },
+  {
+    "id": "asus-h1",
+    "brand": "ASUS",
+    "model": "H1",
+    "checked": "2026-12-29",
+    "url": "https://www.asus.com/ie/displays-desktops/projectors/entertainment/h1/techspec/",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.asus.com/ie/displays-desktops/projectors/entertainment/h1/techspec/",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.3,
+      1.56
+    ],
+    "throwRatio": 1.3,
+    "lightSource": "LED",
+    "size": [
+      0.405,
+      0.099,
+      0.283
+    ],
+    "weight": 5.7,
+    "power": 360,
+    "powerBasis": "maximum",
+    "diagonalRange": [
+      40,
+      200
+    ],
+    "opticalZoom": 1.2,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url"
+    },
+    "notesEn": "Native raster. The manufacturer specifies dimensions without feet."
+  },
+  {
+    "id": "asus-p3b",
+    "brand": "ASUS",
+    "model": "P3B",
+    "checked": "2026-12-29",
+    "url": "https://www.asus.com/displays-desktops/projectors/portable/p3b/techspec/",
+    "resolution": [
+      1280,
+      800
+    ],
+    "geometrySource": "https://www.asus.com/displays-desktops/projectors/portable/p3b/techspec/",
+    "kind": "projector",
+    "lumens": 800,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "lightSource": "LED",
+    "size": [
+      0.1535,
+      0.043,
+      0.1312
+    ],
+    "weight": 0.75,
+    "power": 65,
+    "powerBasis": "maximum",
+    "diagonalRange": [
+      25,
+      200
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "Native raster. The projection offset is fixed."
+  },
+  {
+    "id": "asus-proart-projector-a1",
+    "brand": "ASUS",
+    "model": "ProArt Projector A1",
+    "checked": "2026-12-29",
+    "url": "https://www.asus.com/uk/displays-desktops/projectors/proart/proart-projector-a1/techspec/",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.asus.com/uk/displays-desktops/projectors/proart/proart-projector-a1/techspec/",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.3,
+      1.56
+    ],
+    "throwRatio": 1.3,
+    "lightSource": "LED",
+    "size": [
+      0.405,
+      0.099,
+      0.283
+    ],
+    "weight": 5.7,
+    "power": 370,
+    "powerBasis": "maximum",
+    "diagonalRange": [
+      40,
+      200
+    ],
+    "opticalZoom": 1.2,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url"
+    },
+    "notesEn": "Native raster. The manufacturer specifies dimensions without feet."
+  },
+  {
+    "id": "asus-zenbeam-e1",
+    "brand": "ASUS",
+    "model": "ZenBeam E1",
+    "checked": "2026-12-29",
+    "url": "https://www.asus.com/displays-desktops/projectors/portable/zenbeam-e1/techspec/",
+    "resolution": [
+      854,
+      480
+    ],
+    "kind": "projector",
+    "lumens": 150,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.4,
+      1.4
+    ],
+    "throwRatio": 1.4,
+    "lightSource": "LED",
+    "weight": 0.307,
+    "diagonalRange": [
+      16,
+      120
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "Native raster. The projection offset is fixed."
+  },
+  {
+    "id": "asus-zenbeam-e2",
+    "brand": "ASUS",
+    "model": "ZenBeam E2",
+    "checked": "2026-12-29",
+    "url": "https://www.asus.com/us/displays-desktops/projectors/portable/zenbeam-e2/techspec/",
+    "resolution": [
+      854,
+      480
+    ],
+    "geometrySource": "https://www.asus.com/us/displays-desktops/projectors/portable/zenbeam-e2/techspec/",
+    "kind": "projector",
+    "lumens": 300,
+    "lumensBasis": "LED",
+    "throwRange": [
+      1.3,
+      1.3
+    ],
+    "throwRatio": 1.3,
+    "lightSource": "LED",
+    "size": [
+      0.11,
+      0.0395,
+      0.107
+    ],
+    "weight": 0.41,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    },
+    "notesEn": "Native raster. Digital resizing does not change the optical ratio."
+  },
+  {
+    "id": "asus-zenbeam-l2",
+    "brand": "ASUS",
+    "model": "ZenBeam L2",
+    "checked": "2026-12-29",
+    "url": "https://www.asus.com/displays-desktops/projectors/portable/zenbeam-l2/techspec/",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.asus.com/displays-desktops/projectors/portable/zenbeam-l2/techspec/",
+    "kind": "projector",
+    "lumens": 400,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.132,
+      0.172,
+      0.132
+    ],
+    "weight": 1.57,
+    "diagonalRange": [
+      30,
+      120
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "Native raster. The same sheet separately reports 960 LED lumens."
+  },
+  {
+    "id": "asus-zenbeam-latte-l1",
+    "brand": "ASUS",
+    "model": "ZenBeam Latte L1",
+    "checked": "2026-12-29",
+    "url": "https://www.asus.com/displays-desktops/projectors/portable/zenbeam-latte-l1/techspec/",
+    "resolution": [
+      1280,
+      720
+    ],
+    "geometrySource": "https://www.asus.com/displays-desktops/projectors/portable/zenbeam-latte-l1/techspec/",
+    "kind": "projector",
+    "lumens": 300,
+    "lumensBasis": "LED",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.09,
+      0.131,
+      0.09
+    ],
+    "weight": 0.585,
+    "diagonalRange": [
+      30,
+      120
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "Native raster. The projection offset is fixed."
+  },
+  {
+    "id": "asus-zenbeam-s2",
+    "brand": "ASUS",
+    "model": "ZenBeam S2",
+    "checked": "2026-12-29",
+    "url": "https://www.asus.com/displays-desktops/projectors/portable/zenbeam-s2/techspec/",
+    "resolution": [
+      1280,
+      720
+    ],
+    "geometrySource": "https://www.asus.com/displays-desktops/projectors/portable/zenbeam-s2/techspec/",
+    "kind": "projector",
+    "lumens": 500,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.12,
+      1.12
+    ],
+    "throwRatio": 1.12,
+    "lightSource": "LED",
+    "size": [
+      0.12,
+      0.035,
+      0.12
+    ],
+    "weight": 0.497,
+    "diagonalRange": [
+      60,
+      120
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "Native raster. The projection offset is fixed."
+  },
+  {
+    "id": "philips-gamepix-800-smart",
+    "brand": "Philips",
+    "model": "GamePix 800 Smart",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20250319/b2d3b18ef083479985c7b2a5009b8b57.pdf",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.documents.philips.com/assets/20250319/b2d3b18ef083479985c7b2a5009b8b57.pdf",
+    "kind": "projector",
+    "lumens": 2500,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.49,
+      1.49
+    ],
+    "throwRatio": 1.49,
+    "displayTechnology": "DLP",
+    "lightSource": "LED",
+    "size": [
+      0.302,
+      0.119,
+      0.237
+    ],
+    "weight": 2.6,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. The optical ratio excludes digital image resizing."
+  },
+  {
+    "id": "philips-gamepix-900",
+    "brand": "Philips",
+    "model": "GamePix 900",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20250317/d0f05e3929f64c5f8a7bb2a3012c0718.pdf",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 1000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.5,
+      1.5
+    ],
+    "throwRatio": 1.5,
+    "displayTechnology": "DLP",
+    "lightSource": "LED",
+    "weight": 2.3,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. The optical ratio excludes digital image resizing."
+  },
+  {
+    "id": "philips-neopix-122",
+    "brand": "Philips",
+    "model": "NeoPix 122",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20231002/b9b13fc7106b46f38c1bb08f01832c66.pdf",
+    "resolution": [
+      1280,
+      720
+    ],
+    "geometrySource": "https://www.documents.philips.com/assets/20231002/b9b13fc7106b46f38c1bb08f01832c66.pdf",
+    "kind": "projector",
+    "lumens": 100,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.47,
+      1.47
+    ],
+    "throwRatio": 1.47,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "size": [
+      0.225,
+      0.102,
+      0.19
+    ],
+    "weight": 0.85,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. The optical ratio excludes digital image resizing."
+  },
+  {
+    "id": "philips-neopix-150",
+    "brand": "Philips",
+    "model": "NeoPix 150",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20250617/9e5e90e79a074e079b37b2ff00fd7489.pdf",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.documents.philips.com/assets/20250617/9e5e90e79a074e079b37b2ff00fd7489.pdf",
+    "kind": "projector",
+    "lumens": 250,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "size": [
+      0.126,
+      0.144,
+      0.208
+    ],
+    "weight": 0.85,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. The optical ratio excludes digital image resizing."
+  },
+  {
+    "id": "philips-neopix-200",
+    "brand": "Philips",
+    "model": "NeoPix 200",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20250207/a41419558fe547bd9ea9b27d00ba8d7b.pdf",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 200,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.35,
+      1.35
+    ],
+    "throwRatio": 1.35,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "weight": 1.35,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. The optical ratio excludes digital image resizing."
+  },
+  {
+    "id": "philips-neopix-450-smart",
+    "brand": "Philips",
+    "model": "NeoPix 450 Smart",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20250618/86a6580a8f62433ea401b30000ddbf4b.pdf",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.documents.philips.com/assets/20250618/86a6580a8f62433ea401b30000ddbf4b.pdf",
+    "kind": "projector",
+    "lumens": 500,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.25,
+      1.25
+    ],
+    "throwRatio": 1.25,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "size": [
+      0.195,
+      0.194,
+      0.219
+    ],
+    "weight": 2.48,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. The optical ratio excludes digital image resizing."
+  },
+  {
+    "id": "philips-neopix-550",
+    "brand": "Philips",
+    "model": "NeoPix 550",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20240618/7f5ff6b856314c2a89bfb19300753bc6.pdf",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.documents.philips.com/assets/20240618/7f5ff6b856314c2a89bfb19300753bc6.pdf",
+    "kind": "projector",
+    "lumens": 500,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.43,
+      1.43
+    ],
+    "throwRatio": 1.43,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "size": [
+      0.274,
+      0.107,
+      0.294
+    ],
+    "weight": 4.45,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. The optical ratio excludes digital image resizing."
+  },
+  {
+    "id": "philips-neopix-750",
+    "brand": "Philips",
+    "model": "NeoPix 750",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20240725/32faa260ec224f058e57b1b800ff4345.pdf",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 700,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.65,
+      1.65
+    ],
+    "throwRatio": 1.65,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "weight": 3.9,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. The optical ratio excludes digital image resizing."
+  },
+  {
+    "id": "philips-neopix-950-smart",
+    "brand": "Philips",
+    "model": "NeoPix 950 Smart",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20251103/d3640e2f2cfb4a1dae48b38a00ad5e01.pdf",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.documents.philips.com/assets/20251103/d3640e2f2cfb4a1dae48b38a00ad5e01.pdf",
+    "kind": "projector",
+    "lumens": 1400,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "displayTechnology": "2 LCD",
+    "lightSource": "LED",
+    "size": [
+      0.2805,
+      0.264,
+      0.1815
+    ],
+    "weight": 4.3,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. The optical ratio excludes digital image resizing."
+  },
+  {
+    "id": "philips-propix-650",
+    "brand": "Philips",
+    "model": "ProPix 650",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20250516/5562de98d3d346129967b2df0126c26d.pdf",
+    "resolution": [
+      1280,
+      800
+    ],
+    "geometrySource": "https://www.documents.philips.com/assets/20250516/5562de98d3d346129967b2df0126c26d.pdf",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.49,
+      1.49
+    ],
+    "throwRatio": 1.49,
+    "displayTechnology": "DLP",
+    "lightSource": "Lamp",
+    "size": [
+      0.302,
+      0.099,
+      0.218
+    ],
+    "weight": 2.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. The optical ratio excludes digital image resizing."
+  },
+  {
+    "id": "philips-propix-860",
+    "brand": "Philips",
+    "model": "ProPix 860",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20250324/0a3d15c2f21b40bbb18fb2aa00998fc5.pdf",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 2600,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.49,
+      1.49
+    ],
+    "throwRatio": 1.49,
+    "displayTechnology": "DLP",
+    "lightSource": "LED",
+    "weight": 2.6,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. The optical ratio excludes digital image resizing."
+  },
+  {
+    "id": "philips-screeneo-ul5-smart",
+    "brand": "Philips",
+    "model": "Screeneo UL5 Smart",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20240606/316feba5109040c78d06b18700ca886f.pdf",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.documents.philips.com/assets/20240606/316feba5109040c78d06b18700ca886f.pdf",
+    "kind": "projector",
+    "lumens": 550,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      0.23,
+      0.23
+    ],
+    "throwRatio": 0.23,
+    "displayTechnology": "DLP",
+    "lightSource": "RGB Laser",
+    "size": [
+      0.206,
+      0.0866,
+      0.094
+    ],
+    "weight": 1.05,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum white light output. Verify ultra-short-throw clearance against the installation drawing."
+  },
+  {
+    "id": "philips-neopix-140",
+    "brand": "Philips",
+    "model": "NeoPix 140",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20250721/00dd97c67da441179fe9b32100a29289.pdf#page=23",
+    "resolution": [
+      1280,
+      720
+    ],
+    "geometrySource": "https://www.documents.philips.com/assets/20250721/00dd97c67da441179fe9b32100a29289.pdf#page=23",
+    "kind": "projector",
+    "lumens": 150,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.075,
+      1.075
+    ],
+    "throwRatio": 1.075,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "size": [
+      0.068,
+      0.142,
+      0.074
+    ],
+    "diagonalRange": [
+      35,
+      100
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "philips-neopix-160-smart",
+    "brand": "Philips",
+    "model": "NeoPix 160 Smart",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20250912/3bc4548108ea454497e2b35600a6dfba.pdf",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.documents.philips.com/assets/20250912/3bc4548108ea454497e2b35600a6dfba.pdf",
+    "source": "https://www.documents.philips.com/assets/20250912/e65f25dd27114a569124b35600a4b20b.pdf#page=2",
+    "kind": "projector",
+    "lumens": 250,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.15,
+      1.15
+    ],
+    "throwRatio": 1.15,
+    "lightSource": "LED",
+    "size": [
+      0.207,
+      0.147,
+      0.171
+    ],
+    "weight": 1.23,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    },
+    "notesEn": "NPX160/INT. Digital zoom is excluded."
+  },
+  {
+    "id": "philips-neopix-244",
+    "brand": "Philips",
+    "model": "NeoPix 244",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20250921/033366cc012a4b4587fcb35f00f88547.pdf#page=23",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.documents.philips.com/assets/20250921/033366cc012a4b4587fcb35f00f88547.pdf#page=23",
+    "kind": "projector",
+    "lumens": 250,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.21,
+      1.21
+    ],
+    "throwRatio": 1.21,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "size": [
+      0.239,
+      0.187,
+      0.14
+    ],
+    "weight": 1.331,
+    "power": 28.42,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url"
+    },
+    "notesEn": "Operating power. Digital image resizing is excluded."
+  },
+  {
+    "id": "philips-neopix-444",
+    "brand": "Philips",
+    "model": "NeoPix 444",
+    "checked": "2026-12-29",
+    "url": "https://www.usa.philips.com/c-p/NPX444_INT/neopix-444-home-projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.usa.philips.com/c-p/NPX444_INT/neopix-444-home-projector",
+    "kind": "projector",
+    "lumens": 500,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.25,
+      1.25
+    ],
+    "throwRatio": 1.25,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "size": [
+      0.195,
+      0.194,
+      0.219
+    ],
+    "weight": 2.48,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "philips-propix-850",
+    "brand": "Philips",
+    "model": "ProPix 850",
+    "checked": "2026-12-29",
+    "url": "https://www.usa.philips.com/c-p/PRX850_INT/propix-850-business-projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "geometrySource": "https://www.usa.philips.com/c-p/PRX850_INT/propix-850-business-projector",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.49,
+      1.49
+    ],
+    "throwRatio": 1.49,
+    "lightSource": "Lamp",
+    "size": [
+      0.302,
+      0.099,
+      0.218
+    ],
+    "weight": 2.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "lg-bu53rg",
+    "brand": "LG",
+    "model": "BU53RG",
+    "checked": "2026-12-29",
+    "url": "https://media.us.lg.com/asset/6a76550c-ef19-428f-9cb8-ca352074262d/BU53RG-Spec-Sheet.pdf#page=2",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "geometrySource": "https://media.us.lg.com/asset/6a76550c-ef19-428f-9cb8-ca352074262d/BU53RG-Spec-Sheet.pdf#page=2",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.94,
+      1.14
+    ],
+    "throwRatio": 0.94,
+    "displayTechnology": "DLP",
+    "lightSource": "Laser",
+    "size": [
+      0.37,
+      0.156,
+      0.29
+    ],
+    "weight": 9.7,
+    "power": 400,
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "opticalZoom": 1.2,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url"
+    },
+    "notesEn": "Displayed UHD raster with XPR."
+  },
+  {
+    "id": "lg-hu70la",
+    "brand": "LG",
+    "model": "HU70LA",
+    "checked": "2026-12-29",
+    "url": "https://www.lg.com/ca_en/projectors/hu70la/",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 1500,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "LED",
+    "opticalZoom": 1.25,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "lg-pf50ka",
+    "brand": "LG",
+    "model": "PF50KA",
+    "checked": "2026-12-29",
+    "url": "https://www.lg.com/us/projectors/lg-pf50ka-led-projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "source": "https://www.lg.com/mx/proyectores/pf50ka/",
+    "kind": "projector",
+    "lumens": 600,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.4,
+      1.4
+    ],
+    "throwRatio": 1.4,
+    "lightSource": "LED",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lightSource": "url"
+    }
+  },
+  {
+    "id": "lg-ph30n",
+    "brand": "LG",
+    "model": "PH30N",
+    "checked": "2026-12-29",
+    "url": "https://www.lg.com/uk/projectors/portable-lifestyle-projectors/ph30n/",
+    "resolution": [
+      1280,
+      720
+    ],
+    "kind": "projector",
+    "lumens": 250,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.5,
+      1.5
+    ],
+    "throwRatio": 1.5,
+    "lightSource": "LED",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url"
+    }
+  },
+  {
+    "id": "tcl-c1",
+    "brand": "TCL",
+    "model": "C1",
+    "checked": "2026-12-29",
+    "url": "https://us.tcl.com/products/tcl-projector-c1",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 230,
+    "lumensBasis": "ISO",
+    "throwRange": [
+      1.27,
+      1.27
+    ],
+    "throwRatio": 1.27,
+    "displayTechnology": "LCD",
+    "diagonalRange": [
+      40,
+      120
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "tcl-c2r",
+    "brand": "TCL",
+    "model": "C2R",
+    "checked": "2026-12-29",
+    "url": "https://us.tcl.com/products/tcl-projector-c2r",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "source": "https://support.tcl.com/en_US/troubleshooting-Proj/faq-for-c2r-pjc1r-",
+    "kind": "projector",
+    "lumens": 350,
+    "lumensBasis": "ISO",
+    "throwRange": [
+      1.27,
+      1.27
+    ],
+    "throwRatio": 1.27,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source"
+    }
+  },
+  {
+    "id": "hisense-c2",
+    "brand": "Hisense",
+    "model": "C2",
+    "checked": "2026-12-29",
+    "url": "https://pl.hisense.com/produkty/laser-tv/all-laser/projektory-smart-4K/PROJECTOR-C2-HSN/p/000000000020015329",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "RGB Laser",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url"
+    },
+    "notesEn": "UHD output raster."
+  },
+  {
+    "id": "hisense-c2-pro",
+    "brand": "Hisense",
+    "model": "C2 Pro",
+    "checked": "2026-12-29",
+    "url": "https://shop.hisense-usa.com/products/hisense-c2-pro-trichroma-laser-projector-up-to-300-open-box",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "source": "https://qrcode.hisense.com/en_EN/product/000000000020015299/PROJECTOR%20C2%20Pro%20HSN/",
+    "kind": "projector",
+    "lumens": 2600,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.9,
+      1.5
+    ],
+    "throwRatio": 0.9,
+    "lightSource": "RGB Laser",
+    "power": 180,
+    "diagonalRange": [
+      65,
+      300
+    ],
+    "factSources": {
+      "resolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster."
+  },
+  {
+    "id": "hisense-c2-ultra",
+    "brand": "Hisense",
+    "model": "C2 Ultra",
+    "checked": "2026-12-29",
+    "url": "https://pl.hisense.com/produkty/laser-tv/all-laser/projektory-smart-4K/CONSOLE-C2-Ultra-HSN/p/000000000020015101",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.9,
+      1.5
+    ],
+    "throwRatio": 0.9,
+    "lightSource": "RGB Laser",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url"
+    },
+    "notesEn": "UHD output raster."
+  },
+  {
+    "id": "hisense-c3-pro",
+    "brand": "Hisense",
+    "model": "C3 Pro",
+    "checked": "2026-12-29",
+    "url": "https://shop.hisense-usa.com/products/hisense-c3-pro-triple-color-rgb-smart-laser-projector-3000-ansi-lumens-65-300",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "source": "https://at.hisense.com/produkte/laser-home-cinema/all-laser-home-cinema/laser-projektor/PROJECTOR-C3PRO-HSN/p/000000000020019878",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.9,
+      1.5
+    ],
+    "throwRatio": 0.9,
+    "lightSource": "RGB Laser",
+    "power": 180,
+    "diagonalRange": [
+      65,
+      300
+    ],
+    "factSources": {
+      "resolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster."
+  },
+  {
+    "id": "hisense-c3-ultra",
+    "brand": "Hisense",
+    "model": "C3 Ultra",
+    "checked": "2026-12-29",
+    "url": "https://shop.hisense-usa.com/products/hisense-c3-ultra-triple-color-rgb-smart-laser-projector-300",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "source": "https://ru.hisense.com/catalog/laser-tvs/C3Ultra/",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.9,
+      1.5
+    ],
+    "throwRatio": 0.9,
+    "lightSource": "RGB Laser",
+    "power": 250,
+    "diagonalRange": [
+      65,
+      300
+    ],
+    "factSources": {
+      "resolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster."
+  },
+  {
+    "id": "hisense-c3-ultra-max",
+    "brand": "Hisense",
+    "model": "C3 Ultra Max",
+    "checked": "2026-12-29",
+    "url": "https://shop.hisense-usa.com/products/hisense-c3-ultra-max-triple-color-rgb-smart-laser-projector-5000-ansi-lumens-300",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "source": "https://qrcode.hisense.com/en_EN/product/000000000020019882/PROJECTOR%25252520C3ULTRAMAX%25252520HSN/",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.85,
+      1.7
+    ],
+    "throwRatio": 0.85,
+    "lightSource": "RGB Laser",
+    "power": 360,
+    "diagonalRange": [
+      65,
+      300
+    ],
+    "opticalZoom": 2,
+    "factSources": {
+      "resolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "https://de.hisense.com/hisense-news/c3-miniprojektor-serie",
+      "throwRatio": "https://de.hisense.com/hisense-news/c3-miniprojektor-serie",
+      "lightSource": "url",
+      "power": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "https://de.hisense.com/hisense-news/c3-miniprojektor-serie"
+    },
+    "notesEn": "UHD output raster."
+  },
+  {
+    "id": "hisense-l9q",
+    "brand": "Hisense",
+    "model": "L9Q",
+    "checked": "2026-12-29",
+    "url": "https://www.hisense.com/us/en/laser-cinema/80-200-ultra-short-throw-4k-triple-laser-tv-l9q",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "source": "https://no.hisense.com/produkter/laser-home-cinema/all-laser/laser-tv/TV-SET-L9Q-HSN/p/000000000020017058",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.18,
+      0.18
+    ],
+    "throwRatio": 0.18,
+    "lightSource": "RGB Laser",
+    "power": 350,
+    "diagonalRange": [
+      80,
+      200
+    ],
+    "factSources": {
+      "resolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster. Check the installation diagram for wall clearance."
+  },
+  {
+    "id": "hisense-l9q-pro",
+    "brand": "Hisense",
+    "model": "L9Q Pro",
+    "checked": "2026-12-29",
+    "url": "https://de.hisense.com/produkte/laser-home-cinema/alle-laser-tv/laser-tv/TV-SET-L9QPRO-HSN/p/000000000020019886",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 5500,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.18,
+      0.18
+    ],
+    "throwRatio": 0.18,
+    "lightSource": "RGB Laser",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url"
+    },
+    "notesEn": "UHD output raster. Check the installation diagram for wall clearance."
+  },
+  {
+    "id": "hisense-m2-pro",
+    "brand": "Hisense",
+    "model": "M2 Pro",
+    "checked": "2026-12-29",
+    "url": "https://shop.hisense-usa.com/products/m2-pro-1200-lumen-uhd-4k-triple-laser-projector",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 1300,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1,
+      1.3
+    ],
+    "throwRatio": 1,
+    "lightSource": "RGB Laser",
+    "power": 100,
+    "diagonalRange": [
+      65,
+      200
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster. The current technical table specifies 1,300 ANSI lumens despite the older URL label."
+  },
+  {
+    "id": "hisense-pl1",
+    "brand": "Hisense",
+    "model": "PL1",
+    "checked": "2026-12-29",
+    "url": "https://files.hisense-usa.com/download/f25650b55b249255#page=4",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "geometrySource": "https://files.hisense-usa.com/download/f25650b55b249255#page=4",
+    "source": "https://qrcode.hisense.com/appliance/0000000000200113680000000000000000000?lang=en",
+    "kind": "projector",
+    "lumens": 2200,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwRatio": 0.25,
+    "lightSource": "Laser",
+    "size": [
+      0.53086,
+      0.11938,
+      0.33528
+    ],
+    "weight": 7.7111,
+    "power": 300,
+    "diagonalRange": [
+      80,
+      120
+    ],
+    "factSources": {
+      "resolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster. Check the installation diagram for wall clearance. US model. Dimensions and weight converted from inches and pounds."
+  },
+  {
+    "id": "hisense-pl2",
+    "brand": "Hisense",
+    "model": "PL2",
+    "checked": "2026-12-29",
+    "url": "https://files.hisense-usa.com/download/f256814cb1e4f85e#page=4",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "geometrySource": "https://files.hisense-usa.com/download/f256814cb1e4f85e#page=4",
+    "source": "https://qrcode.hisense.com/appliance/0000000000200147530000000000000000000?lang=ro",
+    "kind": "projector",
+    "lumens": 2700,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.22,
+      0.22
+    ],
+    "throwRatio": 0.22,
+    "lightSource": "Laser",
+    "size": [
+      0.53086,
+      0.11938,
+      0.33528
+    ],
+    "weight": 8.4822,
+    "power": 350,
+    "diagonalRange": [
+      80,
+      150
+    ],
+    "factSources": {
+      "resolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster. Check the installation diagram for wall clearance. US model. Dimensions and weight converted from inches and pounds."
+  },
+  {
+    "id": "hisense-pt1",
+    "brand": "Hisense",
+    "model": "PT1",
+    "checked": "2026-12-29",
+    "url": "https://shop.hisense-usa.com/products/pt1-4k-trichroma-ultra-short-throw-ust-laser-projector",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 2500,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.2,
+      0.2
+    ],
+    "throwRatio": 0.2,
+    "lightSource": "RGB Laser",
+    "power": 200,
+    "diagonalRange": [
+      80,
+      150
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster. Check the installation diagram for wall clearance. Peak ANSI rating."
+  },
+  {
+    "id": "hisense-px1",
+    "brand": "Hisense",
+    "model": "PX1",
+    "checked": "2026-12-29",
+    "url": "https://assets.hisense-usa.com/assets/ProductDownloads/426/5664e05e47/PX1_SpecSheet.pdf#page=4",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "geometrySource": "https://assets.hisense-usa.com/assets/ProductDownloads/426/5664e05e47/PX1_SpecSheet.pdf#page=4",
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwRatio": 0.25,
+    "lightSource": "RGB Laser",
+    "size": [
+      0.5207,
+      0.16002,
+      0.32512
+    ],
+    "weight": 9.2079,
+    "diagonalRange": [
+      100,
+      120
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster. Check the installation diagram for wall clearance. US model. Dimensions and weight converted from inches and pounds."
+  },
+  {
+    "id": "hisense-px2-pro",
+    "brand": "Hisense",
+    "model": "PX2-PRO",
+    "checked": "2026-12-29",
+    "url": "https://files.hisense-usa.com/download/f25650b56675aa46#page=4",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "geometrySource": "https://files.hisense-usa.com/download/f25650b56675aa46#page=4",
+    "source": "https://qrcode.hisense.com/appliance/0000000000200124650000000000000000000?lang=en",
+    "kind": "projector",
+    "lumens": 2400,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwRatio": 0.25,
+    "lightSource": "RGB Laser",
+    "size": [
+      0.5207,
+      0.16002,
+      0.32512
+    ],
+    "weight": 9.2079,
+    "power": 240,
+    "diagonalRange": [
+      90,
+      130
+    ],
+    "factSources": {
+      "resolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster. Check the installation diagram for wall clearance. US model. Dimensions and weight converted from inches and pounds."
+  },
+  {
+    "id": "hisense-px3-pro",
+    "brand": "Hisense",
+    "model": "PX3-PRO",
+    "checked": "2026-12-29",
+    "url": "https://shop.hisense-usa.com/products/hisense-px3-pro-trichroma-ultra-short-throw-home-theater-projector-80-150-4k-uhd-dolby-vision-atmos-hdr10-3000-ansi-lumens-google-tv-netflix",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "source": "https://qrcode.hisense.com/en_EN/product/000000000020014484/CONSOLE%20PX3-PRO%20HSN/",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.22,
+      0.22
+    ],
+    "throwRatio": 0.22,
+    "lightSource": "RGB Laser",
+    "power": 250,
+    "diagonalRange": [
+      80,
+      150
+    ],
+    "factSources": {
+      "resolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster. Check the installation diagram for wall clearance."
+  },
+  {
+    "id": "hisense-px4-pro",
+    "brand": "Hisense",
+    "model": "PX4-PRO",
+    "checked": "2026-12-29",
+    "url": "https://shop.hisense-usa.com/products/px4-pro-triple-laser-home-theater-ust-projector-up-to-200",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.2,
+      0.2
+    ],
+    "throwRatio": 0.2,
+    "lightSource": "RGB Laser",
+    "power": 250,
+    "diagonalRange": [
+      80,
+      200
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster. Check the installation diagram for wall clearance."
+  },
+  {
+    "id": "hisense-xr10",
+    "brand": "Hisense",
+    "model": "XR10",
+    "checked": "2026-12-29",
+    "url": "https://www.hisense.com/us/en/laser-cinema/hisense-xr10-4k-triple-laser-smart-projector-xr10",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "source": "https://be.hisense.com/producten/laser-home-cinema/all-laser-home-cinema/laser-projector/LASER-PROJECTOR-XR10-HSN/p/000000000020019544",
+    "kind": "projector",
+    "lumens": 6000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.84,
+      2
+    ],
+    "throwRatio": 0.84,
+    "lightSource": "RGB Laser",
+    "diagonalRange": [
+      65,
+      300
+    ],
+    "factSources": {
+      "resolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "UHD output raster."
+  }
+]
