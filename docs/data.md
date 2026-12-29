@@ -1,6 +1,6 @@
 # Equipment data implementation
 
-[Fields and units](https://le-moulin.github.io/OpenAVLibrary/docs.html#data/fields) · [Verify a snapshot](https://le-moulin.github.io/OpenAVLibrary/docs.html#data/verify) · [Guide source](../site/guide/en/data.md)
+[Fields and units](https://openavlibrary.org/docs#data/fields) · [Verify a snapshot](https://openavlibrary.org/docs#data/verify) · [Guide source](../site/guide/en/data.md)
 
 Treat stable IDs as opaque. Pin the manifest used for a project and import new releases explicitly so a catalogue change cannot overwrite local measurements or change an existing plan silently.
 
@@ -8,7 +8,7 @@ Treat stable IDs as opaque. Pin the manifest used for a project and import new r
 
 1. Edit the [base records](../catalog/) or [additional records](../additions/). Give each new fact a public source.
 2. Update the [validator](../tools/check_catalog.py) and its [tests](../tools/test_check_catalog.py). Review consumers in the [SDK](../index.mjs), [calculations](../site/optics.mjs) and [API schema generator](../tools/openapi.mjs).
-3. Document the field in the [handbook](../site/guide/en/data.md) and its translations. Follow the [rebuild instructions](https://le-moulin.github.io/OpenAVLibrary/docs.html#data/rebuild).
+3. Document the field in the [handbook](../site/guide/en/data.md) and its translations. Follow the [rebuild instructions](https://openavlibrary.org/docs#data/rebuild).
 
 ## Derived geometry
 
@@ -37,11 +37,11 @@ if (fittedLenses(body).includes(lens)) {
 
 Check `hasPlanningModel(item)` before offering a mesh. Missing geometry returns null. The mesh contains vertex coordinates in metres and a display tuple `dimensions` in millimetres. An interchangeable lens uses the measured pair protrusion, with the lens in nominal position. Its GLB root records both IDs and references. Child markers identify the centre at the housing and the lens front. These markers cannot establish an optical nodal point.
 
-LED sections preserve cabinet extents. Rear frames are illustrative. Trusses use the nominal section, length and main chord diameter. Modelled diagonals use `braceDiameter` where supplied, otherwise an illustrative fraction. Connector details and diagonal layout require separate manufacturer drawings. [Viewer guide](https://le-moulin.github.io/OpenAVLibrary/docs.html#models/fitted)
+LED sections preserve cabinet extents. Rear frames are illustrative. Trusses use the nominal section, length and main chord diameter. Modelled diagonals use `braceDiameter` where supplied, otherwise an illustrative fraction. Connector details and diagonal layout require separate manufacturer drawings. [Viewer guide](https://openavlibrary.org/docs#models/fitted)
 
 ## Equipment sheet exports
 
-Run `node tools/export-sheets.mjs en /tmp/oavl-sheets-en` with a new directory to generate the English A4 sheets. Other locale codes are `fr`, `de` and `es`. The [browser export](https://le-moulin.github.io/OpenAVLibrary/docs.html#catalog/sheet) also supports choosing a fitted lens and exporting SVG, CSV or JSON. All diagrams are generated from catalogue dimensions. No manufacturer files are embedded.
+Run `node tools/export-sheets.mjs en /tmp/oavl-sheets-en` with a new directory to generate the English A4 sheets. Other locale codes are `fr`, `de` and `es`. The [browser export](https://openavlibrary.org/docs#catalog/sheet) also supports choosing a fitted lens and exporting SVG, CSV or JSON. All diagrams are generated from catalogue dimensions. No manufacturer files are embedded.
 
 The [record formatter](../site/record.mjs) supplies both the detail view and document fields. The [vector writer](../site/vector.mjs) uses the standard PDF Helvetica fonts and Windows-1252 encoding. Review font coverage before adding another writing system. The SVG is a labelled presentation graphic with independent view scales. Use GLB for metre-scale geometry.
 

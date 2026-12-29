@@ -40,5 +40,6 @@ export function mountLanguage(select,lang,onChange){
 export const apiRoot=locationSafe()
 function locationSafe(){
   if(typeof location==='undefined')return ''
+  if(location.hostname==='openavlibrary.org')return 'https://api.openavlibrary.org'
   return location.hostname==='le-moulin.github.io'&&location.pathname.startsWith('/OpenAVLibrary/')?'https://oavl.moulin-club.workers.dev':''
 }

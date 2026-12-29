@@ -2,16 +2,18 @@
 
 **Build AV tools without maintaining your own equipment catalogue.** Open AV Library (OAVL) provides sourced technical data for projectors, lenses, LED cabinets and stage hardware. Use a single record, ship an offline catalogue or run the calculation tools yourself.
 
-[Browse equipment](https://le-moulin.github.io/OpenAVLibrary/) · [Integration guide](https://le-moulin.github.io/OpenAVLibrary/docs.html#data/integrate) · [Releases](https://github.com/Le-Moulin/OpenAVLibrary/releases) · [Report a correction](CONTRIBUTING.md)
+[Browse equipment](https://openavlibrary.org/) · [Integration guide](https://openavlibrary.org/docs#data/integrate) · [Releases](https://github.com/Le-Moulin/OpenAVLibrary/releases) · [Report a correction](CONTRIBUTING.md)
+
+[Scope and roadmap](ROADMAP.md) · [Catalogue tools](https://openavlibrary.org/tools) · [Project directory](docs/directory.md) · [Availability and recovery](docs/distribution.md)
 
 ## Choose an integration
 
 | You need | Start here | Runtime dependency |
 | --- | --- | --- |
-| One lookup in a web app | [Try a real API response](https://oavl.moulin-club.workers.dev/v1/equipment/epson-eb-pu2213b) · [OpenAPI](site/openapi.json) | HTTPS, no key, [usage limits](https://le-moulin.github.io/OpenAVLibrary/docs.html#api) |
+| One lookup in a web app | [Try a real API response](https://api.openavlibrary.org/v1/equipment/epson-eb-pu2213b) · [OpenAPI](site/openapi.json) | HTTPS, no key, [usage limits](https://openavlibrary.org/docs#api) |
 | Equipment search in a desktop app or plugin | [Download a data release](https://github.com/Le-Moulin/OpenAVLibrary/releases) and read `hardware.json` · [Python example](examples/import_catalog.py) | Any JSON reader, offline |
-| Lens selection or projection planning | [JavaScript example](#download-the-data) · [Fields and units](https://le-moulin.github.io/OpenAVLibrary/docs.html#data/fields) | Local ES modules, no registry or service |
-| An assistant or a shared internal service | [Local or hosted MCP](https://le-moulin.github.io/OpenAVLibrary/docs.html#mcp) · [Self-hosting](https://le-moulin.github.io/OpenAVLibrary/docs.html#hosting) | Choose your own infrastructure or the public endpoint |
+| Lens selection or projection planning | [JavaScript example](#download-the-data) · [Fields and units](https://openavlibrary.org/docs#data/fields) | Local ES modules, no registry or service |
+| An assistant or a shared internal service | [Local or hosted MCP](https://openavlibrary.org/docs#mcp) · [Self-hosting](https://openavlibrary.org/docs#hosting) | Choose your own infrastructure or the public endpoint |
 
 ## Can I ship this in my product?
 
@@ -19,7 +21,7 @@ Yes, including in commercial and closed-source software. The [technical data](li
 
 Le Moulin Computer Club maintains the catalogue. Our aim is to let tools share verifiable equipment facts while each project keeps control of its own measurements, prices and customer files. Contributions are optional. [Inspect a source conflict](docs/upstream.md) or [review the validation workflow](https://github.com/Le-Moulin/OpenAVLibrary/actions/workflows/validate.yml).
 
-**For production**, pin a release and store the equipment ID and version with each design. Review changes before upgrading. The public service has no guaranteed uptime. The project is still pre-1.0. Check the [upgrade procedure](https://le-moulin.github.io/OpenAVLibrary/docs.html#data/upgrade) before adopting a new snapshot.
+**For production**, pin a release and store the equipment ID and version with each design. Review changes before upgrading. The public service has no guaranteed uptime. The project is still pre-1.0. Check the [upgrade procedure](https://openavlibrary.org/docs#data/upgrade) before adopting a new snapshot.
 
 ## Download the data
 
@@ -66,8 +68,8 @@ python3 -m unittest discover -s server
 node --test tools/*.test.mjs edge/*.test.mjs
 ```
 
-[Handbook](https://le-moulin.github.io/OpenAVLibrary/docs.html) · [Blend Calc export](docs/blend-calc.md) · [Related projects](docs/resources.md) · [Hosting options](docs/hosting.md) · [Maintenance](docs/maintenance.md) · [Moderation](edge/review.md) · [Frames and enclosures](docs/accessories.md)
+[Handbook](https://openavlibrary.org/docs) · [Blend Calc export](docs/blend-calc.md) · [Related projects](docs/resources.md) · [Hosting options](docs/hosting.md) · [Maintenance](docs/maintenance.md) · [Moderation](edge/review.md) · [Frames and enclosures](docs/accessories.md)
 
 ## Equipment planning
 
-Try the [rack and patch editor](https://le-moulin.github.io/OpenAVLibrary/rack.html) or the [local photo studio](https://le-moulin.github.io/OpenAVLibrary/media.html). Read about [physical sockets](docs/systems.md), [media rights and coordinates](docs/media.md), [identifier provenance and upstream review](docs/upstream.md) and the [optional local partner inbox](docs/partners.md).
+Try the [rack and patch editor](https://openavlibrary.org/rack.html) or the [local photo studio](https://openavlibrary.org/media.html). Read about [physical sockets](docs/systems.md), [media rights and coordinates](docs/media.md), [identifier provenance and upstream review](docs/upstream.md) and the [optional local partner inbox](docs/partners.md).

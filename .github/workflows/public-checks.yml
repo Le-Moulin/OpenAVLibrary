@@ -1,0 +1,17 @@
+name: Public endpoints and mirrors
+on:
+  schedule:
+    - cron: '17 7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  read-only:
+    if: github.repository == 'Le-Moulin/OpenAVLibrary' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/verify-public.py

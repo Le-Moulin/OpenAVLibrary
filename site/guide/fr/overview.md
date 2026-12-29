@@ -4,6 +4,8 @@ OAVL est un catalogue libre de matériel audiovisuel pour les techniciens, les s
 
 ## Que souhaitez-vous faire ? {#plan}
 
+[Outils du catalogue](./tools.html) · [Logiciels complémentaires et référencement](./tools.html#projects)
+
 - [Choisir du matériel](#catalog) Comparer des références et trouver les optiques compatibles avec un projecteur.
 - [Vérifier une projection](#calculator) Calculer le recul, le décentrement et la taille d’un pixel sur la toile.
 - [Préparer un plan 3D](#models) Vérifier l’encombrement et exporter un modèle à l’échelle.

@@ -8,7 +8,7 @@ Send a descriptive User-Agent. This search returns the projector with ID `epson-
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
-  'https://oavl.moulin-club.workers.dev/v1/equipment?kind=projector&q=PU2213B&limit=5'
+  'https://api.openavlibrary.org/v1/equipment?kind=projector&q=PU2213B&limit=5'
 ```
 
 ## Routes and pagination {#routes}
@@ -29,7 +29,7 @@ Paged results contain `items`, `total`, `limit` and `offset`. Supply `nextOffset
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
-  'https://oavl.moulin-club.workers.dev/v1/projection?projectorId=epson-eb-pu2213b&lensId=epson-elplu03s&distance=7.7&width=15.4'
+  'https://api.openavlibrary.org/v1/projection?projectorId=epson-eb-pu2213b&lensId=epson-elplu03s&distance=7.7&width=15.4'
 ```
 
 `distance` is optical throw along the nominal axis and `width` is displayed image width, both in metres. Shift values `x` and `y` default to zero and are fractions of the full displayed width and height, positive right and up. `orientation` defaults to `landscape`. In `portrait`, the lens envelope rotates with the raster. `efficiency` scales the applicable published flux by a factor from 0 to 1 and defaults to 1.

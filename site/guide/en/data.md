@@ -21,6 +21,12 @@ python3 import_catalog.py data.zip 9d2049d349ab84fd27b6e4f36f3c99297eae86dcef3e8
 
 Store the opaque ID and version with the design. Keep local measurements separate. Review missing IDs and changed values before switching. Ignore unfamiliar optional fields and stop on unknown formats. Keep the previous ZIP for rollback. Run the example with --previous OLD.zip SHA256 to compare hardware only. Check optional extensions separately.
 
+## Keep working during an outage {#mirrors}
+
+Bundle a verified snapshot with your application. The Python example checks the local cache first, then Cloudflare and GitHub Releases. Both sources must match the same digest. Never change versions in response to an outage. Public services have no uptime guarantee.
+
+[Python](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/examples/fetch_catalog.py) · [Cloudflare ZIP](https://data.openavlibrary.org/releases/0.7.0/data.zip) · [GitHub ZIP](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip) · [SHA-256](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/upstream/releases.json)
+
 ## Snapshot files {#files}
 
 | File | Contents |

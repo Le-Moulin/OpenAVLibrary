@@ -1,14 +1,14 @@
 # Embedding the Open AV Library MCP server
 
-[Hosted connection](https://le-moulin.github.io/OpenAVLibrary/docs.html#mcp/hosted) · [Local setup](https://le-moulin.github.io/OpenAVLibrary/docs.html#mcp/local) · [Guide source](../site/guide/en/mcp.md)
+[Hosted connection](https://openavlibrary.org/docs#mcp/hosted) · [Local setup](https://openavlibrary.org/docs#mcp/local) · [Guide source](../site/guide/en/mcp.md)
 
 ## Tools
 
-Discover the available tools with `tools/list`. The [tool declarations](../mcp/server.mjs) define the input schemas. The [catalogue module](../mcp/catalog.mjs) implements the lookups shared with HTTP. See the [tool guide](https://le-moulin.github.io/OpenAVLibrary/docs.html#mcp/tools) for examples and pagination.
+Discover the available tools with `tools/list`. The [tool declarations](../mcp/server.mjs) define the input schemas. The [catalogue module](../mcp/catalog.mjs) implements the lookups shared with HTTP. See the [tool guide](https://openavlibrary.org/docs#mcp/tools) for examples and pagination.
 
 ## Resources
 
-See [resource URIs and errors](https://le-moulin.github.io/OpenAVLibrary/docs.html#mcp/resources). When implementing a transport, check the resources it advertises against the ones it can actually serve. For example, the [hosted adapter](../edge/api.mjs) excludes the full hardware array.
+See [resource URIs and errors](https://openavlibrary.org/docs#mcp/resources). When implementing a transport, check the resources it advertises against the ones it can actually serve. For example, the [hosted adapter](../edge/api.mjs) excludes the full hardware array.
 
 ## Embedding
 

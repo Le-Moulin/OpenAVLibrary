@@ -57,7 +57,9 @@ const term = (value) => equipmentTerm(value,lang)
 const nominalFlux = (flux, basis) => finite(flux) ? unit(flux, 'lm') + (basis ? ' ' + term(basis) : '') : null
 
 function parseRoute() {
-  const [page, slug] = location.hash.slice(1).split('?')[0].split('/')
+  const path=location.hostname==='openavlibrary.org'?location.pathname:''
+  const fallback=path.startsWith('/equipment/')?'detail/'+path.slice(11):path.slice(1)
+  const [page, slug] = (location.hash.slice(1)||fallback).split('?')[0].split('/')
   let id
   try { id = decodeURIComponent(slug ?? '') } catch { id = '' }
   return { page: pages.includes(page) ? page : 'catalog', id }
@@ -302,7 +304,7 @@ function renderDetail() {
     (item.kind === 'projector' || item.kind === 'lens' ? internal('calculator', item.id, l('useCalculator') + ' ↗', 'button outline') : '') +
     (item.kind==='led'?'<a class="button outline" download="'+clean(item.id)+'-wall.json" href="data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(ledWall(item),null,2))+'">LED Wall Configurator ↓</a>':'')+
     (/^panasonic-pt-r(q25|q18|z24|z17)k$/.test(item.id)?'<a class="button outline" href="./rack.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('systems')+'</a>':'')+
-    '<a class="button outline" href="./media.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('studio')+'</a>'+
+    '<a class="button outline" id="short-link" href="https://oavl.org/'+encodeURIComponent(item.id)+'?lang='+lang+'">'+l('copyShort')+'</a>'+
     '<a href="' + marketHref(item) + '" class="button outline">' + l('seePrices') + '</a>' +
     internal('contribute', item.id, l('correction'), 'button outline') + '</div></div><div class="columns"><div>' +
     (item.identifiers?.length?'<div class="panel"><h2>'+l('identity')+'</h2>'+item.identifiers.map(c=>'<div class="link-row"><span>'+clean(c.type.toUpperCase()+' · '+c.issuer+' · '+c.market)+'</span>'+external(c.source,c.value)+'</div>').join('')+'</div>':'')+
@@ -585,6 +587,7 @@ function renderContribution() {
   $('#contribute-page').innerHTML = '<div class="inner-page">' +
     (item ? internal('detail', item.id, '← ' + nameOf(item), 'quiet-link back-link') : internal('catalog', '', '← ' + l('back'), 'quiet-link back-link')) +
     '<div class="page-heading"><h1>' + l(item ? 'correctionTitle' : 'contributionTitle') + '</h1><p>' + l('contributionBody') + '</p></div>' +
+    '<div class="library-tools"><a href="./media.html?lang='+lang+'&amp;id='+encodeURIComponent(item?.id||'')+'">'+l('studio')+'</a><a href="./tools.html?lang='+lang+'#projects">'+l('projects')+'</a></div>'+
     '<div class="panel"><form id="contribution-form"><div class="form-grid">' + label('brand', 'brand', 'text', 80) + label('model', 'model') +
     '<label>' + l('kind') + '<select name="category" required>' + selectedOption('', '—', prior.category) +
     familyList.map((family) => selectedOption(family, l(family), prior.category)).join('') +
@@ -753,6 +756,16 @@ $('#more').addEventListener('click', () => {
   renderResults()
 })
 $('#main').addEventListener('click', async (event) => {
+  const shortLink=event.target.closest('#short-link')
+  if(shortLink&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey){
+    event.preventDefault()
+    try{
+      await navigator.clipboard.writeText(shortLink.href)
+      shortLink.textContent=l('copied')
+      setTimeout(()=>{shortLink.textContent=l('copyShort')},2000)
+    }catch{shortLink.textContent=shortLink.href}
+    return
+  }
   if (event.target.closest('[data-retry]')) load()
   const share = event.target.closest('#calc-share')
   if (share && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {

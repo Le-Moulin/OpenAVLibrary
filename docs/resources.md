@@ -12,9 +12,9 @@ These independent projects complement [Open AV Library](../README.md). The [Blen
 
 For physical alignment, [Splash and Calimiro](https://sat-mtl.gitlab.io/documentation/splash/en/tutorials/calimiro_calibration.html) describe calibrating cameras and projectors against a scene.
 
-**Try an LED cabinet.** Open [ROE Visual BP2V2](https://le-moulin.github.io/OpenAVLibrary/#detail/roe-visual-bp2v2), choose **LED Wall Configurator ↓** and save your current design in the other application before importing. A flat 1 × 1 section replaces the current layout. Set the rows and columns after import. Developers can call `ledWall(item,10,6)` from [led-wall.mjs](../site/led-wall.mjs) for a pre-sized section. [Upstream format tested](https://github.com/ItzMorphineTime/LED_Configurator/blob/cd3fd3f45b55597297dc8d235d2cb70b4442cd8c/index.html#L4941-L5009).
+**Try an LED cabinet.** Open [ROE Visual BP2V2](https://openavlibrary.org/#detail/roe-visual-bp2v2), choose **LED Wall Configurator ↓** and save your current design in the other application before importing. A flat 1 × 1 section replaces the current layout. Set the rows and columns after import. Developers can call `ledWall(item,10,6)` from [led-wall.mjs](../site/led-wall.mjs) for a pre-sized section. [Upstream format tested](https://github.com/ItzMorphineTime/LED_Configurator/blob/cd3fd3f45b55597297dc8d235d2cb70b4442cd8c/index.html#L4941-L5009).
 
-**How many unique pixels are left after blending?** Two 1920 × 1200 outputs sharing 192 horizontal pixels provide a nominal 3648 × 1200 canvas at 1:1 scale before geometric correction. Count the shared strip once. Check the [output mode](https://le-moulin.github.io/OpenAVLibrary/docs.html?lang=en#calculator/pixels) before sizing the media.
+**How many unique pixels are left after blending?** Two 1920 × 1200 outputs sharing 192 horizontal pixels provide a nominal 3648 × 1200 canvas at 1:1 scale before geometric correction. Count the shared strip once. Check the [output mode](https://openavlibrary.org/docs?lang=en#calculator/pixels) before sizing the media.
 
 ## Fixture libraries and scene exchange
 

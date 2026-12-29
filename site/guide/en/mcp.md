@@ -4,13 +4,13 @@ Connect an MCP client to the public catalogue to search for equipment, read docu
 
 ## Hosted MCP {#hosted}
 
-Add `https://oavl.moulin-club.workers.dev/mcp` as a remote Streamable HTTP server. The endpoint accepts one JSON-RPC message per POST, returns JSON, and requires no key. For browser requests it accepts the Worker’s own origin and the official site origin. Use a native MCP client or the local server with other origins.
+Add `https://api.openavlibrary.org/mcp` as a remote Streamable HTTP server. The endpoint accepts one JSON-RPC message per POST, returns JSON, and requires no key. For browser requests it accepts the Worker’s own origin and the official site origin. Use a native MCP client or the local server with other origins.
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
   -H 'Content-Type: application/json' -H 'Accept: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' \
-  'https://oavl.moulin-club.workers.dev/mcp'
+  'https://api.openavlibrary.org/mcp'
 ```
 
 The hosted endpoint is stateless and supports revisions `2025-11-25` and `2025-06-18`. Notifications accepted by the endpoint return `202` with an empty body. Requests are capped at 16 KiB and about 30 messages per minute per IP per Cloudflare location, with a combined location cap across all channels. On `429`, wait for `Retry-After`.

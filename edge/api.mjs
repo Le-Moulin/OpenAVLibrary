@@ -27,7 +27,7 @@ function rest(tools,url,version,site){
   if(path==='/v1'||path==='/v1/'||path==='/')return reply({
     name:'Open AV Library',version,...tools.resources.index,
     endpoints:['/v1/equipment','/v1/equipment/{id}','/v1/equipment/{id}/compatibility','/v1/projection','/mcp'],
-    bulk:site+'data/',docs:site+'api.html',limitsPerMinute:limits
+    bulk:url.hostname==='api.openavlibrary.org'?'https://data.openavlibrary.org/v1/':site+'data/',docs:site+'api.html',limitsPerMinute:limits
   })
   if(path==='/v1/equipment'){
     const {q,...rest}=params(url,['q','kind','brand','accessoryType','limit','offset'])
@@ -98,7 +98,7 @@ export function endpoint(data,review,site=defaultSite){
     const channel=write?'WRITE':mcp?'RPC':'READ'
     const verb=mcp||write?'POST':'GET'
     const guarded=mcp||priv
-    const trusted=!origin||origin===url.origin||origin===portal
+    const trusted=!origin||origin===url.origin||origin===portal||origin==='https://openavlibrary.org'
     if(guarded&&!trusted)return fail('Origin not allowed',403)
     const headers={
       'Access-Control-Allow-Origin':guarded?(origin||portal):'*',
@@ -116,16 +116,17 @@ export function endpoint(data,review,site=defaultSite){
       const client=request.headers.get('cf-connecting-ip')||'unknown'
       if(!(await env[channel].limit({key:client})).success||!(await env.BURST.limit({key:'oavl-all'})).success)
         return fail('Rate limit reached. Use the local catalogue for bulk reads.',429,{...headers,'Retry-After':'60'})
+      const canonical=url.hostname==='api.openavlibrary.org'
       let response
       if(verb==='POST'){
         if(request.headers.get('content-type')?.split(';')[0].trim().toLowerCase()!=='application/json')
           return fail('Expected application/json',415,headers)
         const bytes=await bounded(request,write?4096:16384)
         if(!bytes)return fail('Body size limit exceeded',413,headers)
-        if(mcp)response=rpc(handle,request,bytes,bulk)
+        if(mcp)response=rpc(handle,request,bytes,canonical?'https://data.openavlibrary.org/v1/':bulk)
         else response=await review(new Request(request.url,{method:'POST',headers:{'Content-Type':'application/json'},body:bytes}),env,tools)
       }else if(priv)response=await review(request,env,tools)
-      else response=rest(tools,url,data.version,site)
+      else response=rest(tools,url,data.version,canonical?'https://openavlibrary.org/':site)
       const out=new Headers(response.headers)
       for(const [name,value] of Object.entries(headers))out.set(name,value)
       if(!guarded&&response.ok){

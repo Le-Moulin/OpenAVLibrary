@@ -18,8 +18,8 @@ const get=(operationId,summary,parameters,schema)=>({get:{operationId,summary,pa
   503:response('Unavailable',ref('Error'))
 }}})
 const api={openapi:'3.1.0',info:{title:'Open AV Library',version,description:'Public read-only catalogue. Metric distances, full-frame fractional shift, no keys. Use static snapshots for bulk reads.'},
- servers:[{url:'https://oavl.moulin-club.workers.dev'}],
- externalDocs:{url:'https://le-moulin.github.io/OpenAVLibrary/docs.html#api'},
+ servers:[{url:'https://api.openavlibrary.org'},{url:'https://oavl.moulin-club.workers.dev'}],
+ externalDocs:{url:'https://openavlibrary.org/docs#api'},
  paths:{
   '/v1':get('catalogInfo','Read version and coverage',[],object({name:string,version:string,counts:object({}),total:{type:'integer'},bulk:string})),
   '/v1/equipment':get('searchEquipment','Search equipment',[

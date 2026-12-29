@@ -8,7 +8,7 @@ Envoyez un User-Agent qui identifie votre logiciel. Cette recherche renvoie le v
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
-  'https://oavl.moulin-club.workers.dev/v1/equipment?kind=projector&q=PU2213B&limit=5'
+  'https://api.openavlibrary.org/v1/equipment?kind=projector&q=PU2213B&limit=5'
 ```
 
 ## Routes et pagination {#routes}
@@ -29,7 +29,7 @@ Les réponses paginées comprennent `items`, `total`, `limit` et `offset`. Pour 
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
-  'https://oavl.moulin-club.workers.dev/v1/projection?projectorId=epson-eb-pu2213b&lensId=epson-elplu03s&distance=7.7&width=15.4'
+  'https://api.openavlibrary.org/v1/projection?projectorId=epson-eb-pu2213b&lensId=epson-elplu03s&distance=7.7&width=15.4'
 ```
 
 `distance` mesure le recul optique sur l’axe nominal et `width` la largeur affichée, en mètres. Les décentrements `x` et `y` valent zéro par défaut. Ils s’expriment en fractions de la largeur et de la hauteur totales, positifs vers la droite et le haut. `orientation` vaut `landscape` par défaut. En `portrait`, l’enveloppe de décentrement tourne avec l’image. `efficiency` est un facteur de 0 à 1 appliqué au flux publié pour la configuration. Il vaut 1 par défaut.

@@ -48,3 +48,13 @@ test('quotas fail closed',async()=>{
  assert.equal(r.status,429);assert.equal(r.headers.get('retry-after'),'60')
  }
 })
+test('canonical API and legacy origin can coexist',async()=>{
+ const call=(path,init)=>serve(new Request('https://api.openavlibrary.org'+path,init),env)
+ assert.equal((await (await call('/v1')).json()).bulk,'https://data.openavlibrary.org/v1/')
+ for(const origin of ['https://openavlibrary.org','https://le-moulin.github.io']){
+   const response=await call('/api/contributions',post({},{Origin:origin}))
+   assert.equal(response.status,202)
+   assert.equal(response.headers.get('access-control-allow-origin'),origin)
+ }
+ assert.equal((await call('/api/contributions',post({},{Origin:'https://oavl.org'}))).status,403)
+})

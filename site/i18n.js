@@ -1,6 +1,10 @@
 import {localString} from './locale.mjs'
 
 export const labels = {
+  copyShort:['Copier le lien court','Copy short link','Copiar enlace corto','Kurzlink kopieren'],
+  toolbox:['Outils','Tools','Herramientas','Werkzeuge'],
+  developers:['Développeurs','Developers','Desarrollo','Entwicklung'],
+  projects:['Projets et exports','Projects and exports','Proyectos y exportaciones','Projekte und Exporte'],
   integrate:['Intégrer OAVL','Integrate OAVL','Integrar OAVL','OAVL integrieren'],
   identity:['Identifiants','Identifiers','Identificadores','Kennungen'],
   makerPhotos:['Photos du fabricant','Manufacturer photos','Fotos del fabricante','Herstellerfotos'],

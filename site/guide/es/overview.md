@@ -4,6 +4,8 @@ OAVL es un catálogo abierto de equipos audiovisuales para técnicos, escenógra
 
 ## ¿Qué quieres hacer? {#plan}
 
+[Herramientas del catálogo](./tools.html) · [Programas y solicitudes de inclusión](./tools.html#projects)
+
 - [Elegir equipos](#catalog) Compara modelos y busca objetivos compatibles con un proyector.
 - [Comprobar una proyección](#calculator) Calcula la distancia, el desplazamiento del objetivo y el tamaño del píxel en pantalla.
 - [Preparar un plano 3D](#models) Comprueba el espacio necesario y exporta un modelo a escala.

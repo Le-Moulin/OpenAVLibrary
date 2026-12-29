@@ -7,11 +7,14 @@
   },
   "servers": [
     {
+      "url": "https://api.openavlibrary.org"
+    },
+    {
       "url": "https://oavl.moulin-club.workers.dev"
     }
   ],
   "externalDocs": {
-    "url": "https://le-moulin.github.io/OpenAVLibrary/docs.html#api"
+    "url": "https://openavlibrary.org/docs#api"
   },
   "paths": {
     "/v1": {

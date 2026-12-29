@@ -90,7 +90,7 @@ test('repository and API shortcuts resolve to handbook sections in every languag
     ...readdirSync(new URL('../docs/',root)).filter(f=>f.endsWith('.md')).map(f=>'docs/'+f)]
   function check(href,source){
     const u=new URL(href,'https://le-moulin.github.io/OpenAVLibrary/')
-    if(u.origin!=='https://le-moulin.github.io'||u.pathname!=='/OpenAVLibrary/docs.html')return
+    if(!((u.origin==='https://le-moulin.github.io'&&u.pathname==='/OpenAVLibrary/docs.html')||(u.origin==='https://openavlibrary.org'&&u.pathname==='/docs')))return
     const [key,id='']=u.hash.slice(1).split('/')
     for(const [lang,book] of Object.entries(books)){
       assert.ok(book[key||chapters[0]]?.sections.some(s=>s.id===id),source+' '+lang+' '+href)

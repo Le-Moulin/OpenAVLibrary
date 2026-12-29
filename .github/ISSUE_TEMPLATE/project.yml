@@ -1,0 +1,40 @@
+name: Project directory
+description: Suggest, correct or remove a project that uses OAVL or exchanges files with it.
+title: "[Directory] "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Do not include private customer data, personal contact details, invitations or tokens. We verify the published integration before listing it.
+  - type: input
+    attributes:
+      label: Project name and public URL
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Relationship
+      options:
+        - Reads OAVL data, SDK, API or MCP directly
+        - Imports or exports a documented file format
+        - Complementary open-source tool
+        - Correction or removal
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What can users do and how can we reproduce it?
+      description: Include a public repository, documentation, release or reproducible example. State the OAVL version, limitations and any action that replaces user data.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Licence and source code URL, if available
+  - type: dropdown
+    attributes:
+      label: Your relationship with the project
+      options:
+        - Maintainer or representative
+        - Contributor
+        - Independent user
+    validations:
+      required: true

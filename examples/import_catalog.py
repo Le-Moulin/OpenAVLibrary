@@ -14,10 +14,14 @@ def load_catalog(path, expected_sha256):
         raise ValueError("Unexpected archive digest")
     from io import BytesIO
     with ZipFile(BytesIO(payload)) as archive:
-        manifest = json.loads(archive.read("manifest.json"))
+        paths = [name for name in archive.namelist() if Path(name).name == "manifest.json"]
+        if len(paths) != 1:
+            raise ValueError("Expected one catalogue manifest")
+        prefix = paths[0][:-len("manifest.json")]
+        manifest = json.loads(archive.read(paths[0]))
         if manifest["format"] != "oavl-1" or manifest["license"] != "CC0-1.0":
             raise ValueError("Review format or licence before importing")
-        hardware = archive.read("hardware.json")
+        hardware = archive.read(prefix + "hardware.json")
     if hashlib.sha256(hardware).hexdigest() != manifest["sha256"]["hardware.json"]:
         raise ValueError("Unexpected hardware digest")
     rows = json.loads(hardware)

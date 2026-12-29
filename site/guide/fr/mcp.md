@@ -4,13 +4,13 @@ Connectez un client MCP au catalogue public pour rechercher du matériel, consul
 
 ## MCP hébergé {#hosted}
 
-Ajoutez `https://oavl.moulin-club.workers.dev/mcp` comme serveur distant Streamable HTTP. Le point d’accès accepte un message JSON-RPC par POST, renvoie du JSON et fonctionne sans clé. Depuis un navigateur, il accepte l’origine du Worker et celle du site officiel. Pour une autre origine, utilisez un client MCP natif ou le serveur local.
+Ajoutez `https://api.openavlibrary.org/mcp` comme serveur distant Streamable HTTP. Le point d’accès accepte un message JSON-RPC par POST, renvoie du JSON et fonctionne sans clé. Depuis un navigateur, il accepte l’origine du Worker et celle du site officiel. Pour une autre origine, utilisez un client MCP natif ou le serveur local.
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
   -H 'Content-Type: application/json' -H 'Accept: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' \
-  'https://oavl.moulin-club.workers.dev/mcp'
+  'https://api.openavlibrary.org/mcp'
 ```
 
 Le serveur hébergé est sans état et prend en charge les révisions `2025-11-25` et `2025-06-18`. Une notification acceptée reçoit une réponse `202` vide. La limite est de 16 Kio par requête et d’environ 30 messages par minute par IP et par emplacement Cloudflare, avec un plafond combiné pour tous les canaux. Sur `429`, respectez `Retry-After`.
