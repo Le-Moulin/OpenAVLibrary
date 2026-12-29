@@ -13,9 +13,9 @@ Dans la famille Vidéoprojecteurs, choisissez **Flux décroissant** pour trier l
 
 Les filtres de projection combinent source lumineuse, technologie de matrice, définition de sortie, format, flux et masse. Le rapport cible doit appartenir à la plage d’au moins une optique documentée. Un statut inconnu ne confirme pas la disponibilité.
 
-L’icône photo ouvre la page du fabricant, parfois commune à une série. Votre propre photo reste dans ce navigateur et apparaît dans le catalogue et le comparatif. Retirez-la depuis la fiche.
+Les photos apparaissent dans le catalogue et le comparateur. « Série » indique un visuel commun à plusieurs modèles.
 
-[Afficher les modèles avec aperçu](./index.html?photos=1). Les photos publiques créditées sont chargées depuis Wikimedia, qui reçoit votre adresse IP. Votre photo locale reste prioritaire.
+[Afficher les modèles avec aperçu](./index.html?photos=1). Les fabricants, leurs hébergeurs ou Wikimedia reçoivent votre adresse IP. Désactivez « Photos externes » pour arrêter ces chargements. Votre photo locale reste prioritaire.
 
 ## Lire une fiche {#record}
 

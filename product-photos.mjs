@@ -1,5 +1,5 @@
 // Local photographs stay in the user's browser. Public images use separately reviewed hosts.
-import {photoMarkup,loadPublicPhotos,publicPhotos} from './public-photos.mjs'
+import {photoMarkup,loadPublicPhotos,publicPhotos,registerOfficial,externalPhotosEnabled} from './public-photos.mjs'
 import {photoPages} from './manufacturer-photos.mjs'
 import {localString} from './locale.mjs'
 import {t} from './i18n.js'
@@ -27,6 +27,7 @@ async function command(method,...args){
  })
 }
 export async function savedPhotos(){
+ await registerOfficial()
  try{return new Set(await command('getAllKeys'))}catch{return new Set()}
 }
 export async function showPhotos(parent=document){
@@ -63,7 +64,7 @@ export function photoTools(container,item,lang,keys){
    const has=keys.has(item.id)
    box.replaceChildren()
    remove.hidden=!has
-   box.hidden=!has&&!Object.hasOwn(publicPhotos,item.id)
+   box.hidden=!has&&(!externalPhotosEnabled()||!Object.hasOwn(publicPhotos,item.id))
    if(!has&&!box.hidden){
      box.innerHTML=photoMarkup(item,lang,true)
      loadPublicPhotos(box)
@@ -78,7 +79,7 @@ export function photoTools(container,item,lang,keys){
  }
  const actions=document.createElement('div')
  actions.className='photo-buttons'
- if(gallery(item)){
+ if(gallery(item)&&!publicPhotos[item.id]?.[0].official){
   const a=document.createElement('a')
   a.href=gallery(item);a.target='_blank';a.rel='noopener noreferrer'
   a.textContent=t('projectorPhotos',lang)+' ↗';a.className='quiet-link'

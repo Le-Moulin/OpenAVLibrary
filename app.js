@@ -1,5 +1,6 @@
+import {photoToggle} from './public-photos.mjs'
 import {matchesProjector,technicalLine,technologyControls} from './projector-filters.mjs'
-import {photoTools,hasPreview,gallery,savedPhotos,showPhotos,localPhoto} from './product-photos.mjs'
+import {photoTools,hasPreview,savedPhotos,showPhotos,localPhoto} from './product-photos.mjs'
 import {controlReference} from './control-reference.mjs'
 import {assistantButton,ask} from './assistant.mjs'
 import {openEquipment} from './equipment-picker.mjs'
@@ -99,6 +100,7 @@ function updateShell() {
     updateShell()
     render()
   })
+  photoToggle($('#photo-toggle'),lang,renderResults)
   $('#market-link').href = marketHref()
   const bar=$('.library-tools')
   bar.querySelector('[data-assistant]')?.remove()
@@ -257,9 +259,7 @@ function equipmentTable(items){
       const source=safeURL(row.url)||safeURL(row.source)
       const short=source?new URL(source).hostname.replace(/^www[.]/,''):''
       const tech=technicalLine(row,lang)
-      const photo=gallery(row)
-      const picture=photo&&row.kind==='projector'?'<a class="gallery-link" target="_blank" rel="noopener noreferrer" href="'+clean(photo)+'" title="'+l('projectorPhotos')+'" aria-label="'+l('projectorPhotos')+' · '+clean(row.model)+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m5 18 5-4 3 2 4-5 4 5"/></svg></a>':''
-      return '<tr><td>'+clean(row.brand)+'</td><td>'+localPhoto(row,photoKeys.has(row.id),lang)+internal('detail',row.id,row.model,'model')+picture+(tech?'<small class="tech">'+clean(tech)+'</small>':'')+(row.inventoryOnly?'<small class="identity-tag">'+l('basicRecord')+'</small>':'')+(row.resolution?'<small class="mobile-raster'+(family==='all'?' show-raster':'')+'">'+clean(outputs(row).map(r=>[r.join('×'),row.kind==='projector'&&raster(r).name].filter(Boolean).join(' ')).join(' / '))+'</small>':'')+'</td>'+
+      return '<tr><td><div class="brand-view">'+localPhoto(row,photoKeys.has(row.id),lang)+'<span>'+clean(row.brand)+'</span></div></td><td>'+internal('detail',row.id,row.model,'model')+(tech?'<small class="tech">'+clean(tech)+'</small>':'')+(row.inventoryOnly?'<small class="identity-tag">'+l('basicRecord')+'</small>':'')+(row.resolution?'<small class="mobile-raster'+(family==='all'?' show-raster':'')+'">'+clean(outputs(row).map(r=>[r.join('×'),row.kind==='projector'&&raster(r).name].filter(Boolean).join(' ')).join(' / '))+'</small>':'')+'</td>'+
         cols.map((k,i)=>'<td class="v'+i+'">'+cell(row,k)+'</td>').join('')+
         '<td class="ref">'+(source?'<a rel="noopener noreferrer" target="_blank" title="'+clean(short+' · '+row.checked)+'" href="'+clean(source)+'" aria-label="'+clean(l('reference')+' '+nameOf(row))+'">'+clean(row.checked)+' <span>↗</span></a>':'—')+'</td></tr>'
     }).join('')+'</tbody></table>'
@@ -355,7 +355,7 @@ function renderDetail() {
     target.innerHTML = '<div class="inner-page">' + back + empty(loadStatus === 'ready' ? 'absent' : loadStatus, loadStatus === 'loadError') + '</div>'
     return
   }
-  const photos=item.kind==='projector'?'<section class="panel product-photos"></section>':''
+  const photos=item.kind==='projector'||hasPreview(item,photoKeys)?'<section class="panel product-photos"></section>':''
   if(item.inventoryOnly){
     target.innerHTML='<div class="inner-page basic-page">'+back+'<div class="page-heading"><div class="eyebrow">'+clean(item.brand)+' · '+l('basicRecord')+'</div><h1>'+clean(item.model)+'</h1></div>'+
       '<section class="panel"><h2>'+l('specs')+'</h2>'+specs([

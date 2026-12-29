@@ -13,9 +13,9 @@ Usa **Mayor flujo luminoso** en Proyectores para ordenar los cuerpos por el fluj
 
 Filtra por fuente de luz, matriz, resolución de salida, formato, flujo y peso. La relación de tiro debe estar en el intervalo de al menos una óptica documentada. Un estado desconocido no confirma la disponibilidad.
 
-El icono de foto abre la página del fabricante, a veces común a una serie. Tu foto se guarda en este navegador y aparece en el catálogo y en la comparativa. Puedes quitarla en la ficha.
+Las fotos aparecen en el catálogo y en el comparador. «Serie» identifica una imagen compartida por varios modelos.
 
-[Ver modelos con foto](./index.html?photos=1). Las fotos públicas con créditos se cargan desde Wikimedia, que recibe tu dirección IP. Tu foto local tiene prioridad.
+[Ver modelos con foto](./index.html?photos=1). Los fabricantes, sus servidores de imágenes o Wikimedia reciben tu dirección IP. Desactiva «Fotos externas» para detener estas peticiones. Tu foto local tiene prioridad.
 
 ## Lee la ficha {#record}
 
