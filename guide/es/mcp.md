@@ -4,13 +4,13 @@ Conecta un cliente MCP al catálogo público para buscar equipos, consultar comb
 
 ## MCP alojado {#hosted}
 
-Añade `https://oavl.moulin-club.workers.dev/mcp` como servidor remoto con transporte Streamable HTTP. El endpoint acepta un mensaje JSON-RPC por POST, devuelve JSON y funciona sin clave. Para peticiones desde el navegador, acepta el origen del Worker y el del sitio oficial. Con otros orígenes, usa un cliente MCP nativo o el servidor local.
+Añade `https://api.openavlibrary.org/mcp` como servidor remoto con transporte Streamable HTTP. El endpoint acepta un mensaje JSON-RPC por POST, devuelve JSON y funciona sin clave. Para peticiones desde el navegador, acepta el origen del Worker y el del sitio oficial. Con otros orígenes, usa un cliente MCP nativo o el servidor local.
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
   -H 'Content-Type: application/json' -H 'Accept: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' \
-  'https://oavl.moulin-club.workers.dev/mcp'
+  'https://api.openavlibrary.org/mcp'
 ```
 
 El endpoint alojado no conserva estado y admite las revisiones `2025-11-25` y `2025-06-18`. Las notificaciones aceptadas reciben `202` con cuerpo vacío. Las peticiones se limitan a 16 KiB y a unos 30 mensajes por minuto por IP y ubicación de Cloudflare, con un límite conjunto por ubicación para todos los canales. Ante un `429`, respeta `Retry-After`.

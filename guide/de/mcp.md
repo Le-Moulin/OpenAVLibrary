@@ -4,13 +4,13 @@ Verbinden Sie einen MCP-Client mit dem öffentlichen Katalog, um Geräte zu such
 
 ## Gehostetes MCP {#hosted}
 
-Fügen Sie `https://oavl.moulin-club.workers.dev/mcp` als Remote-Server mit Streamable HTTP hinzu. Der Endpunkt akzeptiert eine JSON-RPC-Nachricht pro POST, liefert JSON und erfordert keinen Schlüssel. Browseranfragen werden vom Ursprung des Workers und vom offiziellen Website-Ursprung akzeptiert. Verwenden Sie für andere Ursprünge einen nativen MCP-Client oder den lokalen Server.
+Fügen Sie `https://api.openavlibrary.org/mcp` als Remote-Server mit Streamable HTTP hinzu. Der Endpunkt akzeptiert eine JSON-RPC-Nachricht pro POST, liefert JSON und erfordert keinen Schlüssel. Browseranfragen werden vom Ursprung des Workers und vom offiziellen Website-Ursprung akzeptiert. Verwenden Sie für andere Ursprünge einen nativen MCP-Client oder den lokalen Server.
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
   -H 'Content-Type: application/json' -H 'Accept: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' \
-  'https://oavl.moulin-club.workers.dev/mcp'
+  'https://api.openavlibrary.org/mcp'
 ```
 
 Der gehostete Endpunkt ist zustandslos und unterstützt die Revisionen `2025-11-25` und `2025-06-18`. Angenommene Benachrichtigungen erhalten `202` mit leerem Inhalt. Anfragen sind auf 16 KiB und etwa 30 Nachrichten pro Minute und IP je Cloudflare-Standort beschränkt. Pro Standort gibt es ein gemeinsames Limit über alle Kanäle. Warten Sie bei `429` entsprechend `Retry-After`.

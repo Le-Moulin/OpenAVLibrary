@@ -220,6 +220,6 @@ kbd{position:absolute;right:12px;top:10px;border:1px solid var(--line);color:#72
 .mount-line{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
 .mount-line>div{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
 .mount-line>span{display:block;color:var(--soft);font-variant-numeric:tabular-nums;margin-top:3px}
-.library-tools{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+.library-tools{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px}
 .library-tools a{color:var(--violet-dark);font-size:13px;font-weight:550}
 .library-tools a:hover{text-decoration:underline}

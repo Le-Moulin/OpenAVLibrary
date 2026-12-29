@@ -21,6 +21,12 @@ python3 import_catalog.py data.zip 9d2049d349ab84fd27b6e4f36f3c99297eae86dcef3e8
 
 Guarda el ID sin cambios y la versión junto con el proyecto. Separa las medidas locales. Revisa las bajas y modificaciones antes de migrar. Ignora campos opcionales desconocidos y rechaza formatos desconocidos. Guarda el ZIP anterior para volver atrás. Añade --previous ANTERIOR.zip SHA256 al comando Python para comparar el catálogo principal. Verifica las extensiones por separado.
 
+## Trabajar durante una interrupción {#mirrors}
+
+Distribuye una versión verificada con la aplicación. El ejemplo Python consulta primero la caché local, después Cloudflare y GitHub Releases. Ambas fuentes deben coincidir con la misma huella. No cambies de versión en caso de fallo. Los servicios públicos no garantizan la disponibilidad.
+
+[Python](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/examples/fetch_catalog.py) · [Cloudflare ZIP](https://data.openavlibrary.org/releases/0.7.0/data.zip) · [GitHub ZIP](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip) · [SHA-256](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/upstream/releases.json)
+
 ## Archivos de la versión {#files}
 
 | Archivo | Contenido |

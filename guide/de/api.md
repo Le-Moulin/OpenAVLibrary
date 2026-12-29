@@ -8,7 +8,7 @@ Senden Sie einen aussagekräftigen User-Agent. Diese Suche findet den Projektor 
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
-  'https://oavl.moulin-club.workers.dev/v1/equipment?kind=projector&q=PU2213B&limit=5'
+  'https://api.openavlibrary.org/v1/equipment?kind=projector&q=PU2213B&limit=5'
 ```
 
 ## Routen und Seitennavigation {#routes}
@@ -29,7 +29,7 @@ Seitenergebnisse enthalten `items`, `total`, `limit` und `offset`. Wenn `nextOff
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
-  'https://oavl.moulin-club.workers.dev/v1/projection?projectorId=epson-eb-pu2213b&lensId=epson-elplu03s&distance=7.7&width=15.4'
+  'https://api.openavlibrary.org/v1/projection?projectorId=epson-eb-pu2213b&lensId=epson-elplu03s&distance=7.7&width=15.4'
 ```
 
 `distance` ist der optische Abstand entlang der nominalen Achse, `width` die sichtbare Bildbreite, jeweils in Metern. Die Verschiebungen `x` und `y` sind Anteile der vollen sichtbaren Breite und Höhe. Sie sind standardmäßig null und bei Verschiebungen nach rechts bzw. oben positiv. Für `orientation` gilt standardmäßig `landscape`. Bei `portrait` dreht sich der Verstellbereich mit dem Bildraster. `efficiency` skaliert den für die Kombination veröffentlichten Lichtstrom mit einem Faktor zwischen 0 und 1. Standard ist 1.

@@ -4,6 +4,8 @@ OAVL is an open equipment catalogue for AV technicians, designers and developers
 
 ## What would you like to do? {#plan}
 
+[Catalogue tools](./tools.html) · [Related software and directory requests](./tools.html#projects)
+
 - [Choose equipment](#catalog) Compare models and find lenses that fit a projector.
 - [Check a projection](#calculator) Calculate throw distance, lens shift and pixel size on the screen.
 - [Plan a 3D layout](#models) Check clearances and export a model at the correct scale.

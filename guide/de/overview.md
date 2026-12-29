@@ -4,6 +4,8 @@ OAVL ist ein offener Gerätekatalog für Veranstaltungstechnik, Szenografie und 
 
 ## Was möchten Sie tun? {#plan}
 
+[Katalogwerkzeuge](./tools.html) · [Weitere Programme und Einträge](./tools.html#projects)
+
 - [Geräte auswählen](#catalog) Vergleichen Sie Modelle und finden Sie passende Objektive für einen Projektor.
 - [Projektion prüfen](#calculator) Berechnen Sie Projektionsabstand, Lens Shift und Pixelgröße auf der Leinwand.
 - [In 3D planen](#models) Prüfen Sie den Platzbedarf und exportieren Sie ein maßstabsgetreues Modell.

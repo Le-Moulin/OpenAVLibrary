@@ -8,7 +8,7 @@ Envía un encabezado User-Agent descriptivo. Esta búsqueda devuelve el proyecto
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
-  'https://oavl.moulin-club.workers.dev/v1/equipment?kind=projector&q=PU2213B&limit=5'
+  'https://api.openavlibrary.org/v1/equipment?kind=projector&q=PU2213B&limit=5'
 ```
 
 ## Rutas y paginación {#routes}
@@ -29,7 +29,7 @@ Los resultados paginados contienen `items`, `total`, `limit` y `offset`. Cuando 
 
 ```sh
 curl -fsS -A 'oavl-integration-example/1.0' \
-  'https://oavl.moulin-club.workers.dev/v1/projection?projectorId=epson-eb-pu2213b&lensId=epson-elplu03s&distance=7.7&width=15.4'
+  'https://api.openavlibrary.org/v1/projection?projectorId=epson-eb-pu2213b&lensId=epson-elplu03s&distance=7.7&width=15.4'
 ```
 
 `distance` es la distancia óptica a lo largo del eje nominal y `width` es el ancho de la imagen mostrada, ambos en metros. Los valores de desplazamiento `x` e `y` valen cero por omisión y son fracciones del ancho y el alto totales de la imagen, con signo positivo hacia la derecha y hacia arriba. `orientation` toma por omisión `landscape`. En `portrait`, el intervalo de desplazamiento gira con la imagen. `efficiency` multiplica el flujo publicado aplicable por un factor entre 0 y 1, con valor predeterminado de 1.

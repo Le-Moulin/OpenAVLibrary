@@ -21,6 +21,12 @@ python3 import_catalog.py data.zip 9d2049d349ab84fd27b6e4f36f3c99297eae86dcef3e8
 
 Speichern Sie die unveränderte ID und Version im Projekt. Halten Sie lokale Messungen getrennt. Prüfen Sie entfernte IDs und Änderungen vor dem Wechsel. Ignorieren Sie unbekannte optionale Felder und lehnen Sie unbekannte Formate ab. Bewahren Sie das vorige ZIP auf. Ergänzen Sie den Python-Befehl um --previous ALT.zip SHA256 für einen Vergleich des Hauptkatalogs. Prüfen Sie Erweiterungen separat.
 
+## Bei Ausfall weiterarbeiten {#mirrors}
+
+Eine geprüfte Version mit der Anwendung ausliefern. Das Python-Beispiel prüft zuerst den lokalen Cache, dann Cloudflare und GitHub Releases. Für beide Quellen gilt dieselbe Prüfsumme. Bei Ausfall nie die Version wechseln. Die öffentlichen Dienste bieten keine Verfügbarkeitsgarantie.
+
+[Python](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/examples/fetch_catalog.py) · [Cloudflare ZIP](https://data.openavlibrary.org/releases/0.7.0/data.zip) · [GitHub ZIP](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip) · [SHA-256](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/upstream/releases.json)
+
 ## Dateien eines Datenstands {#files}
 
 | Datei | Inhalt |

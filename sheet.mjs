@@ -172,14 +172,14 @@ function diagram(ops,item,fit,lang,cases){
   label(48,318,tr('caution'),9,muted,false,498)
 }
 
-export function sheetPages({item,lang='en',version='',main,other,notes,notesTitle='notes',sources=[],related=[],lens,base='https://le-moulin.github.io/OpenAVLibrary/'}){
+export function sheetPages({item,lang='en',version='',main,other,notes,notesTitle='notes',sources=[],related=[],lens,base='https://openavlibrary.org/'}){
   const tr=k=>make(lang,k)
   if(!main||!other)({main,other}=detailFields(item,lang))
   const fit=lens&&item.lensProfiles?.[lens.id]
   const number=new Intl.NumberFormat(lang,{maximumFractionDigits:3}).format
   const pages=[]
   let page,y,draw
-  const recordURL=id=>base+'?lang='+lang+'#detail/'+id
+  const recordURL=id=>base==='https://openavlibrary.org/'?base+'equipment/'+id+'?lang='+lang:base+'?lang='+lang+'#detail/'+id
   function begin(){
     page=[];pages.push(page);draw=pen(page)
     draw.rect(34,27,17,17,blue)
