@@ -22,6 +22,7 @@ Conservez le manifeste avec les fichiers importés. Pour figer un instantané, �
 | `id`, `kind`, `brand`, `model` | Identifiant stable, famille, fabricant et variante commerciale. Un même nom de modèle peut couvrir plusieurs versions. |
 | `url`, `checked`, `geometrySource`, `cadUrl` | Référence publique, date ISO de vérification et liens éventuels vers le plan ou une CAO externe. |
 | `size`, `weight`, `power` | Dimensions XYZ en m, masse en kg et puissance en W. Y est vertical. Une poutre droite s’étend suivant X. Consultez `dimensionBasis` si présent. |
+| `powerBasis`, `averagePower`, `scanRatio` | Type de puissance lorsqu’il est documenté. La moyenne LED est en W par dalle et accompagne le maximum. Le balayage est une fraction, par exemple 1/8. |
 | `resolution`, `matrixResolution` | Image affichée et matrice physique, largeur et hauteur en pixels. |
 | `resolutionModes` | Modes de sortie documentés, dont le mode principal peut faire partie. |
 | `processingResolution` | Définition interne du traitement vidéo. |
