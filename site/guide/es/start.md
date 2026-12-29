@@ -19,6 +19,8 @@ A 4,20 m, este objetivo cubre el ancho solicitado. Prueba con **3,50 m**. La ima
 
 ## Comprueba la iluminancia {#light}
 
+Los **lm LED** no permiten calcular lux. Un proyector con fuente LED sí puede tener una medición ANSI o ISO válida.
+
 La imagen proyectada mide 8 × 5 m en formato 16:10. Los 11 300 lm especificados para esta combinación, divididos entre 40 m², dan **282,5 lx** al 100 % del flujo luminoso. Al 80 %, la estimación baja a **226 lx**. La calculadora redondea el resultado en pantalla.
 
 El resultado es un promedio para un haz uniforme. Comprueba la iluminancia real, el enfoque, el contraste y los obstáculos en el recinto. Abre los enlaces a las fuentes en la calculadora para revisar el gráfico y el flujo específico de esta combinación.

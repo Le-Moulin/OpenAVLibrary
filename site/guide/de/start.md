@@ -19,6 +19,8 @@ Bei 4,20 m erreicht das Objektiv die gewünschte Bildbreite. Probieren Sie **3,5
 
 ## Beleuchtungsstärke prüfen {#light}
 
+Aus **LED-Lumen** lässt sich keine Beleuchtungsstärke in Lux bestimmen. Für LED-Projektoren können jedoch verwertbare ANSI- oder ISO-Messwerte vorliegen.
+
 Bei einem Seitenverhältnis von 16:10 misst das projizierte Bild 8 × 5 m. Die für diese Kombination angegebenen 11.300 lm ergeben auf 40 m² bei 100 % Lichtstrom **282,5 lx**. Bei 80 % sinkt der Schätzwert auf **226 lx**. Die Anzeige im Rechner ist gerundet.
 
 Der Wert ist ein Mittelwert für einen gleichmäßigen Lichtkegel. Prüfen Sie am Einsatzort die tatsächliche Beleuchtungsstärke, Schärfe, den Kontrast und mögliche Hindernisse. Über die Quellenlinks im Rechner finden Sie das Diagramm und die Lichtstromangabe für diese Kombination.

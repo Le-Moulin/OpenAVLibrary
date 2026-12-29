@@ -19,6 +19,8 @@ Mesurez le recul sur l’axe optique, depuis le repère du plan constructeur. Qu
 
 ## Estimer l’éclairement {#light}
 
+Le flux annoncé en **lm LED** ne permet pas de calculer des lux. Un projecteur à source LED peut toutefois avoir une mesure ANSI ou ISO exploitable.
+
 Au format 16:10, le cadre mesure 8 × 5 m. Le flux de 11 300 lm spécifié pour ce couple, divisé par 40 m², donne **282,5 lx** à pleine puissance. À 80 %, l’estimation passe à **226 lx**. Le calculateur arrondit la valeur affichée.
 
 Cette moyenne suppose un faisceau uniforme. Sur place, vérifiez l’éclairement réel, la netteté, le contraste et les obstacles. Les sources du calculateur permettent de retrouver les tables de recul et le flux de l’optique choisie.

@@ -19,6 +19,8 @@ At 4.20 m, this lens covers the requested width. Try **3.50 m**. The image is to
 
 ## Check the light level {#light}
 
+**LED lumens** cannot be used to calculate lux. Projectors with LED light sources may still have usable ANSI or ISO measurements.
+
 The projected frame is 8 × 5 m at 16:10. The specified 11,300 lm for this combination divided by 40 m² gives **282.5 lx** at 100% output. At 80%, the estimate drops to **226 lx**. The calculator rounds the display.
 
 This is an average for a uniform beam. Verify actual illuminance, focus, contrast and obstructions in the venue. Open the source links in the calculator to check the chart and the lens-specific flux.

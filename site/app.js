@@ -143,6 +143,7 @@ async function load() {
     charts = optics
     archiveIndex = savedSources||{}
     catalogVersion = manifest?.version||''
+    for(const node of document.querySelectorAll('[data-version]'))node.textContent=catalogVersion?' · '+catalogVersion:''
     wording = textData
     byId = new Map(rows.map((item) => [item.id, item]))
     brands = [...new Set(rows.map((item) => item.brand))].sort(collators.en.compare)
