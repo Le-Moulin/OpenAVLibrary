@@ -1,3 +1,4 @@
+import {controlReference} from './control-reference.mjs'
 import {assistantButton,ask} from './assistant.mjs'
 import {openEquipment} from './equipment-picker.mjs'
 import {navigation,highlight} from './navigation.mjs'
@@ -5,7 +6,7 @@ import {detailFields,dimensions,mountedCases} from './record.mjs'
 import {hasPlanningModel} from './planning.mjs'
 import {ledWall} from './led-wall.mjs'
 import {snapshot} from './archives.mjs'
-let archiveIndex={},catalogVersion=''
+let controlData,archiveIndex={},catalogVersion=''
 import {raster,outputs,outputTerms,projectedPixels} from './pixels.mjs'
 import {localString,localPreferences,apiRoot,languages,mountLanguage,withLanguage} from './locale.mjs'
 import { envelopeFor, mountEnvelope } from './envelope.mjs'
@@ -113,16 +114,26 @@ async function load() {
   loadStatus = 'loading'
   render()
   try {
-    const [responses, textData, savedSources, manifest] = await Promise.all([
+    const [responses, textData, savedSources, manifest, inventory, controls] = await Promise.all([
       Promise.all(['hardware', 'optics', 'accessories'].map((file) => fetch('./data/' + file + '.json'))),
       fetch('./data/wording.json').then((r) => r.ok ? r.json() : {}).catch(() => ({})),
       fetch('./data/archives.json').then(r=>r.ok?r.json():{}).catch(()=>({})),
-      fetch('./data/manifest.json').then(r=>r.ok?r.json():{}).catch(()=>({}))
+      fetch('./data/manifest.json').then(r=>r.ok?r.json():{}).catch(()=>({})),
+      fetch('./data/projector-inventory.json').then(r=>r.ok?r.json():[]).catch(()=>[]),
+      fetch('./data/pjlink.json').then(r=>r.ok?r.json():null).catch(()=>null)
     ])
     if (responses.some((response) => !response.ok)) throw new Error('HTTP')
     const [hardware, optics, accessories] = await Promise.all(responses.map((response) => response.json()))
     if (!Array.isArray(hardware) || !optics || typeof optics !== 'object') throw new Error('Format')
     rows = hardware.concat(accessories).filter((x) => x?.id && x?.brand && x?.model && familyList.includes(x.kind))
+    const complete=new Set(rows.map(item=>item.id))
+    if(Array.isArray(inventory))for(const r of inventory){
+      if(r.id&&r.model&&r.brand&&safeURL(r.url)&&!complete.has(r.id)){
+        rows.push({...r,kind:'projector',inventoryOnly:true})
+        complete.add(r.id)
+      }
+    }
+    controlData=controls
     charts = optics
     archiveIndex = savedSources||{}
     catalogVersion = manifest?.version||''
@@ -191,7 +202,7 @@ function equipmentTable(items){
       ratios:row.lenses?.length?n(row.lenses.length)+' '+(lang==='de'?l('lens'):l('lens').toLocaleLowerCase(lang)):range(row.throwRange),
       fitting:row.compatibleProjectors?.length||lensBodies.get(row.id)?.length,shiftH:range(row.shiftRange?.slice(0,2),'%',100),
       shiftV:range(row.shiftRange?.slice(2),'%',100),pitch:unit(row.pitch,'mm'),
-      cabinets:vec(row.panelSize,'',1000),nits:unit(row.nits,'cd/m²'),
+      cabinets:vec(row.panelSize,'',1000),nits:row.nitsRange?range(row.nitsRange,'cd/m²'):unit(row.nits,'cd/m²'),
       length:unit(row.size?.[0],'m'),axis:vec(row.size?.slice(1),'',1000),
       tubeDiameter:unit(row.tubeDiameter*1000,'mm'),sizeShort:vec(row.size,'',1000)
     }
@@ -202,7 +213,7 @@ function equipmentTable(items){
     items.map(row=>{
       const source=safeURL(row.url)||safeURL(row.source)
       const short=source?new URL(source).hostname.replace(/^www[.]/,''):''
-      return '<tr><td>'+clean(row.brand)+'</td><td>'+internal('detail',row.id,row.model,'model')+(row.resolution?'<small class="mobile-raster'+(family==='all'?' show-raster':'')+'">'+clean(outputs(row).map(r=>[r.join('×'),row.kind==='projector'&&raster(r).name].filter(Boolean).join(' ')).join(' / '))+'</small>':'')+'</td>'+
+      return '<tr><td>'+clean(row.brand)+'</td><td>'+internal('detail',row.id,row.model,'model')+(row.inventoryOnly?'<small class="identity-tag">'+l('basicRecord')+'</small>':'')+(row.resolution?'<small class="mobile-raster'+(family==='all'?' show-raster':'')+'">'+clean(outputs(row).map(r=>[r.join('×'),row.kind==='projector'&&raster(r).name].filter(Boolean).join(' ')).join(' / '))+'</small>':'')+'</td>'+
         cols.map((k,i)=>'<td class="v'+i+'">'+cell(row,k)+'</td>').join('')+
         '<td class="ref">'+(source?'<a rel="noopener noreferrer" target="_blank" title="'+clean(short+' · '+row.checked)+'" href="'+clean(source)+'" aria-label="'+clean(l('reference')+' '+nameOf(row))+'">'+clean(row.checked)+' <span>↗</span></a>':'—')+'</td></tr>'
     }).join('')+'</tbody></table>'
@@ -212,15 +223,19 @@ function cardSummary(item) {
   switch (item.kind) {
     case 'projector': return [nominalFlux(item.lumens, item.lumensBasis), vec(item.resolution)].filter(Boolean)
     case 'lens': return [range(item.throwRange), item.weight ? unit(item.weight, 'kg') : null].filter(Boolean)
-    case 'led': return [unit(item.pitch, 'mm'), unit(item.nits, 'cd/m²')].filter(Boolean)
+    case 'led': return [unit(item.pitch, 'mm'), item.nitsRange?range(item.nitsRange,'cd/m²'):unit(item.nits, 'cd/m²')].filter(Boolean)
     default: return [vec(item.size, 'mm', 1000), unit(item.weight, 'kg')].filter(Boolean)
   }
 }
 
 function renderResults() {
+  const filter=$('#has-optics')
+  filter.parentElement.hidden=!['all','projector'].includes(state.family)
+  if(filter.parentElement.hidden)filter.checked=false
   const q = norm(state.query.trim()).replace(/(\d)\s*[x×]\s*(?=\d)/g,'$1x').split(/\s+/).filter(Boolean)
   $('#inventory-title').textContent=state.family==='all'?l('total'):labelFor(state.family)
   const filtered = rows.filter((item) => {
+    if($('#has-optics').checked&&(item.kind!=='projector'||item.inventoryOnly))return false
     if($('#has-model').checked && !hasPlanningModel(item))return false
     if($('#has-external-model').checked && !item.modelFiles?.length)return false
     if($('#has-cad').checked && !item.cadUrl && !item.modelFiles?.length)return false
@@ -289,8 +304,20 @@ function renderDetail() {
     target.innerHTML = '<div class="inner-page">' + back + empty(loadStatus === 'ready' ? 'absent' : loadStatus, loadStatus === 'loadError') + '</div>'
     return
   }
+  if(item.inventoryOnly){
+    target.innerHTML='<div class="inner-page basic-page">'+back+'<div class="page-heading"><div class="eyebrow">'+clean(item.brand)+' · '+l('basicRecord')+'</div><h1>'+clean(item.model)+'</h1></div>'+
+      '<section class="panel"><h2>'+l('specs')+'</h2>'+specs([
+        ...(item.resolution?[['resolutionShort',dimensions(item.resolution)]]:[]),
+        ...(item.lifecycle==='discontinued'?[['saleStatus',l('discontinued')]]:[]),
+        ['checked',clean(item.checked)]
+      ])+'<p class="notes calc-note">'+l('noOpticsYet')+'</p>'+
+      sourceList([['product',item.url],['saleStatus',item.lifecycleSource]])+
+      internal('contribute',item.id,l('completeRecord'),'button outline')+'</section></div>'
+    return
+  }
   const envelope = envelopeFor(item)
   const {main,other}=detailFields(item,lang,wording)
+  if(item.lifecycle==='discontinued')main.unshift(['saleStatus',l('discontinued')])
   const attachments=item.kind==='accessory'?item.compatibleProjectors.map(id=>byId.get(id)).filter(Boolean):rows.filter(a=>a.compatibleProjectors?.includes(item.id))
   const frameInfo=(attachments.length||item.kind==='accessory')?'<div class="panel"><h2>'+l(item.kind==='accessory'?'bodyList':'accessory')+'</h2>'+
     attachments.map(a=>'<div class="link-row">'+internal('detail',a.id,nameOf(a))+'<span>'+clean(a.accessoryType?l(a.accessoryType):'')+'</span></div>').join('')+
@@ -312,7 +339,7 @@ function renderDetail() {
       const lens = item.kind === 'lens' ? item : part
       return '<div class="link-row">' + internal('detail', part.id, nameOf(part)) +
         '<span>' + clean([range(lens.throwRange), unit(pair?.lumens, 'lm')].filter(Boolean).join(' · ')) + '</span></div>'
-    }).join('') : '<p class="notes">' + l(item.kind === 'projector' && !item.lenses?.length ? 'fixed' : 'noCompatible') + '</p>') + '</div>' : ''
+    }).join('') : '<p class="notes">' + l(item.kind === 'projector' && !item.lenses?.length ? (item.lensConfiguration==='supplied'?'supplied':'fixed') : 'noCompatible') + '</p>') + '</div>' : ''
   const englishNotes = item.notesEn ?? wording.en?.[item.notes]
   const nativeNotes = lang === 'fr' ? item.notes : lang === 'en' ? englishNotes : wording[lang]?.[item.notes]
   const notes = nativeNotes ?? englishNotes ?? item.notes
@@ -338,11 +365,12 @@ function renderDetail() {
     (notes ? '<div class="panel"><h2>' + l(notesTitle) + '</h2><p class="notes" lang="' + notesLang + '">' + clean(notes) + '</p></div>' : '') +
     '</div><div>'+
     (envelope ? '<div data-envelope></div>' : '')+
+    controlReference(controlData,item.id,lang,clean)+
     '<div class="panel product-tools"><a href="'+marketHref(item)+'">'+l('relatedPrice')+' →</a>'+
     (/^panasonic-pt-r(q25|q18|z24|z17)k$/.test(item.id)?'<a href="./rack.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('systems')+' →</a>':'')+
     '<a href="./media.html?lang='+lang+'&amp;id='+encodeURIComponent(item.id)+'">'+l('studio')+' →</a>'+assistantButton(lang)+'</div>'+
     '<div class="panel"><h2>' + l('sources') + '</h2>' +
-    sourceList([['product', item.url],['makerPhotos',item.photoPage], ['signalSource',item.inputSource], ['specSource', item.source], ['geomSource', item.geometrySource],
+    sourceList([['product', item.url],['saleStatus',item.lifecycleSource],['makerPhotos',item.photoPage], ['signalSource',item.inputSource], ['specSource', item.source], ['geomSource', item.geometrySource],
       ['shiftSource', item.shiftSource], ['chartSource', chart?.source], [item.cadScope==='assembly'?'mountedPlan':'cadSource',item.modelFiles?.some(f=>f.url===item.cadUrl)?null:item.cadUrl],['mountedPlan',item.mountSource],['matchingSource',item.compatibilitySource]]) +
     '<p class="notes calc-note">' + l('checked') + ' ' + clean(item.checked ?? l('unlisted')) + '</p></div>' + files + installs + frameInfo + compatibility +
     '</div></div></div>'
@@ -378,6 +406,7 @@ function renderDetail() {
 const sorted = (items) => [...items].sort((a,b) => collators[lang].compare(nameOf(a), nameOf(b)))
 function initializeCalculator() {
   const item = byId.get(route.id)
+  if(item?.inventoryOnly)return
   const saved = new URLSearchParams(location.hash.split('?')[1] || '')
   if (item || saved.size) Object.assign(calc, defaultCalc)
   if (item?.kind === 'lens') {
@@ -404,7 +433,7 @@ let equipmentLists
 function normalizeCalculator() {
   // Rendering the calculator (even a lock toggle) should not sort the full catalog again.
   if(equipmentLists?.rows!==rows||equipmentLists.lang!==lang){
-    equipmentLists={rows,lang,bodies:sorted(rows.filter(item=>item.kind==='projector')),
+    equipmentLists={rows,lang,bodies:sorted(rows.filter(item=>item.kind==='projector'&&!item.inventoryOnly)),
       lenses:sorted(rows.filter(item=>item.kind==='lens'))}
   }
   const {bodies,lenses}=equipmentLists
@@ -464,7 +493,7 @@ function renderCalculator() {
   if(!modes.some(r=>r.join('x')===calc.mode))calc.mode=modes[0]?.join('x')||''
   const picker=modes.length>1?'<label class="calc-select">'+l('pixelMode')+'<select name="mode">'+modes.map(r=>selectedOption(r.join('x'),dimensions(r),calc.mode)).join('')+'</select></label>':''
   const chooseBody = selects('body', 'pickBody', choices.bodies, l('noPair'))
-  const chooseLens = selects('lens', 'pickLens', choices.lenses, byId.get(calc.body)?.lenses?.length ? l('unlisted') : l('fixed'))
+  const chooseLens = selects('lens', 'pickLens', choices.lenses, byId.get(calc.body)?.lenses?.length ? l('unlisted') : l(byId.get(calc.body)?.lensConfiguration==='supplied'?'supplied':'fixed'))
   page.innerHTML = '<div class="inner-page calc-workspace"><div class="calc-title"><h1>' + l('calcTitle') +
     '</h1>'+assistantButton(lang)+'<a id="calc-share" class="button outline" hidden>' + calcIcon('link') + '<span>' + l('copyCalc') +
     '</span></a><span id="calc-share-status" class="sr" role="status"></span></div>' +
@@ -772,6 +801,10 @@ function render() {
   $('dialog.equipment-picker[open]')?.close()
   highlight(route.page==='calculator'?'toolbox':route.page==='detail'?'catalog':route.page)
   for (const page of pages) $('#' + page + '-page').hidden = page !== route.page
+  if(route.page==='calculator'&&byId.get(route.id)?.inventoryOnly){
+    $('#calculator-page').innerHTML='<div class="inner-page">'+internal('detail',route.id,'← '+nameOf(byId.get(route.id)),'quiet-link')+'<p>'+l('noOpticsYet')+'</p></div>'
+    return
+  }
   if (route.page === 'detail') {
     renderDetail()
     const item = byId.get(route.id)
@@ -836,7 +869,7 @@ $('#families').addEventListener('click',e=>{
   if(button) {chooseFamily(button.dataset.family);$('#families [aria-pressed=true]').focus({preventScroll:true})}
 })
 $('#mobile-family').onchange=e=>chooseFamily(e.target.value)
-for(const key of ['has-size','has-cad','has-model','has-external-model'])$('#'+key).onchange=renderResults
+for(const key of ['has-size','has-cad','has-model','has-external-model','has-optics'])$('#'+key).onchange=renderResults
 document.addEventListener('click',e=>{
   const menu=$('.file-menu[open]')
   if(menu&&!menu.contains(e.target))menu.open=false

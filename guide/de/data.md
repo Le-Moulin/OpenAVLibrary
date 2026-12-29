@@ -10,11 +10,11 @@ Freie und proprietäre Software kann die technischen Daten unter CC0 nutzen. Bei
 
 ## Offline-Import testen {#offline}
 
-Speichern Sie [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/515236635708f9d817229c84343dd6a610eb3d53/examples/import_catalog.py) im aktuellen Arbeitsverzeichnis. Dieses Beispiel benötigt Python ab 3.11 ohne Zusatzpakete. Es prüft das Archiv und liest nur Manifest und Hauptkatalog. Erwartet werden Version 0.7.0 und 789 Einträge.
+Speichern Sie [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/f59e06dc6763ab7a76d39a19bfa3b29c89437063/examples/import_catalog.py) im aktuellen Arbeitsverzeichnis. Dieses Beispiel benötigt Python ab 3.11 ohne Zusatzpakete. Es prüft das Archiv und liest nur Manifest und Hauptkatalog. Erwartet werden Version 0.8.0 und 1231 Einträge.
 
 ~~~sh
-curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip -o data.zip
-python3 import_catalog.py data.zip 9d2049d349ab84fd27b6e4f36f3c99297eae86dcef3e8920410f17a2ee001f65
+curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.8.0/OpenAVLibrary-0.8.0-data.zip -o data.zip
+python3 import_catalog.py data.zip 3ef9d0fa24d487f6bc122a33f55e105445b7431624f52312c82376a34fd64239
 ~~~
 
 ## Ein bestehendes Projekt aktualisieren {#upgrade}
@@ -25,7 +25,7 @@ Speichern Sie die unveränderte ID und Version im Projekt. Halten Sie lokale Mes
 
 Eine geprüfte Version mit der Anwendung ausliefern. Das Python-Beispiel prüft zuerst den lokalen Cache, dann Cloudflare und GitHub Releases. Für beide Quellen gilt dieselbe Prüfsumme. Bei Ausfall nie die Version wechseln. Die öffentlichen Dienste bieten keine Verfügbarkeitsgarantie.
 
-[Python](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/examples/fetch_catalog.py) · [Cloudflare ZIP](https://data.openavlibrary.org/releases/0.7.0/data.zip) · [GitHub ZIP](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip) · [SHA-256](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/upstream/releases.json)
+[Python](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/examples/fetch_catalog.py) · [Cloudflare ZIP](https://data.openavlibrary.org/releases/0.8.0/data.zip) · [GitHub ZIP](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.8.0/OpenAVLibrary-0.8.0-data.zip) · [SHA-256](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/upstream/releases.json)
 
 ## Dateien eines Datenstands {#files}
 
@@ -34,6 +34,8 @@ Eine geprüfte Version mit der Anwendung ausliefern. Das Python-Beispiel prüft 
 | [manifest.json](./data/manifest.json) | Format `oavl-1`, Version, Lizenz, Anzahl der Geräte in der Haupttabelle und SHA-256-Prüfsummen. |
 | [hardware.json](./data/hardware.json) | Array mit Projektoren, Objektiven, LED-Panels, Traversensegmenten und Bodenplatten. |
 | [accessories.json](./data/accessories.json) | Erweiterungsarray für Rahmen und Gehäuse. `compatibleProjectors` verweist auf Gerätekennungen. |
+| [projector-inventory.json](./data/projector-inventory.json) | Herstellerreferenzen ohne Berechnungsdaten. Die Suche kennzeichnet sie mit `inventoryOnly`. |
+| [pjlink.json](./data/pjlink.json) | PJLink-Funktionen je Modell mit Bedingungen und Handbuchseiten. |
 | [systems.json](./data/systems.json) | Maße, Rackbelegung, Buchsen und Quellen. |
 | [optics.json](./data/optics.json) | Herstellerdiagramme zum Projektionsabstand je Objektivkennung bzw. je Projektor mit festem Objektiv, mit Quellen und den passenden Projektoren. |
 | [archives.json](./data/archives.json) | Archivierte Quellen-URLs mit getrennten Archivierungs- und Prüfzeitpunkten. |

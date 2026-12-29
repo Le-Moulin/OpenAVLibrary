@@ -46,7 +46,7 @@ export function detailFields(item,lang,wording={}){
     ['throwRange', range(item.throwRange)], ['throwDistance', range(item.throwDistance, 'm')],
     ['diagonalRange', range(item.diagonalRange, l('inches'))], ['opticalZoom', unit(item.opticalZoom, '×')],
   ] : item.kind === 'led' ? [
-    ...pixelSpecs(item), ['pitch', unit(item.pitch, 'mm')], ['nits', unit(item.nits, 'cd/m²')],
+    ...pixelSpecs(item), ['pitch', unit(item.pitch, 'mm')], ['nits', item.nitsRange ? range(item.nitsRange,'cd/m²') : unit(item.nits, 'cd/m²')],
     ['refreshRate', unit(item.refreshRate, 'Hz')], ['viewingAngle', vec(item.viewingAngle, '°')],
     ['environment', term(item.environment)], ['inputVoltage', voltage(item.inputVoltage)]
   ] : item.kind === 'truss' ? [['section', section(item.section)], ['tubeDiameter', unit(item.tubeDiameter * 1000, 'mm')]] : []

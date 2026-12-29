@@ -13,6 +13,10 @@ Wählen Sie unter Projektoren **Höchster Lichtstrom**, um nach Nennlichtstrom d
 
 ## Eintrag lesen {#record}
 
+Mit **Mit Projektionsdaten** lassen sich Teilprofile ausblenden. Sie enthalten einen Herstellerlink und können ergänzt werden. Für Berechnungen sind sie gesperrt. Eingestellte Modelle können im Verleih bleiben.
+
+Unter **PJLink** stehen Funktionen und Quellen. Fehlt der Abschnitt, steht die Prüfung noch aus. Die Seite sendet keine Steuerbefehle.
+
 Falls die Originalquelle ausfällt, öffnen Sie den datierten Archivlink, sofern vorhanden. Auf LED-Produktseiten lädt **LED Wall Configurator ↓** ein einzelnes Modul herunter. Speichern Sie Ihre Anordnung vor dem Import.
 
 | Feld | Verwendung |
@@ -44,3 +48,5 @@ Alle Maße sind in Millimetern angegeben. Die Ansichten haben unterschiedliche M
 ## Von der Kennung zur Verkabelung {#workshops}
 
 Suche nach Herstellerteilenummer (MPN), GTIN oder Händler-SKU. Prüfe Markt und Variante. Verbinde zwei Buchsen im [Rack](./rack.html?lang=de) und prüfe das Signalformat. JSON öffnet das Projekt erneut. CSV listet Verbindungen auf. Die [Fotowerkstatt](./media.html?lang=de) entzerrt eine ebene Fläche lokal anhand ihrer vier Ecken. Speichere PNG und Zonen-JSON.
+
+Im Fotowerkzeug **Mit 2 Ecken führen** wählen und oben links sowie unten rechts auf derselben Fläche markieren. Vor dem Übernehmen die gelbe Kontur prüfen. Bei unklaren Kanten alle vier Ecken manuell einstellen.

@@ -10,11 +10,11 @@ Los productos libres y propietarios pueden usar los datos técnicos bajo CC0. Al
 
 ## Probar una importación local {#offline}
 
-Guarda [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/515236635708f9d817229c84343dd6a610eb3d53/examples/import_catalog.py) en el directorio actual del terminal. El ejemplo usa Python 3.11 o posterior sin dependencias. Verifica el archivo y lee solo el manifiesto y el catálogo principal. El resultado esperado es la versión 0.7.0 con 789 fichas.
+Guarda [import_catalog.py](https://github.com/Le-Moulin/OpenAVLibrary/blob/f59e06dc6763ab7a76d39a19bfa3b29c89437063/examples/import_catalog.py) en el directorio actual del terminal. El ejemplo usa Python 3.11 o posterior sin dependencias. Verifica el archivo y lee solo el manifiesto y el catálogo principal. El resultado esperado es la versión 0.8.0 con 1231 fichas.
 
 ~~~sh
-curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip -o data.zip
-python3 import_catalog.py data.zip 9d2049d349ab84fd27b6e4f36f3c99297eae86dcef3e8920410f17a2ee001f65
+curl -fL https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.8.0/OpenAVLibrary-0.8.0-data.zip -o data.zip
+python3 import_catalog.py data.zip 3ef9d0fa24d487f6bc122a33f55e105445b7431624f52312c82376a34fd64239
 ~~~
 
 ## Actualizar un proyecto existente {#upgrade}
@@ -25,7 +25,7 @@ Guarda el ID sin cambios y la versión junto con el proyecto. Separa las medidas
 
 Distribuye una versión verificada con la aplicación. El ejemplo Python consulta primero la caché local, después Cloudflare y GitHub Releases. Ambas fuentes deben coincidir con la misma huella. No cambies de versión en caso de fallo. Los servicios públicos no garantizan la disponibilidad.
 
-[Python](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/examples/fetch_catalog.py) · [Cloudflare ZIP](https://data.openavlibrary.org/releases/0.7.0/data.zip) · [GitHub ZIP](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.7.0/OpenAVLibrary-0.7.0-data.zip) · [SHA-256](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/upstream/releases.json)
+[Python](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/examples/fetch_catalog.py) · [Cloudflare ZIP](https://data.openavlibrary.org/releases/0.8.0/data.zip) · [GitHub ZIP](https://github.com/Le-Moulin/OpenAVLibrary/releases/download/v0.8.0/OpenAVLibrary-0.8.0-data.zip) · [SHA-256](https://github.com/Le-Moulin/OpenAVLibrary/blob/main/upstream/releases.json)
 
 ## Archivos de la versión {#files}
 
@@ -34,6 +34,8 @@ Distribuye una versión verificada con la aplicación. El ejemplo Python consult
 | [manifest.json](./data/manifest.json) | Formato `oavl-1`, versión, licencia, cantidad de registros principales y sumas SHA-256. |
 | [hardware.json](./data/hardware.json) | Lista de proyectores, objetivos, paneles LED, trusses y bases. |
 | [accessories.json](./data/accessories.json) | Lista de extensión para bastidores y carcasas. `compatibleProjectors` hace referencia a identificadores de equipos. |
+| [projector-inventory.json](./data/projector-inventory.json) | Referencias del fabricante sin datos de cálculo. La búsqueda las marca con `inventoryOnly`. |
+| [pjlink.json](./data/pjlink.json) | Funciones PJLink por modelo con condiciones y páginas de los manuales. |
 | [systems.json](./data/systems.json) | Dimensiones, espacio en rack, tomas y fuentes. |
 | [optics.json](./data/optics.json) | Gráficos de distancia de los fabricantes por identificador de objetivo o de proyector con óptica fija, con fuentes y cuerpos aplicables. |
 | [archives.json](./data/archives.json) | URL archivadas de las fuentes y fechas separadas de captura y verificación. |

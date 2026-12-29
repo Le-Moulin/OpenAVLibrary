@@ -71,3 +71,11 @@
  .comparison>span[aria-hidden]{transform:rotate(90deg);margin:0}
  .comparison>span:not([aria-hidden]){gap:4px}
 }
+#guidance{margin:8px 0}
+#guidance .chip{min-height:36px}
+#hintStatus{color:var(--soft)}
+.picking #photo{cursor:crosshair;touch-action:manipulation}
+.picking .corner,.picking svg,.proposing #mask{visibility:hidden}
+.proposing #outline{opacity:.35}
+#suggestion{stroke:#ffdb58;stroke-width:3px;stroke-dasharray:8 4;fill:none;filter:drop-shadow(0 1px 1px #111)}
+#hintPoint{position:absolute;pointer-events:none;transform:translate(-50%,-50%);width:14px;height:14px;border:3px solid #ffdb58;border-radius:50%;box-shadow:0 0 0 2px #142c32}

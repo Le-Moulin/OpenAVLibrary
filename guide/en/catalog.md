@@ -13,6 +13,10 @@ Use **Highest light output** in Projectors to rank chassis ratings. For more row
 
 ## Read the record {#record}
 
+Choose **With projection data** to hide partial projector records. A partial record links to the manufacturer and accepts corrections. It cannot be used for a projection. A discontinued model may still be rented.
+
+Open **PJLink** on a supported record to review each function and its source. A missing section means that no review is available. The website sends no control commands.
+
 Open a dated archive link when the original document is unavailable. On LED records, **LED Wall Configurator ↓** downloads a single cabinet. Save your existing layout before importing the file.
 
 | Field | How to use it |
@@ -44,3 +48,5 @@ Dimensions are in millimetres. Views use independent scales. If depth is unknown
 ## From identifiers to wiring {#workshops}
 
 Search by manufacturer part number (MPN), GTIN or seller SKU. Verify market and variant. In the [rack](./rack.html?lang=en), connect two sockets and check the signal format. JSON reopens the project. CSV lists connections. The [photo studio](./media.html?lang=en) rectifies a flat panel locally from its four corners. Keep the PNG and zone JSON.
+
+In the photo tool, choose **Guide with 2 corners** and point to the top left and bottom right of the same flat face. Check the yellow outline before applying it. If the edges are unclear, adjust the four handles.
