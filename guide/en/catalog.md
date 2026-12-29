@@ -35,9 +35,9 @@ The catalogue sidebar’s **JSON** download contains the main hardware table. [A
 
 ## Download an equipment sheet {#sheet}
 
-Open a record and choose **PDF sheet**. The A4 file includes the catalogue version, review date, specifications, diagrams and clickable references. For an [interchangeable lens](#models/fitted), select the lens in the 3D view first. Choose the body envelope for the chassis alone.
+Open a record and choose **Download → PDF sheet**. The A4 file includes the catalogue version, review date, specifications, diagrams and clickable references. For an [interchangeable lens](#models/fitted), select the lens in the 3D view first. Choose the body envelope for the chassis alone.
 
-**More exports** provides an SVG diagram for layouts, a UTF-8 CSV with field paths and values for spreadsheets, and JSON with equipment, related IDs, sources and available optical data. These files are generated locally. [Release downloads](https://github.com/Le-Moulin/OpenAVLibrary/releases) include PDF collections by language, with interchangeable projectors shown as bare bodies.
+The **Download** menu provides an SVG diagram for layouts, a UTF-8 CSV with field paths and values for spreadsheets, and JSON with equipment, related IDs, sources and available optical data. These files are generated locally. [Release downloads](https://github.com/Le-Moulin/OpenAVLibrary/releases) include PDF collections by language, with interchangeable projectors shown as bare bodies.
 
 Dimensions are in millimetres. Views use independent scales. If depth is unknown, the sheet shows only the front. When detached dimensions are unavailable, the graphic compares [documented assemblies](#models/external) or illustrates nominal throw for a 4 m image. Check the actual setup in the [calculator](#calculator) and verify dimensions and mounting against manufacturer drawings.
 

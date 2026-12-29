@@ -23,11 +23,11 @@ function translate(){
   document.documentElement.lang=lang
   navigation(lang)
   const labels={
-    open:t('Ouvrir','Open','Abrir','Öffnen'),title:shared('systems',lang),add:t('Ajouter','Add','Añadir','Hinzufügen'),
-    lead:t('Exemple modifiable · Ordre logique, prises sans position mesurée. Enregistrez en JSON avant de quitter.',
-      'Editable example · Logical order, sockets without measured positions. Save JSON before leaving.',
-      'Ejemplo editable · Orden lógico, tomas sin posición medida. Guarda el JSON antes de salir.',
-      'Bearbeitbares Beispiel · Logische Reihenfolge ohne gemessene Buchsenpositionen. Vor dem Verlassen JSON speichern.'),
+    open:t('Ouvrir','Open','Abrir','Öffnen'),save:t('Enregistrer','Save','Guardar','Speichern'),csv:t('Câbles · CSV','Cables · CSV','Cables · CSV','Kabel · CSV'),title:shared('systems',lang),add:t('Ajouter','Add','Añadir','Hinzufügen'),
+    lead:t('Choisissez un appareil, puis une prise. Les positions sont schématiques.',
+      'Select a device, then a socket. Positions are schematic.',
+      'Elige un equipo y luego una toma. Las posiciones son esquemáticas.',
+      'Gerät und dann Buchse wählen. Positionen sind schematisch.'),
     equipment:t('Matériel','Equipment','Equipos','Geräte'),evidence:t('Sources et dimensions','Sources and dimensions','Fuentes y dimensiones','Quellen und Maße'),
     patch:t('Liaisons','Connections','Conexiones','Verbindungen'),wire:t('Relier','Connect','Conectar','Verbinden'),
     rectify:shared('studio',lang)+' ↗'}
@@ -51,10 +51,12 @@ function render(){
     if(d.rackU)units+=d.rackU
     else if(d.kind!=='projector')unknown++
   }
-  $('units').textContent=units+' U'+(unknown?' + '+unknown+' × ? U':'')
+  $('units').textContent=units+' U'+(unknown?' · '+unknown+' '+t('sans hauteur confirmée','with unknown height','sin altura confirmada','ohne Höhenangabe'):'')
   function move(j){[devices[i],devices[j]]=[devices[j],devices[i]];render()}
   $('actions').replaceChildren(button('↑',()=>move(i-1),i<=0),button('↓',()=>move(i+1),i<0||i===devices.length-1),
     button(del,()=>{devices.splice(i,1);links=links.filter(pair=>!pair.some(ref=>ref.startsWith(active+'/')));select(devices[0]?.key)},i<0))
+  const moves=[t('Monter','Move up','Subir','Nach oben'),t('Descendre','Move down','Bajar','Nach unten')]
+  moves.forEach((v,i)=>$('actions').children[i].setAttribute('aria-label',v))
   ports=connections(devices)
   for(const key of ['from','to']){
     const field=$(key),value=field.value
@@ -80,7 +82,7 @@ function render(){
   $('dims').textContent=[d.partNumber,d.size?.map(n=>Math.round(n*100000)/100).join(' × ')+' mm'].filter(Boolean).join(' · ')
   $('sources').append(node('p',d.sizeNote))
   for(const s of d.sources)$('sources').append(Object.assign(node('a',s.title+' · '+s.section),{href:s.url,target:'_blank',rel:'noopener'}))
-  $('rectify').href='./media.html?lang='+lang+'&id='+encodeURIComponent(d.id)
+  $('rectify').href='./media.html?lang='+lang+'&from=rack&id='+encodeURIComponent(d.id)
   const faces={rear:t('Arrière','Rear','Trasera','Rückseite'),front:t('Avant','Front','Frontal','Vorderseite'),side:t('Côté','Side','Lateral','Seite')}
   for(const [k,v] of Object.entries(faces))if(d.ports.some(p=>p.face===k)){
     face||=k

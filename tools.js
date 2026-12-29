@@ -57,11 +57,30 @@ for(const {mode,items} of directoryGroups(projects)){
    link.href=project.guide
    link.textContent=t('Mode d’emploi','Instructions','Instrucciones','Anleitung')+' ↗'
    link.setAttribute('aria-label',link.textContent+' · '+project.name)
-   row.append(name,desc,link)
+   const upstream=document.createElement('a')
+   upstream.href=project.home
+   upstream.textContent=shared('openApp',lang)+' ↗'
+   upstream.setAttribute('aria-label',upstream.textContent+' · '+project.name)
+   const actions=document.createElement('div')
+   actions.className='handoff'
+   actions.append(upstream,link)
+   row.append(name,desc,actions)
    $('list').append(row)
  }
 }
 $('suggest').textContent=t('Proposer un projet sur GitHub ↗','Submit a project on GitHub ↗','Proponer un proyecto en GitHub ↗','Projekt auf GitHub vorschlagen ↗')
 $('rules').textContent=t('Critères de référencement','Listing criteria','Criterios de inclusión','Aufnahmekriterien')
 $('help').textContent=t('Enrichir la bibliothèque','Improve the library','Mejorar la biblioteca','Bibliothek ergänzen')
-if(location.pathname==='/projects'||location.hash==='#projects')$('projects').scrollIntoView()
+function showDirectory(){
+ const dedicated=location.pathname==='/projects'||location.hash==='#projects'
+ $('local').hidden=dedicated
+ $('help').parentElement.hidden=dedicated
+ $('returnTools').hidden=!dedicated
+ $('returnTools').textContent='← '+shared('toolbox',lang)
+ $('external').setAttribute('role','heading')
+ $('external').setAttribute('aria-level',dedicated?'1':'2')
+ document.title=(dedicated?$('external'):$('title')).textContent+' · Open AV Library'
+ window.scrollTo(0,0)
+}
+showDirectory()
+window.addEventListener('hashchange',showDirectory)

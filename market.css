@@ -24,3 +24,13 @@
 #response a{color:var(--violet);display:block;text-decoration:underline}
 #rule{margin-bottom:-10px}
 @media(max-width:780px){.grid-market{grid-template-columns:1fr;gap:22px}.prices{padding-block:22px 40px}.intro h1{margin-bottom:16px;font-size:21px}.pair,.choose{grid-template-columns:1fr 1fr}.prices input,.prices select{font-size:16px!important}.submission{padding:18px 0;border-left:0;border-top:1px solid var(--line)}#item{height:154px}}
+
+.grid-market{display:flex;flex-direction:column;gap:22px;max-width:760px;margin:auto}
+.prices .intro{max-width:760px;margin:auto}
+.grid-market>section,.submission{width:100%}
+.prices .submission{border:1px solid var(--line);border-radius:8px;padding:14px 18px}
+.prices .submission summary{font-size:15px}
+#item{height:170px}
+#item:has(option:only-child){height:44px}
+#item option{max-width:100%;text-overflow:ellipsis;overflow:hidden}
+.prices .choose label{min-width:0}
