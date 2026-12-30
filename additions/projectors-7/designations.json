@@ -1,0 +1,47 @@
+[
+  {
+    "brand": "Panasonic",
+    "designation": "PT-MZ10K",
+    "relatedId": "panasonic-pt-mz10kl",
+    "scope": "manualReview",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
+    "checked": "2026-12-29",
+    "notesEn": "Check the L suffix on the nameplate. The series listing identifies the L body only. Do not select a lens from the abbreviated name."
+  },
+  {
+    "brand": "Panasonic",
+    "designation": "PT-MZ13K",
+    "relatedId": "panasonic-pt-mz13kl",
+    "scope": "manualReview",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
+    "checked": "2026-12-29",
+    "notesEn": "Check the L suffix on the nameplate. The series listing identifies the L body only. Do not select a lens from the abbreviated name."
+  },
+  {
+    "brand": "Panasonic",
+    "designation": "PT-MZ11K",
+    "relatedId": "panasonic-pt-mz11kl",
+    "scope": "manualReview",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "checked": "2026-12-29",
+    "notesEn": "Check the L suffix on the nameplate. The series listing identifies the L body only. Do not select a lens from the abbreviated name."
+  },
+  {
+    "brand": "Panasonic",
+    "designation": "PT-MZ14K",
+    "relatedId": "panasonic-pt-mz14kl",
+    "scope": "manualReview",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "checked": "2026-12-29",
+    "notesEn": "Check the L suffix on the nameplate. The series listing identifies the L body only. Do not select a lens from the abbreviated name."
+  },
+  {
+    "brand": "Panasonic",
+    "designation": "PT-MZ20K",
+    "relatedId": "panasonic-pt-mz20kl",
+    "scope": "manualReview",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz20k/spec/",
+    "checked": "2026-12-29",
+    "notesEn": "Check the L suffix on the nameplate. The series listing identifies the L body only. Do not select a lens from the abbreviated name."
+  }
+]

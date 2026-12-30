@@ -4,6 +4,8 @@ Tienes una pantalla de 8 m de ancho y 4,20 m de distancia de proyección. ¿Pued
 
 ## Prueba la distancia {#try}
 
+Elige un límite de **Anchura** o **Distancia de proyección** para aplicar su valor exacto. El enlace compartido conserva los decimales ocultos.
+
 Mide a lo largo del eje óptico desde el punto de referencia que indica el plano del fabricante. Medir desde la parte trasera de la carcasa puede cambiar el resultado, sobre todo con un objetivo de tiro corto.
 
 A 4,20 m, este objetivo cubre el ancho solicitado. Prueba con **3,50 m**. La imagen es demasiado pequeña incluso en la posición gran angular. A **5 m**, es demasiado grande incluso en la posición teleobjetivo. El enlace abre en la calculadora el ejemplo con los valores que hayas introducido.
@@ -18,6 +20,8 @@ A 4,20 m, este objetivo cubre el ancho solicitado. Prueba con **3,50 m**. La ima
 [Consulta la guía de proyección](#calculator) o [examina el proyector y sus accesorios documentados](./index.html#detail/epson-eb-pu2213b).
 
 ## Comprueba la iluminancia {#light}
+
+Los **lm LED** no permiten calcular lux. Un proyector con fuente LED sí puede tener una medición ANSI o ISO válida.
 
 La imagen proyectada mide 8 × 5 m en formato 16:10. Los 11 300 lm especificados para esta combinación, divididos entre 40 m², dan **282,5 lx** al 100 % del flujo luminoso. Al 80 %, la estimación baja a **226 lx**. La calculadora redondea el resultado en pantalla.
 

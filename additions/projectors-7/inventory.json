@@ -1,0 +1,87 @@
+[
+  {
+    "id": "panasonic-pt-d10000u",
+    "brand": "Panasonic",
+    "model": "PT-D10000U",
+    "checked": "2026-12-29",
+    "url": "https://www.panasonic.com/business/toughbook/doc/Projector_Contract_Pricing_MS_Aug_2010.pdf#page=1"
+  },
+  {
+    "id": "christie-lx650",
+    "brand": "Christie",
+    "model": "LX650",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-000146-03-christie-lx650-lx700-lens-throw-ratio-information.pdf#page=2"
+  },
+  {
+    "id": "epson-eb-l1100u",
+    "brand": "Epson",
+    "model": "EB-L1100U",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-l1100u/p/19134",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://www.epson.eu/en_EU/products/projector/professional/eb-l1100u/p/19134"
+  },
+  {
+    "id": "epson-eb-z11000w",
+    "brand": "Epson",
+    "model": "EB-Z11000W",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-z11000w/p/13915",
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://www.epson.eu/en_EU/products/projector/professional/eb-z11000w/p/13915"
+  },
+  {
+    "id": "panasonic-pt-dz8700",
+    "brand": "Panasonic",
+    "model": "PT-DZ8700",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-dz110x",
+    "brand": "Panasonic",
+    "model": "PT-DZ110X",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-ds100x",
+    "brand": "Panasonic",
+    "model": "PT-DS100X",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-dw640",
+    "brand": "Panasonic",
+    "model": "PT-DW640",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-dz6700",
+    "brand": "Panasonic",
+    "model": "PT-DZ6700",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-dw6300",
+    "brand": "Panasonic",
+    "model": "PT-DW6300",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-d6000",
+    "brand": "Panasonic",
+    "model": "PT-D6000",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  }
+]

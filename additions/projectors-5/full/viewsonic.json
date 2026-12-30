@@ -1,0 +1,3219 @@
+[
+  {
+    "id": "viewsonic-ls500wh",
+    "brand": "ViewSonic",
+    "model": "LS500WH",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/LS500WH",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "LED",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.55,
+      1.7
+    ],
+    "throwRatio": 1.55,
+    "opticalZoom": 1.1,
+    "lightSource": "LED",
+    "size": [
+      0.293,
+      0.115,
+      0.221
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.45,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 156.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/LS500WH",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls550wh",
+    "brand": "ViewSonic",
+    "model": "LS550WH",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS550WH",
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      0.49,
+      0.49
+    ],
+    "throwRatio": 0.49,
+    "lightSource": "LED",
+    "size": [
+      0.293,
+      0.115,
+      0.221
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.45,
+    "diagonalRange": [
+      60.0,
+      300.0
+    ],
+    "power": 157.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS550WH",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls560wh",
+    "brand": "ViewSonic",
+    "model": "LS560WH",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS560WH",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      0.49,
+      0.49
+    ],
+    "throwRatio": 0.49,
+    "lightSource": "LED",
+    "size": [
+      0.293,
+      0.115,
+      0.221
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.85,
+    "diagonalRange": [
+      60.0,
+      300.0
+    ],
+    "power": 229.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS560WH",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls600w",
+    "brand": "ViewSonic",
+    "model": "LS600W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS600W",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.37,
+      1.64
+    ],
+    "throwRatio": 1.37,
+    "opticalZoom": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.386,
+      0.116,
+      0.276
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 5.0,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 270.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS600W",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls610hdh",
+    "brand": "ViewSonic",
+    "model": "LS610HDH",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS610HDH",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.3,
+      1.56
+    ],
+    "throwRatio": 1.3,
+    "opticalZoom": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.386,
+      0.116,
+      0.276
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 5.0,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 330.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS610HDH",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls610wh",
+    "brand": "ViewSonic",
+    "model": "LS610WH",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS610WH",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.37,
+      1.64
+    ],
+    "throwRatio": 1.37,
+    "opticalZoom": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.386,
+      0.116,
+      0.276
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 5.0,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 310.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS610WH",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls625w",
+    "brand": "ViewSonic",
+    "model": "LS625W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS625W",
+    "kind": "projector",
+    "lumens": 3200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      0.52,
+      0.52
+    ],
+    "throwRatio": 0.52,
+    "lightSource": "Laser Phosphor system",
+    "size": [
+      0.384,
+      0.148,
+      0.292
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 6.2,
+    "diagonalRange": [
+      60.0,
+      300.0
+    ],
+    "power": 305.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS625W",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls625x",
+    "brand": "ViewSonic",
+    "model": "LS625X",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS625X",
+    "kind": "projector",
+    "lumens": 3200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1024,
+      768
+    ],
+    "throwRange": [
+      0.49,
+      0.49
+    ],
+    "throwRatio": 0.49,
+    "lightSource": "Laser Phosphor system",
+    "size": [
+      0.384,
+      0.148,
+      0.292
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 6.2,
+    "diagonalRange": [
+      60.0,
+      300.0
+    ],
+    "power": 305.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS625X",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls630w",
+    "brand": "ViewSonic",
+    "model": "LS630W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS630W",
+    "kind": "projector",
+    "lumens": 4500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.18,
+      1.54
+    ],
+    "throwRatio": 1.18,
+    "opticalZoom": 1.3,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.286,
+      0.129,
+      0.216
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.1,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 175.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS630W",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls700hd",
+    "brand": "ViewSonic",
+    "model": "LS700HD",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS700HD",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "lightSource": "Laser Phosphor system",
+    "size": [
+      0.396,
+      0.157,
+      0.314
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 7.14,
+    "diagonalRange": [
+      60.0,
+      300.0
+    ],
+    "power": 260.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS700HD",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls710hd",
+    "brand": "ViewSonic",
+    "model": "LS710HD",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS710HD",
+    "kind": "projector",
+    "lumens": 4200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      0.49,
+      0.49
+    ],
+    "throwRatio": 0.49,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.337,
+      0.1315,
+      0.265
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 4.5,
+    "diagonalRange": [
+      40.0,
+      300.0
+    ],
+    "power": 245.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS710HD",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls711hd",
+    "brand": "ViewSonic",
+    "model": "LS711HD",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/LS711HD",
+    "kind": "projector",
+    "lumens": 4200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.286,
+      0.129,
+      0.216
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.15,
+    "diagonalRange": [
+      35.0,
+      300.0
+    ],
+    "power": 210.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/LS711HD",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls740w",
+    "brand": "ViewSonic",
+    "model": "LS740W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS740W",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.18,
+      1.54
+    ],
+    "throwRatio": 1.18,
+    "opticalZoom": 1.3,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.286,
+      0.129,
+      0.216
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.0,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 210.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS740W",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls741hd",
+    "brand": "ViewSonic",
+    "model": "LS741HD",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS741HD",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.4,
+      2.24
+    ],
+    "throwRatio": 1.4,
+    "opticalZoom": 1.6,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.286,
+      0.129,
+      0.216
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.0,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 210.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS741HD",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls750wu",
+    "brand": "ViewSonic",
+    "model": "LS750WU",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS750WU",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "lightSource": "Laser Phosphor system",
+    "size": [
+      0.405,
+      0.145,
+      0.305
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 5.9,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 430.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS750WU",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls850wu",
+    "brand": "ViewSonic",
+    "model": "LS850WU",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/LS850WU",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "throwRange": [
+      1.36,
+      2.18
+    ],
+    "throwRatio": 1.36,
+    "opticalZoom": 1.6,
+    "lightSource": "Laser Phosphor system",
+    "size": [
+      0.405,
+      0.145,
+      0.305
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 6.4,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 430.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/LS850WU",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls860wu",
+    "brand": "ViewSonic",
+    "model": "LS860WU",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/LS860WU",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "throwRange": [
+      0.81,
+      0.89
+    ],
+    "throwRatio": 0.81,
+    "opticalZoom": 1.1,
+    "lightSource": "Laser Phosphor system",
+    "size": [
+      0.405,
+      0.145,
+      0.305
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 6.6,
+    "diagonalRange": [
+      60.0,
+      200.0
+    ],
+    "power": 430.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/LS860WU",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls900wu",
+    "brand": "ViewSonic",
+    "model": "LS900WU",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/LS900WU",
+    "kind": "projector",
+    "lumens": 6000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "throwRange": [
+      1.15,
+      1.9
+    ],
+    "throwRatio": 1.15,
+    "opticalZoom": 1.65,
+    "lightSource": "Laser Phosphor system",
+    "weight": 11.0,
+    "diagonalRange": [
+      50.0,
+      300.0
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls901-4k",
+    "brand": "ViewSonic",
+    "model": "LS901-4K",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LS901-4K",
+    "kind": "projector",
+    "lumens": 5500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.2,
+      2.04
+    ],
+    "throwRatio": 1.2,
+    "opticalZoom": 1.7,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.337,
+      0.132,
+      0.28
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 4.85,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 245.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LS901-4K",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-lsd400w",
+    "brand": "ViewSonic",
+    "model": "LSD400W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LSD400W",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.544,
+      1.72
+    ],
+    "throwRatio": 1.544,
+    "opticalZoom": 1.1,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.286,
+      0.129,
+      0.216
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.1,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 114.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LSD400W",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-lsd500hd",
+    "brand": "ViewSonic",
+    "model": "LSD500HD",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LSD500HD",
+    "kind": "projector",
+    "lumens": 5500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.286,
+      0.129,
+      0.216
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.9,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 165.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LSD500HD",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-lsd600w",
+    "brand": "ViewSonic",
+    "model": "LSD600W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/LSD600W",
+    "kind": "projector",
+    "lumens": 6000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.18,
+      1.54
+    ],
+    "throwRatio": 1.18,
+    "opticalZoom": 1.3,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.286,
+      0.129,
+      0.216
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.9,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 163.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/LSD600W",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-lx60hd",
+    "brand": "ViewSonic",
+    "model": "LX60HD",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/LX60HD",
+    "kind": "projector",
+    "lumens": 630,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.228,
+      0.159,
+      0.227
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.13,
+    "diagonalRange": [
+      50.0,
+      140.0
+    ],
+    "power": 144.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/LX60HD",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-lx700-4k",
+    "brand": "ViewSonic",
+    "model": "LX700-4K",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/LX700-4K",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.06,
+      1.45
+    ],
+    "throwRatio": 1.06,
+    "opticalZoom": 1.36,
+    "lightSource": "Laser Phosphor",
+    "size": [
+      0.286,
+      0.129,
+      0.216
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.3,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 180.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/LX700-4K",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-m1",
+    "brand": "ViewSonic",
+    "model": "M1",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/M1",
+    "kind": "projector",
+    "lumens": 250,
+    "lumensBasis": "LED",
+    "resolution": [
+      854,
+      480
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.146,
+      0.04,
+      0.126
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 0.75,
+    "diagonalRange": [
+      24.0,
+      100.0
+    ],
+    "power": 45.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/M1",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-m1-mini",
+    "brand": "ViewSonic",
+    "model": "M1 mini",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/M1%20mini",
+    "kind": "projector",
+    "lumens": 120,
+    "lumensBasis": "LED",
+    "resolution": [
+      854,
+      480
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.11,
+      0.027,
+      0.104
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 0.3,
+    "diagonalRange": [
+      24.0,
+      100.0
+    ],
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/M1%20mini",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "viewsonic-m1-mini-plus",
+    "brand": "ViewSonic",
+    "model": "M1 mini Plus",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/M1%20mini%20Plus",
+    "kind": "projector",
+    "lumens": 120,
+    "lumensBasis": "LED",
+    "resolution": [
+      854,
+      480
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.11,
+      0.027,
+      0.104
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 0.28,
+    "diagonalRange": [
+      24.0,
+      100.0
+    ],
+    "power": 20.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/M1%20mini%20Plus",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-m1x",
+    "brand": "ViewSonic",
+    "model": "M1X",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/M1X",
+    "kind": "projector",
+    "lumens": 360,
+    "lumensBasis": "LED",
+    "resolution": [
+      854,
+      480
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.166,
+      0.054,
+      0.138
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 0.8,
+    "diagonalRange": [
+      24.0,
+      100.0
+    ],
+    "power": 35.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/M1X",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-m2",
+    "brand": "ViewSonic",
+    "model": "M2",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/M2",
+    "kind": "projector",
+    "lumens": 1200,
+    "lumensBasis": "LED",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.23,
+      1.23
+    ],
+    "throwRatio": 1.23,
+    "lightSource": "LED",
+    "size": [
+      0.224,
+      0.051,
+      0.224
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 1.32,
+    "diagonalRange": [
+      24.0,
+      100.0
+    ],
+    "power": 74.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/M2",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-m2e",
+    "brand": "ViewSonic",
+    "model": "M2e",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/M2e",
+    "kind": "projector",
+    "lumens": 1000,
+    "lumensBasis": "LED",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.21,
+      1.21
+    ],
+    "throwRatio": 1.21,
+    "lightSource": "LED",
+    "size": [
+      0.184,
+      0.054,
+      0.184
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 1.0,
+    "diagonalRange": [
+      24.0,
+      100.0
+    ],
+    "power": 75.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/M2e",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-m2w",
+    "brand": "ViewSonic",
+    "model": "M2W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/M2W",
+    "kind": "projector",
+    "lumens": 1700,
+    "lumensBasis": "LED",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.225,
+      0.057,
+      0.225
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 1.35,
+    "diagonalRange": [
+      24.0,
+      150.0
+    ],
+    "power": 71.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/M2W",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pa503s",
+    "brand": "ViewSonic",
+    "model": "PA503S",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PA503S",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      800,
+      600
+    ],
+    "throwRange": [
+      1.96,
+      2.15
+    ],
+    "throwRatio": 1.96,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.294,
+      0.11,
+      0.218
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.2,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 260.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PA503S",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pa503w",
+    "brand": "ViewSonic",
+    "model": "PA503W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PA503W",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.55,
+      1.7
+    ],
+    "throwRatio": 1.55,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.294,
+      0.11,
+      0.218
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.2,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 260.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PA503W",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pa503x",
+    "brand": "ViewSonic",
+    "model": "PA503X",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PA503X",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1024,
+      768
+    ],
+    "throwRange": [
+      1.96,
+      2.15
+    ],
+    "throwRatio": 1.96,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.294,
+      0.11,
+      0.218
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.2,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 260.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PA503X",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pa504w",
+    "brand": "ViewSonic",
+    "model": "PA504W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PA504W",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.21,
+      1.57
+    ],
+    "throwRatio": 1.21,
+    "opticalZoom": 1.3,
+    "lightSource": "Lamp",
+    "size": [
+      0.294,
+      0.11,
+      0.218
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.33,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 255.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PA504W",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pa700s",
+    "brand": "ViewSonic",
+    "model": "PA700S",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PA700S",
+    "kind": "projector",
+    "lumens": 4500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      800,
+      600
+    ],
+    "throwRange": [
+      1.94,
+      2.16
+    ],
+    "throwRatio": 1.94,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.309,
+      0.115,
+      0.234
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.7,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 295.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PA700S",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pa700w",
+    "brand": "ViewSonic",
+    "model": "PA700W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PA700W",
+    "kind": "projector",
+    "lumens": 4500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.544,
+      1.72
+    ],
+    "throwRatio": 1.544,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.309,
+      0.115,
+      0.234
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.7,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 295.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PA700W",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pa700x",
+    "brand": "ViewSonic",
+    "model": "PA700X",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PA700X",
+    "kind": "projector",
+    "lumens": 4500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1024,
+      768
+    ],
+    "throwRange": [
+      1.94,
+      2.16
+    ],
+    "throwRatio": 1.94,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.309,
+      0.115,
+      0.234
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.7,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 295.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PA700X",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pg701wu",
+    "brand": "ViewSonic",
+    "model": "PG701WU",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PG701WU",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "throwRange": [
+      1.5,
+      1.65
+    ],
+    "throwRatio": 1.5,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.312,
+      0.108,
+      0.222
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.57,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 300.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PG701WU",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pg706hd",
+    "brand": "ViewSonic",
+    "model": "PG706HD",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PG706HD",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.5,
+      1.65
+    ],
+    "throwRatio": 1.5,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.312,
+      0.108,
+      0.222
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.79,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 355.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PG706HD",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pg706wu",
+    "brand": "ViewSonic",
+    "model": "PG706WU",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PG706WU",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "throwRange": [
+      1.5,
+      1.65
+    ],
+    "throwRatio": 1.5,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.312,
+      0.108,
+      0.222
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.79,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 355.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PG706WU",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pg707w",
+    "brand": "ViewSonic",
+    "model": "PG707W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PG707W",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      1.21,
+      1.57
+    ],
+    "throwRatio": 1.21,
+    "opticalZoom": 1.3,
+    "lightSource": "Lamp",
+    "size": [
+      0.294,
+      0.11,
+      0.218
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.33,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 280.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PG707W",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pg707x",
+    "brand": "ViewSonic",
+    "model": "PG707X",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PG707X",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1024,
+      768
+    ],
+    "throwRange": [
+      1.51,
+      1.97
+    ],
+    "throwRatio": 1.51,
+    "opticalZoom": 1.3,
+    "lightSource": "Lamp",
+    "size": [
+      0.294,
+      0.11,
+      0.218
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.35,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 280.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PG707X",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pg800hd",
+    "brand": "ViewSonic",
+    "model": "PG800HD",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PG800HD",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwRatio": 1.15,
+    "opticalZoom": 1.3,
+    "lightSource": "Lamp",
+    "size": [
+      0.47,
+      0.14,
+      0.316
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 6.2,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 574.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PG800HD",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-pro10100",
+    "brand": "ViewSonic",
+    "model": "Pro10100",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PRO10100",
+    "kind": "projector",
+    "lumens": 6000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1024,
+      768
+    ],
+    "weight": 16,
+    "power": 515,
+    "powerBasis": "maximum",
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "lenses": [
+      "viewsonic-pro10100-len-008",
+      "viewsonic-pro10100-len-009",
+      "viewsonic-pro10100-len-010"
+    ],
+    "throwRange": [
+      0.99,
+      1.26
+    ],
+    "throwRatio": 0.99,
+    "notesEn": "Three optional lenses. Select the installed lens. Dimension axes require confirmation.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "diagonalRange": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ps502x",
+    "brand": "ViewSonic",
+    "model": "PS502X",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PS502X",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1024,
+      768
+    ],
+    "throwRange": [
+      0.616,
+      0.616
+    ],
+    "throwRatio": 0.616,
+    "lightSource": "Lamp",
+    "size": [
+      0.309,
+      0.115,
+      0.234
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.87,
+    "diagonalRange": [
+      60.0,
+      300.0
+    ],
+    "power": 295.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PS502X",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ps600w",
+    "brand": "ViewSonic",
+    "model": "PS600W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PS600W",
+    "kind": "projector",
+    "lumens": 3700,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      0.49,
+      0.49
+    ],
+    "throwRatio": 0.49,
+    "lightSource": "Lamp",
+    "size": [
+      0.292,
+      0.115,
+      0.236
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.6,
+    "diagonalRange": [
+      60.0,
+      300.0
+    ],
+    "power": 260.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PS600W",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ps600x",
+    "brand": "ViewSonic",
+    "model": "PS600X",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PS600X",
+    "kind": "projector",
+    "lumens": 3700,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1024,
+      768
+    ],
+    "throwRange": [
+      0.61,
+      0.61
+    ],
+    "throwRatio": 0.61,
+    "lightSource": "Lamp",
+    "size": [
+      0.292,
+      0.115,
+      0.236
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.6,
+    "diagonalRange": [
+      60.0,
+      300.0
+    ],
+    "power": 260.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PS600X",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ps700w",
+    "brand": "ViewSonic",
+    "model": "PS700W",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PS700W",
+    "kind": "projector",
+    "lumens": 3300,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "throwRange": [
+      0.23,
+      0.23
+    ],
+    "throwRatio": 0.23,
+    "lightSource": "Lamp",
+    "notesEn": "Nominal optical ratio only. Check the installation datum before placement.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url"
+    }
+  },
+  {
+    "id": "viewsonic-px700hdh",
+    "brand": "ViewSonic",
+    "model": "PX700HDH",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PX700HDH",
+    "kind": "projector",
+    "lumens": 3700,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.49,
+      1.64
+    ],
+    "throwRatio": 1.49,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.293,
+      0.115,
+      0.221
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.4,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 300.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PX700HDH",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-px701-4k",
+    "brand": "ViewSonic",
+    "model": "PX701-4K",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PX701-4K",
+    "kind": "projector",
+    "lumens": 3200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.5,
+      1.65
+    ],
+    "throwRatio": 1.5,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.312,
+      0.108,
+      0.222
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.8,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 265.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PX701-4K",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-px701hdh",
+    "brand": "ViewSonic",
+    "model": "PX701HDH",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PX701HDH",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.5,
+      1.65
+    ],
+    "throwRatio": 1.5,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "size": [
+      0.312,
+      0.108,
+      0.222
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.59,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 300.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PX701HDH",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-px703hd",
+    "brand": "ViewSonic",
+    "model": "PX703HD",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PX703HD",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "lightSource": "Lamp",
+    "size": [
+      0.312,
+      0.108,
+      0.222
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.62,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 300.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PX703HD",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-px703hdh",
+    "brand": "ViewSonic",
+    "model": "PX703HDH",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PX703HDH",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "lightSource": "Lamp",
+    "size": [
+      0.312,
+      0.108,
+      0.222
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.62,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 300.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PX703HDH",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-px706hd",
+    "brand": "ViewSonic",
+    "model": "PX706HD",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PX706HD",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "lightSource": "Lamp",
+    "weight": 2.7,
+    "diagonalRange": [
+      60.0,
+      120.0
+    ],
+    "power": 310.0,
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-px747-4k",
+    "brand": "ViewSonic",
+    "model": "PX747-4K",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PX747-4K",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.47,
+      1.76
+    ],
+    "throwRatio": 1.47,
+    "opticalZoom": 1.2,
+    "lightSource": "Lamp",
+    "size": [
+      0.332,
+      0.135,
+      0.261
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 4.2,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 330.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PX747-4K",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-px748-4k",
+    "brand": "ViewSonic",
+    "model": "PX748-4K",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/PX748-4K",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "lightSource": "Lamp",
+    "size": [
+      0.312,
+      0.108,
+      0.222
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 2.8,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 310.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/PX748-4K",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-px749-4k",
+    "brand": "ViewSonic",
+    "model": "PX749-4K",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/PX749-4K",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "lightSource": "Lamp",
+    "size": [
+      0.312,
+      0.108,
+      0.222
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.0,
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "power": 310.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/PX749-4K",
+    "notesEn": "Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-x1",
+    "brand": "ViewSonic",
+    "model": "X1",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/X1",
+    "kind": "projector",
+    "lumens": 3100,
+    "lumensBasis": "LED",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwRatio": 1.15,
+    "opticalZoom": 1.3,
+    "lightSource": "LED",
+    "size": [
+      0.355,
+      0.121,
+      0.244
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.6,
+    "diagonalRange": [
+      60.0,
+      150.0
+    ],
+    "power": 218.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/X1",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-x100-4k",
+    "brand": "ViewSonic",
+    "model": "X100-4K",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/X100-4K",
+    "kind": "projector",
+    "lumens": 2900,
+    "lumensBasis": "LED",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.2,
+      1.44
+    ],
+    "throwRatio": 1.2,
+    "opticalZoom": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.416,
+      0.183,
+      0.463
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 7.7,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/X100-4K",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "viewsonic-x11-4k",
+    "brand": "ViewSonic",
+    "model": "X11-4K",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/X11-4K",
+    "kind": "projector",
+    "lumens": 2400,
+    "lumensBasis": "LED",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "lightSource": "LED",
+    "size": [
+      0.261,
+      0.146,
+      0.271
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 4.5,
+    "diagonalRange": [
+      30.0,
+      200.0
+    ],
+    "power": 115.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/X11-4K",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-x1-4k-pro",
+    "brand": "ViewSonic",
+    "model": "X1-4K Pro",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/X1-4K%20Pro",
+    "kind": "projector",
+    "lumens": 3300,
+    "lumensBasis": "LED",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwRatio": 1.15,
+    "opticalZoom": 1.3,
+    "lightSource": "LED",
+    "size": [
+      0.355,
+      0.121,
+      0.244
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.68,
+    "diagonalRange": [
+      60.0,
+      150.0
+    ],
+    "power": 236.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/X1-4K%20Pro",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-x2",
+    "brand": "ViewSonic",
+    "model": "X2",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/eu/products/sheet/X2",
+    "kind": "projector",
+    "lumens": 3100,
+    "lumensBasis": "LED",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.355,
+      0.121,
+      0.251
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.6,
+    "diagonalRange": [
+      60.0,
+      120.0
+    ],
+    "power": 218.0,
+    "geometrySource": "https://www.viewsonic.com/eu/products/sheet/X2",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-x2000b-4k",
+    "brand": "ViewSonic",
+    "model": "X2000B-4K",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/X2000B-4K",
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.22,
+      0.22
+    ],
+    "throwRatio": 0.22,
+    "lightSource": "Laser Phosphor system",
+    "size": [
+      0.451,
+      0.1,
+      0.332
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 6.8,
+    "diagonalRange": [
+      65.0,
+      150.0
+    ],
+    "power": 250.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/X2000B-4K",
+    "notesEn": "Power in Normal mode. Nominal optical ratio only. Check the installation datum before placement.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-x2-4k",
+    "brand": "ViewSonic",
+    "model": "X2-4K",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/global/products/sheet/X2-4K",
+    "kind": "projector",
+    "lumens": 2900,
+    "lumensBasis": "LED",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "lightSource": "LED",
+    "size": [
+      0.355,
+      0.121,
+      0.251
+    ],
+    "dimensionBasis": "Including adjustment foot",
+    "weight": 3.6,
+    "diagonalRange": [
+      60.0,
+      120.0
+    ],
+    "power": 236.0,
+    "geometrySource": "https://www.viewsonic.com/global/products/sheet/X2-4K",
+    "notesEn": "ViewSonic reports LED lumens. No ANSI conversion applied. Power in Normal mode.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "diagonalRange": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls510wh-2",
+    "brand": "ViewSonic",
+    "model": "LS510WH-2",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/us/ls510wh-2.html",
+    "kind": "projector",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.3,
+      1.56
+    ],
+    "throwRatio": 1.3,
+    "lightSource": "LED",
+    "weight": 2.65,
+    "notesEn": "The zoom multiplier conflicts with the throw range. Use the tabulated range only.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "viewsonic-ls740-4k",
+    "brand": "ViewSonic",
+    "model": "LS740-4K",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/us/products/ls740-4k.html",
+    "kind": "projector",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.4,
+      2.24
+    ],
+    "throwRatio": 1.4,
+    "lightSource": "Laser",
+    "weight": 3.1,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "opticalZoom": "url"
+    },
+    "opticalZoom": 1.6
+  },
+  {
+    "id": "viewsonic-pa503hd",
+    "brand": "ViewSonic",
+    "model": "PA503HD",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/us/products/projectors/standard-throw/pa503hd-4000-ansi-lumens-1080p-home-business-projector.html",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.48,
+      1.62
+    ],
+    "throwRatio": 1.48,
+    "lightSource": "Lamp",
+    "weight": 2.7,
+    "notesEn": "The specifications table gives more precise ratios than the overview.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "opticalZoom": "url"
+    },
+    "opticalZoom": 1.1
+  },
+  {
+    "id": "viewsonic-x10-4ke",
+    "brand": "ViewSonic",
+    "model": "X10-4KE",
+    "checked": "2026-12-29",
+    "url": "https://www.viewsonic.com/us/media/wysiwyg/press-room/better-together-argentina/X10-4KE_Datasheet_.pdf#page=2",
+    "kind": "projector",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 2400,
+    "lumensBasis": "LED",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "lightSource": "LED",
+    "notesEn": "LED lumens as stated in the data sheet. No ANSI conversion applied.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url"
+    }
+  }
+]

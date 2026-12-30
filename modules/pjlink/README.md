@@ -1,6 +1,6 @@
 # PJLink reference for projector comparison
 
-The only consumer file is [pjlink.json](pjlink.json). Run `python3 modules/pjlink/check.py` from the repository root. No site integration or build step is included.
+The only consumer file is [pjlink.json](pjlink.json). Run `python3 modules/pjlink/check.py` from the repository root. The site build includes this extension for equipment pages and MCP lookups. See the [evidence and exclusions](evidence.md) for the additional profiles.
 
 Look up an exact hardware ID in `models`, then use that key in `profiles`. Missing IDs have no assessment. Never infer support from a family name, PJLink class, physical connector or neighbouring model. The review date applies to this snapshot. Source keys resolve through `sources`. Use the source URL with the printed page number for each fact. The firmware floor applies to the cited manual, with null for unspecified scope. It establishes no minimum operating version.
 

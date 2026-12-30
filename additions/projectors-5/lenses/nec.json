@@ -1,0 +1,112 @@
+[
+  {
+    "id": "nec-np13zl-pa622u",
+    "kind": "lens",
+    "brand": "NEC",
+    "model": "NP13ZL · PA622U",
+    "url": "https://assets.sharpnecdisplays.us/documents/installationguides/pa622u_installguide.pdf#page=1",
+    "checked": "2026-12-29",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    },
+    "throwRange": [
+      1.5,
+      3.02
+    ],
+    "throwRatio": 1.5,
+    "diagonalRange": [
+      40,
+      200
+    ]
+  },
+  {
+    "id": "nec-np12zl-pa622u",
+    "kind": "lens",
+    "brand": "NEC",
+    "model": "NP12ZL · PA622U",
+    "url": "https://assets.sharpnecdisplays.us/documents/installationguides/pa622u_installguide.pdf#page=1",
+    "checked": "2026-12-29",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    },
+    "throwRange": [
+      1.19,
+      1.56
+    ],
+    "throwRatio": 1.19,
+    "diagonalRange": [
+      40,
+      200
+    ]
+  },
+  {
+    "id": "nec-np14zl-pa622u",
+    "kind": "lens",
+    "brand": "NEC",
+    "model": "NP14ZL · PA622U",
+    "url": "https://assets.sharpnecdisplays.us/documents/installationguides/pa622u_installguide.pdf#page=1",
+    "checked": "2026-12-29",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    },
+    "throwRange": [
+      2.97,
+      4.79
+    ],
+    "throwRatio": 2.97,
+    "diagonalRange": [
+      60,
+      200
+    ]
+  },
+  {
+    "id": "nec-np15zl-pa622u",
+    "kind": "lens",
+    "brand": "NEC",
+    "model": "NP15ZL · PA622U",
+    "url": "https://assets.sharpnecdisplays.us/documents/installationguides/pa622u_installguide.pdf#page=1",
+    "checked": "2026-12-29",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    },
+    "throwRange": [
+      4.7,
+      7.02
+    ],
+    "throwRatio": 4.7,
+    "diagonalRange": [
+      80,
+      200
+    ]
+  },
+  {
+    "id": "nec-np30zl-pa622u",
+    "kind": "lens",
+    "brand": "NEC",
+    "model": "NP30ZL · PA622U",
+    "url": "https://assets.sharpnecdisplays.us/documents/installationguides/pa622u_installguide.pdf#page=1",
+    "checked": "2026-12-29",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    },
+    "throwRange": [
+      0.79,
+      1.04
+    ],
+    "throwRatio": 0.79,
+    "diagonalRange": [
+      40,
+      200
+    ]
+  }
+]

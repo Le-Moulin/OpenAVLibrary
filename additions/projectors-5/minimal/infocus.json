@@ -1,0 +1,103 @@
+[
+  {
+    "id": "infocus-in1004",
+    "brand": "InFocus",
+    "model": "IN1004",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en"
+  },
+  {
+    "id": "infocus-in1014",
+    "brand": "InFocus",
+    "model": "IN1014",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en"
+  },
+  {
+    "id": "infocus-in1024",
+    "brand": "InFocus",
+    "model": "IN1024",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en"
+  },
+  {
+    "id": "infocus-pinnacle-challenger",
+    "brand": "InFocus",
+    "model": "Pinnacle Challenger",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/pinnacle-challenger/?lang=en",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "infocus-pinnacle-master",
+    "brand": "InFocus",
+    "model": "Pinnacle Master",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/pinnacle-master/?lang=en",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "infocus-in2139wu",
+    "brand": "InFocus",
+    "model": "IN2139WU",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2"
+  },
+  {
+    "id": "infocus-in116x",
+    "brand": "InFocus",
+    "model": "IN116x",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2020/01/110x-UG-PT.pdf#page=5",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "infocus-in119hdx",
+    "brand": "InFocus",
+    "model": "IN119HDx",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2020/01/110x-UG-PT.pdf#page=5",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "infocus-in114xa",
+    "brand": "InFocus",
+    "model": "IN114xa",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2020/01/UM_IN11Xxv_IN11Xxa_English-2.pdf#page=9"
+  },
+  {
+    "id": "infocus-in122",
+    "brand": "InFocus",
+    "model": "IN122",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2020/01/InFocus-IN120-UserGuide-english.pdf#page=6",
+    "resolution": [
+      800,
+      600
+    ]
+  },
+  {
+    "id": "infocus-in124stx",
+    "brand": "InFocus",
+    "model": "IN124STx",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2020/01/IN12XSTx-UG-english.pdf#page=5",
+    "resolution": [
+      1024,
+      768
+    ]
+  }
+]

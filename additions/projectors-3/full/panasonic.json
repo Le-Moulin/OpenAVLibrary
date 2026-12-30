@@ -271,8 +271,10 @@
       "dimensionBasis": "url",
       "shiftMode": "url",
       "shiftConvention": "url",
-      "shiftRange": "url"
-    }
+      "shiftRange": "url",
+      "includesLens": "url"
+    },
+    "includesLens": true
   },
   {
     "id": "panasonic-pt-rz120",
@@ -345,8 +347,10 @@
       "dimensionBasis": "url",
       "shiftMode": "url",
       "shiftConvention": "url",
-      "shiftRange": "url"
-    }
+      "shiftRange": "url",
+      "includesLens": "url"
+    },
+    "includesLens": true
   },
   {
     "id": "panasonic-pt-vx610",

@@ -1,0 +1,1614 @@
+[
+  {
+    "id": "digital-projection-e-vision-8000i-wu-124-318",
+    "brand": "Digital Projection",
+    "model": "E-Vision 8000i WU · 124-318",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12005",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.368,
+      0.39
+    ],
+    "throwRatio": 0.368,
+    "shiftRange": [
+      -0.025,
+      0.025,
+      -0.45,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-8000i-wu-124-319",
+    "brand": "Digital Projection",
+    "model": "E-Vision 8000i WU · 124-319",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12005",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.65,
+      0.89
+    ],
+    "throwRatio": 0.65,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-8000i-wu-124-320",
+    "brand": "Digital Projection",
+    "model": "E-Vision 8000i WU · 124-320",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12005",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.88,
+      1.28
+    ],
+    "throwRatio": 0.88,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-8000i-wu-124-321",
+    "brand": "Digital Projection",
+    "model": "E-Vision 8000i WU · 124-321",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12005",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.25,
+      1.68
+    ],
+    "throwRatio": 1.25,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.65
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-8000i-wu-124-322",
+    "brand": "Digital Projection",
+    "model": "E-Vision 8000i WU · 124-322",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12005",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.67,
+      2.51
+    ],
+    "throwRatio": 1.67,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.65
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-8000i-wu-124-323",
+    "brand": "Digital Projection",
+    "model": "E-Vision 8000i WU · 124-323",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12005",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.5,
+      4.7
+    ],
+    "throwRatio": 2.5,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.65
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-8000i-wu-124-446",
+    "brand": "Digital Projection",
+    "model": "E-Vision 8000i WU · 124-446",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12005",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.64,
+      8.4
+    ],
+    "throwRatio": 4.64,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.65
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-10000i-wu-124-318",
+    "brand": "Digital Projection",
+    "model": "E-Vision 10000i WU · 124-318",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12000",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.368,
+      0.39
+    ],
+    "throwRatio": 0.368,
+    "shiftRange": [
+      -0.025,
+      0.025,
+      -0.45,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-10000i-wu-124-319",
+    "brand": "Digital Projection",
+    "model": "E-Vision 10000i WU · 124-319",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12000",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.65,
+      0.89
+    ],
+    "throwRatio": 0.65,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-10000i-wu-124-320",
+    "brand": "Digital Projection",
+    "model": "E-Vision 10000i WU · 124-320",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12000",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.88,
+      1.28
+    ],
+    "throwRatio": 0.88,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-10000i-wu-124-321",
+    "brand": "Digital Projection",
+    "model": "E-Vision 10000i WU · 124-321",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12000",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.25,
+      1.68
+    ],
+    "throwRatio": 1.25,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.65
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-10000i-wu-124-322",
+    "brand": "Digital Projection",
+    "model": "E-Vision 10000i WU · 124-322",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12000",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.67,
+      2.51
+    ],
+    "throwRatio": 1.67,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.65
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-10000i-wu-124-323",
+    "brand": "Digital Projection",
+    "model": "E-Vision 10000i WU · 124-323",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12000",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.5,
+      4.7
+    ],
+    "throwRatio": 2.5,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.65
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-10000i-wu-124-446",
+    "brand": "Digital Projection",
+    "model": "E-Vision 10000i WU · 124-446",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12000",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.64,
+      8.4
+    ],
+    "throwRatio": 4.64,
+    "shiftRange": [
+      -0.12,
+      0.12,
+      -0.45,
+      0.65
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-13500i-wu-124-318",
+    "brand": "Digital Projection",
+    "model": "E-Vision 13500i WU · 124-318",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12003",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.31,
+      0.33
+    ],
+    "throwRatio": 0.31,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-13500i-wu-124-319",
+    "brand": "Digital Projection",
+    "model": "E-Vision 13500i WU · 124-319",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12003",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.55,
+      0.75
+    ],
+    "throwRatio": 0.55,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-13500i-wu-124-320",
+    "brand": "Digital Projection",
+    "model": "E-Vision 13500i WU · 124-320",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12003",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.74,
+      1.08
+    ],
+    "throwRatio": 0.74,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-13500i-wu-124-321",
+    "brand": "Digital Projection",
+    "model": "E-Vision 13500i WU · 124-321",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12003",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.05,
+      1.41
+    ],
+    "throwRatio": 1.05,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-13500i-wu-124-322",
+    "brand": "Digital Projection",
+    "model": "E-Vision 13500i WU · 124-322",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12003",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.4,
+      2.11
+    ],
+    "throwRatio": 1.4,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-13500i-wu-124-323",
+    "brand": "Digital Projection",
+    "model": "E-Vision 13500i WU · 124-323",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12003",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.1,
+      4.0
+    ],
+    "throwRatio": 2.1,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-13500i-wu-124-446",
+    "brand": "Digital Projection",
+    "model": "E-Vision 13500i WU · 124-446",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12003",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.9,
+      7.0
+    ],
+    "throwRatio": 3.9,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-16000i-wu-124-318",
+    "brand": "Digital Projection",
+    "model": "E-Vision 16000i WU · 124-318",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12010",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.31,
+      0.33
+    ],
+    "throwRatio": 0.31,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-16000i-wu-124-319",
+    "brand": "Digital Projection",
+    "model": "E-Vision 16000i WU · 124-319",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12010",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.55,
+      0.75
+    ],
+    "throwRatio": 0.55,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-16000i-wu-124-320",
+    "brand": "Digital Projection",
+    "model": "E-Vision 16000i WU · 124-320",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12010",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.74,
+      1.08
+    ],
+    "throwRatio": 0.74,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-16000i-wu-124-321",
+    "brand": "Digital Projection",
+    "model": "E-Vision 16000i WU · 124-321",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12010",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.05,
+      1.41
+    ],
+    "throwRatio": 1.05,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-16000i-wu-124-322",
+    "brand": "Digital Projection",
+    "model": "E-Vision 16000i WU · 124-322",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12010",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.4,
+      2.11
+    ],
+    "throwRatio": 1.4,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-16000i-wu-124-323",
+    "brand": "Digital Projection",
+    "model": "E-Vision 16000i WU · 124-323",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12010",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.1,
+      4.0
+    ],
+    "throwRatio": 2.1,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-16000i-wu-124-446",
+    "brand": "Digital Projection",
+    "model": "E-Vision 16000i WU · 124-446",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12010",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.9,
+      7.0
+    ],
+    "throwRatio": 3.9,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-24000i-wu-124-318",
+    "brand": "Digital Projection",
+    "model": "E-Vision 24000i WU · 124-318",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12025",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.31,
+      0.33
+    ],
+    "throwRatio": 0.31,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-24000i-wu-124-319",
+    "brand": "Digital Projection",
+    "model": "E-Vision 24000i WU · 124-319",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12025",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.55,
+      0.75
+    ],
+    "throwRatio": 0.55,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-24000i-wu-124-320",
+    "brand": "Digital Projection",
+    "model": "E-Vision 24000i WU · 124-320",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12025",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.74,
+      1.08
+    ],
+    "throwRatio": 0.74,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-24000i-wu-124-321",
+    "brand": "Digital Projection",
+    "model": "E-Vision 24000i WU · 124-321",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12025",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.05,
+      1.41
+    ],
+    "throwRatio": 1.05,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-24000i-wu-124-322",
+    "brand": "Digital Projection",
+    "model": "E-Vision 24000i WU · 124-322",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12025",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.4,
+      2.11
+    ],
+    "throwRatio": 1.4,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-24000i-wu-124-323",
+    "brand": "Digital Projection",
+    "model": "E-Vision 24000i WU · 124-323",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12025",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.1,
+      4.0
+    ],
+    "throwRatio": 2.1,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-24000i-wu-124-446",
+    "brand": "Digital Projection",
+    "model": "E-Vision 24000i WU · 124-446",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=12025",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.9,
+      7.0
+    ],
+    "throwRatio": 3.9,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-4k-uhd-117-341",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 4K-UHD · 117-341",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=860",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-4k-uhd-115-339",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 4K-UHD · 115-339",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=860",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.74,
+      0.93
+    ],
+    "throwRatio": 0.74,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-4k-uhd-112-499",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 4K-UHD · 112-499",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=860",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.76,
+      0.76
+    ],
+    "throwRatio": 0.76,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-4k-uhd-112-500",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 4K-UHD · 112-500",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=860",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.24,
+      1.78
+    ],
+    "throwRatio": 1.24,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-4k-uhd-112-501",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 4K-UHD · 112-501",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=860",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.71,
+      2.25
+    ],
+    "throwRatio": 1.71,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-4k-uhd-112-502",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 4K-UHD · 112-502",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=860",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.2,
+      3.67
+    ],
+    "throwRatio": 2.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-4k-uhd-112-503",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 4K-UHD · 112-503",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=860",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.54,
+      5.36
+    ],
+    "throwRatio": 3.54,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-4k-uhd-112-504",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 4K-UHD · 112-504",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/projector-spec-new.php?id=860",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.24,
+      8.27
+    ],
+    "throwRatio": 5.24,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-8500-117-341",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 8500 · 117-341",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/E-Vision%20Laser%207500%208500%20Series/E-Vision%20Laser%207500%208500%2010K%20Series%20User%20Manual.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-8500-115-339",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 8500 · 115-339",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/E-Vision%20Laser%207500%208500%20Series/E-Vision%20Laser%207500%208500%2010K%20Series%20User%20Manual.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.75,
+      0.93
+    ],
+    "throwRatio": 0.75,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-8500-112-499",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 8500 · 112-499",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/E-Vision%20Laser%207500%208500%20Series/E-Vision%20Laser%207500%208500%2010K%20Series%20User%20Manual.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.76,
+      0.76
+    ],
+    "throwRatio": 0.76,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-8500-112-500",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 8500 · 112-500",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/E-Vision%20Laser%207500%208500%20Series/E-Vision%20Laser%207500%208500%2010K%20Series%20User%20Manual.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.25,
+      1.79
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-8500-112-501",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 8500 · 112-501",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/E-Vision%20Laser%207500%208500%20Series/E-Vision%20Laser%207500%208500%2010K%20Series%20User%20Manual.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.73,
+      2.27
+    ],
+    "throwRatio": 1.73,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-8500-112-502",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 8500 · 112-502",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/E-Vision%20Laser%207500%208500%20Series/E-Vision%20Laser%207500%208500%2010K%20Series%20User%20Manual.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.22,
+      3.67
+    ],
+    "throwRatio": 2.22,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-8500-112-503",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 8500 · 112-503",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/E-Vision%20Laser%207500%208500%20Series/E-Vision%20Laser%207500%208500%2010K%20Series%20User%20Manual.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.58,
+      5.38
+    ],
+    "throwRatio": 3.58,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-e-vision-laser-8500-112-504",
+    "brand": "Digital Projection",
+    "model": "E-Vision Laser 8500 · 112-504",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/E-Vision%20Laser%207500%208500%20Series/E-Vision%20Laser%207500%208500%2010K%20Series%20User%20Manual.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.31,
+      8.26
+    ],
+    "throwRatio": 5.31,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-highlite-laser-4k-uhd-110-808",
+    "brand": "Digital Projection",
+    "model": "HIGHlite Laser 4K-UHD · 110-808",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/Highlite-Laser-4K/HL-Laser-4K-User-Guides.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.77,
+      0.77
+    ],
+    "throwRatio": 0.77,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-highlite-laser-4k-uhd-119-011",
+    "brand": "Digital Projection",
+    "model": "HIGHlite Laser 4K-UHD · 119-011",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/Highlite-Laser-4K/HL-Laser-4K-User-Guides.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.96,
+      1.43
+    ],
+    "throwRatio": 0.96,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-highlite-laser-4k-uhd-110-809",
+    "brand": "Digital Projection",
+    "model": "HIGHlite Laser 4K-UHD · 110-809",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/Highlite-Laser-4K/HL-Laser-4K-User-Guides.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.16,
+      1.16
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-highlite-laser-4k-uhd-110-803",
+    "brand": "Digital Projection",
+    "model": "HIGHlite Laser 4K-UHD · 110-803",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/Highlite-Laser-4K/HL-Laser-4K-User-Guides.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.45,
+      1.74
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-highlite-laser-4k-uhd-112-878",
+    "brand": "Digital Projection",
+    "model": "HIGHlite Laser 4K-UHD · 112-878",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/Highlite-Laser-4K/HL-Laser-4K-User-Guides.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.74,
+      2.17
+    ],
+    "throwRatio": 1.74,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-highlite-laser-4k-uhd-113-852",
+    "brand": "Digital Projection",
+    "model": "HIGHlite Laser 4K-UHD · 113-852",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/Highlite-Laser-4K/HL-Laser-4K-User-Guides.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.17,
+      2.9
+    ],
+    "throwRatio": 2.17,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-highlite-laser-4k-uhd-110-806",
+    "brand": "Digital Projection",
+    "model": "HIGHlite Laser 4K-UHD · 110-806",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/Highlite-Laser-4K/HL-Laser-4K-User-Guides.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.9,
+      4.34
+    ],
+    "throwRatio": 2.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-highlite-laser-4k-uhd-110-807",
+    "brand": "Digital Projection",
+    "model": "HIGHlite Laser 4K-UHD · 110-807",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/Highlite-Laser-4K/HL-Laser-4K-User-Guides.pdf#page=107",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.34,
+      6.76
+    ],
+    "throwRatio": 4.34,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-insight-dual-laser-4k-117-310",
+    "brand": "Digital Projection",
+    "model": "INSIGHT Dual Laser 4K · 117-310",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/INSIGHT%20Dual%20Laser%204K%20Series/INSIGHT-Dual-Laser-4K-Series-User-Manual-Rev-A.pdf#page=70",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.93,
+      0.93
+    ],
+    "throwRatio": 0.93,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-insight-dual-laser-4k-115-627",
+    "brand": "Digital Projection",
+    "model": "INSIGHT Dual Laser 4K · 115-627",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/INSIGHT%20Dual%20Laser%204K%20Series/INSIGHT-Dual-Laser-4K-Series-User-Manual-Rev-A.pdf#page=70",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.72
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-insight-dual-laser-4k-115-630",
+    "brand": "Digital Projection",
+    "model": "INSIGHT Dual Laser 4K · 115-630",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/INSIGHT%20Dual%20Laser%204K%20Series/INSIGHT-Dual-Laser-4K-Series-User-Manual-Rev-A.pdf#page=70",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.65,
+      2.6
+    ],
+    "throwRatio": 1.65,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-insight-dual-laser-4k-115-632",
+    "brand": "Digital Projection",
+    "model": "INSIGHT Dual Laser 4K · 115-632",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/INSIGHT%20Dual%20Laser%204K%20Series/INSIGHT-Dual-Laser-4K-Series-User-Manual-Rev-A.pdf#page=70",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.53,
+      4.98
+    ],
+    "throwRatio": 2.53,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "digital-projection-m-vision-laser-21000-wu-ratio-416-696",
+    "brand": "Digital Projection",
+    "model": "M-Vision Laser 21000 WU · 4.16–6.96:1",
+    "kind": "lens",
+    "url": "https://digitalprojection.co.uk/dpdownloads/User%20Guides/M-Vision%20Laser%2021000/M-Vision%20Laser%2021000%20WU%20Important%20Information%20119-675A%20EN.pdf#page=23",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.16,
+      6.96
+    ],
+    "throwRatio": 4.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Ratio-specific configuration. No part number asserted. Review the lens hood instructions."
+  },
+  {
+    "id": "digital-projection-satellite-highlite-4k-uhd-122-817",
+    "brand": "Digital Projection",
+    "model": "Satellite HIGHlite 4K-UHD · 122-817",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2024/01/Digital-Projection-Satellite-Highlite-4K-UHD-Spec-Sheet.pdf#page=3",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.83,
+      1.21
+    ],
+    "throwRatio": 0.83,
+    "shiftRange": [
+      -0.15,
+      0.15,
+      -0.5,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-satellite-highlite-4k-uhd-122-818",
+    "brand": "Digital Projection",
+    "model": "Satellite HIGHlite 4K-UHD · 122-818",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2024/01/Digital-Projection-Satellite-Highlite-4K-UHD-Spec-Sheet.pdf#page=3",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.21,
+      1.7
+    ],
+    "throwRatio": 1.21,
+    "shiftRange": [
+      -0.15,
+      0.15,
+      -0.47,
+      0.47
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-satellite-highlite-4k-uhd-122-819",
+    "brand": "Digital Projection",
+    "model": "Satellite HIGHlite 4K-UHD · 122-819",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2024/01/Digital-Projection-Satellite-Highlite-4K-UHD-Spec-Sheet.pdf#page=3",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.5,
+      2.15
+    ],
+    "throwRatio": 1.5,
+    "shiftRange": [
+      -0.15,
+      0.15,
+      -0.47,
+      0.47
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-satellite-highlite-4k-uhd-122-820",
+    "brand": "Digital Projection",
+    "model": "Satellite HIGHlite 4K-UHD · 122-820",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2024/01/Digital-Projection-Satellite-Highlite-4K-UHD-Spec-Sheet.pdf#page=3",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2,
+      3.9
+    ],
+    "throwRatio": 2,
+    "shiftRange": [
+      -0.15,
+      0.15,
+      -0.47,
+      0.47
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-satellite-insight-4k-hfr-360-117-310",
+    "brand": "Digital Projection",
+    "model": "Satellite INSIGHT 4K HFR 360 · 117-310",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2024/02/Digital-Projection-Insight-HFR-360-Spec-Sheet.pdf#page=3",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.93,
+      0.93
+    ],
+    "throwRatio": 0.93,
+    "shiftRange": [
+      -0.08,
+      0.08,
+      -0.21,
+      0.21
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-satellite-insight-4k-hfr-360-115-627",
+    "brand": "Digital Projection",
+    "model": "Satellite INSIGHT 4K HFR 360 · 115-627",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2024/02/Digital-Projection-Insight-HFR-360-Spec-Sheet.pdf#page=3",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.13,
+      1.72
+    ],
+    "throwRatio": 1.13,
+    "shiftRange": [
+      -0.08,
+      0.1,
+      -0.19,
+      0.34
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-satellite-insight-4k-hfr-360-115-630",
+    "brand": "Digital Projection",
+    "model": "Satellite INSIGHT 4K HFR 360 · 115-630",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2024/02/Digital-Projection-Insight-HFR-360-Spec-Sheet.pdf#page=3",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.65,
+      2.6
+    ],
+    "throwRatio": 1.65,
+    "shiftRange": [
+      -0.13,
+      0.13,
+      -0.2,
+      0.4
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "digital-projection-satellite-insight-4k-hfr-360-115-632",
+    "brand": "Digital Projection",
+    "model": "Satellite INSIGHT 4K HFR 360 · 115-632",
+    "kind": "lens",
+    "url": "https://www.digitalprojection.com/wp-content/uploads/2024/02/Digital-Projection-Insight-HFR-360-Spec-Sheet.pdf#page=3",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.53,
+      4.98
+    ],
+    "throwRatio": 2.53,
+    "shiftRange": [
+      -0.13,
+      0.13,
+      -0.2,
+      0.37
+    ],
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url"
+    }
+  }
+]

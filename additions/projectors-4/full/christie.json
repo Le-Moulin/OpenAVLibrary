@@ -1,0 +1,2708 @@
+[
+  {
+    "id": "christie-boxer-2k30",
+    "brand": "Christie",
+    "model": "Boxer 2K30",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/boxer-2k30/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/boxer-2k30/",
+    "source": "https://www.christiedigital.com/globalassets/resources/public/020-102264-13-Christie-LIT-MAN-USR-Boxer-2K.pdf#page=65",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 29000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Lamp",
+    "displayTechnology": "3DLP",
+    "size": [
+      0.597,
+      0.305,
+      0.959
+    ],
+    "weight": 72.6,
+    "lenses": [
+      "christie-boxer-2k25-144-110103-xx",
+      "christie-boxer-2k25-144-136101-xx",
+      "christie-boxer-2k25-144-111014-xx",
+      "christie-boxer-2k25-144-103105-xx",
+      "christie-boxer-2k25-144-104106-xx",
+      "christie-boxer-2k25-144-129103-xx",
+      "christie-boxer-2k25-144-130105-xx",
+      "christie-boxer-2k25-144-105107-xx",
+      "christie-boxer-2k25-144-131106-xx",
+      "christie-boxer-2k25-144-106108-xx",
+      "christie-boxer-2k25-144-107109-xx",
+      "christie-boxer-2k25-144-108100-xx",
+      "christie-boxer-2k25-144-109101-xx"
+    ],
+    "throwRange": [
+      0.72,
+      0.72
+    ],
+    "throwRatio": 0.72,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lifecycle": "url"
+    },
+    "notesEn": "Six-lamp 2K configuration. The shared Boxer 2K guide lists these lenses for the 2K30, including discontinued models. Select the installed lens. The initial ratio uses the first listed profile. Lens profile names identify the original catalogue body. The shared manual governs these ratios."
+  },
+  {
+    "id": "christie-boxer-4k30",
+    "brand": "Christie",
+    "model": "Boxer 4K30",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/boxer-4k30/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/boxer-4k30/",
+    "source": "https://www.christiedigital.com/globalassets/resources/public/020-101777-16-Christie-LIT-MAN-USR-Boxer-4K.pdf#page=66",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 29000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Lamp",
+    "displayTechnology": "3DLP",
+    "size": [
+      0.597,
+      0.305,
+      0.959
+    ],
+    "lenses": [
+      "christie-boxer-4k20-144-110103-xx",
+      "christie-boxer-4k20-144-136101-xx",
+      "christie-boxer-4k20-144-111014-xx",
+      "christie-boxer-4k20-144-103105-xx",
+      "christie-boxer-4k20-144-104106-xx",
+      "christie-boxer-4k20-144-129103-xx",
+      "christie-boxer-4k20-144-130105-xx",
+      "christie-boxer-4k20-144-105107-xx",
+      "christie-boxer-4k20-144-131106-xx",
+      "christie-boxer-4k20-144-106108-xx",
+      "christie-boxer-4k20-144-107109-xx",
+      "christie-boxer-4k20-144-108100-xx",
+      "christie-boxer-4k20-144-109101-xx"
+    ],
+    "throwRange": [
+      0.72,
+      0.72
+    ],
+    "throwRatio": 0.72,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "lifecycle": "url"
+    },
+    "notesEn": "Six-lamp 4K configuration. The shared Boxer 4K guide lists these lenses for the 4K30, including discontinued models. Select the installed lens. The initial ratio uses the first listed profile. Lens profile names identify the original catalogue body. The shared manual governs these ratios."
+  },
+  {
+    "id": "christie-crimson-hd25",
+    "brand": "Christie",
+    "model": "Crimson HD25",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 24000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 3200,
+    "size": [
+      0.635,
+      0.302,
+      0.957
+    ],
+    "weight": 78.2,
+    "lenses": [
+      "christie-crimson-hd25-ratio-1p4-1p8",
+      "christie-crimson-hd25-ratio-1p16-1p49",
+      "christie-crimson-hd25-ratio-1p8-2p6",
+      "christie-crimson-hd25-ratio-2p6-4p1",
+      "christie-crimson-hd25-ratio-4p1-6p9",
+      "christie-crimson-hd25-ratio-6p9-10p4",
+      "christie-crimson-hd25-ratio-0p67",
+      "christie-crimson-hd25-ratio-1p1",
+      "christie-crimson-hd25-ratio-0p37",
+      "christie-crimson-hd25-ratio-0p8-1p16"
+    ],
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Main supply power. The limited-power configuration has a different rating. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-crimson-wu25",
+    "brand": "Christie",
+    "model": "Crimson WU25",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 24000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 3200,
+    "size": [
+      0.635,
+      0.302,
+      0.957
+    ],
+    "weight": 78.2,
+    "lenses": [
+      "christie-crimson-wu25-ratio-1p4-1p8",
+      "christie-crimson-wu25-ratio-1p16-1p49",
+      "christie-crimson-wu25-ratio-1p8-2p6",
+      "christie-crimson-wu25-ratio-2p6-4p1",
+      "christie-crimson-wu25-ratio-4p1-6p9",
+      "christie-crimson-wu25-ratio-6p9-10p4",
+      "christie-crimson-wu25-ratio-0p67",
+      "christie-crimson-wu25-ratio-1p1",
+      "christie-crimson-wu25-ratio-0p37",
+      "christie-crimson-wu25-ratio-0p8-1p16"
+    ],
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Main supply power. The limited-power configuration has a different rating. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-d13hd-hs",
+    "brand": "Christie",
+    "model": "D13HD-HS",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13hd-hs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13hd-hs/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 11500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 1220,
+    "size": [
+      0.596,
+      0.203,
+      0.677
+    ],
+    "dimensionBasis": "Excluding feet",
+    "weight": 42.5,
+    "lenses": [
+      "christie-d13hd-hs-ratio-1p5-2",
+      "christie-d13hd-hs-ratio-1p2-1p5",
+      "christie-d13hd-hs-ratio-2-4",
+      "christie-d13hd-hs-ratio-4-7",
+      "christie-d13hd-hs-ratio-0p84-1p02",
+      "christie-d13hd-hs-ratio-1p02-1p36"
+    ],
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Normal mode at 220 V, ±15%. Adapted E Series lenses use the installed ratios. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-d13wu-hs",
+    "brand": "Christie",
+    "model": "D13WU-HS",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13wu-hs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13wu-hs/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 12000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 1220,
+    "size": [
+      0.596,
+      0.203,
+      0.677
+    ],
+    "dimensionBasis": "Excluding feet",
+    "weight": 42.5,
+    "lenses": [
+      "christie-d13wu-hs-ratio-1p5-2",
+      "christie-d13wu-hs-ratio-1p2-1p5",
+      "christie-d13wu-hs-ratio-2-4",
+      "christie-d13wu-hs-ratio-4-7",
+      "christie-d13wu-hs-ratio-0p84-1p02",
+      "christie-d13wu-hs-ratio-1p02-1p36"
+    ],
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Normal mode at 220 V, ±15%. Adapted E Series lenses use the installed ratios. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-dhd600-g",
+    "brand": "Christie",
+    "model": "DHD600-G",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dhd600-g/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dhd600-g/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 5950,
+    "lumensBasis": "ANSI",
+    "lightSource": "Lamp",
+    "power": 580,
+    "powerBasis": "maximum",
+    "size": [
+      0.435,
+      0.207,
+      0.388
+    ],
+    "dimensionBasis": "Excluding feet",
+    "weight": 15.3,
+    "lenses": [
+      "christie-dhd600-g-ratio-1p22-1p52",
+      "christie-dhd600-g-ratio-1p22-1p53",
+      "christie-dhd600-g-ratio-2p9-5p5",
+      "christie-dhd600-g-ratio-1p52-2p89",
+      "christie-dhd600-g-ratio-0p95-1p22"
+    ],
+    "throwRange": [
+      1.22,
+      1.52
+    ],
+    "throwRatio": 1.22,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "The supplied HD lens covers 1.22–1.52:1. The 1.22–1.53:1 option is separate. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-dwu850-gs",
+    "brand": "Christie",
+    "model": "DWU850-GS",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu850-gs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu850-gs/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "size": [
+      0.456,
+      0.19,
+      0.505
+    ],
+    "dimensionBasis": "Excluding feet and lens",
+    "weight": 23.7,
+    "lenses": [
+      "christie-dwu850-gs-ratio-1p22-1p52",
+      "christie-dwu850-gs-ratio-0p75-0p95",
+      "christie-dwu850-gs-ratio-0p95-1p22",
+      "christie-dwu850-gs-ratio-1p52-2p89",
+      "christie-dwu850-gs-ratio-2p9-5p5",
+      "christie-dwu850-gs-ratio-0p36"
+    ],
+    "throwRange": [
+      1.22,
+      1.52
+    ],
+    "throwRatio": 1.22,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Mass excludes the lens. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-mirage-304k",
+    "brand": "Christie",
+    "model": "Mirage 304K",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 29000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Lamp",
+    "displayTechnology": "3DLP",
+    "size": [
+      0.597,
+      0.305,
+      0.959
+    ],
+    "lenses": [
+      "christie-mirage-304k-ratio-1p13-1p31",
+      "christie-mirage-304k-ratio-1p31-1p63",
+      "christie-mirage-304k-ratio-1p63-2p17",
+      "christie-mirage-304k-ratio-1p98-2p71",
+      "christie-mirage-304k-ratio-2p71-3p89",
+      "christie-mirage-304k-ratio-3p89-5p43",
+      "christie-mirage-304k-ratio-5p43-7p69",
+      "christie-mirage-304k-ratio-0p72",
+      "christie-mirage-304k-ratio-0p9"
+    ],
+    "throwRange": [
+      1.13,
+      1.31
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-mirage-4k25",
+    "brand": "Christie",
+    "model": "Mirage 4K25",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 22500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Lamp",
+    "displayTechnology": "3DLP",
+    "size": [
+      0.648,
+      0.483,
+      1.298
+    ],
+    "weight": 114.0,
+    "lenses": [
+      "christie-mirage-4k25-ratio-1p13-1p31",
+      "christie-mirage-4k25-ratio-1p31-1p63",
+      "christie-mirage-4k25-ratio-1p63-2p17",
+      "christie-mirage-4k25-ratio-1p98-2p71",
+      "christie-mirage-4k25-ratio-2p71-3p89",
+      "christie-mirage-4k25-ratio-3p89-5p43",
+      "christie-mirage-4k25-ratio-5p43-7p69",
+      "christie-mirage-4k25-ratio-0p72"
+    ],
+    "throwRange": [
+      1.13,
+      1.31
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Rating with the 3.0 kW SD lamp. The standard 3.0 kW lamp gives 16,000 ANSI lumens. Select the installed lens. The initial ratio uses the first listed profile. The optics table gives 5.43–7.69 for the longest zoom. The accessory list also mentions 5.0–7.69. Check the installed part."
+  },
+  {
+    "id": "christie-roadie-4k45",
+    "brand": "Christie",
+    "model": "Roadie 4K45",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
+    "kind": "projector",
+    "lumens": 43000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Xenon",
+    "displayTechnology": "3DLP",
+    "size": [
+      0.647,
+      0.522,
+      1.329
+    ],
+    "weight": 129.0,
+    "lenses": [
+      "christie-roadie-4k45-ratio-1p13-1p31",
+      "christie-roadie-4k45-ratio-1p31-1p63",
+      "christie-roadie-4k45-ratio-1p63-2p17",
+      "christie-roadie-4k45-ratio-1p98-2p71",
+      "christie-roadie-4k45-ratio-2p71-3p89",
+      "christie-roadie-4k45-ratio-3p89-5p43",
+      "christie-roadie-4k45-ratio-5p43-7p69",
+      "christie-roadie-4k45-ratio-0p72",
+      "christie-roadie-4k45-ratio-1"
+    ],
+    "throwRange": [
+      1.13,
+      1.31
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Typical output. Mass excludes the lens. Select the installed lens. The initial ratio uses the first listed profile. The optics table gives 5.43–7.69 for the longest zoom. The accessory list also mentions 5.0–7.69. Check the installed part."
+  },
+  {
+    "id": "christie-roadster-hd10k-m",
+    "brand": "Christie",
+    "model": "Roadster HD10K-M",
+    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 10000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Lamp",
+    "displayTechnology": "3DLP",
+    "power": 1320,
+    "size": [
+      0.5,
+      0.259,
+      0.561
+    ],
+    "weight": 25.0,
+    "lenses": [
+      "christie-roadster-hd10k-m-ratio-1p4-1p8",
+      "christie-roadster-hd10k-m-ratio-1p16-1p49",
+      "christie-roadster-hd10k-m-ratio-1p8-2p6",
+      "christie-roadster-hd10k-m-ratio-2p6-4p1",
+      "christie-roadster-hd10k-m-ratio-4p1-6p9",
+      "christie-roadster-hd10k-m-ratio-6p9-10p4",
+      "christie-roadster-hd10k-m-ratio-0p67",
+      "christie-roadster-hd10k-m-ratio-1p1"
+    ],
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Dual-lamp configuration. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp2208",
+    "brand": "Christie",
+    "model": "CP2208",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 9000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.688,
+      0.395,
+      0.697
+    ],
+    "weight": 53.75,
+    "lenses": [
+      "christie-cp2208-ratio-1p33-2p1",
+      "christie-cp2208-ratio-1p2-1p72",
+      "christie-cp2208-ratio-1p62-2p7",
+      "christie-cp2208-ratio-2p09-3p9"
+    ],
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Up to 9,000 lumens in DCI color space. Installed mass. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp2208-lp",
+    "brand": "Christie",
+    "model": "CP2208-LP",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208-lp/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208-lp/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 8000,
+    "lumensBasis": "manufacturer",
+    "size": [
+      0.838,
+      0.381,
+      0.813
+    ],
+    "dimensionBasis": "Excluding feet and lens",
+    "weight": 73.2,
+    "lenses": [
+      "christie-cp2208-lp-ratio-1p33-2p1",
+      "christie-cp2208-lp-ratio-1p2-1p72",
+      "christie-cp2208-lp-ratio-1p62-2p7",
+      "christie-cp2208-lp-ratio-2p09-3p9"
+    ],
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Up to 8,000 lumens in DCI color space. The first zoom has conflicting part numbers, so profiles use ratios only. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp2210",
+    "brand": "Christie",
+    "model": "CP2210",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2210/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2210/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 12000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.685,
+      0.395,
+      0.688
+    ],
+    "weight": 43.5,
+    "lenses": [
+      "christie-cp2210-108-319104",
+      "christie-cp2210-108-321107",
+      "christie-cp2210-108-322108",
+      "christie-cp2210-108-327103",
+      "christie-cp2210-108-328104",
+      "christie-cp2210-108-350109"
+    ],
+    "throwRange": [
+      1.05,
+      1.05
+    ],
+    "throwRatio": 1.05,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Approximate light output. Only listed 2K projection lenses are included, without converters. Maximum installed mass. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp2215",
+    "brand": "Christie",
+    "model": "CP2215",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2215/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2215/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 15000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.665,
+      0.395,
+      0.687
+    ],
+    "weight": 55.0,
+    "lenses": [
+      "christie-cp2215-ratio-1p5-2p2",
+      "christie-cp2215-ratio-1p05",
+      "christie-cp2215-ratio-1p2-1p75",
+      "christie-cp2215-ratio-1p39-1p9",
+      "christie-cp2215-ratio-1p75-2p4",
+      "christie-cp2215-ratio-1p9-3",
+      "christie-cp2215-ratio-2p4-3p9"
+    ],
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Select the installed lens. The initial ratio uses the first listed profile. Brightness is the published projector rating. Screen width is installation dependent."
+  },
+  {
+    "id": "christie-cp2220",
+    "brand": "Christie",
+    "model": "CP2220",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2220/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 22000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "weight": 116.0,
+    "lenses": [
+      "christie-cp2220-ratio-1p25-1p83",
+      "christie-cp2220-ratio-1",
+      "christie-cp2220-ratio-1p45-2p05",
+      "christie-cp2220-ratio-1p6-2p4",
+      "christie-cp2220-ratio-1p8-3",
+      "christie-cp2220-ratio-2p15-3p6",
+      "christie-cp2220-ratio-3-4p3"
+    ],
+    "throwRange": [
+      1.25,
+      1.83
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Base 2K configuration without the 4K upgrade. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp2230",
+    "brand": "Christie",
+    "model": "CP2230",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2230/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 33000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "weight": 111.0,
+    "lenses": [
+      "christie-cp2230-ratio-1p25-1p83",
+      "christie-cp2230-ratio-1",
+      "christie-cp2230-ratio-1p45-2p05",
+      "christie-cp2230-ratio-1p6-2p4",
+      "christie-cp2230-ratio-1p8-3",
+      "christie-cp2230-ratio-2p15-3p6",
+      "christie-cp2230-ratio-3-4p3"
+    ],
+    "throwRange": [
+      1.25,
+      1.83
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Base 2K configuration without the 4K upgrade. Maximum installed head mass excludes the separate lamp power supply. Select the installed lens. The initial ratio uses the first listed profile. Brightness is the published projector rating. Screen width is installation dependent."
+  },
+  {
+    "id": "christie-cp2306-rgbe",
+    "brand": "Christie",
+    "model": "CP2306-RGBe",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2306-rgbe/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2306-rgbe/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 6000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.688,
+      0.395,
+      0.696
+    ],
+    "weight": 52.3,
+    "lenses": [
+      "christie-cp2306-rgbe-ratio-1p33-2p1",
+      "christie-cp2306-rgbe-ratio-1p2-1p72",
+      "christie-cp2306-rgbe-ratio-1p62-2p7",
+      "christie-cp2306-rgbe-ratio-2p09-3p9"
+    ],
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Maximum output at DCI white below 25°C. Maximum installed mass. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp2308",
+    "brand": "Christie",
+    "model": "CP2308",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 9000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.688,
+      0.395,
+      0.696
+    ],
+    "weight": 53.75,
+    "lenses": [
+      "christie-cp2308-ratio-1p33-2p1",
+      "christie-cp2308-ratio-1p2-1p72",
+      "christie-cp2308-ratio-1p62-2p7",
+      "christie-cp2308-ratio-2p09-3p9"
+    ],
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/",
+      "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/"
+    },
+    "notesEn": "Up to 9,000 lumens in DCI color space. Installed mass. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp2308-rgbe",
+    "brand": "Christie",
+    "model": "CP2308-RGBe",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308-rgbe/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308-rgbe/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 8000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.688,
+      0.395,
+      0.696
+    ],
+    "weight": 53.75,
+    "lenses": [
+      "christie-cp2308-rgbe-ratio-1p33-2p1",
+      "christie-cp2308-rgbe-ratio-1p2-1p72",
+      "christie-cp2308-rgbe-ratio-1p62-2p7",
+      "christie-cp2308-rgbe-ratio-2p09-3p9"
+    ],
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Maximum output at DCI white below 25°C. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp2309-rgb",
+    "brand": "Christie",
+    "model": "CP2309-RGB",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2309-rgb/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2309-rgb/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 8500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "power": 1025,
+    "size": [
+      0.635,
+      0.337,
+      1.083
+    ],
+    "weight": 73.0,
+    "lenses": [
+      "christie-cp2309-rgb-ratio-1p33-2p1",
+      "christie-cp2309-rgb-ratio-1p2-1p72",
+      "christie-cp2309-rgb-ratio-1p62-2p7",
+      "christie-cp2309-rgb-ratio-2p09-3p9"
+    ],
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/",
+      "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/",
+      "powerBasis": "url"
+    },
+    "notesEn": "Maximum output at DCI white below 25°C. Power at maximum DCI brightness and 25°C. Select the installed lens. The initial ratio uses the first listed profile.",
+    "powerBasis": "typical"
+  },
+  {
+    "id": "christie-cp2310-rgbe",
+    "brand": "Christie",
+    "model": "CP2310-RGBe",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2310-rgbe/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2310-rgbe/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 10000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.688,
+      0.395,
+      0.696
+    ],
+    "weight": 54.85,
+    "lenses": [
+      "christie-cp2310-rgbe-ratio-1p33-2p1",
+      "christie-cp2310-rgbe-ratio-1p2-1p72",
+      "christie-cp2310-rgbe-ratio-1p62-2p7",
+      "christie-cp2310-rgbe-ratio-2p09-3p9"
+    ],
+    "throwRange": [
+      1.33,
+      2.1
+    ],
+    "throwRatio": 1.33,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Maximum output at DCI white below 25°C. Maximum installed mass. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp2315-rgb",
+    "brand": "Christie",
+    "model": "CP2315-RGB",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2315-rgb/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2315-rgb/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 15000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "power": 1160,
+    "size": [
+      0.635,
+      0.337,
+      1.083
+    ],
+    "dimensionBasis": "Excluding lens",
+    "weight": 79.0,
+    "lenses": [
+      "christie-cp2315-rgb-ratio-1p5-2p2",
+      "christie-cp2315-rgb-ratio-1p05",
+      "christie-cp2315-rgb-ratio-1p2-1p75",
+      "christie-cp2315-rgb-ratio-1p39-1p9",
+      "christie-cp2315-rgb-ratio-1p75-2p4",
+      "christie-cp2315-rgb-ratio-1p9-3",
+      "christie-cp2315-rgb-ratio-2p4-3p9"
+    ],
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url",
+      "powerBasis": "url"
+    },
+    "notesEn": "Up to 15,000 lumens. Power at maximum DCI brightness and 25°C. Select the installed lens. The initial ratio uses the first listed profile.",
+    "powerBasis": "typical"
+  },
+  {
+    "id": "christie-cp2320-rgb",
+    "brand": "Christie",
+    "model": "CP2320-RGB",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2320-rgb/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2320-rgb/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 20000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "power": 1480,
+    "size": [
+      0.635,
+      0.337,
+      1.083
+    ],
+    "dimensionBasis": "Excluding lens",
+    "weight": 80.0,
+    "lenses": [
+      "christie-cp2320-rgb-ratio-1p5-2p2",
+      "christie-cp2320-rgb-ratio-1p05",
+      "christie-cp2320-rgb-ratio-1p2-1p75",
+      "christie-cp2320-rgb-ratio-1p39-1p9",
+      "christie-cp2320-rgb-ratio-1p75-2p4",
+      "christie-cp2320-rgb-ratio-1p9-3",
+      "christie-cp2320-rgb-ratio-2p4-3p9"
+    ],
+    "throwRange": [
+      1.5,
+      2.2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url",
+      "powerBasis": "url"
+    },
+    "notesEn": "Up to 20,000 lumens. Power at maximum DCI brightness and 25°C. Select the installed lens. The initial ratio uses the first listed profile.",
+    "powerBasis": "typical"
+  },
+  {
+    "id": "christie-cp2415-xe",
+    "brand": "Christie",
+    "model": "CP2415-Xe",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2415-xe/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2415-xe/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 15000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.665,
+      0.395,
+      0.687
+    ],
+    "weight": 55.0,
+    "lenses": [
+      "christie-cp2415-xe-108-319104",
+      "christie-cp2415-xe-108-350109",
+      "christie-cp2415-xe-108-327103",
+      "christie-cp2415-xe-108-329105",
+      "christie-cp2415-xe-108-321107",
+      "christie-cp2415-xe-108-328104",
+      "christie-cp2415-xe-108-322108"
+    ],
+    "throwRange": [
+      1.05,
+      1.05
+    ],
+    "throwRatio": 1.05,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Up to 15,000 lumens. Maximum installed mass. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp2420-xe",
+    "brand": "Christie",
+    "model": "CP2420-Xe",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2420-xe/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2420-xe/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 22000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.644,
+      0.446,
+      1.064
+    ],
+    "lenses": [
+      "christie-cp2420-xe-ratio-1p25-1p83",
+      "christie-cp2420-xe-ratio-1",
+      "christie-cp2420-xe-ratio-1p45-2p05",
+      "christie-cp2420-xe-ratio-1p6-2p4",
+      "christie-cp2420-xe-ratio-1p8-3",
+      "christie-cp2420-xe-ratio-2p15-3p6",
+      "christie-cp2420-xe-ratio-3-4p3"
+    ],
+    "throwRange": [
+      1.25,
+      1.83
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Up to 22,000 lumens. The metric and imperial installed masses disagree. Select the installed lens. The initial ratio uses the first listed profile. Brightness is the published projector rating. Screen width is installation dependent."
+  },
+  {
+    "id": "christie-cp4220",
+    "brand": "Christie",
+    "model": "CP4220",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4220/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 22000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "weight": 116.0,
+    "lenses": [
+      "christie-cp4220-108-342100",
+      "christie-cp4220-108-335102",
+      "christie-cp4220-108-336103",
+      "christie-cp4220-108-337104",
+      "christie-cp4220-108-338105",
+      "christie-cp4220-108-278101",
+      "christie-cp4220-108-279101",
+      "christie-cp4220-108-280101"
+    ],
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Use the 4K ratios from the high-brightness accessory list. The generic lens list gives the 2K ratios. Maximum installed mass. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp4230",
+    "brand": "Christie",
+    "model": "CP4230",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4230/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 34000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "weight": 111.0,
+    "lenses": [
+      "christie-cp4230-108-342100",
+      "christie-cp4230-108-335102",
+      "christie-cp4230-108-336103",
+      "christie-cp4230-108-337104",
+      "christie-cp4230-108-338105",
+      "christie-cp4230-108-278101",
+      "christie-cp4230-108-279101",
+      "christie-cp4230-108-280101"
+    ],
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Use the 4K ratios from the high-brightness accessory list. Maximum installed mass excludes the separate lamp power supply. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp42lh",
+    "brand": "Christie",
+    "model": "CP42LH",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 60000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.65,
+      0.472,
+      1.169
+    ],
+    "weight": 111.0,
+    "lenses": [
+      "christie-cp42lh-ratio-1p45-2p17",
+      "christie-cp42lh-ratio-1p13-1p66",
+      "christie-cp42lh-ratio-1p31-1p85",
+      "christie-cp42lh-ratio-1p63-2p71",
+      "christie-cp42lh-ratio-1p95-3p26",
+      "christie-cp42lh-ratio-2p71-3p89",
+      "christie-cp42lh-ratio-3p89-5p43",
+      "christie-cp42lh-ratio-4p98-7p69",
+      "christie-cp42lh-ratio-0p9"
+    ],
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Upper endpoint for a twelve-module installation. Christie lists 5,000–60,000 lumens across one to twelve modules. High-brightness lenses only. Dimensions describe the projection head. Select the installed lens. The initial ratio uses the first listed profile. Mass is the maximum installed head mass."
+  },
+  {
+    "id": "christie-cp4315-rgb",
+    "brand": "Christie",
+    "model": "CP4315-RGB",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4315-rgb/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4315-rgb/",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 15000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "power": 1430,
+    "size": [
+      0.711,
+      0.525,
+      0.944
+    ],
+    "dimensionBasis": "Excluding lens",
+    "weight": 130.0,
+    "lenses": [
+      "christie-cp4315-rgb-ratio-1p45-2p17",
+      "christie-cp4315-rgb-ratio-1p13-1p66",
+      "christie-cp4315-rgb-ratio-1p31-1p85",
+      "christie-cp4315-rgb-ratio-1p63-2p71",
+      "christie-cp4315-rgb-ratio-1p95-3p26",
+      "christie-cp4315-rgb-ratio-2p71-3p89",
+      "christie-cp4315-rgb-ratio-3p89-5p43",
+      "christie-cp4315-rgb-ratio-4p98-7p69"
+    ],
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Maximum DCI white output with a high-brightness lens below 25°C. Mass excludes the lens. Power at maximum DCI brightness and 25°C. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp4320-rgb",
+    "brand": "Christie",
+    "model": "CP4320-RGB",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4320-rgb/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4320-rgb/",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 20000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "power": 1890,
+    "size": [
+      0.711,
+      0.525,
+      0.944
+    ],
+    "dimensionBasis": "Excluding lens",
+    "weight": 130.0,
+    "lenses": [
+      "christie-cp4320-rgb-ratio-1p45-2p17",
+      "christie-cp4320-rgb-ratio-1p13-1p66",
+      "christie-cp4320-rgb-ratio-1p31-1p85",
+      "christie-cp4320-rgb-ratio-1p63-2p71",
+      "christie-cp4320-rgb-ratio-1p95-3p26",
+      "christie-cp4320-rgb-ratio-2p71-3p89",
+      "christie-cp4320-rgb-ratio-3p89-5p43",
+      "christie-cp4320-rgb-ratio-4p98-7p69"
+    ],
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Maximum DCI white output with a high-brightness lens below 25°C. Mass excludes the lens. Power at maximum DCI brightness and 25°C. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp4325-rgb",
+    "brand": "Christie",
+    "model": "CP4325-RGB",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4325-rgb/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4325-rgb/",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 25000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.711,
+      0.525,
+      0.944
+    ],
+    "dimensionBasis": "Excluding lens",
+    "weight": 130.0,
+    "lenses": [
+      "christie-cp4325-rgb-ratio-1p45-2p17",
+      "christie-cp4325-rgb-ratio-1p13-1p66",
+      "christie-cp4325-rgb-ratio-1p31-1p85",
+      "christie-cp4325-rgb-ratio-1p63-2p71",
+      "christie-cp4325-rgb-ratio-1p95-3p26",
+      "christie-cp4325-rgb-ratio-2p71-3p89",
+      "christie-cp4325-rgb-ratio-3p89-5p43",
+      "christie-cp4325-rgb-ratio-4p98-7p69"
+    ],
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Up to 25,000 lumens with a high-brightness lens below 25°C. Mass excludes the lens. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp4330-rgb",
+    "brand": "Christie",
+    "model": "CP4330-RGB",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4330-rgb/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4330-rgb/",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 28000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "power": 2295,
+    "size": [
+      0.711,
+      0.525,
+      0.944
+    ],
+    "dimensionBasis": "Excluding lens",
+    "weight": 130.0,
+    "lenses": [
+      "christie-cp4330-rgb-ratio-1p45-2p17",
+      "christie-cp4330-rgb-ratio-1p13-1p66",
+      "christie-cp4330-rgb-ratio-1p31-1p85",
+      "christie-cp4330-rgb-ratio-1p63-2p71",
+      "christie-cp4330-rgb-ratio-1p95-3p26",
+      "christie-cp4330-rgb-ratio-2p71-3p89",
+      "christie-cp4330-rgb-ratio-3p89-5p43",
+      "christie-cp4330-rgb-ratio-4p98-7p69"
+    ],
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Up to 28,000 lumens with a high-brightness lens below 25°C. Mass excludes the lens. Power at maximum DCI brightness and 25°C. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp4420-xe",
+    "brand": "Christie",
+    "model": "CP4420-Xe",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4420-xe/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4420-xe/",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 22000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.644,
+      0.446,
+      1.064
+    ],
+    "weight": 116.0,
+    "lenses": [
+      "christie-cp4420-xe-108-342100",
+      "christie-cp4420-xe-108-335102",
+      "christie-cp4420-xe-108-336103",
+      "christie-cp4420-xe-108-337104",
+      "christie-cp4420-xe-108-338105",
+      "christie-cp4420-xe-108-278101",
+      "christie-cp4420-xe-108-279101",
+      "christie-cp4420-xe-108-280101"
+    ],
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Up to 22,000 lumens. Use the high-brightness accessory ratios for 4K. Maximum installed mass. Select the installed lens. The initial ratio uses the first listed profile. Brightness is the published projector rating. Screen width is installation dependent."
+  },
+  {
+    "id": "christie-cp4430-rgb",
+    "brand": "Christie",
+    "model": "CP4430-RGB",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4430-rgb/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 28000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "power": 2295,
+    "weight": 130.0,
+    "lenses": [
+      "christie-cp4430-rgb-ratio-1p45-2p17",
+      "christie-cp4430-rgb-ratio-1p13-1p66",
+      "christie-cp4430-rgb-ratio-1p31-1p85",
+      "christie-cp4430-rgb-ratio-1p63-2p71",
+      "christie-cp4430-rgb-ratio-1p95-3p26",
+      "christie-cp4430-rgb-ratio-2p71-3p89",
+      "christie-cp4430-rgb-ratio-3p89-5p43",
+      "christie-cp4430-rgb-ratio-4p98-7p69"
+    ],
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Up to 28,000 lumens with a high-brightness lens. Maximum installed mass. Power at maximum DCI brightness and 25°C. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp4440-rgb",
+    "brand": "Christie",
+    "model": "CP4440-RGB",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4440-rgb/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 45000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "power": 5300,
+    "powerBasis": "typical",
+    "weight": 175.0,
+    "lenses": [
+      "christie-cp4440-rgb-108-342100",
+      "christie-cp4440-rgb-108-335102",
+      "christie-cp4440-rgb-108-336103",
+      "christie-cp4440-rgb-108-337104",
+      "christie-cp4440-rgb-108-338105",
+      "christie-cp4440-rgb-108-278101"
+    ],
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Up to 45,000 lumens with a high-brightness lens. The ultra-high-contrast configuration has a separate rating. Mass excludes the chiller. Power at maximum DCI brightness and 25°C. Power includes the chiller. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-cp4450-rgb",
+    "brand": "Christie",
+    "model": "CP4450-RGB",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4450-rgb/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 55000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "power": 5450,
+    "powerBasis": "typical",
+    "weight": 175.0,
+    "lenses": [
+      "christie-cp4450-rgb-108-342100",
+      "christie-cp4450-rgb-108-335102",
+      "christie-cp4450-rgb-108-336103",
+      "christie-cp4450-rgb-108-337104",
+      "christie-cp4450-rgb-108-338105",
+      "christie-cp4450-rgb-108-278101"
+    ],
+    "throwRange": [
+      1.13,
+      1.66
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Up to 55,000 lumens with a high-brightness lens. The ultra-high-contrast configuration has a separate rating. Mass excludes the chiller. Power at maximum DCI brightness and 25°C. Power includes the chiller. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-crimson-hd31",
+    "brand": "Christie",
+    "model": "Crimson HD31",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 28000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 2760,
+    "size": [
+      0.635,
+      0.302,
+      0.957
+    ],
+    "weight": 80.2,
+    "lenses": [
+      "christie-crimson-hd31-ratio-1p4-1p8",
+      "christie-crimson-hd31-ratio-1p16-1p49",
+      "christie-crimson-hd31-ratio-1p8-2p6",
+      "christie-crimson-hd31-ratio-2p6-4p1",
+      "christie-crimson-hd31-ratio-4p1-6p9",
+      "christie-crimson-hd31-ratio-6p9-10p4",
+      "christie-crimson-hd31-ratio-0p67",
+      "christie-crimson-hd31-ratio-1p1",
+      "christie-crimson-hd31-ratio-0p37",
+      "christie-crimson-hd31-ratio-0p8-1p16"
+    ],
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Main supply power. The limited-power configuration has a different rating. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-crimson-wu31",
+    "brand": "Christie",
+    "model": "Crimson WU31",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/projectors/",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 28000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 2760,
+    "size": [
+      0.635,
+      0.302,
+      0.957
+    ],
+    "weight": 80.2,
+    "lenses": [
+      "christie-crimson-wu31-ratio-1p4-1p8",
+      "christie-crimson-wu31-ratio-1p16-1p49",
+      "christie-crimson-wu31-ratio-1p8-2p6",
+      "christie-crimson-wu31-ratio-2p6-4p1",
+      "christie-crimson-wu31-ratio-4p1-6p9",
+      "christie-crimson-wu31-ratio-6p9-10p4",
+      "christie-crimson-wu31-ratio-0p67",
+      "christie-crimson-wu31-ratio-1p1",
+      "christie-crimson-wu31-ratio-0p37",
+      "christie-crimson-wu31-ratio-0p8-1p16"
+    ],
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.christiedigital.com/products/end-of-production/projectors/",
+      "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/projectors/"
+    },
+    "notesEn": "Main supply power. The limited-power configuration has a different rating. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-d13hd2-hs",
+    "brand": "Christie",
+    "model": "D13HD2-HS",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13hd2-hs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13hd2-hs/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 11500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 1050,
+    "size": [
+      0.596,
+      0.203,
+      0.677
+    ],
+    "dimensionBasis": "Excluding feet",
+    "weight": 42.5,
+    "lenses": [
+      "christie-d13hd2-hs-ratio-1p5-2",
+      "christie-d13hd2-hs-ratio-1p2-1p5",
+      "christie-d13hd2-hs-ratio-2-4",
+      "christie-d13hd2-hs-ratio-4-7",
+      "christie-d13hd2-hs-ratio-0p84-1p02",
+      "christie-d13hd2-hs-ratio-1p02-1p36"
+    ],
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Normal-mode power consumption. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-d13wu2-hs",
+    "brand": "Christie",
+    "model": "D13WU2-HS",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13wu2-hs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13wu2-hs/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 12500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 1050,
+    "size": [
+      0.596,
+      0.203,
+      0.677
+    ],
+    "dimensionBasis": "Excluding feet",
+    "weight": 41.6,
+    "lenses": [
+      "christie-d13wu2-hs-ratio-1p5-2",
+      "christie-d13wu2-hs-ratio-1p2-1p5",
+      "christie-d13wu2-hs-ratio-2-4",
+      "christie-d13wu2-hs-ratio-4-7",
+      "christie-d13wu2-hs-ratio-0p84-1p02",
+      "christie-d13wu2-hs-ratio-1p02-1p36",
+      "christie-d13wu2-hs-ratio-0p38"
+    ],
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Normal-mode power consumption. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-d16wu-hs",
+    "brand": "Christie",
+    "model": "D16WU-HS",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d16wu-hs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d16wu-hs/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 15500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 1410,
+    "size": [
+      0.596,
+      0.203,
+      0.677
+    ],
+    "dimensionBasis": "Excluding feet",
+    "weight": 42.5,
+    "lenses": [
+      "christie-d16wu-hs-ratio-1p5-2",
+      "christie-d16wu-hs-ratio-1p2-1p5",
+      "christie-d16wu-hs-ratio-2-4",
+      "christie-d16wu-hs-ratio-4-7",
+      "christie-d16wu-hs-ratio-0p84-1p02",
+      "christie-d16wu-hs-ratio-1p02-1p36",
+      "christie-d16wu-hs-ratio-0p38"
+    ],
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Normal-mode power consumption. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-d20hd-hs",
+    "brand": "Christie",
+    "model": "D20HD-HS",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20hd-hs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20hd-hs/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 16500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 1710,
+    "size": [
+      0.596,
+      0.203,
+      0.677
+    ],
+    "dimensionBasis": "Excluding feet",
+    "weight": 41.6,
+    "lenses": [
+      "christie-d20hd-hs-ratio-1p5-2",
+      "christie-d20hd-hs-ratio-1p2-1p5",
+      "christie-d20hd-hs-ratio-2-4",
+      "christie-d20hd-hs-ratio-4-7",
+      "christie-d20hd-hs-ratio-0p84-1p02",
+      "christie-d20hd-hs-ratio-1p02-1p36",
+      "christie-d20hd-hs-ratio-0p38"
+    ],
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Normal-mode power consumption. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-d20wu-hs",
+    "brand": "Christie",
+    "model": "D20WU-HS",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20wu-hs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20wu-hs/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 18500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 1710,
+    "size": [
+      0.596,
+      0.203,
+      0.677
+    ],
+    "dimensionBasis": "Excluding feet",
+    "weight": 41.6,
+    "lenses": [
+      "christie-d20wu-hs-ratio-1p5-2",
+      "christie-d20wu-hs-ratio-1p2-1p5",
+      "christie-d20wu-hs-ratio-2-4",
+      "christie-d20wu-hs-ratio-4-7",
+      "christie-d20wu-hs-ratio-0p84-1p02",
+      "christie-d20wu-hs-ratio-1p02-1p36",
+      "christie-d20wu-hs-ratio-0p38"
+    ],
+    "throwRange": [
+      1.5,
+      2.0
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Normal-mode power consumption. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-dwu630-gs",
+    "brand": "Christie",
+    "model": "DWU630-GS",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-dwu630-gs/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/projectors/",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/projectors/christie-dwu630-gs/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 6000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser phosphor",
+    "power": 650,
+    "size": [
+      0.456,
+      0.19,
+      0.505
+    ],
+    "dimensionBasis": "Excluding feet and lens",
+    "lenses": [
+      "christie-dwu630-gs-ratio-1p22-1p52",
+      "christie-dwu630-gs-ratio-0p75-0p95",
+      "christie-dwu630-gs-ratio-0p95-1p22",
+      "christie-dwu630-gs-ratio-1p52-2p89",
+      "christie-dwu630-gs-ratio-2p9-5p5",
+      "christie-dwu630-gs-ratio-0p36"
+    ],
+    "throwRange": [
+      1.22,
+      1.52
+    ],
+    "throwRatio": 1.22,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "https://www.christiedigital.com/products/end-of-production/projectors/",
+      "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/projectors/"
+    },
+    "notesEn": "Normal-mode draw. Metric and imperial weights disagree, so mass is omitted. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-eclipse",
+    "brand": "Christie",
+    "model": "Eclipse",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-eclipse/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 9000,
+    "lumensBasis": "ANSI",
+    "lightSource": "RGB pure laser",
+    "displayTechnology": "6DLP",
+    "weight": 157.0,
+    "lenses": [
+      "christie-eclipse-ratio-1p13-1p72",
+      "christie-eclipse-ratio-1p35-1p84",
+      "christie-eclipse-ratio-1p45-2p1",
+      "christie-eclipse-ratio-1p65-2p7"
+    ],
+    "throwRange": [
+      1.13,
+      1.72
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Typical rating for the 9,000-lumen configuration. The 17,000 and 25,000 lumen versions are separate. Mass is for the projection head. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-eclipse-g3",
+    "brand": "Christie",
+    "model": "Eclipse G3",
+    "url": "https://www.christiedigital.com/products/projectors/all-projectors/eclipse-g3/",
+    "checked": "2026-12-29",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 30000,
+    "lumensBasis": "ANSI",
+    "lightSource": "RGB pure laser",
+    "displayTechnology": "6DLP",
+    "power": 3367,
+    "powerBasis": "typical",
+    "weight": 188.0,
+    "lenses": [
+      "christie-eclipse-g3-ratio-1p95-3p26",
+      "christie-eclipse-g3-ratio-0p72",
+      "christie-eclipse-g3-ratio-0p9",
+      "christie-eclipse-g3-ratio-2p71-3p89"
+    ],
+    "throwRange": [
+      1.95,
+      3.26
+    ],
+    "throwRatio": 1.95,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "High-brightness ILS4 lenses only. Mass and typical power cover the projector alone. Add the separate chiller for installation planning. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-lwu502",
+    "brand": "Christie",
+    "model": "LWU502",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-lwu502/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/projectors/christie-lwu502/",
+    "kind": "projector",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Lamp",
+    "displayTechnology": "3LCD",
+    "power": 440,
+    "size": [
+      0.466,
+      0.138,
+      0.338
+    ],
+    "dimensionBasis": "Excluding feet",
+    "weight": 7.2,
+    "throwRange": [
+      1.4,
+      2.3
+    ],
+    "throwRatio": 1.4,
+    "opticalZoom": 1.7,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Manual zoom. Consumption at 100–120 V drops to 420 W at 220–240 V."
+  },
+  {
+    "id": "christie-mirage-sst",
+    "brand": "Christie",
+    "model": "Mirage SST",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 35000,
+    "lumensBasis": "ANSI",
+    "lightSource": "RGB pure laser",
+    "displayTechnology": "3DLP",
+    "size": [
+      0.597,
+      0.305,
+      0.68
+    ],
+    "dimensionBasis": "Excluding lens",
+    "weight": 51.0,
+    "lenses": [
+      "christie-mirage-sst-ratio-1p45-2p17",
+      "christie-mirage-sst-ratio-0p38",
+      "christie-mirage-sst-ratio-0p72",
+      "christie-mirage-sst-ratio-0p9",
+      "christie-mirage-sst-ratio-1p13-1p66",
+      "christie-mirage-sst-ratio-1p31-1p63",
+      "christie-mirage-sst-ratio-1p95-3p26",
+      "christie-mirage-sst-ratio-1p99-2p71",
+      "christie-mirage-sst-ratio-2p71-3p89",
+      "christie-mirage-sst-ratio-3p89-5p43",
+      "christie-mirage-sst-ratio-4p98-7p69"
+    ],
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Typical 35,000 ANSI lumens at 16–30°C with standard lenses. The 50,000-lumen rating requires 16–24°C. Dimensions and mass describe the head. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-mirage-sst-6p",
+    "brand": "Christie",
+    "model": "Mirage SST-6P",
+    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
+    "kind": "projector",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "lumens": 18000,
+    "lumensBasis": "ANSI",
+    "lightSource": "RGB pure laser",
+    "displayTechnology": "3DLP",
+    "size": [
+      0.597,
+      0.305,
+      0.68
+    ],
+    "dimensionBasis": "Excluding lens",
+    "weight": 51.0,
+    "lenses": [
+      "christie-mirage-sst-6p-ratio-1p45-2p17",
+      "christie-mirage-sst-6p-ratio-0p38",
+      "christie-mirage-sst-6p-ratio-0p72",
+      "christie-mirage-sst-6p-ratio-0p9",
+      "christie-mirage-sst-6p-ratio-1p13-1p66",
+      "christie-mirage-sst-6p-ratio-1p31-1p63",
+      "christie-mirage-sst-6p-ratio-1p95-3p26",
+      "christie-mirage-sst-6p-ratio-1p99-2p71",
+      "christie-mirage-sst-6p-ratio-2p71-3p89",
+      "christie-mirage-sst-6p-ratio-3p89-5p43",
+      "christie-mirage-sst-6p-ratio-4p98-7p69"
+    ],
+    "throwRange": [
+      1.45,
+      2.17
+    ],
+    "throwRatio": 1.45,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "One head of the dual-head system at 16–30°C with standard lenses. Christie rates the pair at 36,000 ANSI lumens. Dimensions and mass are per head. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-solaria-one",
+    "brand": "Christie",
+    "model": "Solaria One",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one2/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one2/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 8000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.688,
+      0.395,
+      0.697
+    ],
+    "weight": 53.75,
+    "lenses": [
+      "christie-solaria-one-108-461102-xx"
+    ],
+    "throwRange": [
+      2.09,
+      3.9
+    ],
+    "throwRatio": 2.09,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Nominal DCI color-space output. Only the documented 108-461102-XX zoom is included. Installed mass. Select the installed lens. The initial ratio uses the first listed profile."
+  },
+  {
+    "id": "christie-solaria-one-plus",
+    "brand": "Christie",
+    "model": "Solaria One+",
+    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one/",
+    "checked": "2026-12-29",
+    "lifecycle": "discontinued",
+    "geometrySource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one/",
+    "kind": "projector",
+    "resolution": [
+      2048,
+      1080
+    ],
+    "lumens": 9000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.688,
+      0.395,
+      0.697
+    ],
+    "weight": 55.79,
+    "lenses": [
+      "christie-solaria-one-plus-ratio-1p2-1p7",
+      "christie-solaria-one-plus-ratio-1p34-1p9",
+      "christie-solaria-one-plus-ratio-1p5-2p15",
+      "christie-solaria-one-plus-ratio-1p7-2p55",
+      "christie-solaria-one-plus-ratio-2-3p9"
+    ],
+    "throwRange": [
+      1.2,
+      1.7
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lifecycle": "url"
+    },
+    "notesEn": "Nominal DCI color-space output. Lens ratios follow the Solaria One+ specification table. Installed mass. Select the installed lens. The initial ratio uses the first listed profile."
+  }
+]

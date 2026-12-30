@@ -1,0 +1,197 @@
+[
+  {
+    "id": "epson-powerlite-1770w",
+    "brand": "Epson",
+    "model": "PowerLite 1770W",
+    "url": "https://files.support.epson.com/pdf/pl1750/pl175000ug.pdf#page=153",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ],
+    "kind": "projector",
+    "source": "https://files.support.epson.com/pdf/pl1750/pl175000ug.pdf#page=27",
+    "lumens": 3000,
+    "lumensBasis": "ISO 21118",
+    "weight": 1.68,
+    "size": [
+      0.292,
+      0.044,
+      0.21
+    ],
+    "dimensionBasis": "Feet retracted",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.04925184,
+      1.25817366
+    ],
+    "throwRatio": 1.04925184,
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.2740740741,
+        -1.2222222222
+      ],
+      "tele": [
+        2.7333333333,
+        -2.0
+      ],
+      "source": "https://files.support.epson.com/pdf/pl1750/pl175000ug.pdf#page=27"
+    },
+    "opticalZoom": 1.2,
+    "geometrySource": "https://files.support.epson.com/pdf/pl1750/pl175000ug.pdf#page=155",
+    "notesEn": "White light output. Reference ratios calculated from the 100-inch row using the active aspect ratio. The distance equations interpolate the first and last rows of the corresponding table. Dimensions span PDF pages 155 and 156.",
+    "factSources": {
+      "resolution": "https://files.support.epson.com/pdf/pl1750/pl175000ug.pdf#page=153",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "weight": "https://files.support.epson.com/pdf/pl1750/pl175000ug.pdf#page=156",
+      "size": "https://files.support.epson.com/pdf/pl1750/pl175000ug.pdf#page=155",
+      "dimensionBasis": "https://files.support.epson.com/pdf/pl1750/pl175000ug.pdf#page=155",
+      "diagonalRange": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "opticalZoom": "https://files.support.epson.com/pdf/pl1750/pl175000ug.pdf#page=154"
+    }
+  },
+  {
+    "id": "epson-powerlite-992f",
+    "brand": "Epson",
+    "model": "PowerLite 992F",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=208",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "source": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=34",
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "weight": 3.1,
+    "size": [
+      0.302,
+      0.105,
+      0.293
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.33254924,
+      2.15918149
+    ],
+    "throwRatio": 1.33254924,
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        2.9666666667,
+        -2.0
+      ],
+      "tele": [
+        4.8111111111,
+        -2.3333333333
+      ],
+      "source": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=34"
+    },
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+    "notesEn": "White light output. Reference ratios calculated from the 100-inch row using the active aspect ratio. The distance equations interpolate the first and last rows of the corresponding table.",
+    "factSources": {
+      "resolution": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=204",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "diagonalRange": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    }
+  },
+  {
+    "id": "epson-home-cinema-2350",
+    "brand": "Epson",
+    "model": "Home Cinema 2350",
+    "url": "https://files.support.epson.com/docid/cpd6/cpd62284.pdf#page=128",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://files.support.epson.com/docid/cpd6/cpd62284.pdf#page=26",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 2800,
+    "lumensBasis": "ISO 21118",
+    "weight": 4.1,
+    "size": [
+      0.333,
+      0.123,
+      0.2764
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "diagonalRange": [
+      40,
+      500
+    ],
+    "throwRange": [
+      1.32803213,
+      2.15466437
+    ],
+    "throwRatio": 1.32803213,
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        2.9739130435,
+        -3.9565217391
+      ],
+      "tele": [
+        4.8065217391,
+        -3.2608695652
+      ],
+      "source": "https://files.support.epson.com/docid/cpd6/cpd62284.pdf#page=26"
+    },
+    "matrixResolution": [
+      1920,
+      1080
+    ],
+    "opticalZoom": 1.62,
+    "geometrySource": "https://files.support.epson.com/docid/cpd6/cpd62284.pdf#page=130",
+    "notesEn": "White light output. Reference ratios calculated from the 100-inch row using the active aspect ratio. The distance equations interpolate the first and last rows of the corresponding table. 4K Enhancement enabled. Above 300 inches, review screen gain and ambient light.",
+    "factSources": {
+      "resolution": "https://files.support.epson.com/docid/cpd6/cpd62284.pdf#page=127",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "weight": "https://files.support.epson.com/docid/cpd6/cpd62284.pdf#page=130",
+      "size": "https://files.support.epson.com/docid/cpd6/cpd62284.pdf#page=130",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd6/cpd62284.pdf#page=130",
+      "diagonalRange": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd6/cpd62284.pdf#page=127",
+      "opticalZoom": "url"
+    }
+  }
+]

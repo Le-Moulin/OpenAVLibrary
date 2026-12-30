@@ -1586,7 +1586,10 @@
       10
     ],
     "bodies": [
-      "panasonic-pt-rz990l"
+      "panasonic-pt-rz990l",
+      "panasonic-pt-rz890l",
+      "panasonic-pt-rz790l",
+      "panasonic-pt-rz690l"
     ]
   },
   "panasonic-et-dle170": {
@@ -1962,6 +1965,564 @@
       "panasonic-pt-rz890l",
       "panasonic-pt-rz790l",
       "panasonic-pt-rz690l"
+    ]
+  },
+  "panasonic-pt-mz770-standard-zoom": {
+    "wide": [
+      3.5306,
+      -5.49
+    ],
+    "tele": [
+      6.00456,
+      -4.82
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=10",
+    "bodies": [
+      "panasonic-pt-mz770"
+    ]
+  },
+  "panasonic-pt-mz770-et-elw21": {
+    "wide": [
+      1.717802,
+      -5.77
+    ],
+    "tele": [
+      1.717802,
+      -5.77
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=10",
+    "bodies": [
+      "panasonic-pt-mz770"
+    ]
+  },
+  "panasonic-pt-mz770-et-elw22": {
+    "wide": [
+      1.753616,
+      -4.85
+    ],
+    "tele": [
+      2.173732,
+      -4.55
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=10",
+    "bodies": [
+      "panasonic-pt-mz770"
+    ]
+  },
+  "panasonic-pt-mz770-et-elw20": {
+    "wide": [
+      2.681478,
+      -5.55
+    ],
+    "tele": [
+      3.650996,
+      -5.34
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=10",
+    "bodies": [
+      "panasonic-pt-mz770"
+    ]
+  },
+  "panasonic-pt-mz770-et-elt22": {
+    "wide": [
+      6.010148,
+      -11.4
+    ],
+    "tele": [
+      9.800082,
+      -11.29
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=10",
+    "bodies": [
+      "panasonic-pt-mz770"
+    ]
+  },
+  "panasonic-pt-mz770-et-elt23": {
+    "wide": [
+      9.821418,
+      -21.23
+    ],
+    "tele": [
+      15.599664,
+      -21.08
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-MZ770G_STM_03%28sec%29.pdf#page=10",
+    "bodies": [
+      "panasonic-pt-mz770"
+    ]
+  },
+  "epson-eb-l1755u-elplm15": {
+    "wide": [
+      3.45,
+      -8.18
+    ],
+    "tele": [
+      5.57,
+      -8.02
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1755u"
+    ]
+  },
+  "epson-eb-l1755u-elplu03": {
+    "wide": [
+      1.05,
+      -3.49
+    ],
+    "tele": [
+      1.26,
+      -3.28
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1755u"
+    ]
+  },
+  "epson-eb-l1755u-elplu03s": {
+    "wide": [
+      1.05,
+      -3.49
+    ],
+    "tele": [
+      1.26,
+      -3.28
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1755u"
+    ]
+  },
+  "epson-eb-l1755u-elplu04": {
+    "wide": [
+      1.42,
+      -5.65
+    ],
+    "tele": [
+      1.71,
+      -5.52
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1755u"
+    ]
+  },
+  "epson-eb-l1755u-elplw06": {
+    "wide": [
+      2.61,
+      -7.51
+    ],
+    "tele": [
+      3.55,
+      -6.99
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1755u"
+    ]
+  },
+  "epson-eb-l1755u-elplw08": {
+    "wide": [
+      1.88,
+      -3.92
+    ],
+    "tele": [
+      2.64,
+      -5.1
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1755u"
+    ]
+  },
+  "epson-eb-l1755u-elplm10": {
+    "wide": [
+      5.33,
+      -13.21
+    ],
+    "tele": [
+      8.1,
+      -13.08
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1755u"
+    ]
+  },
+  "epson-eb-l1755u-elplm11": {
+    "wide": [
+      7.81,
+      -23.86
+    ],
+    "tele": [
+      11.83,
+      -23.55
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1755u"
+    ]
+  },
+  "epson-eb-l1755u-elpll08": {
+    "wide": [
+      11.59,
+      -31.52
+    ],
+    "tele": [
+      16.21,
+      -31.81
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1755u"
+    ]
+  },
+  "epson-eb-l1505uh-elplm15": {
+    "wide": [
+      3.45,
+      -8.18
+    ],
+    "tele": [
+      5.57,
+      -8.02
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1505uh"
+    ]
+  },
+  "epson-eb-l1505uh-elplu03": {
+    "wide": [
+      1.05,
+      -3.49
+    ],
+    "tele": [
+      1.26,
+      -3.28
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1505uh"
+    ]
+  },
+  "epson-eb-l1505uh-elplu03s": {
+    "wide": [
+      1.05,
+      -3.49
+    ],
+    "tele": [
+      1.26,
+      -3.28
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1505uh"
+    ]
+  },
+  "epson-eb-l1505uh-elplu04": {
+    "wide": [
+      1.42,
+      -5.65
+    ],
+    "tele": [
+      1.71,
+      -5.52
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1505uh"
+    ]
+  },
+  "epson-eb-l1505uh-elplw06": {
+    "wide": [
+      2.61,
+      -7.51
+    ],
+    "tele": [
+      3.55,
+      -6.99
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1505uh"
+    ]
+  },
+  "epson-eb-l1505uh-elplw08": {
+    "wide": [
+      1.88,
+      -3.92
+    ],
+    "tele": [
+      2.64,
+      -5.1
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1505uh"
+    ]
+  },
+  "epson-eb-l1505uh-elplm10": {
+    "wide": [
+      5.33,
+      -13.21
+    ],
+    "tele": [
+      8.1,
+      -13.08
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1505uh"
+    ]
+  },
+  "epson-eb-l1505uh-elplm11": {
+    "wide": [
+      7.81,
+      -23.86
+    ],
+    "tele": [
+      11.83,
+      -23.55
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1505uh"
+    ]
+  },
+  "epson-eb-l1505uh-elpll08": {
+    "wide": [
+      11.59,
+      -31.52
+    ],
+    "tele": [
+      16.21,
+      -31.81
+    ],
+    "aspect": [
+      16,
+      10
+    ],
+    "source": "https://files.support.epson.com/pdf/specs/specification_l1755useries_en_r130.pdf#page=14",
+    "bodies": [
+      "epson-eb-l1505uh"
+    ]
+  },
+  "panasonic-pt-rs20k-et-d75le20": {
+    "wide": [
+      3.712972,
+      -8.32
+    ],
+    "tele": [
+      5.395214,
+      -11.62
+    ],
+    "aspect": [
+      4,
+      3
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "bodies": [
+      "panasonic-pt-rs20k"
+    ]
+  },
+  "panasonic-pt-rs20k-et-d75le6": {
+    "wide": [
+      2.0701,
+      -5.66
+    ],
+    "tele": [
+      2.480056,
+      -7.36
+    ],
+    "aspect": [
+      4,
+      3
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "bodies": [
+      "panasonic-pt-rs20k"
+    ]
+  },
+  "panasonic-pt-rs20k-et-d75le10": {
+    "wide": [
+      2.90195,
+      -8.57
+    ],
+    "tele": [
+      3.750818,
+      -10.85
+    ],
+    "aspect": [
+      4,
+      3
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "bodies": [
+      "panasonic-pt-rs20k"
+    ]
+  },
+  "panasonic-pt-rs20k-et-d75le30": {
+    "wide": [
+      5.356606,
+      -11.31
+    ],
+    "tele": [
+      10.388346,
+      -17.65
+    ],
+    "aspect": [
+      4,
+      3
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "bodies": [
+      "panasonic-pt-rs20k"
+    ]
+  },
+  "panasonic-pt-rs20k-et-d75le40": {
+    "wide": [
+      10.256266,
+      -15.77
+    ],
+    "tele": [
+      16.351758,
+      -16.15
+    ],
+    "aspect": [
+      4,
+      3
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "bodies": [
+      "panasonic-pt-rs20k"
+    ]
+  },
+  "panasonic-pt-rs20k-et-d75le8": {
+    "wide": [
+      16.394938,
+      -38.62
+    ],
+    "tele": [
+      30.717998,
+      -35.98
+    ],
+    "aspect": [
+      4,
+      3
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "bodies": [
+      "panasonic-pt-rs20k"
+    ]
+  },
+  "panasonic-pt-rs20k-et-d75le50": {
+    "wide": [
+      1.575308,
+      -7.13
+    ],
+    "tele": [
+      1.575308,
+      -7.13
+    ],
+    "aspect": [
+      4,
+      3
+    ],
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/rz21k_manual_en.pdf#page=48",
+    "bodies": [
+      "panasonic-pt-rs20k"
     ]
   }
 }

@@ -1,0 +1,1224 @@
+[
+  {
+    "id": "awol-vision-aetherion-max",
+    "brand": "AWOL Vision",
+    "model": "Aetherion Max",
+    "url": "https://awolvision.com/products/rgb-laser-ust-projector-aetherion-max",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 3300,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.2,
+      0.2
+    ],
+    "throwRatio": 0.2,
+    "matrixResolution": [
+      1920,
+      1080
+    ],
+    "throwModel": "ust",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://support.awolvision.com/hc/en-us/articles/15164696998159-Is-the-Aetherion-s-resolution-4K",
+      "throwRange": "https://support.awolvision.com/hc/en-us/articles/17448158129935-How-do-I-choose-between-the-AWOL-Aetherion-projector-and-AWOL-LTV-series-projector",
+      "throwRatio": "https://support.awolvision.com/hc/en-us/articles/17448158129935-How-do-I-choose-between-the-AWOL-Aetherion-projector-and-AWOL-LTV-series-projector",
+      "matrixResolution": "https://support.awolvision.com/hc/en-us/articles/15164696998159-Is-the-Aetherion-s-resolution-4K",
+      "throwModel": "https://support.awolvision.com/hc/en-us/articles/17448158129935-How-do-I-choose-between-the-AWOL-Aetherion-projector-and-AWOL-LTV-series-projector"
+    },
+    "notesEn": "The 3840 × 2160 image uses pixel shifting on a 1080p chip. Nominal optical ratio only. Verify wall clearance on the installation drawing."
+  },
+  {
+    "id": "awol-vision-aetherion-pro",
+    "brand": "AWOL Vision",
+    "model": "Aetherion Pro",
+    "url": "https://awolvision.com/products/rgb-laser-ust-projector-aetherion-pro",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 2600,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.2,
+      0.2
+    ],
+    "throwRatio": 0.2,
+    "matrixResolution": [
+      1920,
+      1080
+    ],
+    "throwModel": "ust",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://support.awolvision.com/hc/en-us/articles/15164696998159-Is-the-Aetherion-s-resolution-4K",
+      "throwRange": "https://support.awolvision.com/hc/en-us/articles/17448158129935-How-do-I-choose-between-the-AWOL-Aetherion-projector-and-AWOL-LTV-series-projector",
+      "throwRatio": "https://support.awolvision.com/hc/en-us/articles/17448158129935-How-do-I-choose-between-the-AWOL-Aetherion-projector-and-AWOL-LTV-series-projector",
+      "matrixResolution": "https://support.awolvision.com/hc/en-us/articles/15164696998159-Is-the-Aetherion-s-resolution-4K",
+      "throwModel": "https://support.awolvision.com/hc/en-us/articles/17448158129935-How-do-I-choose-between-the-AWOL-Aetherion-projector-and-AWOL-LTV-series-projector"
+    },
+    "notesEn": "The 3840 × 2160 image uses pixel shifting on a 1080p chip. Nominal optical ratio only. Verify wall clearance on the installation drawing."
+  },
+  {
+    "id": "awol-vision-ltv-3000-pro",
+    "brand": "AWOL Vision",
+    "model": "LTV-3000 Pro",
+    "url": "https://awolvision.com/products/4k-3d-triple-laser-projector-ltv-3000pro",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwRatio": 0.25,
+    "lightSource": "Triple laser",
+    "throwModel": "ust",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Nominal optical ratio only. Verify wall clearance on the installation drawing."
+  },
+  {
+    "id": "awol-vision-ltv-3500-pro",
+    "brand": "AWOL Vision",
+    "model": "LTV-3500 Pro",
+    "url": "https://awolvision.com/en-ca/blogs/awol-vision-blog/ansi-lumen-vs-lumen",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 3300,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwRatio": 0.25,
+    "throwModel": "ust",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://awolvision.com/zh-ca/blogs/awol-vision-blog/what-is-the-best-resolution",
+      "throwRange": "https://support.awolvision.com/hc/en-us/articles/17448158129935-How-do-I-choose-between-the-AWOL-Aetherion-projector-and-AWOL-LTV-series-projector",
+      "throwRatio": "https://support.awolvision.com/hc/en-us/articles/17448158129935-How-do-I-choose-between-the-AWOL-Aetherion-projector-and-AWOL-LTV-series-projector",
+      "throwModel": "https://support.awolvision.com/hc/en-us/articles/17448158129935-How-do-I-choose-between-the-AWOL-Aetherion-projector-and-AWOL-LTV-series-projector"
+    },
+    "notesEn": "The projector also has a separately published ISO rating. This is the Pro version. Nominal optical ratio only. Verify wall clearance on the installation drawing."
+  },
+  {
+    "id": "dangbei-atom",
+    "brand": "Dangbei",
+    "model": "Atom",
+    "url": "https://us.dangbei.com/products/dangbei-atom-laser-projector-with-google-tv",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 1200,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "Laser",
+    "diagonalRange": [
+      40,
+      180
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "dangbei-dbox02",
+    "brand": "Dangbei",
+    "model": "DBOX02",
+    "url": "https://us.dangbei.com/products/dangbei-dbox02-mars-pro-2-4k-laser-projector-with-licensed-netflix",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 2450,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.27,
+      1.27
+    ],
+    "throwRatio": 1.27,
+    "lightSource": "Laser",
+    "diagonalRange": [
+      60,
+      200
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "Also sold as Mars Pro 2."
+  },
+  {
+    "id": "dangbei-dbox02-pro",
+    "brand": "Dangbei",
+    "model": "DBOX02 Pro",
+    "url": "https://us.dangbei.com/products/dangbei-dbox02-pro",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.27,
+      1.27
+    ],
+    "throwRatio": 1.27,
+    "displayTechnology": "DLP",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "emotn-n1",
+    "brand": "Emotn",
+    "model": "N1",
+    "url": "https://us.dangbei.com/products/emotn-n1-netflix-certified-smart-projector-with-built-in-bluetooth-speaker-mode",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 330,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.25,
+      1.25
+    ],
+    "throwRatio": 1.25,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "diagonalRange": [
+      60,
+      120
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "dangbei-freedo",
+    "brand": "Dangbei",
+    "model": "Freedo",
+    "url": "https://us.dangbei.com/products/dangbei-freedo-portable-google-tv-projector-with-gimbal-stand",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 450,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "displayTechnology": "DLP",
+    "lightSource": "LED",
+    "diagonalRange": [
+      40,
+      180
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "dangbei-mp1-max",
+    "brand": "Dangbei",
+    "model": "MP1 Max",
+    "url": "https://us.dangbei.com/products/dangbei-mp1-max-led-and-tri-laser-4k-projector-with-google-tv",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 3100,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "displayTechnology": "DLP",
+    "lightSource": "Triple laser + LED",
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "dangbei-n2-mini",
+    "brand": "Dangbei",
+    "model": "N2 Mini",
+    "url": "https://us.dangbei.com/products/dangbei-n2-mini-portable-projector",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 200,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.25,
+      1.25
+    ],
+    "throwRatio": 1.25,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "diagonalRange": [
+      40,
+      120
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "dangbei-neo",
+    "brand": "Dangbei",
+    "model": "Neo",
+    "url": "https://us.dangbei.com/products/dangbei-neo-mini-portable-1080p-projector-with-native-netflix",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 540,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "displayTechnology": "DLP",
+    "lightSource": "LED",
+    "diagonalRange": [
+      37.5,
+      120
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "formovie-cinema-edge",
+    "brand": "Formovie",
+    "model": "Cinema Edge",
+    "url": "https://www.formovie.com/products/cinema-edge",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 2100,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.23,
+      0.23
+    ],
+    "throwRatio": 0.23,
+    "diagonalRange": [
+      80,
+      150
+    ],
+    "throwModel": "ust",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Nominal optical ratio only. Verify wall clearance on the installation drawing."
+  },
+  {
+    "id": "formovie-theater",
+    "brand": "Formovie",
+    "model": "THEATER",
+    "url": "https://www.formovie.com/products/formovie-theater-4k-laser-projector",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 1800,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.23,
+      0.23
+    ],
+    "throwRatio": 0.23,
+    "throwModel": "ust",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Nominal optical ratio only. Verify wall clearance on the installation drawing."
+  },
+  {
+    "id": "formovie-theater-premium",
+    "brand": "Formovie",
+    "model": "THEATER Premium",
+    "url": "https://www.formovie.com/products/theater-premium-4k-laser-projector",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 2200,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.21,
+      0.21
+    ],
+    "throwRatio": 0.21,
+    "diagonalRange": [
+      80,
+      150
+    ],
+    "throwModel": "ust",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Nominal optical ratio only. Verify wall clearance on the installation drawing."
+  },
+  {
+    "id": "formovie-xming-episode-one",
+    "brand": "Formovie",
+    "model": "Xming Episode One",
+    "url": "https://www.formovie.com/products/xming-episode-one",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 150,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://eu.formovie.com/blogs/news/step-by-step-guide-setting-up-your-episode-one-projector",
+      "throwRatio": "https://eu.formovie.com/blogs/news/step-by-step-guide-setting-up-your-episode-one-projector"
+    }
+  },
+  {
+    "id": "formovie-xming-page-one",
+    "brand": "Formovie",
+    "model": "Xming Page One",
+    "url": "https://www.formovie.com/products/xming-page-one",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 320,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Nominal ratio with a published tolerance of ±0.1. This is not a zoom range."
+  },
+  {
+    "id": "jmgo-iris-ultra",
+    "brand": "JMGO",
+    "model": "IRIS Ultra",
+    "url": "https://global.jmgo.com/products/jmgo-iris-ultra",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 4500,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.88,
+      1.7
+    ],
+    "throwRatio": 0.88,
+    "power": 240,
+    "displayTechnology": "DLP",
+    "lightSource": "Triple laser",
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "power": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "The initial setting uses the wide end."
+  },
+  {
+    "id": "jmgo-iris-ultra-max",
+    "brand": "JMGO",
+    "model": "IRIS Ultra Max",
+    "url": "https://global.jmgo.com/products/jmgo-iris-ultra-max",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 6500,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.88,
+      1.7
+    ],
+    "throwRatio": 0.88,
+    "power": 300,
+    "displayTechnology": "DLP",
+    "lightSource": "Triple laser",
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "power": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "The initial setting uses the wide end."
+  },
+  {
+    "id": "jmgo-n1s-nano",
+    "brand": "JMGO",
+    "model": "N1S Nano",
+    "url": "https://global.jmgo.com/products/n1s-nano",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 460,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "LED",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url"
+    }
+  },
+  {
+    "id": "jmgo-n1s-ultimate",
+    "brand": "JMGO",
+    "model": "N1S Ultimate",
+    "url": "https://global.jmgo.com/products/jmgo-n1s-ultimate",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 3300,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "power": 240,
+    "displayTechnology": "DLP",
+    "lightSource": "RGB laser",
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://global.jmgo.com/blogs/blog/reasons-to-love-home-projector",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "power": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "jmgo-n3-4k",
+    "brand": "JMGO",
+    "model": "N3 4K",
+    "url": "https://global.jmgo.com/products/jmgo-n3-4k",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 1800,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1,
+      1.3
+    ],
+    "throwRatio": 1,
+    "opticalZoom": 1.3,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url"
+    },
+    "notesEn": "The initial setting uses the wide end."
+  },
+  {
+    "id": "jmgo-n3-ultimate",
+    "brand": "JMGO",
+    "model": "N3 Ultimate",
+    "url": "https://global.jmgo.com/products/jmgo-n3-ultimate",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 5800,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.88,
+      1.7
+    ],
+    "throwRatio": 0.88,
+    "power": 300,
+    "displayTechnology": "DLP",
+    "lightSource": "Triple laser",
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "power": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "The initial setting uses the wide end."
+  },
+  {
+    "id": "jmgo-o2s-ultra",
+    "brand": "JMGO",
+    "model": "O2S Ultra",
+    "url": "https://global.jmgo.com/products/jmgo-o2s-ultra",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 3600,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.16,
+      0.16
+    ],
+    "throwRatio": 0.16,
+    "diagonalRange": [
+      80,
+      150
+    ],
+    "lightSource": "Triple laser",
+    "throwModel": "ust",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://eu.jmgo.com/pages/amazon-sale-page",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "lightSource": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Nominal optical ratio only. Verify wall clearance on the installation drawing."
+  },
+  {
+    "id": "jmgo-picoflix",
+    "brand": "JMGO",
+    "model": "PicoFlix",
+    "url": "https://global.jmgo.com/products/picoflix",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 420,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "power": 65,
+    "diagonalRange": [
+      40,
+      200
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "jmgo-picoplay",
+    "brand": "JMGO",
+    "model": "PicoPlay",
+    "url": "https://global.jmgo.com/products/jmgo-picoplay",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 400,
+    "lumensBasis": "ISO",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "power": 65,
+    "displayTechnology": "DLP",
+    "diagonalRange": [
+      40,
+      200
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "power": "url",
+      "displayTechnology": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "leica-cine-compact-1",
+    "brand": "Leica",
+    "model": "Cine Compact 1",
+    "url": "https://leica-camera.com/en-int/home-cinema/cine-compact-1/technical-specification",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 1700,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1,
+      1.3
+    ],
+    "throwRatio": 1,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lightSource": "Triple laser",
+    "power": 120,
+    "weight": 4.4,
+    "size": [
+      0.209,
+      0.226,
+      0.193
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "inputVoltage": "url",
+      "lightSource": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url"
+    },
+    "notesEn": "Maximum brightness in Ultra mode. Standard-mode power. Optical range excludes digital zoom. The initial setting uses the wide end.",
+    "geometrySource": "https://leica-camera.com/en-int/home-cinema/cine-compact-1/technical-specification"
+  },
+  {
+    "id": "leica-cine-play-1",
+    "brand": "Leica",
+    "model": "Cine Play 1",
+    "url": "https://leica-camera.com/en-int/leica-cine-play-1-technical-specs",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.9,
+      1.5
+    ],
+    "throwRatio": 0.9,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lightSource": "Triple laser",
+    "power": 180,
+    "weight": 6.7,
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "inputVoltage": "url",
+      "lightSource": "url",
+      "power": "url",
+      "weight": "url"
+    },
+    "notesEn": "Maximum brightness in Ultra mode. Standard-mode power. Width and depth differ between metric and imperial conversions. The initial setting uses the wide end."
+  },
+  {
+    "id": "nexigo-aurora-pro",
+    "brand": "NexiGo",
+    "model": "Aurora Pro",
+    "url": "https://www.nexigo.com/products/aurora-pro-4k-triple-color-ust-laser-projector",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 2400,
+    "lumensBasis": "manufacturer",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.233,
+      0.233
+    ],
+    "throwRatio": 0.233,
+    "displayTechnology": "DLP",
+    "lightSource": "Triple laser",
+    "throwModel": "ust",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Maximum output for the original Aurora Pro. Nominal optical ratio only. Verify wall clearance on the installation drawing."
+  },
+  {
+    "id": "nexigo-nova-mini",
+    "brand": "NexiGo",
+    "model": "Nova Mini",
+    "url": "https://www.nexigo.com/products/nexigo-nova-mini-smart-laser-projector",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 1200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "diagonalRange": [
+      60,
+      150
+    ],
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "Peak rating from the manufacturer laboratory."
+  },
+  {
+    "id": "valerion-streammaster-plus2",
+    "brand": "Valerion",
+    "model": "StreamMaster Plus2",
+    "url": "https://www.valerion.com/product/valerion-streammaster-plus2-plus-4k-rgb-triple-laser-projector",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "lightSource": "RGB triple laser",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url"
+    }
+  },
+  {
+    "id": "valerion-visionmaster-max",
+    "brand": "Valerion",
+    "model": "VisionMaster Max",
+    "url": "https://www.valerion.com/product/valerion-visionmaster-4k-rgb-triple-laser-projector",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.9,
+      1.5
+    ],
+    "throwRatio": 0.9,
+    "lightSource": "RGB triple laser",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url"
+    },
+    "notesEn": "The initial setting uses the wide end."
+  },
+  {
+    "id": "valerion-visionmaster-pro",
+    "brand": "Valerion",
+    "model": "VisionMaster Pro",
+    "url": "https://www.valerion.com/product/valerion-visionmaster-pro2-pro-4k-rgb-triple-laser-projector",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 2500,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.9,
+      1.5
+    ],
+    "throwRatio": 0.9,
+    "lightSource": "RGB triple laser",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url"
+    },
+    "notesEn": "The initial setting uses the wide end."
+  },
+  {
+    "id": "valerion-visionmaster-pro2",
+    "brand": "Valerion",
+    "model": "VisionMaster Pro2",
+    "url": "https://www.valerion.com/product/valerion-visionmaster-pro2-pro-4k-rgb-triple-laser-projector",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.9,
+      1.5
+    ],
+    "throwRatio": 0.9,
+    "lightSource": "RGB triple laser",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url"
+    },
+    "notesEn": "The initial setting uses the wide end."
+  },
+  {
+    "id": "wemax-nova",
+    "brand": "WEMAX",
+    "model": "Nova",
+    "url": "https://www.wemax.com/blogs/tutorials/laser-tv-projector-oled",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 1300,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.233,
+      0.233
+    ],
+    "throwRatio": 0.233,
+    "lightSource": "Laser",
+    "throwModel": "ust",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "https://www.wemax.com/blogs/tutorials/master-the-nova-setup",
+      "throwRatio": "https://www.wemax.com/blogs/tutorials/master-the-nova-setup",
+      "lightSource": "url",
+      "throwModel": "https://www.wemax.com/blogs/tutorials/master-the-nova-setup"
+    },
+    "notesEn": "Nominal optical ratio only. Verify wall clearance on the installation drawing."
+  },
+  {
+    "id": "wemax-nova-pro",
+    "brand": "WEMAX",
+    "model": "Nova Pro",
+    "url": "https://www.wemax.com/products/wemax-cinema-edge",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 2100,
+    "lumensBasis": "ISO",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "throwRange": [
+      0.23,
+      0.23
+    ],
+    "throwRatio": 0.23,
+    "lightSource": "Laser",
+    "throwModel": "ust",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Nominal optical ratio only. Verify wall clearance on the installation drawing."
+  },
+  {
+    "id": "wemax-vogue-pro",
+    "brand": "WEMAX",
+    "model": "Vogue Pro",
+    "url": "https://www.wemax.com/pages/wemax-vogue-pro-faq",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "lumens": 1600,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "throwRange": [
+      1.1,
+      1.1
+    ],
+    "throwRatio": 1.1,
+    "factSources": {
+      "lumens": "https://www.wemax.com/blogs/tutorials/how-to-play-video-games-with-the-wemax-vogue-pro",
+      "lumensBasis": "https://www.wemax.com/blogs/tutorials/how-to-play-video-games-with-the-wemax-vogue-pro",
+      "resolution": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  }
+]

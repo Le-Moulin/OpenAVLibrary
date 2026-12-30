@@ -8,18 +8,24 @@ export function sourceType(item){
   if(light.includes('laser')&&light.includes('led'))return 'hybrid'
   if(light.includes('laser'))return 'laser'
   if(light.includes('led'))return 'led'
-  if(/lamp|uhp/.test(light))return 'lamp'
+  if(/lamp|uhp|xenon/.test(light))return 'lamp'
   return light?'other':'unknown'
 }
 export function matrixType(item){
   const tech=item.displayTechnology
   if(tech==='DMD')return 'DLP'
+  if(tech==='3DLP')return '3-chip DLP'
   return tech||'unknown'
+}
+export function fluxUnit(basis,lang){
+  return basis==='LED'?'lm LED':basis==='center'?'lm '+equipmentTerm('center',lang):'lm'
 }
 export function technicalLine(item,lang){
   if(item?.kind!=='projector')return ''
   const source={'Laser Phosphor':'Laser phosphor','RGB Laser':'RGB laser'}[item.lightSource]||item.lightSource
-  return [source,item.displayTechnology].filter(Boolean).map(val=>equipmentTerm(val,lang)).join(' · ')
+  const info=[source,item.displayTechnology].filter(Boolean).map(val=>equipmentTerm(val,lang))
+  if(item.id==='yaber-k2s')info.push(localString(['Clé TV séparée','Separate TV dongle','Adaptador TV externo','Externer TV-Stick'],lang)+' · '+new Intl.NumberFormat(lang).format(1.54)+':1')
+  return info.join(' · ')
 }
 export function matchesTech(item,source,matrix){
   if(!source&&!matrix)return true
@@ -31,7 +37,7 @@ export function techOptions(lang){
   const tr=(...values)=>localString(values,lang)
   return {
     sourceType:[['laser','Laser'],['led','LED'],['lamp',tr('Lampe','Lamp','Lámpara','Lampe')],['hybrid','Laser + LED'],['other',tr('Autre','Other','Otra','Sonstige')],['unknown',t('unlisted',lang)]],
-    matrixType:[['dlpAny',tr('Tous les DLP','All DLP','Todos los DLP','Alle DLP')],['1-chip DLP',equipmentTerm('1-chip DLP',lang)],['3-chip DLP',equipmentTerm('3-chip DLP',lang)],['lcdAny',tr('Tous les LCD','All LCD','Todos los LCD','Alle LCD')],['3LCD','3LCD'],['SXRD','SXRD'],['unknown',t('unlisted',lang)]]
+    matrixType:[['dlpAny',tr('Tous les DLP','All DLP','Todos los DLP','Alle DLP')],['1-chip DLP',equipmentTerm('1-chip DLP',lang)],['3-chip DLP',equipmentTerm('3-chip DLP',lang)],['6DLP','6DLP'],['lcdAny',tr('Tous les LCD','All LCD','Todos los LCD','Alle LCD')],['2 LCD','2 LCD'],['3LCD','3LCD'],['D-ILA','D-ILA'],['SXRD','SXRD'],['unknown',t('unlisted',lang)]]
   }
 }
 export function technologyControls(lang){
@@ -49,7 +55,7 @@ export function matchesProjector(row,f,byId){
   if(f.life==='discontinued'&&row.lifecycle!=='discontinued')return false
   if(f.life==='unknown'&&row.lifecycle)return false
   if(f.lens==='changeable'&&!row.lenses?.length&&row.lensConfiguration!=='supplied')return false
-  if(f.lens==='supplied'&&row.lensConfiguration!=='supplied')return false
+  if(f.lens==='supplied'&&row.lensConfiguration!=='supplied'&&row.includesLens!==true)return false
   if(f.lens==='integrated'&&(row.inventoryOnly||row.lenses?.length||row.lensConfiguration==='supplied'||!row.throwRange))return false
   if(f.throwAt){
     const value=Number(String(f.throwAt).replace(',','.'))

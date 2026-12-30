@@ -1,0 +1,54 @@
+[
+  {
+    "id": "infiled-il-rss-orgx3-91mk2-esp-aav1-0",
+    "kind": "led",
+    "brand": "INFiLED",
+    "model": "IL-RSS-ORGX3.91mk2 ESP-AAV1.0",
+    "url": "https://www.infiled.com/products-infiled/il-rss-orgx3-9-mk2/",
+    "checked": "2026-12-29",
+    "pitch": 3.91,
+    "resolution": [
+      128,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 5000,
+    "power": 300,
+    "averagePower": 100,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "weight": 13.5,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "GXmk2 ESP-AAV1.0. Power is per panel. Cabinet depth is not specified."
+  },
+  {
+    "id": "infiled-il-rss-irdb1-95mk2-vss-env1-0",
+    "kind": "led",
+    "brand": "INFiLED",
+    "model": "IL-RSS-IRDB1.95mk2 VSS-ENV1.0",
+    "url": "https://www.infiled.com/products-infiled/il-rss-irdb1-95mk2-vss_/",
+    "checked": "2026-12-29",
+    "pitch": 1.95,
+    "resolution": [
+      256,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1200,
+    "power": 165,
+    "averagePower": 55,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "weight": 8.7,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "Studio series APAC version VSS-ENV1.0. Power is per panel. Cabinet depth is not specified."
+  }
+]

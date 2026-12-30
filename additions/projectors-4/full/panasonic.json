@@ -1,0 +1,1579 @@
+[
+  {
+    "id": "panasonic-pt-rq35k",
+    "brand": "Panasonic",
+    "model": "PT-RQ35K",
+    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RQ35K_S_2P_ctlg_Eng_PC.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 30500,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.598,
+      0.353,
+      0.78
+    ],
+    "weight": 69.8,
+    "power": 2550,
+    "lenses": [
+      "panasonic-et-d3les20-096",
+      "panasonic-et-d75le20-096",
+      "panasonic-et-d3lew10-096",
+      "panasonic-et-d75le10-096",
+      "panasonic-et-d3let30-096",
+      "panasonic-et-d75le30-096",
+      "panasonic-et-d3let40-096",
+      "panasonic-et-d75le40-096"
+    ],
+    "throwRange": [
+      1.67,
+      2.41
+    ],
+    "throwRatio": 1.67,
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "matrixResolution": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RQ35K_S_2P_ctlg_Eng_PC.pdf#page=2",
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/Panasonic_Brochure_Projectors_January_2024_1.pdf",
+    "notesEn": "Select the installed lens from the documented subset. Original generation. Full output requires 200–240 V. Dimensions exclude protrusions. Quad Pixel Drive enabled."
+  },
+  {
+    "id": "panasonic-pt-rz34k",
+    "brand": "Panasonic",
+    "model": "PT-RZ34K",
+    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RQ35K_S_2P_ctlg_Eng_PC.pdf#page=2",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 30500,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.598,
+      0.353,
+      0.78
+    ],
+    "weight": 68.6,
+    "power": 2450,
+    "lenses": [
+      "panasonic-et-d3les20-096",
+      "panasonic-et-d75le20-096",
+      "panasonic-et-d3lew10-096",
+      "panasonic-et-d75le10-096",
+      "panasonic-et-d3let30-096",
+      "panasonic-et-d75le30-096",
+      "panasonic-et-d3let40-096",
+      "panasonic-et-d75le40-096"
+    ],
+    "throwRange": [
+      1.67,
+      2.41
+    ],
+    "throwRatio": 1.67,
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "matrixResolution": "url",
+      "dimensionBasis": "url",
+      "diagonalRange": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RQ35K_S_2P_ctlg_Eng_PC.pdf#page=2",
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/Panasonic_Brochure_Projectors_January_2024_1.pdf",
+    "notesEn": "Select the installed lens from the documented subset. Original generation. Full output requires 200–240 V. Dimensions exclude protrusions."
+  },
+  {
+    "id": "panasonic-pt-rz31k",
+    "brand": "Panasonic",
+    "model": "PT-RZ31K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz31k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 30000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.7,
+      0.418,
+      1.25
+    ],
+    "weight": 79,
+    "power": 2870,
+    "lenses": [
+      "panasonic-et-d3les20-096",
+      "panasonic-et-d75le20-096",
+      "panasonic-et-d3lew10-096",
+      "panasonic-et-d75le10-096",
+      "panasonic-et-d3let30-096",
+      "panasonic-et-d75le30-096",
+      "panasonic-et-d3let40-096",
+      "panasonic-et-d75le40-096"
+    ],
+    "throwRange": [
+      1.67,
+      2.41
+    ],
+    "throwRatio": 1.67,
+    "dimensionBasis": "Including protrusions and feet at minimum height",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "dimensionBasis": "url",
+      "matrixResolution": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz31k/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz31k/accessories/",
+    "notesEn": "Select the installed lens from the documented subset. High mode at 200 V. Lower voltages restrict output."
+  },
+  {
+    "id": "panasonic-pt-rz16k",
+    "brand": "Panasonic",
+    "model": "PT-RZ16K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz16k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 16000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.6,
+      0.307,
+      0.745
+    ],
+    "weight": 49,
+    "power": 1100,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-d3les20-096",
+      "panasonic-et-d75le20-096",
+      "panasonic-et-d3lew10-096",
+      "panasonic-et-d75le10-096",
+      "panasonic-et-d3let30-096",
+      "panasonic-et-d75le30-096",
+      "panasonic-et-d3let40-096",
+      "panasonic-et-d75le40-096"
+    ],
+    "throwRange": [
+      1.67,
+      2.41
+    ],
+    "throwRatio": 1.67,
+    "dimensionBasis": "Including protrusions",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "dimensionBasis": "url",
+      "matrixResolution": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz16k/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz16k/options/",
+    "notesEn": "Select the installed lens from the documented subset. Maximum consumption."
+  },
+  {
+    "id": "panasonic-pt-rz14k",
+    "brand": "Panasonic",
+    "model": "PT-RZ14K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz14k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 14000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.55,
+      0.22,
+      0.57
+    ],
+    "weight": 35,
+    "power": 1080,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-d3les20",
+      "panasonic-et-d75le20",
+      "panasonic-et-d3lew10",
+      "panasonic-et-d75le10",
+      "panasonic-et-d3let30",
+      "panasonic-et-d75le30",
+      "panasonic-et-d3let40",
+      "panasonic-et-d75le40"
+    ],
+    "throwRange": [
+      2,
+      2.9
+    ],
+    "throwRatio": 2,
+    "dimensionBasis": "Excluding protrusions",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "dimensionBasis": "url",
+      "matrixResolution": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz14k/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz14k/options/",
+    "notesEn": "Select the installed lens from the documented subset. Maximum power at 100–120 V. At 200–240 V it falls to 1,050 W."
+  },
+  {
+    "id": "panasonic-pt-htq20",
+    "brand": "Panasonic",
+    "model": "PT-HTQ20",
+    "url": "https://docs.connect.panasonic.com/projector/products/htq20/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 20000,
+    "lumensBasis": "ANSI",
+    "lightSource": "RGB Laser",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.59,
+      0.22,
+      0.6
+    ],
+    "weight": 38.7,
+    "power": 1450,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-d3les20-096",
+      "panasonic-et-d3les250-096",
+      "panasonic-et-d3lew10-096",
+      "panasonic-et-d3let30-096",
+      "panasonic-et-d3let40-096"
+    ],
+    "throwRange": [
+      1.67,
+      2.41
+    ],
+    "throwRatio": 1.67,
+    "dimensionBasis": "Excluding feet, protrusions and lens",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "dimensionBasis": "url",
+      "matrixResolution": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/htq20/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/htq20/options/",
+    "notesEn": "Select the installed lens from the documented subset. Quad Pixel Drive at 16:10. Maximum consumption at 200–240 V. Output may be restricted at 100–120 V."
+  },
+  {
+    "id": "panasonic-pt-rq50k",
+    "brand": "Panasonic",
+    "model": "PT-RQ50K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq50k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      4096,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 50000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "displayTechnology": "3-chip DLP",
+    "size": [
+      0.72,
+      0.445,
+      1.07
+    ],
+    "weight": 126,
+    "power": 4100,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-d3qs400-rq50k",
+      "panasonic-et-d3qw200-rq50k",
+      "panasonic-et-d3qw300-rq50k",
+      "panasonic-et-d3qt500-rq50k",
+      "panasonic-et-d3qt600-rq50k",
+      "panasonic-et-d3qt700-rq50k",
+      "panasonic-et-d3qt800-rq50k"
+    ],
+    "throwRange": [
+      1.43,
+      2.09
+    ],
+    "throwRatio": 1.43,
+    "dimensionBasis": "Excluding handle, feet and protrusions",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "dimensionBasis": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rq50k/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq50k/options/",
+    "notesEn": "Select the installed lens from the documented subset. Native 4K. Maximum power at 200–240 V. At 100–120 V the unit is limited to 1,100 W. Lens calibration is required after installation."
+  },
+  {
+    "id": "panasonic-pt-mz16kl",
+    "brand": "Panasonic",
+    "model": "PT-MZ16KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 16000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.65,
+      0.211,
+      0.44
+    ],
+    "weight": 22.3,
+    "power": 1050,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-ems600-mz16k-series",
+      "panasonic-et-emw200-mz16k-series",
+      "panasonic-et-emw300-mz16k-series",
+      "panasonic-et-emw400-mz16k-series",
+      "panasonic-et-emw500-mz16k-series",
+      "panasonic-et-emt700-mz16k-series",
+      "panasonic-et-emt800"
+    ],
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "throwRatio": 1.35,
+    "dimensionBasis": "Excluding lens",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "dimensionBasis": "url",
+      "inputVoltage": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz16k/options/",
+    "notesEn": "Select the installed lens from the documented subset. The specified diagonal range is 80–500 inches for these lenses."
+  },
+  {
+    "id": "panasonic-pt-mz13kl",
+    "brand": "Panasonic",
+    "model": "PT-MZ13KL",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 13000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.65,
+      0.211,
+      0.44
+    ],
+    "weight": 22.3,
+    "power": 800,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-ems600-mz16k-series",
+      "panasonic-et-emw200-mz16k-series",
+      "panasonic-et-emw300-mz16k-series",
+      "panasonic-et-emw400-mz16k-series",
+      "panasonic-et-emw500-mz16k-series",
+      "panasonic-et-emt700-mz16k-series",
+      "panasonic-et-emt800"
+    ],
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "throwRatio": 1.35,
+    "dimensionBasis": "Excluding lens",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "dimensionBasis": "url",
+      "inputVoltage": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz16k/options/",
+    "notesEn": "Select the installed lens from the documented subset. The specified diagonal range is 80–500 inches for these lenses."
+  },
+  {
+    "id": "panasonic-pt-mz882l",
+    "brand": "Panasonic",
+    "model": "PT-MZ882L",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 8200,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.561,
+      0.224,
+      0.437
+    ],
+    "weight": 17.8,
+    "power": 465,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-els20-mz882-series",
+      "panasonic-et-elw22-mz882-series",
+      "panasonic-et-elu20-mz882-series",
+      "panasonic-et-elw20-mz882-series",
+      "panasonic-et-elt22-mz882-series",
+      "panasonic-et-elt23-mz882-series"
+    ],
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 1.61,
+    "dimensionBasis": "Without lens, feet retracted, including protrusions",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "dimensionBasis": "url",
+      "inputVoltage": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz882/options/",
+    "notesEn": "Select the installed lens from the documented subset. The L version ships without a lens. Maximum consumption is lower at 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-mz782l",
+    "brand": "Panasonic",
+    "model": "PT-MZ782L",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 7500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.561,
+      0.224,
+      0.437
+    ],
+    "weight": 17.8,
+    "power": 435,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-els20-mz882-series",
+      "panasonic-et-elw22-mz882-series",
+      "panasonic-et-elu20-mz882-series",
+      "panasonic-et-elw20-mz882-series",
+      "panasonic-et-elt22-mz882-series",
+      "panasonic-et-elt23-mz882-series"
+    ],
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 1.61,
+    "dimensionBasis": "Without lens, feet retracted, including protrusions",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "dimensionBasis": "url",
+      "inputVoltage": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz882/options/",
+    "notesEn": "Select the installed lens from the documented subset. The L version ships without a lens. Maximum consumption is lower at 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-mz682l",
+    "brand": "Panasonic",
+    "model": "PT-MZ682L",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 6500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.561,
+      0.224,
+      0.437
+    ],
+    "weight": 16.8,
+    "power": 360,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-els20-mz882-series",
+      "panasonic-et-elw22-mz882-series",
+      "panasonic-et-elu20-mz882-series",
+      "panasonic-et-elw20-mz882-series",
+      "panasonic-et-elt22-mz882-series",
+      "panasonic-et-elt23-mz882-series"
+    ],
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 1.61,
+    "dimensionBasis": "Without lens, feet retracted, including protrusions",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "dimensionBasis": "url",
+      "inputVoltage": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/mz882/options/",
+    "notesEn": "Select the installed lens from the documented subset. The L version ships without a lens. Maximum consumption is lower at 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-rq7l",
+    "brand": "Panasonic",
+    "model": "PT-RQ7L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 7500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.498,
+      0.17,
+      0.44
+    ],
+    "weight": 16.6,
+    "power": 670,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-dle170-rq7-series-4k",
+      "panasonic-et-dle060-rq7-series-4k",
+      "panasonic-et-dle085-rq7-series-4k",
+      "panasonic-et-dle105-rq7-series-4k",
+      "panasonic-et-dle150-rq7-series-4k",
+      "panasonic-et-dle250-rq7-series-4k",
+      "panasonic-et-dle350-rq7-series-4k",
+      "panasonic-et-dle450-rq7-series-4k"
+    ],
+    "throwRange": [
+      1.71,
+      2.4
+    ],
+    "throwRatio": 1.71,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "matrixResolution": [
+      1920,
+      1080
+    ],
+    "dimensionBasis": "Feet retracted, excluding protrusions",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "matrixResolution": "url",
+      "dimensionBasis": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "notesEn": "Select the installed lens from the documented subset. Quad Pixel Drive at 16:9. Maximum power is lower at 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-rq6l",
+    "brand": "Panasonic",
+    "model": "PT-RQ6L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 6500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.498,
+      0.17,
+      0.44
+    ],
+    "weight": 16.6,
+    "power": 600,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-dle170-rq7-series-4k",
+      "panasonic-et-dle060-rq7-series-4k",
+      "panasonic-et-dle085-rq7-series-4k",
+      "panasonic-et-dle105-rq7-series-4k",
+      "panasonic-et-dle150-rq7-series-4k",
+      "panasonic-et-dle250-rq7-series-4k",
+      "panasonic-et-dle350-rq7-series-4k",
+      "panasonic-et-dle450-rq7-series-4k"
+    ],
+    "throwRange": [
+      1.71,
+      2.4
+    ],
+    "throwRatio": 1.71,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "matrixResolution": [
+      1920,
+      1080
+    ],
+    "dimensionBasis": "Feet retracted, excluding protrusions",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "matrixResolution": "url",
+      "dimensionBasis": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "notesEn": "Select the installed lens from the documented subset. Quad Pixel Drive at 16:9. Maximum power is lower at 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-rz7l",
+    "brand": "Panasonic",
+    "model": "PT-RZ7L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 7500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.498,
+      0.17,
+      0.44
+    ],
+    "weight": 16.6,
+    "power": 660,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-dle170-rz7-series-wuxga",
+      "panasonic-et-dle060",
+      "panasonic-et-dle085-rz7-series-wuxga",
+      "panasonic-et-dle105-rz7-series-wuxga",
+      "panasonic-et-dle150-rz7-series-wuxga",
+      "panasonic-et-dle250-rz7-series-wuxga",
+      "panasonic-et-dle350-rz7-series-wuxga",
+      "panasonic-et-dle450-rz7-series-wuxga"
+    ],
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 1.71,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "dimensionBasis": "Feet retracted, excluding protrusions",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "matrixResolution": "url",
+      "dimensionBasis": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "notesEn": "Select the installed lens from the documented subset. WUXGA at 16:10. Maximum power is lower at 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-rz6l",
+    "brand": "Panasonic",
+    "model": "PT-RZ6L",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 6500,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.498,
+      0.17,
+      0.44
+    ],
+    "weight": 16.6,
+    "power": 590,
+    "powerBasis": "maximum",
+    "lenses": [
+      "panasonic-et-dle170-rz7-series-wuxga",
+      "panasonic-et-dle060",
+      "panasonic-et-dle085-rz7-series-wuxga",
+      "panasonic-et-dle105-rz7-series-wuxga",
+      "panasonic-et-dle150-rz7-series-wuxga",
+      "panasonic-et-dle250-rz7-series-wuxga",
+      "panasonic-et-dle350-rz7-series-wuxga",
+      "panasonic-et-dle450-rz7-series-wuxga"
+    ],
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 1.71,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "dimensionBasis": "Feet retracted, excluding protrusions",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "matrixResolution": "url",
+      "dimensionBasis": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "notesEn": "Select the installed lens from the documented subset. WUXGA at 16:10. Maximum power is lower at 200–240 V."
+  },
+  {
+    "id": "panasonic-pt-cmz50",
+    "brand": "Panasonic",
+    "model": "PT-CMZ50",
+    "url": "https://docs.connect.panasonic.com/projector/products/cmz50/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 5200,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.495,
+      0.176,
+      0.421
+    ],
+    "weight": 9.5,
+    "power": 325,
+    "powerBasis": "maximum",
+    "throwRange": [
+      0.235,
+      0.235
+    ],
+    "throwRatio": 0.235,
+    "diagonalRange": [
+      80,
+      120
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "Feet retracted",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "inputVoltage": "url",
+      "dimensionBasis": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/cmz50/spec/",
+    "notesEn": "Fixed 16:10 ratio. Check the installation drawing for wall clearance. Maximum power at 200–240 V is 310 W."
+  },
+  {
+    "id": "panasonic-pt-mz880",
+    "brand": "Panasonic",
+    "model": "PT-MZ880",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/Panasonic_Brochure_Projectors_January_2024_1.pdf#page=9",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 8000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.561,
+      0.19,
+      0.437
+    ],
+    "weight": 18.6,
+    "power": 490,
+    "powerBasis": "maximum",
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 1.61,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "Feet retracted, depth excludes the lens and protrusions",
+    "lensConfiguration": "supplied",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "source",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "lensConfiguration": "source"
+    },
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/Panasonic_Brochure_Projectors_January_2024_1.pdf#page=9",
+    "source": "https://na.panasonic.com/ns/287295_Pre_PT-MZ880_Series_Global.pdf#page=2",
+    "notesEn": "The supplied lens range is given to two decimals in the series brochure. Mass includes the lens. Cabinet depth excludes it."
+  },
+  {
+    "id": "panasonic-pt-mz780",
+    "brand": "Panasonic",
+    "model": "PT-MZ780",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/Panasonic_Brochure_Projectors_January_2024_1.pdf#page=9",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.561,
+      0.19,
+      0.437
+    ],
+    "weight": 18.6,
+    "power": 435,
+    "powerBasis": "maximum",
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 1.61,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "Feet retracted, depth excludes the lens and protrusions",
+    "lensConfiguration": "supplied",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "source",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "lensConfiguration": "source"
+    },
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/Panasonic_Brochure_Projectors_January_2024_1.pdf#page=9",
+    "source": "https://na.panasonic.com/ns/287295_Pre_PT-MZ880_Series_Global.pdf#page=2",
+    "notesEn": "The supplied lens range is given to two decimals in the series brochure. Mass includes the lens. Cabinet depth excludes it."
+  },
+  {
+    "id": "panasonic-pt-mz680",
+    "brand": "Panasonic",
+    "model": "PT-MZ680",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/Panasonic_Brochure_Projectors_January_2024_1.pdf#page=9",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.561,
+      0.19,
+      0.437
+    ],
+    "weight": 17.6,
+    "power": 360,
+    "powerBasis": "maximum",
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 1.61,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "Feet retracted, depth excludes the lens and protrusions",
+    "lensConfiguration": "supplied",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "source",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "lensConfiguration": "source"
+    },
+    "geometrySource": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/Panasonic_Brochure_Projectors_January_2024_1.pdf#page=9",
+    "source": "https://na.panasonic.com/ns/287295_Pre_PT-MZ880_Series_Global.pdf#page=2",
+    "notesEn": "The supplied lens range is given to two decimals in the series brochure. Mass includes the lens. Cabinet depth excludes it."
+  },
+  {
+    "id": "panasonic-pt-mz570",
+    "brand": "Panasonic",
+    "model": "PT-MZ570",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz670/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 5500,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.56,
+      0.205,
+      0.443
+    ],
+    "weight": 16.9,
+    "power": 450,
+    "throwRange": [
+      1.6,
+      2.8
+    ],
+    "throwRatio": 1.6,
+    "lensConfiguration": "supplied",
+    "shiftRange": [
+      -0.35,
+      0.35,
+      -0.67,
+      0.67
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "dimensionBasis": "With supplied lens",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lensConfiguration": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url",
+      "dimensionBasis": "url",
+      "inputVoltage": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/mz670/spec/",
+    "notesEn": "Supplied zoom only. Both dimensions and mass include the lens."
+  },
+  {
+    "id": "panasonic-pt-rcq10",
+    "brand": "Panasonic",
+    "model": "PT-RCQ10",
+    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RCQ10_2P_ctlg_Eng_PC.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      2715,
+      1697
+    ],
+    "lumens": 10000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.498,
+      0.2,
+      0.581
+    ],
+    "weight": 24.2,
+    "power": 1100,
+    "lenses": [
+      "panasonic-et-dle170",
+      "panasonic-et-dle085",
+      "panasonic-et-dle105",
+      "panasonic-et-dle150",
+      "panasonic-et-dle250",
+      "panasonic-et-dle350",
+      "panasonic-et-dle060",
+      "panasonic-et-dle450"
+    ],
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 1.71,
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "With supplied lens",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "matrixResolution": "url",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "includesLens": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RCQ10_2P_ctlg_Eng_PC.pdf#page=2",
+    "notesEn": "Select the installed lens from the documented subset. The first profile is equivalent to the supplied lens. Dimensions and mass include the supplied lens. Output resolution is for Smooth Pixel Drive.",
+    "includesLens": true
+  },
+  {
+    "id": "panasonic-pt-rcq80",
+    "brand": "Panasonic",
+    "model": "PT-RCQ80",
+    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RCQ10_2P_ctlg_Eng_PC.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "resolution": [
+      2715,
+      1697
+    ],
+    "lumens": 8000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.498,
+      0.2,
+      0.581
+    ],
+    "weight": 24.2,
+    "power": 880,
+    "lenses": [
+      "panasonic-et-dle170",
+      "panasonic-et-dle085",
+      "panasonic-et-dle105",
+      "panasonic-et-dle150",
+      "panasonic-et-dle250",
+      "panasonic-et-dle350",
+      "panasonic-et-dle060",
+      "panasonic-et-dle450"
+    ],
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 1.71,
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "With supplied lens",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "matrixResolution": "url",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "includesLens": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RCQ10_2P_ctlg_Eng_PC.pdf#page=2",
+    "notesEn": "Select the installed lens from the documented subset. The first profile is equivalent to the supplied lens. Dimensions and mass include the supplied lens. Output resolution is for Smooth Pixel Drive.",
+    "includesLens": true
+  },
+  {
+    "id": "panasonic-pt-rz970",
+    "brand": "Panasonic",
+    "model": "PT-RZ970",
+    "url": "https://docs.connect.panasonic.com/projector/products/rz970/spec/",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 9400,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.498,
+      0.2,
+      0.581
+    ],
+    "weight": 23.2,
+    "power": 1050,
+    "lenses": [
+      "panasonic-et-dle170",
+      "panasonic-et-dle085",
+      "panasonic-et-dle105",
+      "panasonic-et-dle150",
+      "panasonic-et-dle250",
+      "panasonic-et-dle350"
+    ],
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 1.71,
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "dimensionBasis": "With supplied lens",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "matrixResolution": "url",
+      "inputVoltage": "url",
+      "dimensionBasis": "url",
+      "includesLens": "url"
+    },
+    "geometrySource": "https://docs.connect.panasonic.com/projector/products/rz970/spec/",
+    "source": "https://docs.connect.panasonic.com/projector/products/rz970/accessories/",
+    "notesEn": "Select the installed lens from the documented subset. The first profile is equivalent to the supplied lens. Dimensions and mass include the supplied lens. The options table specifies more precise WUXGA ratios.",
+    "includesLens": true
+  },
+  {
+    "id": "panasonic-pt-dz780",
+    "brand": "Panasonic",
+    "model": "PT-DZ780",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=19",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 7000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "displayTechnology": "1-chip DLP",
+    "size": [
+      0.498,
+      0.175,
+      0.521
+    ],
+    "weight": 17.8,
+    "power": 790,
+    "lensConfiguration": "supplied",
+    "throwRange": [
+      1.7,
+      2.4
+    ],
+    "throwRatio": 1.7,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "lensConfiguration": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "geometrySource": "https://ap.connect.panasonic.com/sites/default/files/media/document/2024-04/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=19",
+    "notesEn": "Standard zoom on the PT-DZ780. Consumption is 785 W in Taiwan."
+  },
+  {
+    "id": "panasonic-pt-dz21k",
+    "brand": "Panasonic",
+    "model": "PT-DZ21K",
+    "url": "https://news.panasonic.com/uploads/tmg_block_page_image/file/972/Light_London_2012_PSCEU_PJBU.pdf#page=2",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "lumens": 20000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "power": 2300,
+    "lenses": [
+      "panasonic-et-d75le20-dz21k-wuxga",
+      "panasonic-et-d75le10-dz21k-wuxga",
+      "panasonic-et-d75le30-dz21k-wuxga"
+    ],
+    "throwRange": [
+      1.67,
+      2.41
+    ],
+    "throwRatio": 1.67,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "power": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-d75le20_spec_en_1.pdf#page=1",
+    "notesEn": "Select the installed lens from the documented subset. Use the WUXGA column in the individual lens specifications. No shift limits have been transferred from another chassis."
+  }
+]

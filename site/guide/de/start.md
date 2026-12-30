@@ -4,6 +4,8 @@ Sie haben eine 8 m breite Leinwand und 4,20 m Projektionsabstand. Kann der Epson
 
 ## Abstand testen {#try}
 
+Wählen Sie unter **Breite** oder **Projektionsdistanz** einen Grenzwert aus. Der Freigabelink behält die nicht angezeigten Nachkommastellen bei.
+
 Messen Sie entlang der optischen Achse ab dem Bezugspunkt in der Herstellerzeichnung. Eine Messung ab der Gehäuserückseite kann das Ergebnis verändern, besonders bei einem Kurzdistanzobjektiv.
 
 Bei 4,20 m erreicht das Objektiv die gewünschte Bildbreite. Probieren Sie **3,50 m** aus. Das Bild ist selbst in Weitwinkelstellung zu klein. Bei **5 m** ist es selbst in Telestellung zu groß. Der Link öffnet das Beispiel mit den aktuell eingestellten Werten im Rechner.
@@ -18,6 +20,8 @@ Bei 4,20 m erreicht das Objektiv die gewünschte Bildbreite. Probieren Sie **3,5
 [Projektionsleitfaden lesen](#calculator) oder [Projektor und dokumentiertes Zubehör ansehen](./index.html#detail/epson-eb-pu2213b).
 
 ## Beleuchtungsstärke prüfen {#light}
+
+Aus **LED-Lumen** lässt sich keine Beleuchtungsstärke in Lux bestimmen. Für LED-Projektoren können jedoch verwertbare ANSI- oder ISO-Messwerte vorliegen.
 
 Bei einem Seitenverhältnis von 16:10 misst das projizierte Bild 8 × 5 m. Die für diese Kombination angegebenen 11.300 lm ergeben auf 40 m² bei 100 % Lichtstrom **282,5 lx**. Bei 80 % sinkt der Schätzwert auf **226 lx**. Die Anzeige im Rechner ist gerundet.
 

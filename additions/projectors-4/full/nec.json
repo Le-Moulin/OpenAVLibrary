@@ -1,0 +1,920 @@
+[
+  {
+    "id": "nec-np-m403x",
+    "brand": "NEC",
+    "model": "NP-M403X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=150",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131",
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.5,
+    "power": 264,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.0975,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.51968504,
+      2.58759843
+    ],
+    "throwRatio": 1.51968504,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        3.1388888889,
+        -4.9666666667
+      ],
+      "tele": [
+        5.3362962963,
+        -7.7888888889
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131"
+    },
+    "opticalZoom": 1.7,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "nec-np-m363x",
+    "brand": "NEC",
+    "model": "NP-M363X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=150",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131",
+    "lumens": 3600,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.5,
+    "power": 229,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.0975,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.51968504,
+      2.58759843
+    ],
+    "throwRatio": 1.51968504,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        3.1388888889,
+        -4.9666666667
+      ],
+      "tele": [
+        5.3362962963,
+        -7.7888888889
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131"
+    },
+    "opticalZoom": 1.7,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "nec-np-m323x",
+    "brand": "NEC",
+    "model": "NP-M323X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=150",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131",
+    "lumens": 3200,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.4,
+    "power": 208,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.0975,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.51968504,
+      2.58759843
+    ],
+    "throwRatio": 1.51968504,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        3.1388888889,
+        -4.9666666667
+      ],
+      "tele": [
+        5.3362962963,
+        -7.7888888889
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131"
+    },
+    "opticalZoom": 1.7,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "nec-np-m283x",
+    "brand": "NEC",
+    "model": "NP-M283X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=150",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131",
+    "lumens": 2800,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.4,
+    "power": 197,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.0975,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.51968504,
+      2.58759843
+    ],
+    "throwRatio": 1.51968504,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        3.1388888889,
+        -4.9666666667
+      ],
+      "tele": [
+        5.3362962963,
+        -7.7888888889
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131"
+    },
+    "opticalZoom": 1.7,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "nec-np-m403w",
+    "brand": "NEC",
+    "model": "NP-M403W",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=150",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131",
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.5,
+    "power": 264,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.0975,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.21216342,
+      2.0645311
+    ],
+    "throwRatio": 1.21216342,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.6618518519,
+        -4.9555555556
+      ],
+      "tele": [
+        4.5255555556,
+        -7.9666666667
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131"
+    },
+    "opticalZoom": 1.7,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "nec-np-m363w",
+    "brand": "NEC",
+    "model": "NP-M363W",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=150",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131",
+    "lumens": 3600,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.5,
+    "power": 229,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.0975,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.21216342,
+      2.0645311
+    ],
+    "throwRatio": 1.21216342,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.6618518519,
+        -4.9555555556
+      ],
+      "tele": [
+        4.5255555556,
+        -7.9666666667
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131"
+    },
+    "opticalZoom": 1.7,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "nec-np-m323w",
+    "brand": "NEC",
+    "model": "NP-M323W",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=150",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131",
+    "lumens": 3200,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.4,
+    "power": 208,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.0975,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.21216342,
+      2.0645311
+    ],
+    "throwRatio": 1.21216342,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.6618518519,
+        -4.9555555556
+      ],
+      "tele": [
+        4.5255555556,
+        -7.9666666667
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131"
+    },
+    "opticalZoom": 1.7,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=151",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "nec-np-m333xs",
+    "brand": "NEC",
+    "model": "NP-M333XS",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=152",
+    "checked": "2026-12-29",
+    "resolution": [
+      1024,
+      768
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131",
+    "lumens": 3300,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.7,
+    "power": 264,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.098,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      60,
+      150
+    ],
+    "throwRange": [
+      0.56889764,
+      0.56889764
+    ],
+    "throwRatio": 0.56889764,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        1.2022222222,
+        -4.6333333333
+      ],
+      "tele": [
+        1.2022222222,
+        -4.6333333333
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131"
+    },
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary. Digital zoom excluded.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    }
+  },
+  {
+    "id": "nec-np-m353ws",
+    "brand": "NEC",
+    "model": "NP-M353WS",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=152",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131",
+    "lumens": 3500,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.7,
+    "power": 264,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.098,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      60,
+      150
+    ],
+    "throwRange": [
+      0.45171773,
+      0.45171773
+    ],
+    "throwRatio": 0.45171773,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        1.0188888889,
+        -4.6333333333
+      ],
+      "tele": [
+        1.0188888889,
+        -4.6333333333
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131"
+    },
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary. Digital zoom excluded.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    }
+  },
+  {
+    "id": "nec-np-m303ws",
+    "brand": "NEC",
+    "model": "NP-M303WS",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=152",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131",
+    "lumens": 3000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.6,
+    "power": 208,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.098,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      60,
+      150
+    ],
+    "throwRange": [
+      0.45171773,
+      0.45171773
+    ],
+    "throwRatio": 0.45171773,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        1.0188888889,
+        -4.6333333333
+      ],
+      "tele": [
+        1.0188888889,
+        -4.6333333333
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=131"
+    },
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary. Digital zoom excluded.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=153",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    }
+  },
+  {
+    "id": "nec-np-m403h",
+    "brand": "NEC",
+    "model": "NP-M403H",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=154",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=132",
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.7,
+    "power": 264,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.0975,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.19738031,
+      2.09214092
+    ],
+    "throwRatio": 1.19738031,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        2.7248148148,
+        -7.3444444444
+      ],
+      "tele": [
+        4.7251851852,
+        -9.3555555556
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=132"
+    },
+    "opticalZoom": 1.7,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "opticalZoom": "url"
+    }
+  },
+  {
+    "id": "nec-np-m323h",
+    "brand": "NEC",
+    "model": "NP-M323H",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=154",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=132",
+    "lumens": 3200,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "weight": 3.7,
+    "power": 264,
+    "powerBasis": "typical",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "size": [
+      0.368,
+      0.0975,
+      0.286
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRange": [
+      1.19738031,
+      2.09214092
+    ],
+    "throwRatio": 1.19738031,
+    "throwRangeBasis": "Distance divided by published image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        2.7248148148,
+        -7.3444444444
+      ],
+      "tele": [
+        4.7251851852,
+        -9.3555555556
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=132"
+    },
+    "opticalZoom": 1.7,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+    "notesEn": "High-Bright preset for light output. Typical Normal power at 200–240 V. Ratios calculated at 100 inches. Distance equations interpolate the first and last native-format rows of the NEC chart. Design values can vary.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "power": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "powerBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "inputVoltage": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf#page=155",
+      "diagonalRange": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "opticalZoom": "url"
+    }
+  }
+]

@@ -1,0 +1,417 @@
+[
+  {
+    "id": "roe-visual-diamond-dm2-6",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Diamond DM2.6",
+    "url": "https://www.roevisual.com/uploads/assets/uploads/diamond-brochure-jun.-30-2023-duplicate-duplicate.pdf#page=5",
+    "checked": "2026-12-29",
+    "pitch": 2.6,
+    "resolution": [
+      192,
+      192
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 180,
+    "averagePower": 90,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.08
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/assets/uploads/diamond-brochure-jun.-30-2023-duplicate-duplicate.pdf#page=5",
+    "weight": 5.76,
+    "refreshRate": 3840,
+    "scanRatio": "1/16",
+    "notesEn": "Diamond Series, June 2023, p. 5. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-diamond-dm3-9",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Diamond DM3.9",
+    "url": "https://www.roevisual.com/uploads/assets/uploads/diamond-brochure-jun.-30-2023-duplicate-duplicate.pdf#page=5",
+    "checked": "2026-12-29",
+    "pitch": 3.906,
+    "resolution": [
+      128,
+      128
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 150,
+    "averagePower": 80,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.08
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/assets/uploads/diamond-brochure-jun.-30-2023-duplicate-duplicate.pdf#page=5",
+    "weight": 5.76,
+    "refreshRate": 3840,
+    "scanRatio": "1/16",
+    "notesEn": "Diamond Series, June 2023, p. 5. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-black-marble-bm5-pc-matte",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Black Marble BM5-PC-Matte",
+    "url": "https://www.roevisual.com/en/products/black-marble-bm5",
+    "checked": "2026-12-29",
+    "pitch": 5.7692,
+    "resolution": [
+      104,
+      104
+    ],
+    "panelSize": [
+      0.6,
+      0.6
+    ],
+    "nits": 2000,
+    "power": 270,
+    "averagePower": 135,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.6,
+      0.6,
+      0.103
+    ],
+    "geometrySource": "https://www.roevisual.com/en/products/black-marble-bm5",
+    "weight": 13.5,
+    "refreshRate": 3840,
+    "scanRatio": "1/4",
+    "notesEn": "Floor panel. Use the specified surface finish. No structural loading is inferred from panel weight. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-black-marble-bm5-glass",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Black Marble BM5-Glass",
+    "url": "https://www.roevisual.com/en/products/black-marble-bm5",
+    "checked": "2026-12-29",
+    "pitch": 5.7692,
+    "resolution": [
+      104,
+      104
+    ],
+    "panelSize": [
+      0.6,
+      0.6
+    ],
+    "nits": 800,
+    "power": 270,
+    "averagePower": 135,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.6,
+      0.6,
+      0.11
+    ],
+    "geometrySource": "https://www.roevisual.com/en/products/black-marble-bm5",
+    "weight": 18.3,
+    "refreshRate": 3840,
+    "scanRatio": "1/4",
+    "notesEn": "Floor panel. Use the specified surface finish. No structural loading is inferred from panel weight. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-ruby-rb1-5f",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Ruby RB1.5F",
+    "url": "https://www.roevisual.com/ruby",
+    "checked": "2026-12-29",
+    "pitch": 1.56,
+    "resolution": [
+      320,
+      320
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 140,
+    "averagePower": 70,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.073
+    ],
+    "geometrySource": "https://www.roevisual.com/ruby",
+    "weight": 8.16,
+    "refreshRate": 7680,
+    "scanRatio": "1/10",
+    "notesEn": "F version. Values follow the online comparison table. Earlier sheets list different electrical ratings. Verify the panel revision before power planning. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-ruby-rb1-9f",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Ruby RB1.9F",
+    "url": "https://www.roevisual.com/ruby",
+    "checked": "2026-12-29",
+    "pitch": 1.95,
+    "resolution": [
+      256,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 140,
+    "averagePower": 70,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.073
+    ],
+    "geometrySource": "https://www.roevisual.com/ruby",
+    "weight": 8.3,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "F version. Values follow the online comparison table. Earlier sheets list different electrical ratings. Verify the panel revision before power planning. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-topaz-1-9",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Topaz 1.9",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Topaz/topaz-series-brochure-mar-14-2024.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 1.95,
+    "resolution": [
+      256,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 160,
+    "averagePower": 80,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.073
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Topaz/topaz-series-brochure-mar-14-2024.pdf#page=6",
+    "weight": 8.3,
+    "refreshRate": 7680,
+    "scanRatio": "1/16",
+    "notesEn": "Flat common-anode tile, March 2024, p. 6. Excludes TP-C. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-v8",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish V8",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 8.928571,
+    "resolution": [
+      112,
+      56
+    ],
+    "panelSize": [
+      1.0,
+      0.5
+    ],
+    "nits": 2500,
+    "power": 320,
+    "averagePower": 160,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      1.0,
+      0.5,
+      0.1007
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "weight": 6.5,
+    "refreshRate": 6576,
+    "scanRatio": "1/4",
+    "notesEn": "December 2022 specification. Nominal 8.9 mm pitch represented by 1000/112 mm for layout. Depth includes the power box. Panel body alone is 35 mm. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-v8s",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish V8S",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 8.928571,
+    "resolution": [
+      112,
+      112
+    ],
+    "panelSize": [
+      1.0,
+      1.0
+    ],
+    "nits": 3500,
+    "power": 440,
+    "averagePower": 220,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      1.0,
+      1.0,
+      0.067
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "weight": 9.4,
+    "refreshRate": 3840,
+    "scanRatio": "1/4",
+    "notesEn": "December 2022 specification. Nominal 8.9 mm pitch represented by 1000/112 mm for layout. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-v8t",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish V8T",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "checked": "2026-12-29",
+    "pitch": 8.928571,
+    "resolution": [
+      112,
+      112
+    ],
+    "panelSize": [
+      1.0,
+      1.0
+    ],
+    "nits": 4000,
+    "power": 480,
+    "averagePower": 240,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      1.0,
+      1.0,
+      0.095
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish/vanish-specifications-dec-26-2022.pdf#page=1",
+    "weight": 18,
+    "refreshRate": 3840,
+    "scanRatio": "1/4",
+    "notesEn": "December 2022 specification. Nominal 8.9 mm pitch represented by 1000/112 mm for layout. Full panel only. Check the revision for weight as another sheet lists 16.5 kg. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-st-v4st",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish ST V4ST",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20ST/vanish-st-brochure-june-18_-2025.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 4.62963,
+    "resolution": [
+      216,
+      216
+    ],
+    "panelSize": [
+      1.0,
+      1.0
+    ],
+    "nits": 5000,
+    "power": 700,
+    "averagePower": 350,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      1.0,
+      1.0,
+      0.116
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20ST/vanish-st-brochure-june-18_-2025.pdf#page=6",
+    "weight": 27.5,
+    "refreshRate": 7680,
+    "notesEn": "June 2025, p. 6. Nominal 4.6 mm pitch represented by 1000/216 mm. Depth excludes the support frame. Weight excludes the ladder. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-air-rental-indoor",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish Air Rental Indoor",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20Air%20Rental/vanish-air-rental-brochure-preview-mar_-12_-2026.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 6.94,
+    "resolution": [
+      144,
+      144
+    ],
+    "panelSize": [
+      1.0,
+      1.0
+    ],
+    "nits": 4000,
+    "power": 650,
+    "averagePower": 325,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      1.0,
+      1.0,
+      0.079
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20Air%20Rental/vanish-air-rental-brochure-preview-mar_-12_-2026.pdf#page=6",
+    "weight": 8.5,
+    "refreshRate": 7680,
+    "scanRatio": "1/6",
+    "notesEn": "March 2026, p. 6. Values use the power row explicitly labelled in watts. Brightness is the calibrated maximum. Power is per panel."
+  },
+  {
+    "id": "roe-visual-vanish-air-rental-outdoor",
+    "kind": "led",
+    "brand": "ROE Visual",
+    "model": "Vanish Air Rental Outdoor",
+    "url": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20Air%20Rental/vanish-air-rental-brochure-preview-mar_-12_-2026.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 6.94,
+    "resolution": [
+      144,
+      144
+    ],
+    "panelSize": [
+      1.0,
+      1.0
+    ],
+    "nits": 4000,
+    "power": 650,
+    "averagePower": 325,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      1.0,
+      1.0,
+      0.079
+    ],
+    "geometrySource": "https://www.roevisual.com/uploads/files/Product%20File/Vanish%20Air%20Rental/vanish-air-rental-brochure-preview-mar_-12_-2026.pdf#page=6",
+    "weight": 11.8,
+    "refreshRate": 7680,
+    "scanRatio": "1/6",
+    "notesEn": "March 2026, p. 6. Values use the power row explicitly labelled in watts. Brightness is the calibrated maximum. Power is per panel."
+  }
+]

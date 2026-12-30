@@ -1,0 +1,4139 @@
+[
+  {
+    "id": "optoma-4k400stx",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "4K400STx",
+    "url": "https://www.optoma.co.uk/product/4k400stx",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/4k400stx",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.315,
+      0.118,
+      0.27
+    ],
+    "weight": 3.98,
+    "power": 320,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      36.43,
+      300.53
+    ],
+    "throwDistance": [
+      0.4,
+      3.3
+    ],
+    "throwRange": [
+      0.5,
+      0.5
+    ],
+    "throwRatio": 0.5,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-eh401",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "EH401",
+    "url": "https://www.optoma.co.uk/product/eh401",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/eh401",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.316,
+      0.108,
+      0.244
+    ],
+    "weight": 2.88,
+    "opticalZoom": 1.1,
+    "power": 290,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      29.93,
+      301.14
+    ],
+    "throwDistance": [
+      1.1,
+      10.0
+    ],
+    "throwRange": [
+      1.5,
+      1.66
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-eh412st",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "EH412ST",
+    "url": "https://www.optoma.co.uk/product/eh412st",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/eh412st",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.316,
+      0.108,
+      0.244
+    ],
+    "weight": 3.37,
+    "power": 285,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      36.2,
+      307.8
+    ],
+    "throwDistance": [
+      0.4,
+      3.4
+    ],
+    "throwRange": [
+      0.49,
+      0.49
+    ],
+    "throwRatio": 0.49,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-gt1080hdr",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "GT1080HDR",
+    "url": "https://www.optomausa.com/product/gt1080hdr",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/gt1080hdr",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3800,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "diagonalRange": [
+      36.2,
+      307.8
+    ],
+    "throwDistance": [
+      0.40005,
+      3.40004
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 285,
+    "powerBasis": "maximum",
+    "size": [
+      0.315976,
+      0.10795,
+      0.244094
+    ],
+    "weight": 2.998,
+    "throwRange": [
+      0.49,
+      0.49
+    ],
+    "throwRatio": 0.49,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-gt1090hdr",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "GT1090HDR",
+    "url": "https://www.optomausa.com/product/gt1090hdr",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/gt1090hdr",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4200,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      36.43,
+      301.4
+    ],
+    "throwDistance": [
+      0.40005,
+      3.30987
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 269,
+    "powerBasis": "maximum",
+    "size": [
+      0.337058,
+      0.122428,
+      0.264922
+    ],
+    "weight": 5.502,
+    "throwRange": [
+      0.5,
+      0.5
+    ],
+    "throwRatio": 0.5,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-gt2000hdr",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "GT2000HDR",
+    "url": "https://www.optoma.co.uk/product/gt2000hdr",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/gt2000hdr",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "power": 139,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.3,
+      3.3
+    ],
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-gt2100hdr",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "GT2100HDR",
+    "url": "https://www.optoma.co.uk/product/gt2100hdr",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/gt2100hdr",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4200,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "power": 173,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      36.0,
+      292.0
+    ],
+    "throwDistance": [
+      0.4,
+      3.2
+    ],
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-gt2300hdr",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "GT2300HDR",
+    "url": "https://www.optomausa.com/product/gt2300hdr",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/gt2300hdr",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3600,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.32995,
+      3.29997
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 170,
+    "powerBasis": "maximum",
+    "size": [
+      0.274066,
+      0.114046,
+      0.2159
+    ],
+    "weight": 2.998,
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-gt2400hdr",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "GT2400HDR",
+    "url": "https://www.optomausa.com/product/gt2400hdr",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/gt2400hdr",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4200,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.32995,
+      3.29997
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 170,
+    "powerBasis": "maximum",
+    "size": [
+      0.274066,
+      0.114046,
+      0.2159
+    ],
+    "weight": 2.998,
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-gt3500hdr",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "GT3500HDR",
+    "url": "https://www.optoma.co.uk/product/gt3500hdr",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/gt3500hdr",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3800,
+    "lumensBasis": "manufacturer",
+    "lightSource": "DuraCore Laser",
+    "size": [
+      0.327,
+      0.109,
+      0.327
+    ],
+    "weight": 3.9,
+    "power": 173,
+    "powerBasis": "maximum",
+    "diagonalRange": [
+      80.0,
+      130.0
+    ],
+    "throwRange": [
+      0.253,
+      0.253
+    ],
+    "throwRatio": 0.253,
+    "throwModel": "ust",
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Nominal ultra-short-throw ratio. Confirm the wall clearance and measurement point in the installation drawing. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-gt3900uhd",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "GT3900UHD",
+    "url": "https://www.optomausa.com/product/gt3900uhd",
+    "checked": "2026-12-29",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      30.0,
+      150.0
+    ],
+    "throwDistance": [
+      0.3,
+      3.3
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 178,
+    "weight": 2.9,
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Bright mode at 110 V. Dimensions are omitted because metric and imperial width and depth conflict. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-gt4000uhd",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "GT4000UHD",
+    "url": "https://www.optomausa.com/product/gt4000uhd",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/gt4000uhd",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "DuraCore Laser",
+    "diagonalRange": [
+      100.0,
+      150.0
+    ],
+    "size": [
+      0.326898,
+      0.08509,
+      0.327914
+    ],
+    "weight": 4.5,
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwRatio": 0.25,
+    "throwModel": "ust",
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Nominal ultra-short-throw ratio. Confirm the wall clearance and measurement point in the installation drawing. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-hcpro-4400",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "HCPRO-4400",
+    "url": "https://www.optomausa.com/product/hcpro-4400",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/hcpro-4400",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      30.6,
+      301.1
+    ],
+    "opticalZoom": 1.6,
+    "throwDistance": [
+      1.0,
+      9.99998
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 345,
+    "powerBasis": "maximum",
+    "size": [
+      0.498094,
+      0.170942,
+      0.330962
+    ],
+    "weight": 9.199,
+    "throwRange": [
+      1.2,
+      1.92
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-hcpro-5400",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "HCPro-5400",
+    "url": "https://www.optomausa.com/product/hcpro-5400",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/hcpro-5400",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 5000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Triple Laser (RGB)",
+    "diagonalRange": [
+      80.0,
+      300.0
+    ],
+    "opticalZoom": 1.6,
+    "throwDistance": [
+      2.20066,
+      13.30147
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 323,
+    "powerBasis": "maximum",
+    "size": [
+      0.486,
+      0.1855,
+      0.4325
+    ],
+    "weight": 11.5,
+    "throwRange": [
+      1.25,
+      2.0
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Bright mode. Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-hd146x",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "HD146X",
+    "url": "https://www.optoma.co.uk/product/hd146x",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/hd146x",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3600,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.316,
+      0.108,
+      0.244
+    ],
+    "weight": 2.8,
+    "opticalZoom": 1.1,
+    "power": 295,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      28.0,
+      301.0
+    ],
+    "throwDistance": [
+      1.0,
+      9.8
+    ],
+    "throwRange": [
+      1.47,
+      1.62
+    ],
+    "throwRatio": 1.47,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-hd30lv",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "HD30LV",
+    "url": "https://www.optoma.co.uk/product/hd30lv",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/hd30lv",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.316,
+      0.108,
+      0.244
+    ],
+    "weight": 2.88,
+    "opticalZoom": 1.1,
+    "power": 290,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      29.93,
+      301.14
+    ],
+    "throwDistance": [
+      1.1,
+      10.0
+    ],
+    "throwRange": [
+      1.5,
+      1.66
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-hd39hdr",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "HD39HDR",
+    "url": "https://www.optomausa.com/product/hd39hdr",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/hd39hdr",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "diagonalRange": [
+      30.8,
+      301.4
+    ],
+    "opticalZoom": 1.3,
+    "throwDistance": [
+      1.0,
+      7.50011
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 285,
+    "powerBasis": "maximum",
+    "size": [
+      0.31496,
+      0.1143,
+      0.2413
+    ],
+    "weight": 2.912,
+    "throwRange": [
+      1.12,
+      1.47
+    ],
+    "throwRatio": 1.12,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-hl31lv",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "HL31LV",
+    "url": "https://www.optomausa.com/product/hl31lv",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/hl31lv",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3500,
+    "lumensBasis": "ISO",
+    "lightSource": "4LED",
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "opticalZoom": 1.1,
+    "throwDistance": [
+      1.96,
+      4.89
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 226,
+    "size": [
+      0.307,
+      0.1144,
+      0.228
+    ],
+    "dimensionBasis": "Without feet",
+    "weight": 3.1,
+    "throwRange": [
+      1.49,
+      1.64
+    ],
+    "throwRatio": 1.49,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The published distance range does not span the full stated diagonal range. Check placement for the intended image size. Bright mode at 100 V. Net mass tolerance is 10%. Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-hz40hdr",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "HZ40HDR",
+    "url": "https://www.optoma.co.uk/product/hz40hdr",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/hz40hdr",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "opticalZoom": 1.1,
+    "power": 139,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      20.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.8,
+      10.0
+    ],
+    "throwRange": [
+      1.48,
+      1.62
+    ],
+    "throwRatio": 1.48,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-hz41",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "HZ41",
+    "url": "https://www.optomausa.com/product/hz41",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/hz41",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4600,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "opticalZoom": 1.1,
+    "throwDistance": [
+      0.8001,
+      9.99998
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 170,
+    "powerBasis": "maximum",
+    "size": [
+      0.274066,
+      0.114046,
+      0.2159
+    ],
+    "weight": 2.898,
+    "throwRange": [
+      1.48,
+      1.62
+    ],
+    "throwRatio": 1.48,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-ml1080st",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ML1080ST",
+    "url": "https://www.optoma.co.uk/product/ml1080st",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/ml1080st",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 550,
+    "lumensBasis": "ANSI",
+    "lightSource": "DuraCore Laser",
+    "size": [
+      0.157,
+      0.068,
+      0.135
+    ],
+    "weight": 1.0,
+    "power": 57,
+    "powerBasis": "maximum",
+    "diagonalRange": [
+      60.0,
+      100.0
+    ],
+    "throwDistance": [
+      1.036,
+      1.727
+    ],
+    "throwRange": [
+      0.78,
+      0.78
+    ],
+    "throwRatio": 0.78,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The specification lists 550 ANSI lumens and a separate 1,200-lumen brightness value."
+  },
+  {
+    "id": "optoma-ml750i",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ML750i",
+    "url": "https://www.optoma.co.uk/product/ml750i",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/ml750i",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 450,
+    "lumensBasis": "ANSI",
+    "lightSource": "LED",
+    "size": [
+      0.105,
+      0.039,
+      0.106
+    ],
+    "weight": 0.425,
+    "power": 67,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      30.0,
+      80.0
+    ],
+    "throwDistance": [
+      0.55,
+      3.23
+    ],
+    "throwRange": [
+      1.5,
+      1.5
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The ANSI figure is used instead of the separate HK value."
+  },
+  {
+    "id": "optoma-uhd35x",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "UHD35x",
+    "url": "https://www.optoma.co.uk/product/uhd35x",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/uhd35x",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 3600,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.315,
+      0.118,
+      0.27
+    ],
+    "weight": 3.98,
+    "opticalZoom": 1.1,
+    "power": 305,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      33.0,
+      300.0
+    ],
+    "throwDistance": [
+      1.21,
+      9.9
+    ],
+    "throwRange": [
+      1.5,
+      1.66
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-uhd38x",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "UHD38x",
+    "url": "https://www.optoma.co.uk/product/uhd38x",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/uhd38x",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "size": [
+      0.315,
+      0.118,
+      0.27
+    ],
+    "weight": 3.98,
+    "opticalZoom": 1.1,
+    "power": 305,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      33.0,
+      300.0
+    ],
+    "throwDistance": [
+      1.21,
+      9.9
+    ],
+    "throwRange": [
+      1.5,
+      1.66
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-uhz35",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "UHZ35",
+    "url": "https://www.optoma.co.uk/product/uhz35",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/uhz35",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 3500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "opticalZoom": 1.6,
+    "power": 185,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      26.0,
+      303.0
+    ],
+    "throwDistance": [
+      1.3,
+      9.4
+    ],
+    "throwRange": [
+      1.4,
+      2.24
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-uhz35st",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "UHZ35ST",
+    "url": "https://www.optoma.co.uk/product/uhz35st",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/uhz35st",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 3500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "power": 185,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      36.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.4,
+      3.3
+    ],
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-uhz36",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "UHZ36",
+    "url": "https://www.optomausa.com/product/home-entertainment-uhz36-4k-uhd-laser-projector-",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/home-entertainment-uhz36-4k-uhd-laser-projector-",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 3500,
+    "lumensBasis": "ISO",
+    "lightSource": "Laser Phosphor",
+    "diagonalRange": [
+      28.0,
+      300.0
+    ],
+    "opticalZoom": 1.3,
+    "throwDistance": [
+      1,
+      8
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 173,
+    "powerBasis": "maximum",
+    "size": [
+      0.274,
+      0.101,
+      0.2155
+    ],
+    "dimensionBasis": "Without feet",
+    "weight": 3.4,
+    "throwRange": [
+      1.21,
+      1.59
+    ],
+    "throwRatio": 1.21,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Bright mode at 110 V. Net mass tolerance is 0.2 kg. Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-uhz50",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "UHZ50",
+    "url": "https://www.optoma.co.uk/product/uhz50",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/uhz50",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 3000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.337,
+      0.1193,
+      0.265
+    ],
+    "weight": 4.8,
+    "opticalZoom": 1.3,
+    "power": 230,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      34.1,
+      302.4
+    ],
+    "throwDistance": [
+      1.2,
+      8.1
+    ],
+    "throwRange": [
+      1.21,
+      1.59
+    ],
+    "throwRatio": 1.21,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-uhz55",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "UHZ55",
+    "url": "https://www.optoma.co.uk/product/uhz55",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/uhz55",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 3000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.337,
+      0.1193,
+      0.265
+    ],
+    "weight": 4.8,
+    "opticalZoom": 1.3,
+    "power": 230,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      34.1,
+      302.4
+    ],
+    "throwDistance": [
+      1.2,
+      8.1
+    ],
+    "throwRange": [
+      1.21,
+      1.59
+    ],
+    "throwRatio": 1.21,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-uhz58lv",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "UHZ58LV",
+    "url": "https://www.optoma.co.uk/product/uhz58lv",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/uhz58lv",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 3000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.108,
+      0.219
+    ],
+    "weight": 3.5,
+    "opticalZoom": 1.6,
+    "power": 239,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      20.0,
+      320.0
+    ],
+    "throwDistance": [
+      1.0,
+      10.0
+    ],
+    "throwRange": [
+      1.4,
+      2.24
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-uhz68",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "UHZ68",
+    "url": "https://www.optomausa.com/product/uhz68",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/uhz68",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 4500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      30.6,
+      301.1
+    ],
+    "opticalZoom": 1.6,
+    "throwDistance": [
+      1.0,
+      9.99998
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 345,
+    "powerBasis": "maximum",
+    "size": [
+      0.498094,
+      0.170942,
+      0.330962
+    ],
+    "weight": 8.709,
+    "throwRange": [
+      1.2,
+      1.92
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-w405lve",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "W405LVe",
+    "url": "https://www.optomausa.com/product/w405lve",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/w405lve",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4200,
+    "lumensBasis": "ANSI",
+    "lightSource": "Lamp",
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "opticalZoom": 1.1,
+    "throwDistance": [
+      1.20091,
+      10.00049
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 225,
+    "powerBasis": "maximum",
+    "size": [
+      0.315976,
+      0.10795,
+      0.244094
+    ],
+    "weight": 3.039,
+    "throwRange": [
+      1.55,
+      1.73
+    ],
+    "throwRatio": 1.55,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-x400lve",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "X400LVe",
+    "url": "https://www.optomausa.com/product/x400lve",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/x400lve",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Lamp",
+    "diagonalRange": [
+      27.78,
+      304.4
+    ],
+    "opticalZoom": 1.1,
+    "throwDistance": [
+      1.0,
+      11.99998
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 225,
+    "powerBasis": "maximum",
+    "size": [
+      0.315976,
+      0.10795,
+      0.244094
+    ],
+    "weight": 3.048,
+    "throwRange": [
+      1.94,
+      2.16
+    ],
+    "throwRatio": 1.94,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zh340st",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH340ST",
+    "url": "https://www.optomausa.com/product/zh340st",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/zh340st",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3200,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.29997,
+      3.29997
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 139,
+    "powerBasis": "maximum",
+    "size": [
+      0.274066,
+      0.114046,
+      0.2159
+    ],
+    "weight": 2.998,
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zh350st",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH350ST",
+    "url": "https://www.optoma.co.uk/product/zh350st",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zh350st",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "power": 139,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.3,
+      3.3
+    ],
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zh400",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH400",
+    "url": "https://www.optoma.co.uk/product/zh400",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zh400",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "opticalZoom": 1.1,
+    "power": 139,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      20.0,
+      300.0
+    ],
+    "throwDistance": [
+      1.0,
+      10.0
+    ],
+    "throwRange": [
+      1.48,
+      1.62
+    ],
+    "throwRatio": 1.48,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zh400st",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH400ST",
+    "url": "https://www.optomausa.com/product/zh400st",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/zh400st",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      36.0,
+      292.0
+    ],
+    "throwDistance": [
+      0.40005,
+      3.19989
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 173,
+    "powerBasis": "maximum",
+    "size": [
+      0.274066,
+      0.114046,
+      0.2159
+    ],
+    "weight": 2.998,
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zh401e",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH401e",
+    "url": "https://www.optoma.co.uk/product/zh401e",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zh401e",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4600,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 2.9,
+    "opticalZoom": 1.1,
+    "power": 170,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.98,
+      9.8
+    ],
+    "throwRange": [
+      1.48,
+      1.62
+    ],
+    "throwRatio": 1.48,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-zh420",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH420",
+    "url": "https://www.optoma.co.uk/product/zh420",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zh420",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4300,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "opticalZoom": 1.3,
+    "power": 173,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      31.0,
+      322.0
+    ],
+    "throwDistance": [
+      1.0,
+      8.0
+    ],
+    "throwRange": [
+      1.16,
+      1.49
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zh430ust",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH430UST",
+    "url": "https://www.optoma.co.uk/product/zh430ust",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zh430ust",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "DuraCore Laser",
+    "size": [
+      0.327,
+      0.109,
+      0.327
+    ],
+    "weight": 3.9,
+    "power": 173,
+    "powerBasis": "maximum",
+    "diagonalRange": [
+      80.0,
+      130.0
+    ],
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwRatio": 0.25,
+    "throwModel": "ust",
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Nominal ultra-short-throw ratio. Confirm the wall clearance and measurement point in the installation drawing. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zh451",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH451",
+    "url": "https://www.optoma.co.uk/product/zh451",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zh451",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4600,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "opticalZoom": 1.6,
+    "power": 173,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.93,
+      9.3
+    ],
+    "throwRange": [
+      1.4,
+      2.24
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-zh451st",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH451ST",
+    "url": "https://www.optoma.co.uk/product/zh451st",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zh451st",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 4200,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 2.9,
+    "power": 170,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.33,
+      3.3
+    ],
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "optoma-zh462",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH462",
+    "url": "https://www.optoma.co.uk/product/zh462",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zh462",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.108,
+      0.216
+    ],
+    "weight": 3.4,
+    "opticalZoom": 1.3,
+    "power": 205,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwDistance": [
+      1.0,
+      8.0
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zh520",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH520",
+    "url": "https://www.optoma.co.uk/product/zh520",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zh520",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 5500,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.108,
+      0.216
+    ],
+    "weight": 3.4,
+    "opticalZoom": 1.3,
+    "power": 205,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwDistance": [
+      1.0,
+      8.0
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zh551",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZH551",
+    "url": "https://www.optoma.co.uk/product/zh551",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zh551",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 5600,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.108,
+      0.216
+    ],
+    "weight": 2.9,
+    "opticalZoom": 1.6,
+    "power": 245,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      20.0,
+      300.0
+    ],
+    "throwDistance": [
+      1.0,
+      9.3
+    ],
+    "throwRange": [
+      1.4,
+      2.24
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-zk1000",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZK1000",
+    "url": "https://www.optoma.co.uk/product/zk1000",
+    "checked": "2026-12-29",
+    "source": "https://au.optoma.com/product/zk1000",
+    "geometrySource": "https://www.optoma.co.uk/product/zk1000",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 8500,
+    "lumensBasis": "ANSI",
+    "lightSource": "DuraCore Laser",
+    "size": [
+      0.535,
+      0.189,
+      0.396
+    ],
+    "weight": 16.8,
+    "power": 655,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "optoma-zk1000-zk1120-bx-cta08",
+      "optoma-zk1000-zk1120-bx-cta28",
+      "optoma-zk1000-zk1120-bx-cta10",
+      "optoma-zk1000-bx-cta11",
+      "optoma-zk1000-zk1120-bx-cta12",
+      "optoma-zk1000-zk1120-bx-cta07",
+      "optoma-zk1000-bx-cta20",
+      "optoma-zk1000-bx-cta21",
+      "optoma-zk1000-bx-cta22"
+    ],
+    "throwRange": [
+      1.25,
+      2
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "notesEn": "Initial setting uses the optional BX-CTA08 at its wide end. Select the installed lens. Light output is the projector rating."
+  },
+  {
+    "id": "optoma-zk1120",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZK1120",
+    "url": "https://www.optoma.co.uk/product/zk1120",
+    "checked": "2026-12-29",
+    "source": "https://au.optoma.com/product/zk1120",
+    "geometrySource": "https://www.optoma.co.uk/product/zk1120",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2400
+    ],
+    "lumens": 9300,
+    "lumensBasis": "ANSI",
+    "lightSource": "DuraCore Laser",
+    "size": [
+      0.535,
+      0.189,
+      0.396
+    ],
+    "weight": 16.8,
+    "power": 655,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "optoma-zk1000-zk1120-bx-cta08",
+      "optoma-zk1000-zk1120-bx-cta28",
+      "optoma-zk1000-zk1120-bx-cta10",
+      "optoma-bx-cta11-zk1320",
+      "optoma-zk1000-zk1120-bx-cta12",
+      "optoma-zk1000-zk1120-bx-cta07",
+      "optoma-bx-cta20-zk1320",
+      "optoma-bx-cta21-zk1320",
+      "optoma-bx-cta22-zk1320"
+    ],
+    "throwRange": [
+      1.25,
+      2
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "notesEn": "Initial setting uses the optional BX-CTA08 at its wide end. Select the installed lens. Light output is the projector rating."
+  },
+  {
+    "id": "optoma-zk430st",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZK430ST",
+    "url": "https://www.optoma.co.uk/product/zk430st",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zk430st",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 3700,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "power": 185,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      36.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.4,
+      3.3
+    ],
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zk450",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZK450",
+    "url": "https://www.optoma.co.uk/product/zk450",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zk450",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 4200,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "opticalZoom": 1.6,
+    "power": 185,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      26.0,
+      303.0
+    ],
+    "throwDistance": [
+      1.3,
+      9.4
+    ],
+    "throwRange": [
+      1.4,
+      2.24
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zk507-w",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZK507-W",
+    "url": "https://www.optomausa.com/product/zk507-w",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/zk507-w",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      26.45,
+      302.2
+    ],
+    "opticalZoom": 1.6,
+    "throwDistance": [
+      1.29997,
+      9.29996
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 423,
+    "powerBasis": "maximum",
+    "size": [
+      0.498094,
+      0.170942,
+      0.330962
+    ],
+    "weight": 10.541,
+    "throwRange": [
+      1.39,
+      2.22
+    ],
+    "throwRatio": 1.39,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zk551",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZK551",
+    "url": "https://www.optoma.co.uk/product/zk551",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zk551",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 5100,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.108,
+      0.216
+    ],
+    "weight": 3.2,
+    "opticalZoom": 1.6,
+    "power": 245,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      20.0,
+      300.0
+    ],
+    "throwDistance": [
+      1.0,
+      9.3
+    ],
+    "throwRange": [
+      1.4,
+      2.24
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-zk608t",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZK608T",
+    "url": "https://www.optomausa.com/product/zk608t",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/zk608t",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "opticalZoom": 1.6,
+    "throwDistance": [
+      1.29997,
+      7.80009
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 366,
+    "powerBasis": "maximum",
+    "size": [
+      0.373888,
+      0.117094,
+      0.302006
+    ],
+    "weight": 6.3,
+    "throwRange": [
+      1.2,
+      1.92
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-zk708t",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZK708T",
+    "url": "https://www.optoma.co.uk/product/zk708t",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zk708t",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "size": [
+      0.374,
+      0.117,
+      0.302
+    ],
+    "weight": 6.3,
+    "opticalZoom": 1.6,
+    "power": 366,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      31.5,
+      301.8
+    ],
+    "throwDistance": [
+      1.3,
+      7.8
+    ],
+    "throwRange": [
+      1.2,
+      1.92
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-zk810t",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZK810T",
+    "url": "https://www.optoma.co.uk/product/zk810t",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zk810t",
+    "displayTechnology": "DLP",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lumens": 7200,
+    "lumensBasis": "ANSI",
+    "lightSource": "DuraCore Laser",
+    "size": [
+      0.486,
+      0.1855,
+      0.4325
+    ],
+    "weight": 14.5,
+    "opticalZoom": 1.6,
+    "power": 530,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      50.0,
+      300.0
+    ],
+    "throwDistance": [
+      1.33,
+      13.06
+    ],
+    "throwRange": [
+      1.26,
+      2.0
+    ],
+    "throwRatio": 1.26,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-zu1100",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZU1100",
+    "url": "https://www.optoma.co.uk/product/zu1100",
+    "checked": "2026-12-29",
+    "source": "https://au.optoma.com/product/zu1100",
+    "geometrySource": "https://www.optoma.co.uk/product/zu1100",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 9600,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "size": [
+      0.484,
+      0.2078,
+      0.529
+    ],
+    "weight": 21.0,
+    "power": 680,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "optoma-zu1100-zu1300-bx-cta15",
+      "optoma-zu1100-zu1300-bx-cta17",
+      "optoma-zu1100-zu1300-bx-cta13"
+    ],
+    "throwRange": [
+      0.75,
+      0.95
+    ],
+    "throwRatio": 0.75,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "notesEn": "The UK specification gives 9,600 ANSI lumens. The Australian model page used for lens compatibility lists 10,000 ANSI lumens. Initial setting uses the optional BX-CTA15 at its wide end. Select the installed lens. Light output is the projector rating."
+  },
+  {
+    "id": "optoma-zu1300",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZU1300",
+    "url": "https://www.optoma.co.uk/product/zu1300",
+    "checked": "2026-12-29",
+    "source": "https://au.optoma.com/product/zu1300",
+    "geometrySource": "https://www.optoma.co.uk/product/zu1300",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 12000,
+    "lumensBasis": "ANSI",
+    "lightSource": "Laser",
+    "size": [
+      0.484,
+      0.208,
+      0.529
+    ],
+    "weight": 21.0,
+    "power": 955,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "optoma-zu1100-zu1300-bx-cta15",
+      "optoma-zu1100-zu1300-bx-cta17",
+      "optoma-zu1100-zu1300-bx-cta13"
+    ],
+    "throwRange": [
+      0.75,
+      0.95
+    ],
+    "throwRatio": 0.75,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "notesEn": "Initial setting uses the optional BX-CTA15 at its wide end. Select the installed lens. Light output is the projector rating."
+  },
+  {
+    "id": "optoma-zu1900",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZU1900",
+    "url": "https://www.optoma.co.uk/product/zu1900",
+    "checked": "2026-12-29",
+    "source": "https://au.optoma.com/product/zu1900",
+    "geometrySource": "https://www.optoma.co.uk/product/zu1900",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 16000,
+    "lumensBasis": "ANSI",
+    "lightSource": "DuraCore Laser",
+    "size": [
+      0.65,
+      0.30086,
+      0.682
+    ],
+    "weight": 50.0,
+    "power": 1000,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "optoma-bx-cta21-zu1700-zu2200",
+      "optoma-bx-cta11-zu1700-zu2200",
+      "optoma-zu1900-bx-cta18",
+      "optoma-bx-cta19-zu1700-zu2200",
+      "optoma-bx-cta20-zu1700-zu2200",
+      "optoma-bx-cta22-zu1700-zu2200",
+      "optoma-bx-cta23-zu1700-zu2200",
+      "optoma-bx-cta27-zu1700-zu2200"
+    ],
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "notesEn": "Initial setting uses the optional BX-CTA21 at its wide end. Select the installed lens. Light output is the projector rating."
+  },
+  {
+    "id": "optoma-zu507tst",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZU507TST",
+    "url": "https://www.optoma.co.uk/product/zu507tst",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zu507tst",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 5000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "DuraCore Laser",
+    "size": [
+      0.374,
+      0.117,
+      0.302
+    ],
+    "weight": 5.3,
+    "power": 366,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.38,
+      3.75
+    ],
+    "throwRange": [
+      0.58,
+      0.58
+    ],
+    "throwRatio": 0.58,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zu600ust",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZU600UST",
+    "url": "https://www.optomausa.com/product/zu600ust",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/zu600ust",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 6000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      130.0,
+      150.0
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 305,
+    "size": [
+      0.3278,
+      0.1096,
+      0.327
+    ],
+    "dimensionBasis": "With feet",
+    "weight": 4.4,
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwRatio": 0.25,
+    "throwModel": "ust",
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Bright mode at 110 V. Nominal ultra-short-throw ratio. Confirm the wall clearance and measurement point in the installation drawing. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zu607t",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZU607T",
+    "url": "https://www.optoma.co.uk/product/zu607t",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zu607t",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 6500,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "size": [
+      0.374,
+      0.117,
+      0.302
+    ],
+    "weight": 6.3,
+    "opticalZoom": 1.6,
+    "power": 366,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      31.5,
+      301.8
+    ],
+    "throwDistance": [
+      1.3,
+      7.8
+    ],
+    "throwRange": [
+      1.2,
+      1.92
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-zu707t",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZU707T",
+    "url": "https://www.optoma.co.uk/product/zu707t",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zu707t",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.374,
+      0.117,
+      0.302
+    ],
+    "weight": 6.3,
+    "opticalZoom": 1.6,
+    "power": 366,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      31.5,
+      301.8
+    ],
+    "throwDistance": [
+      1.3,
+      7.8
+    ],
+    "throwRange": [
+      1.2,
+      1.92
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zu820tnl",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZU820TNL",
+    "url": "https://www.optomausa.com/product/proscene-zu820tnl",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/proscene-zu820tnl",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 7400,
+    "lumensBasis": "ANSI",
+    "lightSource": "DuraCore Laser",
+    "inputVoltage": [
+      90,
+      264
+    ],
+    "power": 598,
+    "powerBasis": "maximum",
+    "size": [
+      0.485902,
+      0.176022,
+      0.37592
+    ],
+    "dimensionBasis": "Without feet",
+    "weight": 12.601,
+    "lenses": [
+      "optoma-zu820tnl-zu920tnl-bx-cta13",
+      "optoma-zu820tnl-zu920tnl-bx-cta17",
+      "optoma-zu820tnl-zu920tnl-bx-caa01",
+      "optoma-zu820tnl-zu920tnl-bx-caa06",
+      "optoma-zu820tnl-zu920tnl-bx-caa03",
+      "optoma-zu820tnl-bx-cta15"
+    ],
+    "throwRange": [
+      2.9,
+      5.5
+    ],
+    "throwRatio": 2.9,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The 50–300 inch screen range applies to the separately sold BX-CTA13 only. Initial setting uses the optional BX-CTA13 at its wide end. Select the installed lens. Light output is the projector rating."
+  },
+  {
+    "id": "optoma-zu920t",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZU920T",
+    "url": "https://www.optoma.co.uk/product/zu920t",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zu920t",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 8200,
+    "lumensBasis": "ANSI",
+    "lightSource": "DuraCore Laser",
+    "size": [
+      0.486,
+      0.176,
+      0.4325
+    ],
+    "weight": 14.0,
+    "opticalZoom": 1.6,
+    "power": 505,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      90,
+      264
+    ],
+    "diagonalRange": [
+      50.0,
+      300.0
+    ],
+    "throwDistance": [
+      1.33,
+      13.06
+    ],
+    "throwRange": [
+      1.25,
+      2.0
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-zu920tnl",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZU920TNL",
+    "url": "https://www.optomausa.com/product/proscene-zu920tnl",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/proscene-zu920tnl",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 8200,
+    "lumensBasis": "ANSI",
+    "lightSource": "DuraCore Laser",
+    "inputVoltage": [
+      90,
+      264
+    ],
+    "power": 598,
+    "powerBasis": "maximum",
+    "size": [
+      0.485902,
+      0.176022,
+      0.37592
+    ],
+    "dimensionBasis": "Without feet",
+    "weight": 12.601,
+    "lenses": [
+      "optoma-zu820tnl-zu920tnl-bx-cta13",
+      "optoma-zu820tnl-zu920tnl-bx-cta17",
+      "optoma-zu820tnl-zu920tnl-bx-caa01",
+      "optoma-zu820tnl-zu920tnl-bx-caa06",
+      "optoma-zu820tnl-zu920tnl-bx-caa03"
+    ],
+    "throwRange": [
+      2.9,
+      5.5
+    ],
+    "throwRatio": 2.9,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "lenses": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The 50–300 inch screen range applies to the separately sold BX-CTA13 only. Initial setting uses the optional BX-CTA13 at its wide end. Select the installed lens. Light output is the projector rating."
+  },
+  {
+    "id": "optoma-zu920tst",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZU920TST",
+    "url": "https://www.optoma.co.uk/product/zu920tst",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zu920tst",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 8200,
+    "lumensBasis": "ANSI",
+    "lightSource": "DuraCore Laser",
+    "size": [
+      0.486,
+      0.176,
+      0.4174
+    ],
+    "weight": 14.0,
+    "opticalZoom": 1.15,
+    "power": 505,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      90,
+      264
+    ],
+    "diagonalRange": [
+      50.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.7,
+      16.6
+    ],
+    "throwRange": [
+      0.65,
+      0.75
+    ],
+    "throwRatio": 0.65,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-zw350e",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZW350e",
+    "url": "https://www.optoma.co.uk/product/zw350e",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zw350e",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "opticalZoom": 1.1,
+    "power": 139,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      20.0,
+      300.0
+    ],
+    "throwDistance": [
+      1.0,
+      10.0
+    ],
+    "throwRange": [
+      1.54,
+      1.72
+    ],
+    "throwRatio": 1.54,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zw350st",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZW350ST",
+    "url": "https://www.optoma.co.uk/product/zw350st",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zw350st",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 3600,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "power": 139,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "throwDistance": [
+      0.3,
+      3.4
+    ],
+    "throwRange": [
+      0.521,
+      0.521
+    ],
+    "throwRatio": 0.521,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zw410ust",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZW410UST",
+    "url": "https://www.optoma.co.uk/product/zw410ust",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zw410ust",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "lightSource": "DuraCore Laser",
+    "size": [
+      0.327,
+      0.109,
+      0.327
+    ],
+    "weight": 3.9,
+    "power": 173,
+    "powerBasis": "maximum",
+    "diagonalRange": [
+      80.0,
+      130.0
+    ],
+    "throwRange": [
+      0.266,
+      0.266
+    ],
+    "throwRatio": 0.266,
+    "throwModel": "ust",
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "diagonalRange": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "throwModel": "url"
+    },
+    "notesEn": "Nominal ultra-short-throw ratio. Confirm the wall clearance and measurement point in the installation drawing. The brightness table does not specify a measurement standard."
+  },
+  {
+    "id": "optoma-zw521",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZW521",
+    "url": "https://www.optomausa.com/product/zw521",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optomausa.com/product/zw521",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      30.0,
+      300.0
+    ],
+    "opticalZoom": 1.3,
+    "throwDistance": [
+      0.99974,
+      10.00049
+    ],
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 210,
+    "size": [
+      0.27432,
+      0.1143,
+      0.2159
+    ],
+    "dimensionBasis": "With feet",
+    "weight": 2.9,
+    "throwRange": [
+      1.18,
+      1.54
+    ],
+    "throwRatio": 1.18,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "diagonalRange": "url",
+      "opticalZoom": "url",
+      "throwDistance": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Bright mode at 110 V. Initial setting at the wide end."
+  },
+  {
+    "id": "optoma-zx350e",
+    "kind": "projector",
+    "brand": "Optoma",
+    "model": "ZX350e",
+    "url": "https://www.optoma.co.uk/product/zx350e",
+    "checked": "2026-12-29",
+    "geometrySource": "https://www.optoma.co.uk/product/zx350e",
+    "displayTechnology": "DLP",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 3700,
+    "lumensBasis": "manufacturer",
+    "lightSource": "Laser",
+    "size": [
+      0.274,
+      0.114,
+      0.216
+    ],
+    "weight": 3.0,
+    "opticalZoom": 1.1,
+    "power": 139,
+    "powerBasis": "maximum",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "diagonalRange": [
+      20.0,
+      300.0
+    ],
+    "throwDistance": [
+      1.0,
+      10.0
+    ],
+    "throwRange": [
+      1.94,
+      2.16
+    ],
+    "throwRatio": 1.94,
+    "factSources": {
+      "displayTechnology": "url",
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "size": "url",
+      "weight": "url",
+      "opticalZoom": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "inputVoltage": "url",
+      "diagonalRange": "url",
+      "throwDistance": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Initial setting at the wide end. The brightness table does not specify a measurement standard."
+  }
+]

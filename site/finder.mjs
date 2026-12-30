@@ -38,9 +38,10 @@ function setup(body, lens, optics, input) {
   return {
     projectorId:body.id, projectorName:fullName(body), lensId:lens?.id ?? null, lensName:lens ? fullName(lens) : null,lensConfiguration:body.lensConfiguration,
     status:outside ? 'outside' : unknowns.length ? 'unknown' : 'fit', unknowns,
+    ...(r.placement ? {placement:r.placement} : {}),
     zoom, shift, distanceRange, zoomPosition, fixedZoom, fixedShift,
     shiftHorizontal:r.shift.horizontal, shiftVertical:r.shift.vertical, interpolated:r.shift.interpolated,
-    resolution, height, publishedFlux, referenceFlux, lux, power
+    resolution, height, publishedFlux, referenceFlux, lux, power, lumensBasis:r.lumensBasis
   }
 }
 function linked(items, input) {

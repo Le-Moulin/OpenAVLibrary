@@ -1,0 +1,3877 @@
+[
+  {
+    "id": "benq-ah30st",
+    "brand": "BenQ",
+    "model": "AH30ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/golf/ah30st/spec.html",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "weight": 2.65,
+    "power": 237.0,
+    "powerBasis": "typical",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ah500st",
+    "brand": "BenQ",
+    "model": "AH500ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/golf/ah500st/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.499,
+      0.499
+    ],
+    "throwRatio": 0.499,
+    "size": [
+      0.32,
+      0.1306,
+      0.255
+    ],
+    "weight": 5.1,
+    "power": 250.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/golf/ah500st/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ah700st",
+    "brand": "BenQ",
+    "model": "AH700ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/golf/ah700st/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "size": [
+      0.3035,
+      0.1124,
+      0.2345
+    ],
+    "weight": 3.3,
+    "power": 192.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/golf/ah700st/spec.html",
+    "notesEn": "Mass tolerance is 0.1 kg. Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ak700st",
+    "brand": "BenQ",
+    "model": "AK700ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/golf/ak700st/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "size": [
+      0.3035,
+      0.1124,
+      0.2345
+    ],
+    "weight": 3.4,
+    "power": 212.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/golf/ak700st/spec.html",
+    "notesEn": "Mass tolerance is 0.1 kg. Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ak800st",
+    "brand": "BenQ",
+    "model": "AK800ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/golf/ak800st/spec.html",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "size": [
+      0.38789999999999997,
+      0.14,
+      0.3019
+    ],
+    "dimensionBasis": "Including feet",
+    "weight": 5.9,
+    "power": 285.1,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/golf/ak800st/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "dimensionBasis": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ak900st",
+    "brand": "BenQ",
+    "model": "AK900ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/golf/ak900st/spec.html",
+    "kind": "projector",
+    "lumens": 6000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.81,
+      0.89
+    ],
+    "throwRatio": 0.81,
+    "opticalZoom": 1.1,
+    "size": [
+      0.521,
+      0.1663,
+      0.3506
+    ],
+    "weight": 10.2,
+    "power": 348.3,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/golf/ak900st/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-aw30st",
+    "brand": "BenQ",
+    "model": "AW30ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/golf/aw30st/spec.html",
+    "kind": "projector",
+    "lumens": 3200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.72,
+      0.87
+    ],
+    "throwRatio": 0.72,
+    "opticalZoom": 1.2,
+    "weight": 2.65,
+    "power": 237.0,
+    "powerBasis": "typical",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-eh600",
+    "brand": "BenQ",
+    "model": "EH600",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/eh600/spec.html",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.49,
+      1.64
+    ],
+    "throwRatio": 1.49,
+    "opticalZoom": 1.1,
+    "size": [
+      0.296,
+      0.12,
+      0.232
+    ],
+    "weight": 2.5,
+    "power": 270.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/eh600/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-eh620",
+    "brand": "BenQ",
+    "model": "EH620",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/eh620/spec.html",
+    "kind": "projector",
+    "lumens": 3400,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "size": [
+      0.38,
+      0.127,
+      0.263
+    ],
+    "weight": 4.2,
+    "power": 350.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/eh620/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ew800st",
+    "brand": "BenQ",
+    "model": "EW800ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/ew800st/spec.html",
+    "kind": "projector",
+    "lumens": 3300,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.49,
+      0.49
+    ],
+    "throwRatio": 0.49,
+    "size": [
+      0.296,
+      0.12,
+      0.25
+    ],
+    "weight": 2.6,
+    "power": 280.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/ew800st/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-gp100a",
+    "brand": "BenQ",
+    "model": "GP100A",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/portable/gp100a/spec.html",
+    "kind": "projector",
+    "lumens": 1000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "size": [
+      0.169,
+      0.193,
+      0.2135
+    ],
+    "weight": 2.9,
+    "geometrySource": "https://www.benq.com/en-us/projector/portable/gp100a/spec.html",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "benq-gp500",
+    "brand": "BenQ",
+    "model": "GP500",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/gp500/spec.html",
+    "kind": "projector",
+    "lumens": 1500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.0,
+      1.3
+    ],
+    "throwRatio": 1.0,
+    "opticalZoom": 1.3,
+    "size": [
+      0.26,
+      0.2665,
+      0.1825
+    ],
+    "weight": 5.4,
+    "power": 150.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/gp500/spec.html",
+    "notesEn": "Mass tolerance is 0.1 kg. Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-gp520",
+    "brand": "BenQ",
+    "model": "GP520",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/home-projectors/gp520/spec.html",
+    "kind": "projector",
+    "lumens": 2600,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "size": [
+      0.24130000000000001,
+      0.151,
+      0.225
+    ],
+    "weight": 3.7,
+    "power": 186.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/home-projectors/gp520/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-gs50",
+    "brand": "BenQ",
+    "model": "GS50",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/portable/gs50/spec.html",
+    "kind": "projector",
+    "lumens": 500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.21,
+      1.21
+    ],
+    "throwRatio": 1.21,
+    "size": [
+      0.186,
+      0.154,
+      0.146
+    ],
+    "weight": 2.3,
+    "geometrySource": "https://www.benq.com/en-us/projector/portable/gs50/spec.html",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "benq-gv1",
+    "brand": "BenQ",
+    "model": "GV1",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/portable/gv1/spec.html",
+    "kind": "projector",
+    "lumens": 200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      854,
+      480
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.3,
+      1.3
+    ],
+    "throwRatio": 1.3,
+    "size": [
+      0.08,
+      0.155,
+      0.08
+    ],
+    "weight": 0.7,
+    "power": 23.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/portable/gv1/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-gv10",
+    "brand": "BenQ",
+    "model": "GV10",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/portable/gv10/spec.html",
+    "kind": "projector",
+    "lumens": 100,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      854,
+      480
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.3,
+      1.3
+    ],
+    "throwRatio": 1.3,
+    "size": [
+      0.112,
+      0.1168,
+      0.0445
+    ],
+    "weight": 0.385,
+    "geometrySource": "https://www.benq.com/en-us/projector/portable/gv10/spec.html",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "benq-gv11",
+    "brand": "BenQ",
+    "model": "GV11",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/portable/gv11/spec.html",
+    "kind": "projector",
+    "lumens": 200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      854,
+      480
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.3,
+      1.3
+    ],
+    "throwRatio": 1.3,
+    "size": [
+      0.1135,
+      0.15330000000000002,
+      0.14
+    ],
+    "weight": 0.97,
+    "geometrySource": "https://www.benq.com/en-us/projector/portable/gv11/spec.html",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "benq-gv30",
+    "brand": "BenQ",
+    "model": "GV30",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/portable/gv30/spec.html",
+    "kind": "projector",
+    "lumens": 300,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      720
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "size": [
+      0.12,
+      0.1958,
+      0.185
+    ],
+    "weight": 1.6,
+    "geometrySource": "https://www.benq.com/en-us/projector/portable/gv30/spec.html",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "benq-gv31",
+    "brand": "BenQ",
+    "model": "GV31",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/portable/gv31/spec.html",
+    "kind": "projector",
+    "lumens": 300,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "size": [
+      0.1313,
+      0.2032,
+      0.19140000000000001
+    ],
+    "weight": 1.7,
+    "geometrySource": "https://www.benq.com/en-us/projector/portable/gv31/spec.html",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "benq-gv32",
+    "brand": "BenQ",
+    "model": "GV32",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/portable/gv32/spec.html",
+    "kind": "projector",
+    "lumens": 500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "size": [
+      0.13,
+      0.2112,
+      0.19140000000000001
+    ],
+    "weight": 1.6,
+    "geometrySource": "https://www.benq.com/en-us/projector/portable/gv32/spec.html",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "benq-gv50",
+    "brand": "BenQ",
+    "model": "GV50",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/portable/gv50/spec.html",
+    "kind": "projector",
+    "lumens": 500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "size": [
+      0.13,
+      0.2112,
+      0.19140000000000001
+    ],
+    "weight": 2.1,
+    "geometrySource": "https://www.benq.com/en-us/projector/portable/gv50/spec.html",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "benq-ht2050a",
+    "brand": "BenQ",
+    "model": "HT2050A",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/ht2050a/spec.html",
+    "kind": "projector",
+    "lumens": 2200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwRatio": 1.15,
+    "opticalZoom": 1.3,
+    "size": [
+      0.3805,
+      0.1217,
+      0.277
+    ],
+    "weight": 3.3,
+    "power": 353.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/ht2050a/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ht2060",
+    "brand": "BenQ",
+    "model": "HT2060",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/ht2060/spec.html",
+    "kind": "projector",
+    "lumens": 2300,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwRatio": 1.15,
+    "opticalZoom": 1.3,
+    "size": [
+      0.366,
+      0.244,
+      0.118
+    ],
+    "weight": 3.6,
+    "power": 220.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/ht2060/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ht2150st",
+    "brand": "BenQ",
+    "model": "HT2150ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/ht2150st/spec.html",
+    "kind": "projector",
+    "lumens": 2200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "size": [
+      0.3805,
+      0.1217,
+      0.277
+    ],
+    "weight": 3.6,
+    "power": 350.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/ht2150st/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ht3550",
+    "brand": "BenQ",
+    "model": "HT3550",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/ht3550/spec.html",
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "size": [
+      0.38,
+      0.127,
+      0.263
+    ],
+    "weight": 4.2,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/ht3550/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ht3550i",
+    "brand": "BenQ",
+    "model": "HT3550i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/ht3550i/spec.html",
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "size": [
+      0.38,
+      0.127,
+      0.263
+    ],
+    "weight": 4.2,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/ht3550i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ht3560",
+    "brand": "BenQ",
+    "model": "HT3560",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/ht3560/spec.html",
+    "kind": "projector",
+    "lumens": 2200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "size": [
+      0.38,
+      0.127,
+      0.263
+    ],
+    "weight": 4.2,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/ht3560/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ht4550i",
+    "brand": "BenQ",
+    "model": "HT4550i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/ht4550i/spec.html",
+    "kind": "projector",
+    "lumens": 3200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwRatio": 1.15,
+    "opticalZoom": 1.3,
+    "size": [
+      0.4205,
+      0.135,
+      0.312
+    ],
+    "weight": 6.6,
+    "power": 380.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/ht4550i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ht5550",
+    "brand": "BenQ",
+    "model": "HT5550",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/ht5550/spec.html",
+    "kind": "projector",
+    "lumens": 1800,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.36,
+      2.18
+    ],
+    "throwRatio": 1.36,
+    "opticalZoom": 1.6,
+    "size": [
+      0.349,
+      0.168,
+      0.492
+    ],
+    "weight": 6.5,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/ht5550/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ht8060",
+    "brand": "BenQ",
+    "model": "HT8060",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/ht8060/spec.html",
+    "kind": "projector",
+    "lumens": 2200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.36,
+      2.03
+    ],
+    "throwRatio": 1.36,
+    "opticalZoom": 1.5,
+    "size": [
+      0.5647000000000001,
+      0.22490000000000002,
+      0.4707
+    ],
+    "weight": 14.8,
+    "power": 384.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/ht8060/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-lh750",
+    "brand": "BenQ",
+    "model": "LH750",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/business/projector/lh750/specifications.html",
+    "kind": "projector",
+    "lumens": 5000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.16,
+      1.88
+    ],
+    "throwRatio": 1.16,
+    "opticalZoom": 1.62,
+    "size": [
+      0.42069999999999996,
+      0.13169999999999998,
+      0.2861
+    ],
+    "weight": 5.8,
+    "geometrySource": "https://www.benq.com/en-us/business/projector/lh750/specifications.html",
+    "notesEn": "Mass tolerance is 0.1 kg. Test voltages in the power heading and value differ. Power omitted.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "benq-lh830st",
+    "brand": "BenQ",
+    "model": "LH830ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/house-mapping/lh830st/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "size": [
+      0.2792,
+      0.1205,
+      0.2293
+    ],
+    "weight": 3.4,
+    "power": 230.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/house-mapping/lh830st/spec.html",
+    "notesEn": "Mass tolerance is 0.1 kg. Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-lk830st",
+    "brand": "BenQ",
+    "model": "LK830ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/business/projector/lk830st/specifications.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.496,
+      0.496
+    ],
+    "throwRatio": 0.496,
+    "size": [
+      0.2792,
+      0.1205,
+      0.2293
+    ],
+    "weight": 3.6,
+    "power": 230.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/business/projector/lk830st/specifications.html",
+    "notesEn": "Mass tolerance is 0.1 kg. Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-lw500",
+    "brand": "BenQ",
+    "model": "LW500",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/lw500/spec.html",
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.55,
+      1.7
+    ],
+    "throwRatio": 1.55,
+    "opticalZoom": 1.1,
+    "size": [
+      0.296,
+      0.1196,
+      0.229
+    ],
+    "weight": 2.3,
+    "power": 165.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/lw500/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-lw500st",
+    "brand": "BenQ",
+    "model": "LW500ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/lw500st/spec.html",
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.72,
+      0.87
+    ],
+    "throwRatio": 0.72,
+    "opticalZoom": 1.2,
+    "size": [
+      0.296,
+      0.1196,
+      0.2386
+    ],
+    "weight": 2.3,
+    "power": 165.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/lw500st/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-lw550",
+    "brand": "BenQ",
+    "model": "LW550",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/lw550/spec.html",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.55,
+      1.7
+    ],
+    "throwRatio": 1.55,
+    "opticalZoom": 1.1,
+    "weight": 2.6,
+    "power": 215.0,
+    "powerBasis": "typical",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-mh733",
+    "brand": "BenQ",
+    "model": "MH733",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/mh733/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwRatio": 1.15,
+    "opticalZoom": 1.3,
+    "size": [
+      0.296,
+      0.12,
+      0.221
+    ],
+    "weight": 2.5,
+    "power": 320.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/mh733/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ms536",
+    "brand": "BenQ",
+    "model": "MS536",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/ms536/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      800,
+      600
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.965,
+      2.356
+    ],
+    "throwRatio": 1.965,
+    "opticalZoom": 1.2,
+    "size": [
+      0.3306,
+      0.1004,
+      0.241
+    ],
+    "weight": 2.6,
+    "power": 252.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/ms536/spec.html",
+    "notesEn": "Mass tolerance is 0.1 kg. Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-ms560",
+    "brand": "BenQ",
+    "model": "MS560",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/ms560/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      800,
+      600
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.96,
+      2.15
+    ],
+    "throwRatio": 1.96,
+    "opticalZoom": 1.1,
+    "size": [
+      0.296,
+      0.12,
+      0.221
+    ],
+    "weight": 2.3,
+    "power": 260.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/ms560/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-mw536",
+    "brand": "BenQ",
+    "model": "MW536",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/mw536/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.55,
+      1.86
+    ],
+    "throwRatio": 1.55,
+    "opticalZoom": 1.2,
+    "size": [
+      0.3306,
+      0.1004,
+      0.241
+    ],
+    "weight": 2.6,
+    "power": 252.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/mw536/spec.html",
+    "notesEn": "Mass tolerance is 0.1 kg. Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-mw560",
+    "brand": "BenQ",
+    "model": "MW560",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/mw560/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.55,
+      1.7
+    ],
+    "throwRatio": 1.55,
+    "opticalZoom": 1.1,
+    "size": [
+      0.296,
+      0.12,
+      0.221
+    ],
+    "weight": 2.3,
+    "power": 260.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/mw560/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-mw560c",
+    "brand": "BenQ",
+    "model": "MW560C",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/mw560c/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.55,
+      1.7
+    ],
+    "throwRatio": 1.55,
+    "opticalZoom": 1.1,
+    "size": [
+      0.296,
+      0.12,
+      0.221
+    ],
+    "weight": 2.3,
+    "power": 260.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/mw560c/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-mw632st",
+    "brand": "BenQ",
+    "model": "MW632ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/mw632st/spec.html",
+    "kind": "projector",
+    "lumens": 3200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.72,
+      0.87
+    ],
+    "throwRatio": 0.72,
+    "opticalZoom": 1.2,
+    "size": [
+      0.2873,
+      0.1144,
+      0.2326
+    ],
+    "weight": 2.6,
+    "power": 305.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/mw632st/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-mw732",
+    "brand": "BenQ",
+    "model": "MW732",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/mw732/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.21,
+      1.57
+    ],
+    "throwRatio": 1.21,
+    "opticalZoom": 1.3,
+    "size": [
+      0.296,
+      0.12,
+      0.221
+    ],
+    "weight": 2.5,
+    "power": 320.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/mw732/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-mw826sth",
+    "brand": "BenQ",
+    "model": "MW826STH",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/mw826sth/spec.html",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.49,
+      0.49
+    ],
+    "throwRatio": 0.49,
+    "size": [
+      0.296,
+      0.12,
+      0.239
+    ],
+    "weight": 2.6,
+    "power": 260.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/mw826sth/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-mx731",
+    "brand": "BenQ",
+    "model": "MX731",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/mx731/spec.html",
+    "kind": "projector",
+    "lumens": 4000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.51,
+      1.97
+    ],
+    "throwRatio": 1.51,
+    "opticalZoom": 1.3,
+    "size": [
+      0.296,
+      0.12,
+      0.221
+    ],
+    "weight": 2.5,
+    "power": 320.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/mx731/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-mx825sth",
+    "brand": "BenQ",
+    "model": "MX825STH",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/business/mx825sth/spec.html",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.61,
+      0.61
+    ],
+    "throwRatio": 0.61,
+    "size": [
+      0.296,
+      0.12,
+      0.239
+    ],
+    "weight": 2.6,
+    "power": 260.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/business/mx825sth/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-th575",
+    "brand": "BenQ",
+    "model": "TH575",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/home-projectors/th575/spec.html",
+    "kind": "projector",
+    "lumens": 3800,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.49,
+      1.64
+    ],
+    "throwRatio": 1.49,
+    "opticalZoom": 1.1,
+    "size": [
+      0.296,
+      0.12,
+      0.221
+    ],
+    "weight": 2.5,
+    "power": 260.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/home-projectors/th575/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-th575i",
+    "brand": "BenQ",
+    "model": "TH575i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/home-projectors/th575i/spec.html",
+    "kind": "projector",
+    "lumens": 3800,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.49,
+      1.64
+    ],
+    "throwRatio": 1.49,
+    "opticalZoom": 1.1,
+    "size": [
+      0.296,
+      0.12,
+      0.2368
+    ],
+    "weight": 2.3,
+    "power": 295.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/home-projectors/th575i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-th585",
+    "brand": "BenQ",
+    "model": "TH585",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/th585/spec.html",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.5,
+      1.65
+    ],
+    "throwRatio": 1.5,
+    "opticalZoom": 1.1,
+    "size": [
+      0.312,
+      0.11,
+      0.225
+    ],
+    "weight": 2.79,
+    "power": 297.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/th585/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-th585p",
+    "brand": "BenQ",
+    "model": "TH585P",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/home-projectors/th585p/spec.html",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.5,
+      1.65
+    ],
+    "throwRatio": 1.5,
+    "opticalZoom": 1.1,
+    "size": [
+      0.312,
+      0.11,
+      0.225
+    ],
+    "weight": 2.79,
+    "power": 297.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/home-projectors/th585p/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-th685",
+    "brand": "BenQ",
+    "model": "TH685",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/th685/spec.html",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.127,
+      1.46
+    ],
+    "throwRatio": 1.127,
+    "opticalZoom": 1.3,
+    "size": [
+      0.312,
+      0.11,
+      0.225
+    ],
+    "weight": 2.79,
+    "power": 297.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/th685/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-th685i",
+    "brand": "BenQ",
+    "model": "TH685i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/th685i/spec.html",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.127,
+      1.46
+    ],
+    "throwRatio": 1.127,
+    "opticalZoom": 1.3,
+    "size": [
+      0.312,
+      0.11,
+      0.225
+    ],
+    "weight": 2.79,
+    "power": 297.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/th685i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-th685p",
+    "brand": "BenQ",
+    "model": "TH685P",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/home-projectors/th685p/spec.html",
+    "kind": "projector",
+    "lumens": 3500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.127,
+      1.46
+    ],
+    "throwRatio": 1.127,
+    "opticalZoom": 1.3,
+    "size": [
+      0.312,
+      0.11,
+      0.225
+    ],
+    "weight": 2.79,
+    "power": 297.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/home-projectors/th685p/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-th690st",
+    "brand": "BenQ",
+    "model": "TH690ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/gaming/th690st/spec.html",
+    "kind": "projector",
+    "lumens": 2300,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "size": [
+      0.366,
+      0.244,
+      0.118
+    ],
+    "weight": 3.6,
+    "power": 140.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/gaming/th690st/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk700",
+    "brand": "BenQ",
+    "model": "TK700",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/home-projectors/tk700/spec.html",
+    "kind": "projector",
+    "lumens": 3200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.127,
+      1.46
+    ],
+    "throwRatio": 1.127,
+    "opticalZoom": 1.3,
+    "size": [
+      0.312,
+      0.11,
+      0.246
+    ],
+    "weight": 3.1,
+    "power": 310.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/home-projectors/tk700/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk700st",
+    "brand": "BenQ",
+    "model": "TK700ST",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/home-projectors/tk700st/spec.html",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.9,
+      1.08
+    ],
+    "throwRatio": 0.9,
+    "opticalZoom": 1.2,
+    "size": [
+      0.312,
+      0.11,
+      0.246
+    ],
+    "weight": 3.1,
+    "power": 305.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/home-projectors/tk700st/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk700sti",
+    "brand": "BenQ",
+    "model": "TK700STi",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/gaming/tk700sti/spec.html",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.9,
+      1.08
+    ],
+    "throwRatio": 0.9,
+    "opticalZoom": 1.2,
+    "size": [
+      0.312,
+      0.11,
+      0.246
+    ],
+    "weight": 3.1,
+    "power": 310.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/gaming/tk700sti/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk705i",
+    "brand": "BenQ",
+    "model": "TK705i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/home-projectors/tk705i/spec.html",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.0,
+      1.3
+    ],
+    "throwRatio": 1.0,
+    "opticalZoom": 1.3,
+    "size": [
+      0.2292,
+      0.1682,
+      0.24969999999999998
+    ],
+    "weight": 3.8,
+    "power": 250.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/home-projectors/tk705i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk705sti",
+    "brand": "BenQ",
+    "model": "TK705STi",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/home-projectors/tk705sti/spec.html",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "size": [
+      0.2292,
+      0.1682,
+      0.24969999999999998
+    ],
+    "weight": 3.8,
+    "power": 250.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/home-projectors/tk705sti/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk710sti",
+    "brand": "BenQ",
+    "model": "TK710STi",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/home-projectors/tk710sti/spec.html",
+    "kind": "projector",
+    "lumens": 3200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "size": [
+      0.30419999999999997,
+      0.1124,
+      0.2535
+    ],
+    "weight": 3.1,
+    "power": 275.0,
+    "powerBasis": "maximum",
+    "geometrySource": "https://www.benq.com/en-us/projector/home-projectors/tk710sti/spec.html",
+    "notesEn": "Maximum consumption from the power table.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk800m",
+    "brand": "BenQ",
+    "model": "TK800M",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/tk800m/spec.html",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.5,
+      1.65
+    ],
+    "throwRatio": 1.5,
+    "opticalZoom": 1.1,
+    "size": [
+      0.353,
+      0.122,
+      0.272
+    ],
+    "weight": 4.2,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/tk800m/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk810",
+    "brand": "BenQ",
+    "model": "TK810",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/tk810/spec.html",
+    "kind": "projector",
+    "lumens": 3200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.48,
+      1.62
+    ],
+    "throwRatio": 1.48,
+    "opticalZoom": 1.1,
+    "size": [
+      0.38,
+      0.127,
+      0.263
+    ],
+    "weight": 4.2,
+    "power": 340.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/tk810/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk850",
+    "brand": "BenQ",
+    "model": "TK850",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/tk850/spec.html",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "size": [
+      0.38,
+      0.127,
+      0.263
+    ],
+    "weight": 4.2,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/tk850/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk850i",
+    "brand": "BenQ",
+    "model": "TK850i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/tk850i/spec.html",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "size": [
+      0.38,
+      0.127,
+      0.263
+    ],
+    "weight": 4.2,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/tk850i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-tk860i",
+    "brand": "BenQ",
+    "model": "TK860i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/tk860i/spec.html",
+    "kind": "projector",
+    "lumens": 3300,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.13,
+      1.47
+    ],
+    "throwRatio": 1.13,
+    "opticalZoom": 1.3,
+    "size": [
+      0.38,
+      0.127,
+      0.263
+    ],
+    "weight": 4.2,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/tk860i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-v5000i",
+    "brand": "BenQ",
+    "model": "V5000i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/tv-projector/v5000i/spec.html",
+    "kind": "projector",
+    "lumens": 2500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "RGB Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwRatio": 0.25,
+    "size": [
+      0.76,
+      0.164,
+      0.358
+    ],
+    "weight": 13.21,
+    "power": 150.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/tv-projector/v5000i/spec.html",
+    "notesEn": "Typical consumption at 110 V. Use the installation drawing for wall clearance.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-v5010i",
+    "brand": "BenQ",
+    "model": "V5010i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/tv-projector/v5010i/spec.html",
+    "kind": "projector",
+    "lumens": 2500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "RGB Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.25,
+      0.25
+    ],
+    "throwRatio": 0.25,
+    "size": [
+      0.76,
+      0.164,
+      0.358
+    ],
+    "weight": 13.21,
+    "power": 150.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/tv-projector/v5010i/spec.html",
+    "notesEn": "Typical consumption at 110 V. Use the installation drawing for wall clearance.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-v7050i",
+    "brand": "BenQ",
+    "model": "V7050i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/tv-projector/v7050i/spec.html",
+    "kind": "projector",
+    "lumens": 2500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.252,
+      0.252
+    ],
+    "throwRatio": 0.252,
+    "size": [
+      0.5,
+      0.157,
+      0.388
+    ],
+    "weight": 9.9,
+    "power": 480.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/tv-projector/v7050i/spec.html",
+    "notesEn": "Typical consumption at 110 V. Use the installation drawing for wall clearance.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-w2720i",
+    "brand": "BenQ",
+    "model": "W2720i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/w2720i/spec.html",
+    "kind": "projector",
+    "lumens": 2500,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.0,
+      1.3
+    ],
+    "throwRatio": 1.0,
+    "opticalZoom": 1.3,
+    "size": [
+      0.42,
+      0.143,
+      0.305
+    ],
+    "weight": 6.4,
+    "power": 241.0,
+    "powerBasis": "maximum",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/w2720i/spec.html",
+    "notesEn": "Mass tolerance is 0.1 kg. Maximum consumption from the power table.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-w4100i",
+    "brand": "BenQ",
+    "model": "W4100i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/w4100i/spec.html",
+    "kind": "projector",
+    "lumens": 3200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwRatio": 1.15,
+    "opticalZoom": 1.3,
+    "size": [
+      0.4205,
+      0.1353,
+      0.31210000000000004
+    ],
+    "weight": 6.1,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/w4100i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-w5800",
+    "brand": "BenQ",
+    "model": "W5800",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/w5800/spec.html",
+    "kind": "projector",
+    "lumens": 2600,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.52,
+      2.45
+    ],
+    "throwRatio": 1.52,
+    "opticalZoom": 1.6,
+    "size": [
+      0.5252,
+      0.1457,
+      0.3922
+    ],
+    "weight": 10.5,
+    "power": 450.0,
+    "powerBasis": "maximum",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/w5800/spec.html",
+    "notesEn": "Maximum consumption from the power table.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-w5850",
+    "brand": "BenQ",
+    "model": "W5850",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/cinema/w5850/spec.html",
+    "kind": "projector",
+    "lumens": 2600,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.0,
+      1.6
+    ],
+    "throwRatio": 1.0,
+    "opticalZoom": 1.6,
+    "size": [
+      0.5252,
+      0.1457,
+      0.3922
+    ],
+    "weight": 10.5,
+    "power": 450.0,
+    "powerBasis": "maximum",
+    "geometrySource": "https://www.benq.com/en-us/projector/cinema/w5850/spec.html",
+    "notesEn": "The full zoom range is shown. BenQ recommends 1.0–1.5. Maximum consumption from the power table.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-x1300i",
+    "brand": "BenQ",
+    "model": "X1300i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/gaming/x1300i/spec.html",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.3,
+      1.56
+    ],
+    "throwRatio": 1.3,
+    "opticalZoom": 1.2,
+    "size": [
+      0.272,
+      0.2071,
+      0.25939999999999996
+    ],
+    "weight": 6.4,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/gaming/x1300i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-x3000i",
+    "brand": "BenQ",
+    "model": "X3000i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/gaming/x3000i/spec.html",
+    "kind": "projector",
+    "lumens": 3000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwRatio": 1.15,
+    "opticalZoom": 1.3,
+    "size": [
+      0.272,
+      0.197,
+      0.259
+    ],
+    "weight": 6.4,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/gaming/x3000i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-x300g",
+    "brand": "BenQ",
+    "model": "X300G",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/gaming/x300g/spec.html",
+    "kind": "projector",
+    "lumens": 2000,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "size": [
+      0.212,
+      0.1809,
+      0.1948
+    ],
+    "weight": 3.0,
+    "power": 180.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/gaming/x300g/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-x3100i",
+    "brand": "BenQ",
+    "model": "X3100i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/gaming/x3100i/spec.html",
+    "kind": "projector",
+    "lumens": 3300,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.15,
+      1.5
+    ],
+    "throwRatio": 1.15,
+    "opticalZoom": 1.3,
+    "size": [
+      0.272,
+      0.213,
+      0.259
+    ],
+    "weight": 6.8,
+    "power": 330.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/gaming/x3100i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  },
+  {
+    "id": "benq-x500i",
+    "brand": "BenQ",
+    "model": "X500i",
+    "checked": "2026-12-29",
+    "url": "https://www.benq.com/en-us/projector/gaming/x500i/spec.html",
+    "kind": "projector",
+    "lumens": 2200,
+    "lumensBasis": "ANSI",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "4LED",
+    "displayTechnology": "DLP",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      0.69,
+      0.83
+    ],
+    "throwRatio": 0.69,
+    "opticalZoom": 1.2,
+    "size": [
+      0.366,
+      0.118,
+      0.244
+    ],
+    "weight": 3.6,
+    "power": 236.0,
+    "powerBasis": "typical",
+    "geometrySource": "https://www.benq.com/en-us/projector/gaming/x500i/spec.html",
+    "notesEn": "Typical consumption at 110 V.",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "inputVoltage": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "size": "url",
+      "weight": "url",
+      "power": "url",
+      "powerBasis": "url"
+    }
+  }
+]

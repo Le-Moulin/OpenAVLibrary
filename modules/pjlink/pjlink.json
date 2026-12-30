@@ -12,6 +12,71 @@
       "url": "https://files.support.epson.com/pdf/specs/specifications_ebpu2220series_en_r103.pdf",
       "revision": "Rev.D, 2024-10",
       "modelPage": 68
+    },
+    "barcoUdx": {
+      "url": "https://www.barco.com/manuals/R5906112/zweecd1065fw.html",
+      "revision": "R5906112 /21 (2024-07), §D.1, also checked against /25 HTML",
+      "modelPage": 75
+    },
+    "christieD1": {
+      "url": "https://www.christiedigital.com/globalassets/resources/public/020-000503-02-christie-lit-man-usr-d1-tech-guide.pdf",
+      "revision": "020-000503-02 Rev. 1 (2012-06), PDF pp. 40–41, printed pp. 38–39",
+      "modelPage": 1
+    },
+    "christieAp": {
+      "url": "https://www.christiedigital.com/globalassets/resources/public/020-001099-02-christie-lit-man-usr-ap-series-tech.pdf",
+      "revision": "020-001099-02 Rev. 1 (2018-02), PDF pp. 41–42, printed pp. 39–40",
+      "modelPage": 1
+    },
+    "benqLu960st2": {
+      "url": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU960ST2/LU960ST2_UM_EN_230119165703.pdf",
+      "revision": "User Manual V1.10 (LU960ST2_UM_EN_230119165703)",
+      "modelPage": 1
+    },
+    "benqLu960ust": {
+      "url": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU960UST/LU960UST_UM_EN_230926135331.pdf",
+      "revision": "User Manual V3.00 (LU960UST_UM_EN_230926135331)",
+      "modelPage": 1
+    },
+    "benqLu9800": {
+      "url": "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/LU9800/LU9800_IG_EN_230414192456.pdf",
+      "revision": "Installation Guide LU9800_IG_EN_230414192456, PDF p. 29, printed p. 28",
+      "modelPage": 1
+    },
+    "fujiZ8000": {
+      "url": "https://asset.fujifilm.com/www/at/files/2025-01/50bdbbec348a68e477e7990451b088c2/z6000_en_manual.pdf",
+      "revision": "Detailed Operating Instructions, PDF dated 2022-07-01, FP-Z8000 table",
+      "modelPage": 91
+    },
+    "epsonL20000u": {
+      "url": "https://files.support.epson.com/pdf/specs/specification_l20000useries_en.pdf",
+      "revision": "413702000EN (2019-06)",
+      "modelPage": 3
+    },
+    "epsonL30000u": {
+      "url": "https://files.support.epson.com/pdf/specs/specification_l30000useries_v120_en.pdf",
+      "revision": "413986702EN (2022-08)",
+      "modelPage": 3
+    },
+    "panasonicRz12k": {
+      "url": "https://www.projectorcentral.com/pdf/projector_manual_9144.pdf",
+      "revision": "TQBJ0904-1 (English, mirrored PDF)",
+      "modelPage": 1
+    },
+    "panasonicRz570": {
+      "url": "https://www.projectorcentral.com/pdf/projector_manual_9222.pdf",
+      "revision": "TQBJ0945-1 (English, mirrored PDF)",
+      "modelPage": 1
+    },
+    "panasonicRz670": {
+      "url": "https://www.cpl.tech/wp-content/uploads/2018/10/Panasonic-PT-RZ670-User-Guide.pdf",
+      "revision": "TQBJ0712-1 (English, mirrored PDF)",
+      "modelPage": 1
+    },
+    "panasonicRz770": {
+      "url": "https://www.projectorcentral.com/pdf/projector_manual_9492.pdf",
+      "revision": "DPQP1064ZA (English, mirrored PDF)",
+      "modelPage": 1
     }
   },
   "models": {
@@ -24,7 +89,31 @@
     "epson-eb-pu2213b": "pu22",
     "epson-eb-pu2120w": "pu21",
     "epson-eb-pu2116w": "pu21",
-    "epson-eb-pu2113w": "pu21"
+    "epson-eb-pu2113w": "pu21",
+    "barco-udx-4k32": "barcoUdx",
+    "barco-udx-4k28": "barcoUdx",
+    "barco-udx-4k26": "barcoUdx",
+    "barco-udx-w32": "barcoUdx",
+    "barco-udx-w28": "barcoUdx",
+    "barco-udx-w26": "barcoUdx",
+    "barco-udx-w22": "barcoUdx",
+    "barco-udx-u45lc": "barcoUdx",
+    "barco-udx-u40": "barcoUdx",
+    "barco-udx-u32": "barcoUdx",
+    "christie-lw401": "christieD1",
+    "christie-lw551i": "christieD1",
+    "christie-lwu502": "christieAp",
+    "benq-lu960st2": "benqLu960st2",
+    "benq-lu960ust": "benqLu960ust",
+    "benq-lu9800": "benqLu9800",
+    "fujifilm-fp-z8000": "fujiZ8000",
+    "barco-udx-4k22": "barcoUdx",
+    "epson-eb-l20000u": "epsonL20000u",
+    "epson-eb-l30000u": "epsonL30000u",
+    "panasonic-pt-rz12k": "panasonicRz12k",
+    "panasonic-pt-rz570": "panasonicRz570",
+    "panasonic-pt-rz670": "panasonicRz670",
+    "panasonic-pt-rz770": "panasonicRz770"
   },
   "profiles": {
     "rq": {
@@ -33,13 +122,35 @@
       "class": 2,
       "classPage": 315,
       "capabilities": {
-        "powerStatus": {"status": "documented", "page": 315},
-        "hdmiSelection": {"status": "documented", "page": 315},
-        "electricalSdiSelection": {"status": "conditional", "page": 315, "conditionPage": 316, "requiresBoard": "TY-SB01QS"},
-        "videoOnlyMute": {"status": "unknown"},
-        "freeze": {"status": "documented", "page": 316},
-        "errorStatus": {"status": "documented", "page": 315},
-        "lightSourceHours": {"status": "documented", "page": 315}
+        "powerStatus": {
+          "status": "documented",
+          "page": 315
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 315
+        },
+        "electricalSdiSelection": {
+          "status": "conditional",
+          "page": 315,
+          "conditionPage": 316,
+          "requiresBoard": "TY-SB01QS"
+        },
+        "videoOnlyMute": {
+          "status": "unknown"
+        },
+        "freeze": {
+          "status": "documented",
+          "page": 316
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 315
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 315
+        }
       }
     },
     "pu22": {
@@ -48,13 +159,34 @@
       "class": 2,
       "classPage": 68,
       "capabilities": {
-        "powerStatus": {"status": "documented", "page": 67},
-        "hdmiSelection": {"status": "documented", "page": 67},
-        "electricalSdiSelection": {"status": "documented", "page": 67},
-        "videoOnlyMute": {"status": "unsupported", "page": 68},
-        "freeze": {"status": "documented", "page": 70},
-        "errorStatus": {"status": "documented", "page": 68},
-        "lightSourceHours": {"status": "documented", "page": 68}
+        "powerStatus": {
+          "status": "documented",
+          "page": 67
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 67
+        },
+        "electricalSdiSelection": {
+          "status": "documented",
+          "page": 67
+        },
+        "videoOnlyMute": {
+          "status": "unsupported",
+          "page": 68
+        },
+        "freeze": {
+          "status": "documented",
+          "page": 70
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 68
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 68
+        }
       }
     },
     "pu21": {
@@ -63,13 +195,481 @@
       "class": 2,
       "classPage": 68,
       "capabilities": {
-        "powerStatus": {"status": "documented", "page": 67},
-        "hdmiSelection": {"status": "documented", "page": 67},
-        "electricalSdiSelection": {"status": "unsupported", "page": 67},
-        "videoOnlyMute": {"status": "unsupported", "page": 68},
-        "freeze": {"status": "documented", "page": 70},
-        "errorStatus": {"status": "documented", "page": 68},
-        "lightSourceHours": {"status": "documented", "page": 68}
+        "powerStatus": {
+          "status": "documented",
+          "page": 67
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 67
+        },
+        "electricalSdiSelection": {
+          "status": "unsupported",
+          "page": 67
+        },
+        "videoOnlyMute": {
+          "status": "unsupported",
+          "page": 68
+        },
+        "freeze": {
+          "status": "documented",
+          "page": 70
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 68
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 68
+        }
+      }
+    },
+    "barcoUdx": {
+      "source": "barcoUdx",
+      "manualFirmwareFrom": null,
+      "class": 2,
+      "classPage": 131,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 131
+        },
+        "hdmiSelection": {
+          "status": "unknown"
+        },
+        "electricalSdiSelection": {
+          "status": "unknown"
+        },
+        "videoOnlyMute": {
+          "status": "documented",
+          "page": 130
+        },
+        "freeze": {
+          "status": "unsupported",
+          "page": 130
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 131
+        },
+        "lightSourceHours": {
+          "status": "unsupported",
+          "page": 131
+        }
+      }
+    },
+    "christieD1": {
+      "source": "christieD1",
+      "manualFirmwareFrom": null,
+      "class": 1,
+      "classPage": 41,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 40
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 40
+        },
+        "electricalSdiSelection": {
+          "status": "unknown"
+        },
+        "videoOnlyMute": {
+          "status": "documented",
+          "page": 40
+        },
+        "freeze": {
+          "status": "unknown"
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 41
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 41
+        }
+      }
+    },
+    "christieAp": {
+      "source": "christieAp",
+      "manualFirmwareFrom": null,
+      "class": 1,
+      "classPage": 42,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 41
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 41
+        },
+        "electricalSdiSelection": {
+          "status": "unknown"
+        },
+        "videoOnlyMute": {
+          "status": "documented",
+          "page": 41
+        },
+        "freeze": {
+          "status": "unknown"
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 42
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 42
+        }
+      }
+    },
+    "benqLu960st2": {
+      "source": "benqLu960st2",
+      "manualFirmwareFrom": null,
+      "class": 1,
+      "classPage": 83,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 83
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 83
+        },
+        "electricalSdiSelection": {
+          "status": "unknown"
+        },
+        "videoOnlyMute": {
+          "status": "documented",
+          "page": 83
+        },
+        "freeze": {
+          "status": "unknown"
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 83
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 83
+        }
+      }
+    },
+    "benqLu960ust": {
+      "source": "benqLu960ust",
+      "manualFirmwareFrom": null,
+      "class": 1,
+      "classPage": 81,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 81
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 81
+        },
+        "electricalSdiSelection": {
+          "status": "unknown"
+        },
+        "videoOnlyMute": {
+          "status": "documented",
+          "page": 81
+        },
+        "freeze": {
+          "status": "unknown"
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 81
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 81
+        }
+      }
+    },
+    "benqLu9800": {
+      "source": "benqLu9800",
+      "manualFirmwareFrom": null,
+      "class": 1,
+      "classPage": 29,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 29
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 29
+        },
+        "electricalSdiSelection": {
+          "status": "unknown"
+        },
+        "videoOnlyMute": {
+          "status": "documented",
+          "page": 29
+        },
+        "freeze": {
+          "status": "unknown"
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 29
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 29
+        }
+      }
+    },
+    "fujiZ8000": {
+      "source": "fujiZ8000",
+      "manualFirmwareFrom": null,
+      "class": 2,
+      "classPage": 91,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 90
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 90
+        },
+        "electricalSdiSelection": {
+          "status": "documented",
+          "page": 90
+        },
+        "videoOnlyMute": {
+          "status": "documented",
+          "page": 90
+        },
+        "freeze": {
+          "status": "documented",
+          "page": 92
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 90
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 90
+        }
+      }
+    },
+    "epsonL20000u": {
+      "source": "epsonL20000u",
+      "manualFirmwareFrom": null,
+      "class": 2,
+      "classPage": 51,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 51
+        },
+        "hdmiSelection": {
+          "status": "unknown"
+        },
+        "electricalSdiSelection": {
+          "status": "documented",
+          "page": 51
+        },
+        "videoOnlyMute": {
+          "status": "unsupported",
+          "page": 51
+        },
+        "freeze": {
+          "status": "documented",
+          "page": 52
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 51
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 51
+        }
+      }
+    },
+    "epsonL30000u": {
+      "source": "epsonL30000u",
+      "manualFirmwareFrom": null,
+      "class": 2,
+      "classPage": 47,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 46
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 46
+        },
+        "electricalSdiSelection": {
+          "status": "documented",
+          "page": 46
+        },
+        "videoOnlyMute": {
+          "status": "unsupported",
+          "page": 46
+        },
+        "freeze": {
+          "status": "documented",
+          "page": 47
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 46
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 46
+        }
+      }
+    },
+    "panasonicRz12k": {
+      "source": "panasonicRz12k",
+      "manualFirmwareFrom": null,
+      "class": 1,
+      "classPage": 192,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 192
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 192
+        },
+        "electricalSdiSelection": {
+          "status": "documented",
+          "page": 192
+        },
+        "videoOnlyMute": {
+          "status": "unknown"
+        },
+        "freeze": {
+          "status": "unknown"
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 192
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 192
+        }
+      }
+    },
+    "panasonicRz570": {
+      "source": "panasonicRz570",
+      "manualFirmwareFrom": null,
+      "class": 1,
+      "classPage": 156,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 156
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 156
+        },
+        "electricalSdiSelection": {
+          "status": "unknown"
+        },
+        "videoOnlyMute": {
+          "status": "documented",
+          "page": 156
+        },
+        "freeze": {
+          "status": "unknown"
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 156
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 156
+        }
+      }
+    },
+    "panasonicRz670": {
+      "source": "panasonicRz670",
+      "manualFirmwareFrom": null,
+      "class": 1,
+      "classPage": 165,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 165
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 165
+        },
+        "electricalSdiSelection": {
+          "status": "documented",
+          "page": 165
+        },
+        "videoOnlyMute": {
+          "status": "unknown"
+        },
+        "freeze": {
+          "status": "unknown"
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 165
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 165
+        }
+      }
+    },
+    "panasonicRz770": {
+      "source": "panasonicRz770",
+      "manualFirmwareFrom": null,
+      "class": 1,
+      "classPage": 183,
+      "capabilities": {
+        "powerStatus": {
+          "status": "documented",
+          "page": 183
+        },
+        "hdmiSelection": {
+          "status": "documented",
+          "page": 183
+        },
+        "electricalSdiSelection": {
+          "status": "documented",
+          "page": 183
+        },
+        "videoOnlyMute": {
+          "status": "unknown"
+        },
+        "freeze": {
+          "status": "unknown"
+        },
+        "errorStatus": {
+          "status": "documented",
+          "page": 183
+        },
+        "lightSourceHours": {
+          "status": "documented",
+          "page": 183
+        }
       }
     }
   }

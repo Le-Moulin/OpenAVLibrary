@@ -1,0 +1,1095 @@
+[
+  {
+    "id": "aurzen-boom-air",
+    "brand": "Aurzen",
+    "model": "BOOM Air",
+    "url": "https://aurzen.com/products/aurzen-boom-air-google-tv-smart-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 300,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.28,
+      1.28
+    ],
+    "throwRatio": 1.28,
+    "displayTechnology": "LCD",
+    "weight": 1.23,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "aurzen-eazze-d1-max",
+    "brand": "Aurzen",
+    "model": "EAZZE D1 Max",
+    "url": "https://aurzen.com/products/eazze-d1-max-google-tv-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 1000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.31,
+      1.31
+    ],
+    "throwRatio": 1.31,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "weight": 2.71,
+    "notesEn": "Brightness in High mode. The rated Standard and Eco outputs are 800 and 680 ANSI lumens.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "aurzen-eazze-d1r-cube",
+    "brand": "Aurzen",
+    "model": "EAZZE D1R Cube",
+    "url": "https://aurzen.com/products/aurzen-eazze-d1r-cube-roku-smart-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 330,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.23,
+      1.23
+    ],
+    "throwRatio": 1.23,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "weight": 1.83,
+    "diagonalRange": [
+      40,
+      150
+    ],
+    "notesEn": "Nominal throw ratio at a 60-inch diagonal.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "hp-bp5000",
+    "brand": "HP",
+    "model": "BP5000",
+    "url": "https://www.hp-projector.com/products_detail/BP5000.html?lang=en",
+    "checked": "2026-12-29",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 1700,
+    "lumensBasis": "ISO",
+    "throwRange": [
+      0.233,
+      0.233
+    ],
+    "throwRatio": 0.233,
+    "displayTechnology": "DLP",
+    "lightSource": "Laser",
+    "weight": 15,
+    "power": 450,
+    "throwModel": "ust",
+    "notesEn": "The technical table uses ISO lumens. Use the optical datum for this ultra-short-throw lens.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "power": "url",
+      "throwModel": "url"
+    }
+  },
+  {
+    "id": "hp-bp5000-plus",
+    "brand": "HP",
+    "model": "BP5000 Plus",
+    "url": "https://www.hp-projector.com/products_detail/BP5000PLUS.html",
+    "checked": "2026-12-29",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "lumens": 2600,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.233,
+      0.233
+    ],
+    "throwRatio": 0.233,
+    "displayTechnology": "DLP",
+    "lightSource": "Laser",
+    "weight": 15,
+    "power": 450,
+    "throwModel": "ust",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "power": "url",
+      "throwModel": "url"
+    }
+  },
+  {
+    "id": "hp-cc180w",
+    "brand": "HP",
+    "model": "CC180W",
+    "url": "https://www.hp-projector.com/products_detail/CC180W.html?lang=en",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      720
+    ],
+    "kind": "projector",
+    "lumens": 100,
+    "lumensBasis": "ISO",
+    "throwRange": [
+      1.35,
+      1.35
+    ],
+    "throwRatio": 1.35,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "weight": 0.89,
+    "power": 40,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "hp-cc500",
+    "brand": "HP",
+    "model": "CC500",
+    "url": "https://www.hp-projector.com/products_detail/CC500.html?lang=en",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 260,
+    "lumensBasis": "ISO",
+    "throwRange": [
+      1.25,
+      1.25
+    ],
+    "throwRatio": 1.25,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "weight": 1.3,
+    "power": 95,
+    "notesEn": "ISO output from the parameter table. The promotional text gives inconsistent ANSI figures.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "hp-mc400",
+    "brand": "HP",
+    "model": "MC400",
+    "url": "https://www.hp-projector.com/products_detail/MC400.html?lang=en",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      720
+    ],
+    "kind": "projector",
+    "lumens": 150,
+    "lumensBasis": "ISO",
+    "throwRange": [
+      0.9,
+      0.9
+    ],
+    "throwRatio": 0.9,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url"
+    }
+  },
+  {
+    "id": "hp-mp2000-pro",
+    "brand": "HP",
+    "model": "MP2000 Pro",
+    "url": "https://www.hp-projector.com/products_detail/MP2000_PRO.html?lang=en",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 600,
+    "lumensBasis": "ISO",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "displayTechnology": "DLP",
+    "lightSource": "LED",
+    "power": 100,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "power": "url"
+    }
+  },
+  {
+    "id": "kodak-flik-x1",
+    "brand": "Kodak",
+    "model": "FLIK X1",
+    "url": "https://www.kodakphotoplus.com/collections/projectors/products/kodak-flik-x1-mini-pico-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      800,
+      480
+    ],
+    "kind": "projector",
+    "lumens": 40,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.6,
+      1.6
+    ],
+    "throwRatio": 1.6,
+    "displayTechnology": "LCD",
+    "weight": 0.318,
+    "notesEn": "Mass converted from pounds.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "kodak-flik-x2",
+    "brand": "Kodak",
+    "model": "FLIK X2",
+    "url": "https://www.kodakphotoplus.com/collections/projectors/products/kodak-flik-x2-mini-pico-projector-1",
+    "checked": "2026-12-29",
+    "resolution": [
+      800,
+      480
+    ],
+    "kind": "projector",
+    "lumens": 40,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.6,
+      1.6
+    ],
+    "throwRatio": 1.6,
+    "displayTechnology": "LCD",
+    "weight": 0.635,
+    "notesEn": "Mass converted from pounds.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "kodak-flik-hd9",
+    "brand": "Kodak",
+    "model": "FLIK HD9",
+    "url": "https://www.kodakphotoplus.com/products/kodak-flik-hd9-smart-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 200,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.22,
+      1.22
+    ],
+    "throwRatio": 1.22,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "diagonalRange": [
+      40,
+      150
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy300-pro",
+    "brand": "Magcubic",
+    "model": "HY300 Pro",
+    "url": "https://www.magcubic.com/pages/compare-magcubic-projectors",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      720
+    ],
+    "kind": "projector",
+    "lumens": 200,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "displayTechnology": "LCD",
+    "notesEn": "Nominal ratio and ANSI output from the model-specific comparison column.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy300-ultra",
+    "brand": "Magcubic",
+    "model": "HY300 Ultra",
+    "url": "https://www.magcubic.com/pages/compare-magcubic-projectors",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      720
+    ],
+    "kind": "projector",
+    "lumens": 260,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "displayTechnology": "LCD",
+    "notesEn": "Nominal ratio and ANSI output from the model-specific comparison column.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy300x",
+    "brand": "Magcubic",
+    "model": "HY300X",
+    "url": "https://www.magcubic.com/pages/compare-magcubic-projectors",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      720
+    ],
+    "kind": "projector",
+    "lumens": 200,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "displayTechnology": "LCD",
+    "notesEn": "Nominal ratio and ANSI output from the model-specific comparison column.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy310",
+    "brand": "Magcubic",
+    "model": "HY310",
+    "url": "https://www.magcubic.com/pages/compare-magcubic-projectors",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 260,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "displayTechnology": "LCD",
+    "notesEn": "Nominal ratio and ANSI output from the model-specific comparison column.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy310x",
+    "brand": "Magcubic",
+    "model": "HY310X",
+    "url": "https://www.magcubic.com/pages/compare-magcubic-projectors",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 420,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "displayTechnology": "LCD",
+    "notesEn": "Nominal ratio and ANSI output from the model-specific comparison column.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy350-pro",
+    "brand": "Magcubic",
+    "model": "HY350 Pro",
+    "url": "https://www.magcubic.com/pages/compare-magcubic-projectors",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 580,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.37,
+      1.37
+    ],
+    "throwRatio": 1.37,
+    "displayTechnology": "LCD",
+    "notesEn": "Nominal ratio and ANSI output from the model-specific comparison column.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy350-max",
+    "brand": "Magcubic",
+    "model": "HY350 Max",
+    "url": "https://www.magcubic.com/pages/compare-magcubic-projectors",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 600,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.0,
+      1.0
+    ],
+    "throwRatio": 1.0,
+    "displayTechnology": "LCD",
+    "notesEn": "Nominal ratio and ANSI output from the model-specific comparison column.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy450",
+    "brand": "Magcubic",
+    "model": "HY450",
+    "url": "https://www.magcubic.com/pages/compare-magcubic-projectors",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 900,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.6,
+      0.6
+    ],
+    "throwRatio": 0.6,
+    "displayTechnology": "LCD",
+    "notesEn": "Nominal ratio and ANSI output from the model-specific comparison column.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy450c",
+    "brand": "Magcubic",
+    "model": "HY450C",
+    "url": "https://www.magcubic.com/pages/compare-magcubic-projectors",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 900,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.6,
+      0.6
+    ],
+    "throwRatio": 0.6,
+    "displayTechnology": "LCD",
+    "notesEn": "Nominal ratio and ANSI output from the model-specific comparison column.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-l018-ntv",
+    "brand": "Magcubic",
+    "model": "L018 NTV",
+    "url": "https://www.magcubic.com/pages/compare-magcubic-projectors",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 650,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "displayTechnology": "LCD",
+    "notesEn": "Nominal ratio and ANSI output from the model-specific comparison column.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy300f",
+    "brand": "Magcubic",
+    "model": "HY300F",
+    "url": "https://www.magcubic.com/pages/which-magcubic-projector-is-best-in-2026",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      720
+    ],
+    "kind": "projector",
+    "lumens": 300,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      0.9,
+      0.9
+    ],
+    "throwRatio": 0.9,
+    "displayTechnology": "LCD",
+    "notesEn": "Native resolution and nominal ratio from the 2026 model comparison.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy350gt",
+    "brand": "Magcubic",
+    "model": "HY350GT",
+    "url": "https://www.magcubic.com/pages/which-magcubic-projector-is-best-in-2026",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 650,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1,
+      1
+    ],
+    "throwRatio": 1,
+    "displayTechnology": "LCD",
+    "notesEn": "Native resolution and nominal ratio from the 2026 model comparison.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy450gt",
+    "brand": "Magcubic",
+    "model": "HY450GT",
+    "url": "https://www.magcubic.com/pages/which-magcubic-projector-is-best-in-2026",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 1100,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1,
+      1
+    ],
+    "throwRatio": 1,
+    "displayTechnology": "LCD",
+    "notesEn": "Native resolution and nominal ratio from the 2026 model comparison.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-hy450-max",
+    "brand": "Magcubic",
+    "model": "HY450 Max",
+    "url": "https://www.magcubic.com/pages/which-magcubic-projector-is-best-in-2026",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 1100,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1,
+      1
+    ],
+    "throwRatio": 1,
+    "displayTechnology": "LCD",
+    "notesEn": "Native resolution and nominal ratio from the 2026 model comparison.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "magcubic-x7",
+    "brand": "Magcubic",
+    "model": "X7",
+    "url": "https://www.magcubic.com/pages/which-magcubic-projector-is-best-in-2026",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 1000,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.08,
+      1.08
+    ],
+    "throwRatio": 1.08,
+    "displayTechnology": "LCD",
+    "notesEn": "Native resolution and nominal ratio from the 2026 model comparison.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url"
+    }
+  },
+  {
+    "id": "ultimea-apollo-p60",
+    "brand": "Ultimea",
+    "model": "Apollo P60",
+    "url": "https://www.ultimea.com/cs-eu/products/apollo-p60",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 900,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.37,
+      1.37
+    ],
+    "throwRatio": 1.37,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "weight": 4.25,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url"
+    }
+  },
+  {
+    "id": "wanbo-vali-1-pro",
+    "brand": "Wanbo",
+    "model": "Vali 1 Pro",
+    "url": "https://wanbo.cn/products/wanbo-vali-1-pro-google-tv-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 900,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.35,
+      1.35
+    ],
+    "throwRatio": 1.35,
+    "weight": 2.8,
+    "displayTechnology": "LCD",
+    "diagonalRange": [
+      40,
+      130
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "weight": "url",
+      "displayTechnology": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "wanbo-togo-pro",
+    "brand": "Wanbo",
+    "model": "ToGo Pro",
+    "url": "https://wanbo.cn/blogs/new/wanbo-togo-pro-longest-battery-outdoor-projector-google-tv-review",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 500,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.3,
+      1.3
+    ],
+    "throwRatio": 1.3,
+    "weight": 2.6,
+    "diagonalRange": [
+      40,
+      120
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "weight": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "wanbo-x5-pro-2025",
+    "brand": "Wanbo",
+    "model": "X5 Pro 2025",
+    "url": "https://wanbo.cn/pages/projectors-x5-pro-2025",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 1100,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.25,
+      1.25
+    ],
+    "throwRatio": 1.25,
+    "diagonalRange": [
+      40,
+      140
+    ],
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "wanbo-x7-pro-max",
+    "brand": "Wanbo",
+    "model": "X7 Pro Max",
+    "url": "https://wanbo.cn/en-cn/pages/x7-pro-max-home-cinema-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 1500,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.15,
+      1.15
+    ],
+    "throwRatio": 1.15,
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "yaber-l3",
+    "brand": "Yaber",
+    "model": "L3",
+    "url": "https://www.yaber.com/products/yaber-l3-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 1200,
+    "lumensBasis": "ISO",
+    "throwRange": [
+      1.24,
+      1.24
+    ],
+    "throwRatio": 1.24,
+    "displayTechnology": "LCD",
+    "lightSource": "LED",
+    "weight": 3.2,
+    "diagonalRange": [
+      40,
+      200
+    ],
+    "notesEn": "Output in High Brightness mode.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "weight": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "yaber-t1-pro",
+    "brand": "Yaber",
+    "model": "T1 Pro",
+    "url": "https://www.yaber.com/products/t1-pro-portable-mini-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 220,
+    "lumensBasis": "ISO",
+    "throwRange": [
+      1.18,
+      1.18
+    ],
+    "throwRatio": 1.18,
+    "notesEn": "Rated ISO output from the product specifications. Mass omitted due to inconsistent unit conversion.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "yaber-t2-plus",
+    "brand": "Yaber",
+    "model": "T2 Plus",
+    "url": "https://www.yaber.com/collections/portable-projectors/products/t2-plus-google-tv-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "lumens": 350,
+    "lumensBasis": "ISO",
+    "throwRange": [
+      1.25,
+      1.25
+    ],
+    "throwRatio": 1.25,
+    "lightSource": "LED",
+    "diagonalRange": [
+      40,
+      120
+    ],
+    "notesEn": "The model table groups T2 Plus and T2 Plus GTV for this output.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "lightSource": "url",
+      "diagonalRange": "url"
+    }
+  }
+]

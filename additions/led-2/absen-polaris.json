@@ -1,0 +1,289 @@
+[
+  {
+    "id": "absen-pl2-5-pro-v10-500-500-mm-7680-hz",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL2.5 Pro V10 · 500 × 500 mm · 7680 Hz",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=3",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "resolution": [
+      200,
+      200
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 170,
+    "averagePower": 57.5,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.088
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=3",
+    "weight": 8.8,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "Absen North America, V20221215, p. 3. Published power tolerance ±15%. Average and maximum cabinet power calculated from 230 and 680 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl2-5-pro-v10-500-500-mm-3840-hz",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL2.5 Pro V10 · 500 × 500 mm · 3840 Hz",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=4",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "resolution": [
+      200,
+      200
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 170,
+    "averagePower": 57.5,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.088
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=4",
+    "refreshRate": 3840,
+    "scanRatio": "1/20",
+    "notesEn": "Absen North America, V20221215, p. 4. Published power tolerance ±15%. Pages 4 and 5 give different weights for the same scan and refresh settings. Confirm the build before using a mass figure. Average and maximum cabinet power calculated from 230 and 680 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl3-9-pro-v10-500-500-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL3.9 Pro V10 · 500 × 500 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=8",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      128
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 4500,
+    "power": 170,
+    "averagePower": 57.5,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      0.5,
+      0.088
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=8",
+    "weight": 8.4,
+    "refreshRate": 3840,
+    "scanRatio": "1/8",
+    "notesEn": "Absen North America, V20221201, p. 8. Published power tolerance ±15%. Average and maximum cabinet power calculated from 230 and 680 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl3-9-pro-xl-v10-500-1000-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL3.9 Pro XL V10 · 500 × 1000 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=9",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 4500,
+    "power": 340,
+    "averagePower": 115,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      1.0,
+      0.088
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-Series-Spec-Sheet-PL-Series-Spec-Sheet.pdf#page=9",
+    "weight": 13.7,
+    "refreshRate": 3840,
+    "scanRatio": "1/8",
+    "notesEn": "Absen North America, V20221201, p. 9. Published power tolerance ±15%. Average and maximum cabinet power calculated from 230 and 680 W/m² over 0.5 m²."
+  },
+  {
+    "id": "absen-pl2-5-pro-v2-500-500-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL2.5 Pro V2 · 500 × 500 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=3",
+    "checked": "2026-12-29",
+    "pitch": 2.5,
+    "resolution": [
+      200,
+      200
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1500,
+    "power": 170,
+    "averagePower": 57.5,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=3",
+    "weight": 7.8,
+    "refreshRate": 7680,
+    "scanRatio": "1/20",
+    "notesEn": "Absen North America, V20241206, p. 3. Published power tolerance ±15%. Average and maximum cabinet power calculated from 230 and 680 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl2-9-pro-v2-500-500-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL2.9 Pro V2 · 500 × 500 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=9",
+    "checked": "2026-12-29",
+    "pitch": 2.97,
+    "resolution": [
+      168,
+      168
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 3000,
+    "power": 152.5,
+    "averagePower": 51,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=9",
+    "weight": 8,
+    "refreshRate": 7680,
+    "scanRatio": "1/14",
+    "notesEn": "Absen North America, V20240914, p. 9. Published power tolerance ±15%. Average and maximum cabinet power calculated from 204 and 610 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl3-9-pro-v2-500-500-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL3.9 Pro V2 · 500 × 500 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=14",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      128
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 4500,
+    "power": 200,
+    "averagePower": 66.75,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=14",
+    "weight": 8,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "Absen North America, V20240517, p. 14. Published power tolerance ±15%. Average and maximum cabinet power calculated from 267 and 800 W/m² over 0.25 m²."
+  },
+  {
+    "id": "absen-pl2-9-pro-v2-500-1000-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL2.9 Pro V2 · 500 × 1000 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=8",
+    "checked": "2026-12-29",
+    "pitch": 2.97,
+    "resolution": [
+      168,
+      336
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 3000,
+    "power": 305,
+    "averagePower": 102,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      1.0,
+      0.078
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=8",
+    "weight": 13,
+    "refreshRate": 7680,
+    "scanRatio": "1/14",
+    "notesEn": "Absen North America, V20240914, p. 8. Published power tolerance ±15%. Average and maximum cabinet power calculated from 204 and 610 W/m² over 0.5 m²."
+  },
+  {
+    "id": "absen-pl3-9-pro-v2-500-1000-mm",
+    "kind": "led",
+    "brand": "Absen",
+    "model": "PL3.9 Pro V2 · 500 × 1000 mm",
+    "url": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=15",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 4500,
+    "power": 400,
+    "averagePower": 133.5,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "size": [
+      0.5,
+      1.0,
+      0.078
+    ],
+    "geometrySource": "https://www.usabsen.com/wp-content/uploads/2025/02/PL-V2-Spec-NA1-PL-V2-Spec-NA1.pdf#page=15",
+    "weight": 13,
+    "refreshRate": 7680,
+    "scanRatio": "1/8",
+    "notesEn": "Absen North America, V20240517, p. 15. Published power tolerance ±15%. Average and maximum cabinet power calculated from 267 and 800 W/m² over 0.5 m²."
+  }
+]

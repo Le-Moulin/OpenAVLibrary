@@ -1,0 +1,912 @@
+[
+  {
+    "id": "epson-powerlite-118",
+    "brand": "Epson",
+    "model": "PowerLite 118",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=12",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "source",
+      "opticalZoom": "source",
+      "lightSource": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=214",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=214"
+    },
+    "source": "https://epson.com/Certified-ReNew/Projectors-for-Work/PowerLite-118-3LCD-XGA-Classroom-Projector-with-Dual-HDMI---Certified-ReNew/p/V11HA03020-N",
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 3800,
+    "lumensBasis": "ISO 21118",
+    "displayTechnology": "3LCD",
+    "opticalZoom": 1.2,
+    "lightSource": "Lamp",
+    "throwRange": [
+      1.48,
+      1.77
+    ],
+    "throwRatio": 1.48,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "weight": 2.8,
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+    "size": [
+      0.302,
+      0.092,
+      0.26
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "power": 327,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "notesEn": "High-mode consumption at 220–240 V."
+  },
+  {
+    "id": "epson-powerlite-119w",
+    "brand": "Epson",
+    "model": "PowerLite 119W",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=12",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "source",
+      "opticalZoom": "source",
+      "lightSource": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=214",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=214"
+    },
+    "source": "https://epson.com/Certified-ReNew/Projectors-for-Work/PowerLite-119W-3LCD-WXGA-Classroom-Projector-with-Dual-HDMI---Certified-ReNew/p/V11H985020-N",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "displayTechnology": "3LCD",
+    "opticalZoom": 1.2,
+    "lightSource": "Lamp",
+    "throwRange": [
+      1.3,
+      1.56
+    ],
+    "throwRatio": 1.3,
+    "diagonalRange": [
+      33,
+      320
+    ],
+    "weight": 2.8,
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+    "size": [
+      0.302,
+      0.092,
+      0.26
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "power": 327,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "notesEn": "High-mode consumption at 220–240 V."
+  },
+  {
+    "id": "epson-powerlite-982w",
+    "brand": "Epson",
+    "model": "PowerLite 982W",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=12",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "source",
+      "opticalZoom": "source",
+      "lightSource": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=214",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=214"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Classroom/PowerLite-982W-3LCD-WXGA-Classroom-Projector-with-Dual-HDMI/p/V11H987020",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4200,
+    "lumensBasis": "ISO 21118",
+    "displayTechnology": "3LCD",
+    "opticalZoom": 1.6,
+    "lightSource": "Lamp",
+    "throwRange": [
+      1.38,
+      2.24
+    ],
+    "throwRatio": 1.38,
+    "diagonalRange": [
+      29,
+      280
+    ],
+    "weight": 3.1,
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+    "size": [
+      0.302,
+      0.105,
+      0.293
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "power": 327,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "notesEn": "High-mode consumption at 220–240 V."
+  },
+  {
+    "id": "epson-powerlite-w49",
+    "brand": "Epson",
+    "model": "PowerLite W49",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=12",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "source",
+      "opticalZoom": "source",
+      "lightSource": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=214",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=214"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Classroom/PowerLite-W49-3LCD-WXGA-Classroom-Projector-with-HDMI/p/V11H983020",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 3800,
+    "lumensBasis": "ISO 21118",
+    "displayTechnology": "3LCD",
+    "opticalZoom": 1.2,
+    "lightSource": "Lamp",
+    "throwRange": [
+      1.3,
+      1.56
+    ],
+    "throwRatio": 1.3,
+    "diagonalRange": [
+      33,
+      320
+    ],
+    "weight": 2.7,
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd59679.pdf#page=213",
+    "size": [
+      0.302,
+      0.092,
+      0.249
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "power": 327,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "notesEn": "High-mode consumption at 220–240 V."
+  },
+  {
+    "id": "epson-powerlite-685w",
+    "brand": "Epson",
+    "model": "PowerLite 685W",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd50650.pdf#page=195",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "source",
+      "displayTechnology": "source",
+      "lightSource": "source",
+      "throwModel": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd50650.pdf#page=197",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd50650.pdf#page=197",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd50650.pdf#page=197",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd50650.pdf#page=199"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Classroom/PowerLite-685W-WXGA-3LCD-Presentation-Display/p/V11H744520",
+    "lumens": 3500,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "throwModel": "ust",
+    "throwRange": [
+      0.28,
+      0.28
+    ],
+    "throwRatio": 0.28,
+    "diagonalRange": [
+      60,
+      100
+    ],
+    "weight": 5.7,
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd50650.pdf#page=197",
+    "size": [
+      0.367,
+      0.149,
+      0.4
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "power": 354,
+    "notesEn": "Wide setting only at 1× digital zoom. Verify the mounting datum in the installation guide. Normal power at 220–240 V."
+  },
+  {
+    "id": "epson-brightlink-1480fi",
+    "brand": "Epson",
+    "model": "BrightLink 1480Fi",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=371",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "source",
+      "displayTechnology": "source",
+      "lightSource": "source",
+      "throwModel": "source",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=370",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=373",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=373",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=373",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=374"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Interactive/BrightLink-1480Fi-1080p-3LCD-Interactive-Laser-Display/p/V11H921520",
+    "lumens": 5000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "throwModel": "ust",
+    "matrixResolution": [
+      1366,
+      768
+    ],
+    "throwRange": [
+      0.27,
+      0.27
+    ],
+    "throwRatio": 0.27,
+    "diagonalRange": [
+      65,
+      100
+    ],
+    "weight": 9.5,
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=373",
+    "size": [
+      0.458,
+      0.2095,
+      0.375
+    ],
+    "dimensionBasis": "Height excludes feet. Depth and weight exclude cable cover.",
+    "power": 366,
+    "notesEn": "Wide setting only at 1× digital zoom. Verify the mounting datum in the installation guide. Normal power at 220–240 V. Pixel shifting produces the displayed 1080p image."
+  },
+  {
+    "id": "epson-brightlink-1485fi",
+    "brand": "Epson",
+    "model": "BrightLink 1485Fi",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=371",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "source",
+      "displayTechnology": "source",
+      "lightSource": "source",
+      "throwModel": "source",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=370",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=373",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=373",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=373",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=374"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Interactive/BrightLink-1485Fi-1080p-3LCD-Interactive-Laser-Display/p/V11H919520",
+    "lumens": 5000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "throwModel": "ust",
+    "matrixResolution": [
+      1366,
+      768
+    ],
+    "throwRange": [
+      0.27,
+      0.27
+    ],
+    "throwRatio": 0.27,
+    "diagonalRange": [
+      65,
+      100
+    ],
+    "weight": 9.5,
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57752.pdf#page=373",
+    "size": [
+      0.458,
+      0.2095,
+      0.375
+    ],
+    "dimensionBasis": "Height excludes feet. Depth and weight exclude cable cover.",
+    "power": 366,
+    "notesEn": "Wide setting only at 1× digital zoom. Verify the mounting datum in the installation guide. Normal power at 220–240 V. Pixel shifting produces the displayed 1080p image."
+  },
+  {
+    "id": "epson-powerlite-905",
+    "brand": "Epson",
+    "model": "PowerLite 905",
+    "url": "https://files.support.epson.com/pdf/pl905_/pl905_sl.pdf#page=4",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "lightSource": "url",
+      "opticalZoom": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url"
+    },
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 3000,
+    "lumensBasis": "ISO 21118",
+    "power": 313,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lightSource": "Lamp",
+    "opticalZoom": 1.6,
+    "throwRange": [
+      1.38,
+      2.24
+    ],
+    "throwRatio": 1.38,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "weight": 3.357,
+    "geometrySource": "https://files.support.epson.com/pdf/pl905_/pl905_sl.pdf#page=4",
+    "size": [
+      0.34544,
+      0.10668,
+      0.26162
+    ],
+    "dimensionBasis": "Including feet",
+    "notesEn": "Dimensions and mass converted from inches and pounds."
+  },
+  {
+    "id": "epson-home-cinema-ls7500",
+    "brand": "Epson",
+    "model": "Home Cinema LS7500",
+    "url": "https://epson.com/For-Home/Projectors/Home-Cinema/Home-Cinema-LS7500-4K-HDR-Short-Throw-Laser-Projector/p/V11HC36020",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "inputVoltage": "url",
+      "power": "url",
+      "weight": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    },
+    "resolution": [
+      3840,
+      2160
+    ],
+    "matrixResolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3500,
+    "lumensBasis": "ISO 21118",
+    "displayTechnology": "3LCD",
+    "lightSource": "Laser",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 330,
+    "weight": 8.255,
+    "throwRange": [
+      1.0,
+      1.31
+    ],
+    "throwRatio": 1.0,
+    "diagonalRange": [
+      40,
+      300
+    ],
+    "notesEn": "Normal power. The 4096 × 2160 input limit is not the displayed resolution. Weight converted from pounds."
+  },
+  {
+    "id": "epson-home-cinema-1080",
+    "brand": "Epson",
+    "model": "Home Cinema 1080",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59124.pdf#page=12",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd59124.pdf#page=201",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd59124.pdf#page=201",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd59124.pdf#page=201",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd59124.pdf#page=202",
+      "opticalZoom": "https://files.support.epson.com/docid/cpd5/cpd59124.pdf#page=200",
+      "displayTechnology": "https://epson.com/For-Home/Projectors/Home-Cinema/Home-Cinema-1080-3LCD-1080p-Projector/p/V11H980020"
+    },
+    "source": "https://files.support.epson.com/docid/cpd5/cpd59124.pdf#page=33",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3400,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.02538535,
+      1.24220692
+    ],
+    "throwRatio": 1.02538535,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        2.2925925926,
+        -1.7777777778
+      ],
+      "tele": [
+        2.7666666667,
+        -2.0
+      ],
+      "source": "https://files.support.epson.com/docid/cpd5/cpd59124.pdf#page=33"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. Distance equations interpolate the first and last tabulated diagonals. Normal power at 220–240 V. Native resolution. This is the 880/1080 series model, product V11H980020.",
+    "weight": 2.8,
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd59124.pdf#page=201",
+    "size": [
+      0.302,
+      0.087,
+      0.249
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "power": 327,
+    "opticalZoom": 1.2,
+    "displayTechnology": "3LCD"
+  },
+  {
+    "id": "epson-home-cinema-3800",
+    "brand": "Epson",
+    "model": "Home Cinema 3800",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57551.pdf#page=139",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57551.pdf#page=142",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57551.pdf#page=142",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57551.pdf#page=142",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57551.pdf#page=145",
+      "opticalZoom": "https://files.support.epson.com/docid/cpd5/cpd57551.pdf#page=140"
+    },
+    "source": "https://files.support.epson.com/docid/cpd5/cpd57551.pdf#page=27",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 3000,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.33254924,
+      2.15466437
+    ],
+    "throwRatio": 1.33254924,
+    "diagonalRange": [
+      40,
+      200
+    ],
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        2.98125,
+        -3.25
+      ],
+      "tele": [
+        4.80625,
+        -3.25
+      ],
+      "source": "https://files.support.epson.com/docid/cpd5/cpd57551.pdf#page=27"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. Distance equations interpolate the first and last tabulated diagonals. High power at 220–240 V. Native resolution. The distance chart covers 40–200 inches.",
+    "weight": 6.9,
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57551.pdf#page=142",
+    "size": [
+      0.41,
+      0.157,
+      0.33
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "power": 387,
+    "opticalZoom": 1.62
+  },
+  {
+    "id": "epson-home-cinema-5050ub",
+    "brand": "Epson",
+    "model": "Home Cinema 5050UB",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd56386.pdf#page=164",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd56386.pdf#page=166",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd56386.pdf#page=166",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd56386.pdf#page=166",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd56386.pdf#page=167",
+      "opticalZoom": "https://files.support.epson.com/docid/cpd5/cpd56386.pdf#page=165"
+    },
+    "source": "https://files.support.epson.com/docid/cpd5/cpd56386.pdf#page=29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 2600,
+    "lumensBasis": "ISO 21118",
+    "throwRange": [
+      1.35387003,
+      2.84542176
+    ],
+    "throwRatio": 1.35387003,
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        3.03784,
+        -4.572
+      ],
+      "tele": [
+        6.35,
+        -5.08
+      ],
+      "source": "https://files.support.epson.com/docid/cpd5/cpd56386.pdf#page=29"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. Distance equations interpolate the first and last tabulated diagonals. High power at 220–240 V. Native resolution. The table uses inches throughout because the metric telephoto entry at 80 inches conflicts with its imperial value. See pages 29–30.",
+    "weight": 11.2,
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd56386.pdf#page=166",
+    "size": [
+      0.52,
+      0.17,
+      0.45
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "power": 355,
+    "opticalZoom": 2.1
+  },
+  {
+    "id": "epson-powerlite-e24",
+    "brand": "Epson",
+    "model": "PowerLite E24",
+    "url": "https://epson.com/For-Work/Projectors/Classroom/PowerLite-E24-3LCD-Classroom-Projector/p/V11HB51020",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "displayTechnology": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "lightSource": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "power": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "weight": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "size": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/projection_distance_eb992f.html",
+    "lumens": 3600,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1024,
+      768
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 332,
+    "weight": 2.7,
+    "geometrySource": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+    "size": [
+      0.302,
+      0.087,
+      0.249
+    ],
+    "dimensionBasis": "Excluding raised sections",
+    "throwRange": [
+      1.44685039,
+      1.44685039
+    ],
+    "throwRatio": 1.44685039,
+    "diagonalRange": [
+      30,
+      350
+    ],
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        2.959375,
+        -1.78125
+      ],
+      "tele": [
+        2.959375,
+        -1.78125
+      ],
+      "source": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/projection_distance_eb992f.html"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. Distance equations interpolate the first and last tabulated diagonals. Operating power at 220–240 V. Wide setting only. Digital zoom is excluded."
+  },
+  {
+    "id": "epson-ex3290",
+    "brand": "Epson",
+    "model": "EX3290",
+    "url": "https://epson.com/For-Work/Projectors/Portable/EX3290-WXGA-3LCD-Projector/p/V11HB57020",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "displayTechnology": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "lightSource": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "power": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "weight": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/general_specifications_eb992f.html",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/projection_distance_eb992f.html",
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 332,
+    "weight": 2.5,
+    "throwRange": [
+      1.27210179,
+      1.27210179
+    ],
+    "throwRatio": 1.27210179,
+    "diagonalRange": [
+      33,
+      350
+    ],
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.7602523659,
+        -2.0883280757
+      ],
+      "tele": [
+        2.7602523659,
+        -2.0883280757
+      ],
+      "source": "https://files.support.epson.com/docid/cpd6/cpd65860/EN/Appendix/Reference/EB992F/projection_distance_eb992f.html"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. Distance equations interpolate the first and last tabulated diagonals. Operating power at 220–240 V. Wide setting only. Digital zoom is excluded."
+  },
+  {
+    "id": "epson-home-cinema-980",
+    "brand": "Epson",
+    "model": "Home Cinema 980",
+    "url": "https://epson.com/For-Home/Projectors/Home-Cinema/Home-Cinema-980-3LCD-1080p-Projector/p/V11HB63020",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/general_specifications_ehtw750.html",
+      "displayTechnology": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/general_specifications_ehtw750.html",
+      "lightSource": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/general_specifications_ehtw750.html",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/general_specifications_ehtw750.html",
+      "power": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/general_specifications_ehtw750.html",
+      "weight": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/general_specifications_ehtw750.html",
+      "size": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/general_specifications_ehtw750.html",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/general_specifications_ehtw750.html",
+      "opticalZoom": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/general_specifications_ehtw750.html",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "source": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/projection_distance_ehtw750.html",
+    "lumens": 4000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "displayTechnology": "3LCD",
+    "lightSource": "Lamp",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 332,
+    "weight": 3.1,
+    "geometrySource": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/general_specifications_ehtw750.html",
+    "size": [
+      0.309,
+      0.09,
+      0.282
+    ],
+    "dimensionBasis": "Excluding raised sections",
+    "opticalZoom": 1.2,
+    "throwRange": [
+      1.21058711,
+      1.45451138
+    ],
+    "throwRatio": 1.21058711,
+    "diagonalRange": [
+      34,
+      337
+    ],
+    "throwRangeBasis": "Distance divided by active image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        9
+      ],
+      "wide": [
+        2.7128712871,
+        -3.2376237624
+      ],
+      "tele": [
+        3.2508250825,
+        -2.5280528053
+      ],
+      "source": "https://files.support.epson.com/docid/cpd6/cpd65868/EN/Appendix/Reference/EHTW750/projection_distance_ehtw750.html"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. Distance equations interpolate the first and last tabulated diagonals. Operating power at 220–240 V. The manufacturer table extends to 337 inches."
+  }
+]

@@ -1,0 +1,884 @@
+[
+  {
+    "id": "nec-np-me331x",
+    "brand": "NEC",
+    "model": "NP-ME331X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=122",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "opticalZoom": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=123",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=123",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=123",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 3300,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "opticalZoom": 1.7,
+    "weight": 2.9,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=123",
+    "size": [
+      0.339,
+      0.102,
+      0.259
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=99",
+    "throwRange": [
+      1.34547244,
+      2.24606299
+    ],
+    "throwRatio": 1.34547244,
+    "diagonalRange": [
+      25,
+      300
+    ],
+    "throwRangeBasis": "Distance divided by tabulated image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        2.78,
+        -4.6
+      ],
+      "tele": [
+        4.6101818182,
+        -4.6545454545
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=99"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. The distance equations interpolate the first and last selected native-format rows."
+  },
+  {
+    "id": "nec-np-me361w",
+    "brand": "NEC",
+    "model": "NP-ME361W",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=122",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "opticalZoom": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=123",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=123",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=123",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 3600,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "opticalZoom": 1.7,
+    "weight": 2.9,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=123",
+    "size": [
+      0.339,
+      0.102,
+      0.259
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=99",
+    "throwRange": [
+      1.33890436,
+      2.23955432
+    ],
+    "throwRatio": 1.33890436,
+    "diagonalRange": [
+      25,
+      300
+    ],
+    "throwRangeBasis": "Distance divided by tabulated image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.9301818182,
+        -4.6545454545
+      ],
+      "tele": [
+        4.8701818182,
+        -4.6545454545
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/me361w/ME361W_manual_ENG_v3.pdf#page=99"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. The distance equations interpolate the first and last selected native-format rows."
+  },
+  {
+    "id": "nec-np610",
+    "brand": "NEC",
+    "model": "NP610",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/NP610_manual_E.pdf#page=99",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "opticalZoom": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/NP610_manual_E.pdf#page=100",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/NP610_manual_E.pdf#page=100",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/NP610_manual_E.pdf#page=100",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 3500,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "opticalZoom": 1.2,
+    "weight": 2.99,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/NP610_manual_E.pdf#page=100",
+    "size": [
+      0.308,
+      0.0935,
+      0.262
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/NP610_manual_E.pdf#page=24",
+    "throwRange": [
+      1.52608268,
+      1.83612205
+    ],
+    "throwRatio": 1.52608268,
+    "diagonalRange": [
+      25,
+      300
+    ],
+    "throwRangeBasis": "Distance divided by tabulated image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        3.14,
+        -3.9
+      ],
+      "tele": [
+        3.7701818182,
+        -3.9545454545
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/NP610_manual_E.pdf#page=24"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. The distance equations interpolate the first and last selected native-format rows. The 21-inch row has no wide value. The common range starts at 25 inches."
+  },
+  {
+    "id": "nec-np-v311w",
+    "brand": "NEC",
+    "model": "NP-V311W",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/v311w/V311W_manual_ENG_v2.pdf#page=97",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/v311w/V311W_manual_ENG_v2.pdf#page=98",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/v311w/V311W_manual_ENG_v2.pdf#page=98",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/v311w/V311W_manual_ENG_v2.pdf#page=98",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 3100,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "weight": 2.5,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/v311w/V311W_manual_ENG_v2.pdf#page=98",
+    "size": [
+      0.31,
+      0.095,
+      0.247
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/v311w/V311W_manual_ENG_v2.pdf#page=21",
+    "throwRange": [
+      1.54921077,
+      1.69916435
+    ],
+    "throwRatio": 1.54921077,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRangeBasis": "Distance divided by tabulated image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        3.3366666667,
+        0.0
+      ],
+      "tele": [
+        3.66,
+        -0.0
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/v311w/V311W_manual_ENG_v2.pdf#page=21"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. The distance equations interpolate the first and last selected native-format rows."
+  },
+  {
+    "id": "nec-np-ve303x",
+    "brand": "NEC",
+    "model": "NP-VE303X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/ve303x/VE303X_manual_ENG.pdf#page=81",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/ve303x/VE303X_manual_ENG.pdf#page=83",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/ve303x/VE303X_manual_ENG.pdf#page=83",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/ve303x/VE303X_manual_ENG.pdf#page=83",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 3000,
+    "lumensBasis": "ISO 21118",
+    "lightSource": "Lamp",
+    "weight": 2.6,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/ve303x/VE303X_manual_ENG.pdf#page=83",
+    "size": [
+      0.324,
+      0.088,
+      0.25
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/ve303x/VE303X_manual_ENG.pdf#page=39",
+    "throwRange": [
+      1.94980315,
+      2.1496063
+    ],
+    "throwRatio": 1.94980315,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRangeBasis": "Distance divided by tabulated image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        4,
+        3
+      ],
+      "wide": [
+        3.9614814815,
+        0.0555555556
+      ],
+      "tele": [
+        4.3681481481,
+        0.0555555556
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/ve303x/VE303X_manual_ENG.pdf#page=39"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. The distance equations interpolate the first and last selected native-format rows. The distance table starts on PDF page 38."
+  },
+  {
+    "id": "nec-np-p474u",
+    "brand": "NEC",
+    "model": "NP-P474U",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/p554u/P554U_manual_ENG_v7.pdf#page=131",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/p554u/P554U_manual_ENG_v7.pdf#page=132",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 4700,
+    "lumensBasis": "ISO 21118",
+    "opticalZoom": 1.6,
+    "lightSource": "Lamp",
+    "weight": 4.7,
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/p554u/P554U_manual_ENG_v7.pdf#page=100",
+    "throwRange": [
+      1.2163893,
+      1.97779329
+    ],
+    "throwRatio": 1.2163893,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRangeBasis": "Distance divided by native-format image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.6666666667,
+        -5.0
+      ],
+      "tele": [
+        4.3074074074,
+        -4.2222222222
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/p554u/P554U_manual_ENG_v7.pdf#page=100"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. The distance equations interpolate the first and last selected native-format rows."
+  },
+  {
+    "id": "nec-np-p474w",
+    "brand": "NEC",
+    "model": "NP-P474W",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/p554u/P554U_manual_ENG_v7.pdf#page=131",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/p554u/P554U_manual_ENG_v7.pdf#page=132",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4700,
+    "lumensBasis": "ISO 21118",
+    "opticalZoom": 1.6,
+    "lightSource": "Lamp",
+    "weight": 4.7,
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/p554u/P554U_manual_ENG_v7.pdf#page=100",
+    "throwRange": [
+      1.22567471,
+      2.06136202
+    ],
+    "throwRatio": 1.22567471,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "throwRangeBasis": "Distance divided by native-format image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.7185185185,
+        -7.5555555556
+      ],
+      "tele": [
+        4.5111111111,
+        -7.3333333333
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/p554u/P554U_manual_ENG_v7.pdf#page=100"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. The distance equations interpolate the first and last selected native-format rows."
+  },
+  {
+    "id": "nec-np-p525wl",
+    "brand": "NEC",
+    "model": "NP-P525WL",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/projector/manual/P525UL_manual_ENG_v3.pdf#page=153",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/projector/manual/P525UL_manual_ENG_v3.pdf#page=154",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/projector/manual/P525UL_manual_ENG_v3.pdf#page=154",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/projector/manual/P525UL_manual_ENG_v3.pdf#page=154",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/projector/manual/P525UL_manual_ENG_v3.pdf#page=154",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    },
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 5000,
+    "lumensBasis": "ISO 21118",
+    "opticalZoom": 1.6,
+    "lightSource": "Laser",
+    "weight": 9.7,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/projector/manual/P525UL_manual_ENG_v3.pdf#page=154",
+    "size": [
+      0.48,
+      0.122,
+      0.407
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/projector/manual/P525UL_manual_ENG_v3.pdf#page=149",
+    "throwRange": [
+      1.22103201,
+      1.982436
+    ],
+    "throwRatio": 1.22103201,
+    "diagonalRange": [
+      30,
+      200
+    ],
+    "throwRangeBasis": "Distance divided by native-format image width at 100 inches",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        2.6647058824,
+        -2.9411764706
+      ],
+      "tele": [
+        4.3058823529,
+        -3.1764705882
+      ],
+      "source": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/projector/manual/P525UL_manual_ENG_v3.pdf#page=149"
+    },
+    "notesEn": "Reference ratios use the 100-inch row. The distance equations interpolate the first and last selected native-format rows. Limited to 30–200 inches because the published 250-inch row is inconsistent with the other distances."
+  },
+  {
+    "id": "nec-np-um330x",
+    "brand": "NEC",
+    "model": "NP-UM330X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/UM330X_manual_ENG.pdf#page=139",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwModel": "source",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/UM330X_manual_ENG.pdf#page=140",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/UM330X_manual_ENG.pdf#page=140",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/UM330X_manual_ENG.pdf#page=140",
+      "diagonalRange": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/UM330X_manual_ENG.pdf#page=113"
+    },
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 3300,
+    "lumensBasis": "ISO 21118",
+    "source": "https://www.sharpnecdisplays.eu/p/download/v/647ec4407eec3ada0d158b6a0cacf068/cp/Products/Projectors/Products/SupportedProducts/UM330X/Datasheets/Datasheet-%28english%29.pdf?fn=NEC_Datasheet_UM330X-english.pdf#page=1",
+    "lightSource": "Lamp",
+    "throwRange": [
+      0.36,
+      0.36
+    ],
+    "throwRatio": 0.36,
+    "throwModel": "ust",
+    "weight": 5.7,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/english/UM330X_manual_ENG.pdf#page=140",
+    "size": [
+      0.378,
+      0.112,
+      0.428
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      61.5,
+      116.6
+    ],
+    "notesEn": "Wide setting only. The nominal optical ratio does not give the clearance behind the chassis. Use the manufacturer’s L1 and L2 drawing for mounting. Dimensions exclude protrusions."
+  },
+  {
+    "id": "nec-np-um361x",
+    "brand": "NEC",
+    "model": "NP-UM361X",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=145",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwModel": "source",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=146",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=146",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=146",
+      "diagonalRange": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=117"
+    },
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 3600,
+    "lumensBasis": "ISO 21118",
+    "source": "https://assets.sharpnecdisplays.us/documents/colorbrochures/um361x-um351w_specbrochure.pdf#page=4",
+    "lightSource": "Lamp",
+    "throwRange": [
+      0.36,
+      0.36
+    ],
+    "throwRatio": 0.36,
+    "throwModel": "ust",
+    "weight": 5.6,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=146",
+    "size": [
+      0.378,
+      0.112,
+      0.428
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      61.5,
+      116.6
+    ],
+    "notesEn": "Wide setting only. The nominal optical ratio does not give the clearance behind the chassis. Use the manufacturer’s L1 and L2 drawing for mounting. Dimensions exclude protrusions."
+  },
+  {
+    "id": "nec-np-um351w",
+    "brand": "NEC",
+    "model": "NP-UM351W",
+    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=145",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "lightSource": "url",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwModel": "source",
+      "weight": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=146",
+      "size": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=146",
+      "dimensionBasis": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=146",
+      "diagonalRange": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=118"
+    },
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 3500,
+    "lumensBasis": "ISO 21118",
+    "source": "https://assets.sharpnecdisplays.us/documents/colorbrochures/um361x-um351w_specbrochure.pdf#page=4",
+    "lightSource": "Lamp",
+    "throwRange": [
+      0.36,
+      0.36
+    ],
+    "throwRatio": 0.36,
+    "throwModel": "ust",
+    "weight": 5.6,
+    "geometrySource": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/um351w/UM351W_manual_ENG_v3.pdf#page=146",
+    "size": [
+      0.378,
+      0.112,
+      0.428
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "diagonalRange": [
+      58,
+      110
+    ],
+    "notesEn": "Wide setting only. The nominal optical ratio does not give the clearance behind the chassis. Use the manufacturer’s L1 and L2 drawing for mounting. Dimensions exclude protrusions."
+  },
+  {
+    "id": "nec-p401w",
+    "brand": "NEC",
+    "model": "P401W",
+    "url": "https://assets.sharpnecdisplays.us/documents/installationguides/p401w_p451w_installguide.pdf#page=1",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "displayTechnology": "url",
+      "weight": "url",
+      "size": "url"
+    },
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4000,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.3,
+      2.2
+    ],
+    "throwRatio": 1.3,
+    "power": 325,
+    "powerBasis": "maximum",
+    "displayTechnology": "3LCD",
+    "weight": 3.901,
+    "size": [
+      0.39878,
+      0.1143,
+      0.28194
+    ],
+    "geometrySource": "https://assets.sharpnecdisplays.us/documents/installationguides/p401w_p451w_installguide.pdf#page=1",
+    "notesEn": "The guide does not state the brightness standard. Dimensions and weight converted from inches and pounds. Nominal range at a 100-inch diagonal. The guide contains inconsistent aspect labels. Verify the mounting distance using the image width."
+  },
+  {
+    "id": "nec-me382u",
+    "brand": "NEC",
+    "model": "ME382U",
+    "url": "https://assets.sharpnecdisplays.us/documents/installationguides/mc382w_me372w_me382u_installguide.pdf#page=1",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "displayTechnology": "url",
+      "weight": "url",
+      "size": "url",
+      "diagonalRange": "url"
+    },
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 3800,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.2,
+      2.0
+    ],
+    "throwRatio": 1.2,
+    "power": 295,
+    "powerBasis": "maximum",
+    "displayTechnology": "3LCD",
+    "weight": 3.493,
+    "size": [
+      0.34544,
+      0.10922,
+      0.28448
+    ],
+    "geometrySource": "https://assets.sharpnecdisplays.us/documents/installationguides/mc382w_me372w_me382u_installguide.pdf#page=1",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "notesEn": "The guide does not state the brightness standard. Dimensions and weight converted from inches and pounds. Nominal range at a 100-inch diagonal."
+  },
+  {
+    "id": "nec-pe506wl",
+    "brand": "NEC",
+    "model": "PE506WL",
+    "url": "https://assets.sharpnecdisplays.us/documents/installationguides/pe506wl-pe506ul-installguide.pdf#page=1",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "displayTechnology": "url",
+      "weight": "url",
+      "size": "url",
+      "diagonalRange": "url"
+    },
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 5200,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.2,
+      2.1
+    ],
+    "throwRatio": 1.2,
+    "power": 330,
+    "powerBasis": "maximum",
+    "displayTechnology": "3LCD",
+    "weight": 7.847,
+    "size": [
+      0.40386,
+      0.13716,
+      0.35814
+    ],
+    "geometrySource": "https://assets.sharpnecdisplays.us/documents/installationguides/pe506wl-pe506ul-installguide.pdf#page=1",
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "notesEn": "The guide does not state the brightness standard. Dimensions and weight converted from inches and pounds. Nominal range at a 100-inch diagonal."
+  },
+  {
+    "id": "nec-pa622u",
+    "brand": "NEC",
+    "model": "PA622U",
+    "url": "https://assets.sharpnecdisplays.us/documents/installationguides/pa622u_installguide.pdf#page=1",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "power": "url",
+      "powerBasis": "url",
+      "displayTechnology": "url",
+      "weight": "url",
+      "size": "url",
+      "lenses": "url"
+    },
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lumens": 6200,
+    "lumensBasis": "manufacturer",
+    "throwRange": [
+      1.5,
+      3.02
+    ],
+    "throwRatio": 1.5,
+    "power": 460,
+    "powerBasis": "maximum",
+    "displayTechnology": "3LCD",
+    "weight": 8.391,
+    "size": [
+      0.50038,
+      0.1651,
+      0.36576
+    ],
+    "geometrySource": "https://assets.sharpnecdisplays.us/documents/installationguides/pa622u_installguide.pdf#page=1",
+    "notesEn": "The guide does not state the brightness standard. Dimensions and weight converted from inches and pounds. The calculation starts with the optional NP13ZL.",
+    "lenses": [
+      "nec-np13zl-pa622u",
+      "nec-np12zl-pa622u",
+      "nec-np14zl-pa622u",
+      "nec-np15zl-pa622u",
+      "nec-np30zl-pa622u"
+    ]
+  },
+  {
+    "id": "nec-np-v332x",
+    "brand": "NEC",
+    "model": "NP-V332X",
+    "url": "https://assets.sharpnecdisplays.us/documents/colorbrochures/v302h-332w-302w-332x-302x.pdf#page=2",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "throwRange": "url",
+      "throwRatio": "url",
+      "opticalZoom": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "power": "url",
+      "weight": "url",
+      "size": "url",
+      "dimensionBasis": "url"
+    },
+    "resolution": [
+      1024,
+      768
+    ],
+    "lumens": 3300,
+    "lumensBasis": "ANSI",
+    "throwRange": [
+      1.95,
+      2.15
+    ],
+    "throwRatio": 1.95,
+    "opticalZoom": 1.1,
+    "lightSource": "Lamp",
+    "displayTechnology": "1-chip DLP",
+    "power": 275,
+    "weight": 2.8,
+    "geometrySource": "https://assets.sharpnecdisplays.us/documents/colorbrochures/v302h-332w-302w-332x-302x.pdf#page=2",
+    "size": [
+      0.324,
+      0.101,
+      0.25
+    ],
+    "dimensionBasis": "Net dimensions",
+    "notesEn": "High-Bright preset. Power with Eco mode off at 200–240 V."
+  }
+]

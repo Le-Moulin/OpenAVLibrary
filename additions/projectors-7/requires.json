@@ -1,0 +1,159 @@
+{
+  "hardware": {
+    "panasonic-et-ems600-mz16k-series": {
+      "kind": "lens",
+      "brand": "Panasonic",
+      "model": "ET-EMS600 · MZ16K series",
+      "throwRange": [
+        1.35,
+        2.1
+      ],
+      "throwRatio": 1.35,
+      "diagonalRange": [
+        80,
+        500
+      ],
+      "shiftRange": [
+        -0.2,
+        0.2,
+        -0.6,
+        0.6
+      ],
+      "shiftConvention": "full",
+      "shiftMode": "motorized"
+    },
+    "panasonic-et-emw200-mz16k-series": {
+      "kind": "lens",
+      "brand": "Panasonic",
+      "model": "ET-EMW200 · MZ16K series",
+      "throwRange": [
+        0.48,
+        0.55
+      ],
+      "throwRatio": 0.48,
+      "diagonalRange": [
+        80,
+        500
+      ],
+      "shiftRange": [
+        -0.19,
+        0.19,
+        -0.4,
+        0.4
+      ],
+      "shiftConvention": "full",
+      "shiftMode": "motorized"
+    },
+    "panasonic-et-emw300-mz16k-series": {
+      "kind": "lens",
+      "brand": "Panasonic",
+      "model": "ET-EMW300 · MZ16K series",
+      "throwRange": [
+        0.55,
+        0.69
+      ],
+      "throwRatio": 0.55,
+      "diagonalRange": [
+        80,
+        500
+      ],
+      "shiftRange": [
+        -0.2,
+        0.2,
+        -0.5,
+        0.5
+      ],
+      "shiftConvention": "full",
+      "shiftMode": "motorized"
+    },
+    "panasonic-et-emw400-mz16k-series": {
+      "kind": "lens",
+      "brand": "Panasonic",
+      "model": "ET-EMW400 · MZ16K series",
+      "throwRange": [
+        0.69,
+        0.95
+      ],
+      "throwRatio": 0.69,
+      "diagonalRange": [
+        80,
+        500
+      ],
+      "shiftRange": [
+        -0.2,
+        0.2,
+        -0.6,
+        0.6
+      ],
+      "shiftConvention": "full",
+      "shiftMode": "motorized"
+    },
+    "panasonic-et-emw500-mz16k-series": {
+      "kind": "lens",
+      "brand": "Panasonic",
+      "model": "ET-EMW500 · MZ16K series",
+      "throwRange": [
+        0.95,
+        1.36
+      ],
+      "throwRatio": 0.95,
+      "diagonalRange": [
+        80,
+        500
+      ],
+      "shiftRange": [
+        -0.2,
+        0.2,
+        -0.6,
+        0.6
+      ],
+      "shiftConvention": "full",
+      "shiftMode": "motorized"
+    },
+    "panasonic-et-emt700-mz16k-series": {
+      "kind": "lens",
+      "brand": "Panasonic",
+      "model": "ET-EMT700 · MZ16K series",
+      "throwRange": [
+        2.1,
+        4.14
+      ],
+      "throwRatio": 2.1,
+      "diagonalRange": [
+        80,
+        500
+      ],
+      "shiftRange": [
+        -0.2,
+        0.2,
+        -0.6,
+        0.6
+      ],
+      "shiftConvention": "full",
+      "shiftMode": "motorized"
+    },
+    "panasonic-et-emt800": {
+      "kind": "lens",
+      "brand": "Panasonic",
+      "model": "ET-EMT800",
+      "throwRange": [
+        4.14,
+        7.4
+      ],
+      "throwRatio": 5.77,
+      "diagonalRange": [
+        80,
+        500
+      ],
+      "shiftRange": [
+        -0.2,
+        0.2,
+        -0.6,
+        0.6
+      ],
+      "shiftConvention": "full",
+      "shiftMode": "motorized"
+    }
+  },
+  "inventory": {}
+}

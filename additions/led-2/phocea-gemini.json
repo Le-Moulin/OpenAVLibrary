@@ -1,0 +1,290 @@
+[
+  {
+    "id": "phocea-media-gemini-p1-9-indoor-500-500-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P1.9 Indoor · 500 × 500 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 1.953125,
+    "resolution": [
+      256,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1000,
+    "power": 150,
+    "averagePower": 50,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "nitsRange": [
+      700,
+      1000
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=6",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 7.6,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 6. IP30. Resolution derived from a 2 × 2 array of 250 mm square modules with 128 × 128 pixels each. The listed brightness is the upper end of the published range. The nominal 1.9 mm pitch is represented by 250/128 mm for layout. Average and maximum cabinet power calculated from 200 and 600 W/m² over 0.25 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p2-6-indoor-500-500-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P2.6 Indoor · 500 × 500 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=6",
+    "checked": "2026-12-29",
+    "pitch": 2.6,
+    "resolution": [
+      192,
+      192
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 1000,
+    "power": 150,
+    "averagePower": 50,
+    "powerBasis": "maximum",
+    "environment": "indoor",
+    "nitsRange": [
+      700,
+      1000
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=6",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 7.6,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 6. IP30. Resolution derived from a 2 × 2 array of 250 mm square modules with 96 × 96 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 200 and 600 W/m² over 0.25 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p2-976-outdoor-500-500-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P2.976 Outdoor · 500 × 500 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 2.976,
+    "resolution": [
+      168,
+      168
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 3500,
+    "power": 187.5,
+    "averagePower": 75,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      3000,
+      3500
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 8,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 2 array of 250 mm square modules with 84 × 84 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.25 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p2-976-outdoor-500-1000-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P2.976 Outdoor · 500 × 1000 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 2.976,
+    "resolution": [
+      168,
+      336
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 3500,
+    "power": 375,
+    "averagePower": 150,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      3000,
+      3500
+    ],
+    "size": [
+      0.5,
+      1.0,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 12.9,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 4 array of 250 mm square modules with 84 × 84 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.5 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p3-9-outdoor-500-500-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P3.9 Outdoor · 500 × 500 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      128
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 5500,
+    "power": 187.5,
+    "averagePower": 75,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      4000,
+      5500
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 8,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 2 array of 250 mm square modules with 64 × 64 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.25 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p3-9-outdoor-500-1000-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P3.9 Outdoor · 500 × 1000 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 3.9,
+    "resolution": [
+      128,
+      256
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 5500,
+    "power": 375,
+    "averagePower": 150,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      4000,
+      5500
+    ],
+    "size": [
+      0.5,
+      1.0,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 12.9,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 4 array of 250 mm square modules with 64 × 64 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.5 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p4-8-outdoor-500-500-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P4.8 Outdoor · 500 × 500 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 4.8,
+    "resolution": [
+      104,
+      104
+    ],
+    "panelSize": [
+      0.5,
+      0.5
+    ],
+    "nits": 5500,
+    "power": 187.5,
+    "averagePower": 75,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      4000,
+      5500
+    ],
+    "size": [
+      0.5,
+      0.5,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 8,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 2 array of 250 mm square modules with 52 × 52 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.25 m²."
+  },
+  {
+    "id": "phocea-media-gemini-p4-8-outdoor-500-1000-mm",
+    "kind": "led",
+    "brand": "Phocéa Media",
+    "model": "Gemini P4.8 Outdoor · 500 × 1000 mm",
+    "url": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "checked": "2026-12-29",
+    "pitch": 4.8,
+    "resolution": [
+      104,
+      208
+    ],
+    "panelSize": [
+      0.5,
+      1.0
+    ],
+    "nits": 5500,
+    "power": 375,
+    "averagePower": 150,
+    "powerBasis": "maximum",
+    "environment": "outdoor",
+    "nitsRange": [
+      4000,
+      5500
+    ],
+    "size": [
+      0.5,
+      1.0,
+      0.078
+    ],
+    "geometrySource": "https://www.phocealight.fr/wp-content/uploads/2024/07/Fiche-technique-Gamme-GEMINI.pdf#page=7",
+    "source": "https://phoceamedia.fr/ecran-rental/",
+    "weight": 12.9,
+    "refreshRate": 3840,
+    "notesEn": "Gemini technical table, p. 7. IP66. Black and white face options are not assigned individual brightness values. Resolution derived from a 2 × 4 array of 250 mm square modules with 52 × 52 pixels each. The listed brightness is the upper end of the published range. Average and maximum cabinet power calculated from 300 and 750 W/m² over 0.5 m²."
+  }
+]

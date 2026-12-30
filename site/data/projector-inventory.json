@@ -1,1523 +1,9 @@
 [
   {
-    "id": "barco-clm-hd8",
-    "brand": "Barco",
-    "model": "CLM HD8",
-    "url": "https://www.barco.com/en/support/clm-hd8",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-f90-4k13",
-    "brand": "Barco",
-    "model": "F90-4K13",
-    "url": "https://www.barco.com/en/support/f90-4k13",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-f90-w13",
-    "brand": "Barco",
-    "model": "F90-W13",
-    "url": "https://www.barco.com/en/support/f90-w13",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-hdf-w22",
-    "brand": "Barco",
-    "model": "HDF-W22",
-    "url": "https://www.barco.com/en/support/hdf-w22",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-hdf-w26",
-    "brand": "Barco",
-    "model": "HDF-W26",
-    "url": "https://www.barco.com/en/support/hdf-w26",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-hdf-w30-flex",
-    "brand": "Barco",
-    "model": "HDF-W30 FLEX",
-    "url": "https://www.barco.com/en/support/hdf-w30-flex",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-hdq-2k40",
-    "brand": "Barco",
-    "model": "HDQ-2K40",
-    "url": "https://www.barco.com/en/support/hdq-2k40",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-hdx-4k20-flex",
-    "brand": "Barco",
-    "model": "HDX-4K20 FLEX",
-    "url": "https://www.barco.com/en/support/hdx-4k20-flex",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-hdx-w14",
-    "brand": "Barco",
-    "model": "HDX-W14",
-    "url": "https://www.barco.com/en/support/hdx-w14",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-hdx-w20-flex",
-    "brand": "Barco",
-    "model": "HDX-W20 FLEX",
-    "url": "https://www.barco.com/en/support/hdx-w20-flex",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-udx-4k22",
-    "brand": "Barco",
-    "model": "UDX-4K22",
-    "url": "https://www.barco.com/en/support/udx-4k22",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-xdl-4k30",
-    "brand": "Barco",
-    "model": "XDL-4K30",
-    "url": "https://www.barco.com/en/support/xdl-4k30",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-xdl-4k60",
-    "brand": "Barco",
-    "model": "XDL-4K60",
-    "url": "https://www.barco.com/en/support/xdl-4k60",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-boxer-2k30",
-    "brand": "Christie",
-    "model": "Boxer 2K30",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/boxer-2k30/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-boxer-4k30",
-    "brand": "Christie",
-    "model": "Boxer 4K30",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/boxer-4k30/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-crimson-hd25",
-    "brand": "Christie",
-    "model": "Crimson HD25",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-hd25/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-crimson-wu25",
-    "brand": "Christie",
-    "model": "Crimson WU25",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/crimson-wu25/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-d13hd-hs",
-    "brand": "Christie",
-    "model": "D13HD-HS",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13hd-hs/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-d13wu-hs",
-    "brand": "Christie",
-    "model": "D13WU-HS",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-d13wu-hs/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-dhd600-g",
-    "brand": "Christie",
-    "model": "DHD600-G",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dhd600-g/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-dwu850-gs",
-    "brand": "Christie",
-    "model": "DWU850-GS",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/christie-dwu850-gs/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-mirage-304k",
-    "brand": "Christie",
-    "model": "Mirage 304K",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-304k/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-mirage-4k25",
-    "brand": "Christie",
-    "model": "Mirage 4K25",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/mirage-4k25/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-roadie-4k45",
-    "brand": "Christie",
-    "model": "Roadie 4K45",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadie-4k45/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued",
-    "resolution": [
-      4096,
-      2160
-    ]
-  },
-  {
-    "id": "christie-roadster-hd10k-m",
-    "brand": "Christie",
-    "model": "Roadster HD10K-M",
-    "url": "https://www.christiedigital.com/products/end-of-support/projectors/roadster-hd10k-m/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2208",
-    "brand": "Christie",
-    "model": "CP2208",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2208-lp",
-    "brand": "Christie",
-    "model": "CP2208-LP",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2208-lp/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2210",
-    "brand": "Christie",
-    "model": "CP2210",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2210/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2215",
-    "brand": "Christie",
-    "model": "CP2215",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2215/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2220",
-    "brand": "Christie",
-    "model": "CP2220",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2220/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2230",
-    "brand": "Christie",
-    "model": "CP2230",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2230/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2306-rgbe",
-    "brand": "Christie",
-    "model": "CP2306-RGBe",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2306-rgbe/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2308",
-    "brand": "Christie",
-    "model": "CP2308",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued",
-    "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/"
-  },
-  {
-    "id": "christie-cp2308-rgbe",
-    "brand": "Christie",
-    "model": "CP2308-RGBe",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2308-rgbe/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2309-rgb",
-    "brand": "Christie",
-    "model": "CP2309-RGB",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2309-rgb/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued",
-    "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/"
-  },
-  {
-    "id": "christie-cp2310-rgbe",
-    "brand": "Christie",
-    "model": "CP2310-RGBe",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2310-rgbe/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2315-rgb",
-    "brand": "Christie",
-    "model": "CP2315-RGB",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2315-rgb/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2320-rgb",
-    "brand": "Christie",
-    "model": "CP2320-RGB",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp2320-rgb/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2415-xe",
-    "brand": "Christie",
-    "model": "CP2415-Xe",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2415-xe/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp2420-xe",
-    "brand": "Christie",
-    "model": "CP2420-Xe",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp2420-xe/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp4220",
-    "brand": "Christie",
-    "model": "CP4220",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4220/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp4230",
-    "brand": "Christie",
-    "model": "CP4230",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4230/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp42lh",
-    "brand": "Christie",
-    "model": "CP42LH",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp42lh/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp4315-rgb",
-    "brand": "Christie",
-    "model": "CP4315-RGB",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4315-rgb/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp4320-rgb",
-    "brand": "Christie",
-    "model": "CP4320-RGB",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4320-rgb/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp4325-rgb",
-    "brand": "Christie",
-    "model": "CP4325-RGB",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4325-rgb/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp4330-rgb",
-    "brand": "Christie",
-    "model": "CP4330-RGB",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4330-rgb/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp4420-xe",
-    "brand": "Christie",
-    "model": "CP4420-Xe",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4420-xe/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp4430-rgb",
-    "brand": "Christie",
-    "model": "CP4430-RGB",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-cp4430-rgb/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp4440-rgb",
-    "brand": "Christie",
-    "model": "CP4440-RGB",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4440-rgb/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-cp4450-rgb",
-    "brand": "Christie",
-    "model": "CP4450-RGB",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/cp4450-rgb/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-crimson-hd31",
-    "brand": "Christie",
-    "model": "Crimson HD31",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-hd31/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-crimson-wu31",
-    "brand": "Christie",
-    "model": "Crimson WU31",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/crimson-wu31/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued",
-    "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/projectors/"
-  },
-  {
-    "id": "christie-d13hd2-hs",
-    "brand": "Christie",
-    "model": "D13HD2-HS",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13hd2-hs/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-d13wu2-hs",
-    "brand": "Christie",
-    "model": "D13WU2-HS",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d13wu2-hs/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-d16wu-hs",
-    "brand": "Christie",
-    "model": "D16WU-HS",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d16wu-hs/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-d20hd-hs",
-    "brand": "Christie",
-    "model": "D20HD-HS",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20hd-hs/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-d20wu-hs",
-    "brand": "Christie",
-    "model": "D20WU-HS",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-d20wu-hs/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-dwu630-gs",
-    "brand": "Christie",
-    "model": "DWU630-GS",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-dwu630-gs/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued",
-    "lifecycleSource": "https://www.christiedigital.com/products/end-of-production/projectors/"
-  },
-  {
-    "id": "christie-eclipse",
-    "brand": "Christie",
-    "model": "Eclipse",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-eclipse/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-eclipse-g3",
-    "brand": "Christie",
-    "model": "Eclipse G3",
-    "url": "https://www.christiedigital.com/products/projectors/all-projectors/eclipse-g3/",
-    "checked": "2026-12-29",
-    "resolution": [
-      4096,
-      2160
-    ]
-  },
-  {
-    "id": "christie-lwu502",
-    "brand": "Christie",
-    "model": "LWU502",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/christie-lwu502/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-mirage-sst",
-    "brand": "Christie",
-    "model": "Mirage SST",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-mirage-sst-6p",
-    "brand": "Christie",
-    "model": "Mirage SST-6P",
-    "url": "https://www.christiedigital.com/products/end-of-production/projectors/mirage-sst-6p/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-solaria-one",
-    "brand": "Christie",
-    "model": "Solaria One",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one2/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "christie-solaria-one-plus",
-    "brand": "Christie",
-    "model": "Solaria One+",
-    "url": "https://www.christiedigital.com/products/end-of-production/cinema-projectors/christie-solaria-one/",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "epson-pro-l1100u",
-    "brand": "Epson",
-    "model": "Pro L1100U",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1200u",
-    "brand": "Epson",
-    "model": "Pro L1200U",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1300u",
-    "brand": "Epson",
-    "model": "Pro L1300U",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1405u",
-    "brand": "Epson",
-    "model": "Pro L1405U",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1500u",
-    "brand": "Epson",
-    "model": "Pro L1500U",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1505u",
-    "brand": "Epson",
-    "model": "Pro L1505U",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1490u",
-    "brand": "Epson",
-    "model": "Pro L1490U",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd54335/source/product_info/concepts/projector_features_pl1500uh_1755unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1490unl",
-    "brand": "Epson",
-    "model": "Pro L1490UNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd54335/source/product_info/concepts/projector_features_pl1500uh_1755unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1495u",
-    "brand": "Epson",
-    "model": "Pro L1495U",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd54335/source/product_info/concepts/projector_features_pl1500uh_1755unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1495unl",
-    "brand": "Epson",
-    "model": "Pro L1495UNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd54335/source/product_info/concepts/projector_features_pl1500uh_1755unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1500uh",
-    "brand": "Epson",
-    "model": "Pro L1500UH",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd54335/source/product_info/concepts/projector_features_pl1500uh_1755unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1500uhnl",
-    "brand": "Epson",
-    "model": "Pro L1500UHNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd54335/source/product_info/concepts/projector_features_pl1500uh_1755unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1505uh",
-    "brand": "Epson",
-    "model": "Pro L1505UH",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd54335/source/product_info/concepts/projector_features_pl1500uh_1755unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1505uhnl",
-    "brand": "Epson",
-    "model": "Pro L1505UHNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd54335/source/product_info/concepts/projector_features_pl1500uh_1755unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1715snl",
-    "brand": "Epson",
-    "model": "Pro L1715SNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd54335/source/product_info/concepts/projector_features_pl1500uh_1755unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1400,
-      1050
-    ]
-  },
-  {
-    "id": "epson-pro-l1750unl",
-    "brand": "Epson",
-    "model": "Pro L1750UNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd54335/source/product_info/concepts/projector_features_pl1500uh_1755unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1755unl",
-    "brand": "Epson",
-    "model": "Pro L1755UNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd54335/source/product_info/concepts/projector_features_pl1500uh_1755unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1060u",
-    "brand": "Epson",
-    "model": "Pro L1060U",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1060unl",
-    "brand": "Epson",
-    "model": "Pro L1060UNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1060w",
-    "brand": "Epson",
-    "model": "Pro L1060W",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "epson-pro-l1060wnl",
-    "brand": "Epson",
-    "model": "Pro L1060WNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "epson-pro-l1070u",
-    "brand": "Epson",
-    "model": "Pro L1070U",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1070unl",
-    "brand": "Epson",
-    "model": "Pro L1070UNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1070w",
-    "brand": "Epson",
-    "model": "Pro L1070W",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "epson-pro-l1070wnl",
-    "brand": "Epson",
-    "model": "Pro L1070WNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "epson-pro-l1075u",
-    "brand": "Epson",
-    "model": "Pro L1075U",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l1075unl",
-    "brand": "Epson",
-    "model": "Pro L1075UNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l20000unl",
-    "brand": "Epson",
-    "model": "Pro L20000UNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd56230/source/product_info/concepts/projector_features_pl20000unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l20002unl",
-    "brand": "Epson",
-    "model": "Pro L20002UNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd56230/source/product_info/concepts/projector_features_pl20000unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l12000qnl",
-    "brand": "Epson",
-    "model": "Pro L12000QNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      3840,
-      2160
-    ]
-  },
-  {
-    "id": "epson-pro-l12002qnl",
-    "brand": "Epson",
-    "model": "Pro L12002QNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=12",
-    "checked": "2026-12-29",
-    "resolution": [
-      3840,
-      2160
-    ]
-  },
-  {
-    "id": "epson-pro-l30000unl",
-    "brand": "Epson",
-    "model": "Pro L30000UNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd59255/source/product_info/concepts/projector_features_pl30000unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-pro-l30002unl",
-    "brand": "Epson",
-    "model": "Pro L30002UNL",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd59255/source/product_info/concepts/projector_features_pl30000unl.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "epson-powerlite-1780w",
-    "brand": "Epson",
-    "model": "PowerLite 1780W",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd52793/source/product_info/concepts/projector_features_pl1780w_1795f.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1280,
-      800
-    ]
-  },
-  {
-    "id": "epson-powerlite-1781w",
-    "brand": "Epson",
-    "model": "PowerLite 1781W",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd52793/source/product_info/concepts/projector_features_pl1780w_1795f.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1280,
-      800
-    ]
-  },
-  {
-    "id": "epson-powerlite-1785w",
-    "brand": "Epson",
-    "model": "PowerLite 1785W",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd52793/source/product_info/concepts/projector_features_pl1780w_1795f.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1280,
-      800
-    ]
-  },
-  {
-    "id": "epson-powerlite-1795f",
-    "brand": "Epson",
-    "model": "PowerLite 1795F",
-    "url": "https://files.support.epson.com/docid/cpd5/cpd52793/source/product_info/concepts/projector_features_pl1780w_1795f.html",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1080
-    ]
-  },
-  {
-    "id": "barco-g60-w7",
-    "brand": "Barco",
-    "model": "G60-W7",
-    "url": "https://www.barco.com/en/support/g60-w7",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-g60-w8",
-    "brand": "Barco",
-    "model": "G60-W8",
-    "url": "https://www.barco.com/en/support/g60-w8",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "barco-g60-w10",
-    "brand": "Barco",
-    "model": "G60-W10",
-    "url": "https://www.barco.com/en/support/g60-w10",
-    "checked": "2026-12-29",
-    "lifecycle": "discontinued"
-  },
-  {
-    "id": "nec-np-m403w",
-    "brand": "NEC",
-    "model": "NP-M403W",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1280,
-      800
-    ]
-  },
-  {
-    "id": "nec-np-m363w",
-    "brand": "NEC",
-    "model": "NP-M363W",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1280,
-      800
-    ]
-  },
-  {
-    "id": "nec-np-m323w",
-    "brand": "NEC",
-    "model": "NP-M323W",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1280,
-      800
-    ]
-  },
-  {
-    "id": "nec-np-m353ws",
-    "brand": "NEC",
-    "model": "NP-M353WS",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1280,
-      800
-    ]
-  },
-  {
-    "id": "nec-np-m303ws",
-    "brand": "NEC",
-    "model": "NP-M303WS",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1280,
-      800
-    ]
-  },
-  {
-    "id": "nec-np-m403x",
-    "brand": "NEC",
-    "model": "NP-M403X",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1024,
-      768
-    ]
-  },
-  {
-    "id": "nec-np-m363x",
-    "brand": "NEC",
-    "model": "NP-M363X",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1024,
-      768
-    ]
-  },
-  {
-    "id": "nec-np-m323x",
-    "brand": "NEC",
-    "model": "NP-M323X",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1024,
-      768
-    ]
-  },
-  {
-    "id": "nec-np-m283x",
-    "brand": "NEC",
-    "model": "NP-M283X",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1024,
-      768
-    ]
-  },
-  {
-    "id": "nec-np-m333xs",
-    "brand": "NEC",
-    "model": "NP-M333XS",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1024,
-      768
-    ]
-  },
-  {
-    "id": "nec-np-m403h",
-    "brand": "NEC",
-    "model": "NP-M403H",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1080
-    ]
-  },
-  {
-    "id": "nec-np-m323h",
-    "brand": "NEC",
-    "model": "NP-M323H",
-    "url": "https://www.sharp-nec-displays.com/support/webdl/dl_service/data/manual/en/m403w/M403W_manual_ENG.pdf",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1080
-    ]
-  },
-  {
-    "id": "digital-projection-e-vision-8000i-wu",
-    "brand": "Digital Projection",
-    "model": "E-Vision 8000i WU",
-    "url": "https://www.digitalprojection.com/en/projectors/e-vision-8000i-wu/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "digital-projection-e-vision-10000i-wu",
-    "brand": "Digital Projection",
-    "model": "E-Vision 10000i WU",
-    "url": "https://www.digitalprojection.com/en/projectors/e-vision-10000i-wu/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "digital-projection-e-vision-13500i-wu",
-    "brand": "Digital Projection",
-    "model": "E-Vision 13500i WU",
-    "url": "https://www.digitalprojection.com/en/projectors/e-vision-13500i-wu/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "digital-projection-e-vision-16000i-wu",
-    "brand": "Digital Projection",
-    "model": "E-Vision 16000i WU",
-    "url": "https://www.digitalprojection.com/en/projectors/e-vision-16000i-wu/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "digital-projection-e-vision-24000i-wu",
-    "brand": "Digital Projection",
-    "model": "E-Vision 24000i WU",
-    "url": "https://www.digitalprojection.com/en/projectors/e-vision-24000i-wu/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "panasonic-pt-rq35k",
-    "brand": "Panasonic",
-    "model": "PT-RQ35K",
-    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RQ35K_S_2P_ctlg_Eng_PC.pdf#page=2",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "panasonic-pt-rz34k",
-    "brand": "Panasonic",
-    "model": "PT-RZ34K",
-    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RQ35K_S_2P_ctlg_Eng_PC.pdf#page=2",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-dz21k",
-    "brand": "Panasonic",
-    "model": "PT-DZ21K",
-    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2015-01/PT-DZ21K.pdf#page=11",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-dz780",
-    "brand": "Panasonic",
-    "model": "PT-DZ780",
-    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/dz780_manual_en_1436854071_1.pdf#page=188",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-mz16kl",
-    "brand": "Panasonic",
-    "model": "PT-MZ16KL",
-    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-mz13kl",
-    "brand": "Panasonic",
-    "model": "PT-MZ13KL",
-    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-mz880",
-    "brand": "Panasonic",
-    "model": "PT-MZ880",
-    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/mz880_spec_en.pdf#page=1",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-mz780",
-    "brand": "Panasonic",
-    "model": "PT-MZ780",
-    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/mz780_spec_en.pdf#page=1",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-mz680",
-    "brand": "Panasonic",
-    "model": "PT-MZ680",
-    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/mz680_spec_en.pdf#page=1",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-mz570",
-    "brand": "Panasonic",
-    "model": "PT-MZ570",
-    "url": "https://docs.connect.panasonic.com/projector/products/mz670/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-rcq10",
-    "brand": "Panasonic",
-    "model": "PT-RCQ10",
-    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RCQ10_2P_ctlg_Eng_PC.pdf#page=2",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "panasonic-pt-rcq80",
-    "brand": "Panasonic",
-    "model": "PT-RCQ80",
-    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT_RCQ10_2P_ctlg_Eng_PC.pdf#page=2",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "panasonic-pt-rz31k",
-    "brand": "Panasonic",
-    "model": "PT-RZ31K",
-    "url": "https://docs.connect.panasonic.com/projector/products/rz31k/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-rz16k",
-    "brand": "Panasonic",
-    "model": "PT-RZ16K",
-    "url": "https://docs.connect.panasonic.com/projector/products/rz16k/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-rz970",
-    "brand": "Panasonic",
-    "model": "PT-RZ970",
-    "url": "https://docs.connect.panasonic.com/projector/products/rz970/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-rq50k",
-    "brand": "Panasonic",
-    "model": "PT-RQ50K",
-    "url": "https://docs.connect.panasonic.com/projector/products/rq50k/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      4096,
-      2160
-    ]
-  },
-  {
-    "id": "panasonic-pt-rz14k",
-    "brand": "Panasonic",
-    "model": "PT-RZ14K",
-    "url": "https://docs.connect.panasonic.com/projector/products/rz14k/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-htq20",
-    "brand": "Panasonic",
-    "model": "PT-HTQ20",
-    "url": "https://docs.connect.panasonic.com/projector/products/htq20/spec/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "panasonic-pt-rq7l",
-    "brand": "Panasonic",
-    "model": "PT-RQ7L",
-    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "panasonic-pt-rq6l",
-    "brand": "Panasonic",
-    "model": "PT-RQ6L",
-    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "panasonic-pt-rz7l",
-    "brand": "Panasonic",
-    "model": "PT-RZ7L",
-    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-rz6l",
-    "brand": "Panasonic",
-    "model": "PT-RZ6L",
-    "url": "https://docs.connect.panasonic.com/projector/products/rq7/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-cmz50",
-    "brand": "Panasonic",
-    "model": "PT-CMZ50",
-    "url": "https://docs.connect.panasonic.com/projector/products/cmz50/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-mz882l",
-    "brand": "Panasonic",
-    "model": "PT-MZ882L",
-    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-mz782l",
-    "brand": "Panasonic",
-    "model": "PT-MZ782L",
-    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "panasonic-pt-mz682l",
-    "brand": "Panasonic",
-    "model": "PT-MZ682L",
-    "url": "https://docs.connect.panasonic.com/projector/products/mz882/spec/",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "barco-dp2k-32b",
-    "brand": "Barco",
-    "model": "DP2K-32B",
-    "url": "https://www.barco.com/en/support/dp2k-32b",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "barco-f80-4k9",
-    "brand": "Barco",
-    "model": "F80-4K9",
-    "url": "https://www.barco.com/en/support/f80-4k9",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "barco-f80-q7",
-    "brand": "Barco",
-    "model": "F80-Q7",
-    "url": "https://www.barco.com/en/support/f80-q7",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "barco-f80-q9",
-    "brand": "Barco",
-    "model": "F80-Q9",
-    "url": "https://www.barco.com/en/support/f80-q9",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "barco-udx-u45lc",
-    "brand": "Barco",
-    "model": "UDX-U45LC",
-    "url": "https://www.barco.com/en/support/udx-u45lc",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "digital-projection-e-vision-laser-4k-uhd",
-    "brand": "Digital Projection",
-    "model": "E-Vision Laser 4K-UHD",
-    "url": "https://www.digitalprojection.com/en/projectors/e-vision-laser-4k-uhd/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "digital-projection-e-vision-laser-8500",
-    "brand": "Digital Projection",
-    "model": "E-Vision Laser 8500",
-    "url": "https://www.digitalprojection.com/en/case-study/table-mapping-show-for-dubai-restaurant-chain/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "digital-projection-highlite-laser-4k-uhd",
-    "brand": "Digital Projection",
-    "model": "HIGHlite Laser 4K-UHD",
-    "url": "https://www.digitalprojection.com/de/ausschreibungstext/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "digital-projection-satellite-highlite-4k-uhd",
-    "brand": "Digital Projection",
-    "model": "Satellite HIGHlite 4K-UHD",
-    "url": "https://www.digitalprojection.com/en/projectors/satellite-modular-laser-system/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "digital-projection-satellite-insight-4k-hfr-360",
-    "brand": "Digital Projection",
-    "model": "Satellite INSIGHT 4K HFR 360",
-    "url": "https://www.digitalprojection.com/zh-hant/digital-projection-insight-4k-hfr-360-brings-multiview-3d-to-the-industry-in-4k/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "digital-projection-insight-dual-laser-4k",
-    "brand": "Digital Projection",
-    "model": "INSIGHT Dual Laser 4K",
-    "url": "https://www.digitalprojection.com/ko/case-study/prestigious-russian-theatre-chooses-digital-projection/",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "digital-projection-m-vision-laser-21000-wu",
-    "brand": "Digital Projection",
-    "model": "M-Vision Laser 21000 WU",
-    "url": "https://www.digitalprojection.com/en/warranty/",
-    "checked": "2026-12-29"
-  },
-  {
     "id": "epson-eb-l730g",
     "brand": "Epson",
     "model": "EB-L730G",
     "url": "https://www.epson.co.kr/WebControlforProjector",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "epson-home-cinema-2350",
-    "brand": "Epson",
-    "model": "Home Cinema 2350",
-    "url": "https://epson.com/For-Home/Projectors/Streaming-Entertainment/Home-Cinema-2350-4K-PRO-UHD-3-Chip-3LCD-Smart-Streaming-Projector/p/V11HA73020",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "epson-powerlite-1770w",
-    "brand": "Epson",
-    "model": "PowerLite 1770W",
-    "url": "https://files.support.epson.com/pdf/pl1750/pl1750ug.pdf#page=153",
-    "checked": "2026-12-29",
-    "resolution": [
-      1280,
-      800
-    ]
-  },
-  {
-    "id": "epson-powerlite-992f",
-    "brand": "Epson",
-    "model": "PowerLite 992F",
-    "url": "https://epson.com/For-Work/Projectors/Classroom/PowerLite-992F-Full-HD-1080p-Classroom-Projector-with-Built-in-Wireless/p/V11H988020",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1080
-    ]
-  },
-  {
-    "id": "epson-powerlite-pro-g6970wu",
-    "brand": "Epson",
-    "model": "PowerLite Pro G6970WU",
-    "url": "https://epson.com/For-Work/Projectors/Large-Venue/PowerLite-Pro-G6970WU-WUXGA-3LCD-Projector-with-Standard-Lens/p/V11H697020",
-    "checked": "2026-12-29",
-    "resolution": [
-      1920,
-      1200
-    ]
-  },
-  {
-    "id": "ricoh-pj-wxl4760",
-    "brand": "Ricoh",
-    "model": "PJ WXL4760",
-    "url": "https://www.ricoh.co.jp/products/list/ricoh-pj-wxl4760",
     "checked": "2026-12-29"
   },
   {
@@ -1528,24 +14,10 @@
     "checked": "2026-12-29"
   },
   {
-    "id": "yaber-k2s",
-    "brand": "Yaber",
-    "model": "K2s",
-    "url": "https://www.yaber.com/products/k2s-smart-projector",
-    "checked": "2026-12-29"
-  },
-  {
     "id": "panasonic-pt-d10000",
     "brand": "Panasonic",
     "model": "PT-D10000",
     "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html",
-    "checked": "2026-12-29"
-  },
-  {
-    "id": "panasonic-pt-dx610",
-    "brand": "Panasonic",
-    "model": "PT-DX610",
-    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/WORLD_EXPO_MILANO_2015.pdf#page=5",
     "checked": "2026-12-29"
   },
   {
@@ -1554,5 +26,745 @@
     "model": "PT-RZ430",
     "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/Het_Moesgaard_Museum-2024-04-24_17-12-30.pdf#page=3",
     "checked": "2026-12-29"
+  },
+  {
+    "id": "awol-vision-ltv-2500",
+    "brand": "AWOL Vision",
+    "model": "LTV-2500",
+    "url": "https://awolvision.com/en-au/blogs/awol-vision-blog/experience-epic-ps5-gaming-on-a-150-inch-screen-without-breaking-the-bank",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "awol-vision-ltv-3500",
+    "brand": "AWOL Vision",
+    "model": "LTV-3500",
+    "url": "https://awolvision.com/zh/blogs/news/awol-vision-laser-projectors-have-been-officially-dolby-vision-certified",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "emotn-a1",
+    "brand": "Emotn",
+    "model": "A1",
+    "url": "https://us.dangbei.com/products/emotn-a1-mini-portable-home-projector",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "emotn-c1",
+    "brand": "Emotn",
+    "model": "C1",
+    "url": "https://us.dangbei.com/products/emotn-c1-mini-home-projector-for-entertainment",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "dangbei-n3-max",
+    "brand": "Dangbei",
+    "model": "N3 Max",
+    "url": "https://us.dangbei.com/products/dangbei-n3-max-1080p-projector",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "formovie-xming-page-two",
+    "brand": "Formovie",
+    "model": "Xming Page Two",
+    "url": "https://us.formovie.com/products/formovie-xming-page-two",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "jmgo-n1-pro",
+    "brand": "JMGO",
+    "model": "N1 Pro",
+    "url": "https://global.jmgo.com/pages/statement",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "jmgo-n1s-4k",
+    "brand": "JMGO",
+    "model": "N1S 4K",
+    "url": "https://global.jmgo.com/products/jmgo-n1s-4k",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "jmgo-n1s-infinity",
+    "brand": "JMGO",
+    "model": "N1S Infinity",
+    "url": "https://global.jmgo.com/collections/accessories",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "jmgo-n1s-se",
+    "brand": "JMGO",
+    "model": "N1S SE",
+    "url": "https://global.jmgo.com/collections/accessories",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "jmgo-n1s-ultra",
+    "brand": "JMGO",
+    "model": "N1S Ultra",
+    "url": "https://global.jmgo.com/products/jmgo-n1s-ultra",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "jmgo-n1-ultra",
+    "brand": "JMGO",
+    "model": "N1 Ultra",
+    "url": "https://global.jmgo.com/pages/statement",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "wemax-vp01",
+    "brand": "WEMAX",
+    "model": "VP01",
+    "url": "https://www.wemax.com/products/wemax-vp01-google-tv-projector-with-licensed-netflix-%E5%89%AF%E6%9C%AC-1",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "wemax-vp04",
+    "brand": "WEMAX",
+    "model": "VP04",
+    "url": "https://www.wemax.com/products/wemax-gtv-smart-projector-with-stand",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "philips-picopix-maxtv",
+    "brand": "Philips",
+    "model": "PicoPix MaxTV",
+    "checked": "2026-12-29",
+    "url": "https://www.usa.philips.com/c-p/PPX720_INT/picopix-maxtv-mobile-projector",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "philips-screeneo-s6",
+    "brand": "Philips",
+    "model": "Screeneo S6",
+    "checked": "2026-12-29",
+    "url": "https://www.documents.philips.com/assets/20230928/b562fe284e7f4eb98120b08b017890fb.pdf#page=3",
+    "resolution": [
+      3840,
+      2160
+    ]
+  },
+  {
+    "id": "lg-gru510n",
+    "brand": "LG",
+    "model": "GRU510N",
+    "checked": "2026-12-29",
+    "url": "https://www.lg.com/us/projectors/lg-gru510n-4k-laser-projector",
+    "resolution": [
+      3840,
+      2160
+    ]
+  },
+  {
+    "id": "lg-hu85la",
+    "brand": "LG",
+    "model": "HU85LA",
+    "checked": "2026-12-29",
+    "url": "https://www.lg.com/us/newsroom/media-entertainment/lg-launches-first-ultra-short-throw-4k-uhd-cinebeam-laser-projector?f-ec_category_3=Lifestyle+Products%2CProjectors%2CTVs"
+  },
+  {
+    "id": "tcl-a1",
+    "brand": "TCL",
+    "model": "A1",
+    "checked": "2026-12-29",
+    "url": "https://www.tcl.com/global/en/projectors/a1",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "tcl-a1s",
+    "brand": "TCL",
+    "model": "A1s",
+    "checked": "2026-12-29",
+    "url": "https://support.tcl.com/en_US/common-questions-proj/tcl-a1s-bright-big-screen-entertainment-",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "tcl-playcube",
+    "brand": "TCL",
+    "model": "PlayCube",
+    "checked": "2026-12-29",
+    "url": "https://www.tcl.com/global/en/projectors/playcube",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "epson-home-cinema-1100",
+    "brand": "Epson",
+    "model": "Home Cinema 1100",
+    "url": "https://epson.com/For-Home/Projectors/Home-Cinema/Home-Cinema-1100-3LCD-Wireless-1080p-Projector/p/V11HB61020",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "epson-ef-30",
+    "brand": "Epson",
+    "model": "EF-30",
+    "url": "https://epson.com/For-Home/Projectors/Streaming-Entertainment/EF-30-Smart-Personal-Projector/p/V11HC43920",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "epson-powerlite-1290",
+    "brand": "Epson",
+    "model": "PowerLite 1290",
+    "url": "https://epson.com/For-Work/Projectors/Meeting-Room/PowerLite-1290-Full-HD-1080p-Meeting-Room-Projector-with-Built-in-Wireless-and-Miracast/p/V11HB59220",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "epson-powerlite-994f",
+    "brand": "Epson",
+    "model": "PowerLite 994F",
+    "url": "https://epson.com/For-Work/Projectors/Meeting-Room/PowerLite-994F-Full-HD-1080p-Classroom-Projector-with-Built-in-Wireless/p/V11HB60020",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "epson-powerlite-l320fg",
+    "brand": "Epson",
+    "model": "PowerLite L320FG",
+    "url": "https://epson.com/For-Work/Projectors/Meeting-Room/PowerLite-L320FG-4%2C600-Lumen-Full-HD-3LCD-Laser-Projector/p/V11HC45020",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "epson-home-cinema-ls5000",
+    "brand": "Epson",
+    "model": "Home Cinema LS5000",
+    "url": "https://epson.com/For-Home/Projectors/Home-Cinema/Home-Cinema-LS5000-4K-HDR-Laser-Projector/p/V11HC39020",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "epson-home-cinema-ls6000",
+    "brand": "Epson",
+    "model": "Home Cinema LS6000",
+    "url": "https://epson.com/For-Home/Projectors/Home-Cinema/Home-Cinema-LS6000-4K-HDR-Laser-Projector/p/V11HC38020",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "infocus-in1004",
+    "brand": "InFocus",
+    "model": "IN1004",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en"
+  },
+  {
+    "id": "infocus-in1014",
+    "brand": "InFocus",
+    "model": "IN1014",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en"
+  },
+  {
+    "id": "infocus-in1024",
+    "brand": "InFocus",
+    "model": "IN1024",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/lightpro-advanced-lcd-series/?lang=en"
+  },
+  {
+    "id": "infocus-pinnacle-challenger",
+    "brand": "InFocus",
+    "model": "Pinnacle Challenger",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/pinnacle-challenger/?lang=en",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "infocus-pinnacle-master",
+    "brand": "InFocus",
+    "model": "Pinnacle Master",
+    "checked": "2026-12-29",
+    "url": "https://infocus.com/product/pinnacle-master/?lang=en",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "infocus-in2139wu",
+    "brand": "InFocus",
+    "model": "IN2139WU",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2021/02/InFocus-Projector-Reference-Guide-Rev-A01-3.pdf#page=2"
+  },
+  {
+    "id": "infocus-in116x",
+    "brand": "InFocus",
+    "model": "IN116x",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2020/01/110x-UG-PT.pdf#page=5",
+    "resolution": [
+      1280,
+      800
+    ]
+  },
+  {
+    "id": "infocus-in119hdx",
+    "brand": "InFocus",
+    "model": "IN119HDx",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2020/01/110x-UG-PT.pdf#page=5",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "infocus-in114xa",
+    "brand": "InFocus",
+    "model": "IN114xa",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2020/01/UM_IN11Xxv_IN11Xxa_English-2.pdf#page=9"
+  },
+  {
+    "id": "infocus-in122",
+    "brand": "InFocus",
+    "model": "IN122",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2020/01/InFocus-IN120-UserGuide-english.pdf#page=6",
+    "resolution": [
+      800,
+      600
+    ]
+  },
+  {
+    "id": "infocus-in124stx",
+    "brand": "InFocus",
+    "model": "IN124STx",
+    "checked": "2026-12-29",
+    "url": "https://cdn.infocus.com/2020/01/IN12XSTx-UG-english.pdf#page=5",
+    "resolution": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "aurzen-eazze-d1",
+    "brand": "Aurzen",
+    "model": "EAZZE D1",
+    "url": "https://aurzen.com/collections/portable-projector/products/eazze-d1-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "aurzen-eazze-d1g",
+    "brand": "Aurzen",
+    "model": "EAZZE D1G",
+    "url": "https://aurzen.com/collections/home-projectors/products/aurzen-eazze-d1g-smart-projector-google-tv",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "aurzen-eazze-d1r-air",
+    "brand": "Aurzen",
+    "model": "EAZZE D1R Air",
+    "url": "https://aurzen.com/products/eazze-d1r-air-portable-roku-tv-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "hp-cc360",
+    "brand": "HP",
+    "model": "CC360",
+    "url": "https://www.hp-projector.com/?lang=en",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "hp-mc425",
+    "brand": "HP",
+    "model": "MC425",
+    "url": "https://www.hp-projector.com/?lang=en",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "hp-mc450",
+    "brand": "HP",
+    "model": "MC450",
+    "url": "https://www.hp-projector.com/?lang=en",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "hp-mc475",
+    "brand": "HP",
+    "model": "MC475",
+    "url": "https://www.hp-projector.com/?lang=en",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "kodak-flik-hd10",
+    "brand": "Kodak",
+    "model": "FLIK HD10",
+    "url": "https://www.kodakphotoplus.com/pages/kodak-flik-hd10-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "kodak-flik-x10",
+    "brand": "Kodak",
+    "model": "FLIK X10",
+    "url": "https://www.kodakphotoplus.com/pages/kodak-flik-x10-full-hd-multimedia-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "kodak-luma-150",
+    "brand": "Kodak",
+    "model": "LUMA 150",
+    "url": "https://www.kodakphotoplus.com/products/kodak-luma-150-projector",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "kodak-luma-350",
+    "brand": "Kodak",
+    "model": "LUMA 350",
+    "url": "https://www.kodakphotoplus.com/products/kodak-luma-350-projector",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "kodak-luma-400",
+    "brand": "Kodak",
+    "model": "LUMA 400",
+    "url": "https://www.kodakphotoplus.com/pages/kodak-luma-400-portable-hd-smart-projector-support",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      720
+    ]
+  },
+  {
+    "id": "kodak-luma-450",
+    "brand": "Kodak",
+    "model": "LUMA 450",
+    "url": "https://www.kodakphotoplus.com/collections/all/products/kodak-luma-450-portable-full-hd-smart-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "kodak-luma-500",
+    "brand": "Kodak",
+    "model": "LUMA 500",
+    "url": "https://www.kodakphotoplus.com/pages/kodak-luma-500-fhd-ultra-smart-pico-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "magcubic-hy300-max",
+    "brand": "Magcubic",
+    "model": "HY300 Max",
+    "url": "https://www.magcubic.com/nl/products/magcubic-hy300max",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      720
+    ]
+  },
+  {
+    "id": "magcubic-l018",
+    "brand": "Magcubic",
+    "model": "L018",
+    "url": "https://www.magcubic.com/products/home-projector-l018",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "wanbo-t2-ultra",
+    "brand": "Wanbo",
+    "model": "T2 Ultra",
+    "url": "https://wanbo.cn/products/wanbo-t2-ultra-google-tv-gimbal-smart-projector",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "wanbo-vali-1",
+    "brand": "Wanbo",
+    "model": "Vali 1",
+    "url": "https://wanbo.cn/pages/wanbo-vali-1-200-gimbal-projector-900-ansi-brightness-android-tv",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "yaber-k3",
+    "brand": "Yaber",
+    "model": "K3",
+    "url": "https://www.yaber.com/products/k3-home-theater-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "yaber-l1-pro",
+    "brand": "Yaber",
+    "model": "L1 Pro",
+    "url": "https://eu.yaber.com/products/yaber-l1-pro",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "yaber-l2-plus",
+    "brand": "Yaber",
+    "model": "L2 Plus",
+    "url": "https://www.yaber.com/products/l2plus",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "yaber-l2s",
+    "brand": "Yaber",
+    "model": "L2S",
+    "url": "https://www.yaber.com/products/l2s-home-cinema-projector?variant=44931042115755",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "yaber-t2",
+    "brand": "Yaber",
+    "model": "T2",
+    "url": "https://www.yaber.com/en-jp/blogs/bandnews/introducing-the-yaber-projector-t2-t2-plus-battery-powered-portable-projector-with-native-1080p-resolution",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "yaber-u11",
+    "brand": "Yaber",
+    "model": "U11",
+    "url": "https://www.yaber.com/pages/user-manual",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "sony-vpl-vw295es",
+    "brand": "Sony",
+    "model": "VPL-VW295ES",
+    "url": "https://www.sony.com/electronics/support/televisions-projectors-projectors/vpl-vw295es/specifications",
+    "checked": "2026-12-29",
+    "resolution": [
+      4096,
+      2160
+    ]
+  },
+  {
+    "id": "sony-vpl-vw715es",
+    "brand": "Sony",
+    "model": "VPL-VW715ES",
+    "url": "https://www.sony.com/electronics/support/televisions-projectors-projectors/vpl-vw715es/specifications",
+    "checked": "2026-12-29",
+    "resolution": [
+      4096,
+      2160
+    ]
+  },
+  {
+    "id": "sony-vpl-vw915es",
+    "brand": "Sony",
+    "model": "VPL-VW915ES",
+    "url": "https://www.sony.com/electronics/support/televisions-projectors-projectors/vpl-vw915es/specifications",
+    "checked": "2026-12-29",
+    "resolution": [
+      4096,
+      2160
+    ]
+  },
+  {
+    "id": "sony-vpl-vw995es",
+    "brand": "Sony",
+    "model": "VPL-VW995ES",
+    "url": "https://www.sony.com/electronics/support/televisions-projectors-projectors/vpl-vw995es/specifications",
+    "checked": "2026-12-29",
+    "resolution": [
+      4096,
+      2160
+    ]
+  },
+  {
+    "id": "sony-vpl-gtz380-p",
+    "brand": "Sony",
+    "model": "VPL-GTZ380/P",
+    "url": "https://rebate.pro.channel.sony.com/uploads/SONY-EUR/DNrcmvR7_VPLGT380_P_Instant_Rebate_flyer_US.pdf#page=1",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "sanyo-plc-xf45",
+    "brand": "Sanyo",
+    "model": "PLC-XF45",
+    "checked": "2026-12-29",
+    "url": "https://docs.connect.panasonic.com/projector/products/optional_accessories/sanyo/"
+  },
+  {
+    "id": "sanyo-plc-hf15000",
+    "brand": "Sanyo",
+    "model": "PLC-HF15000",
+    "checked": "2026-12-29",
+    "url": "https://docs.connect.panasonic.com/projector/products/optional_accessories/sanyo/"
+  },
+  {
+    "id": "sanyo-plc-xf47",
+    "brand": "Sanyo",
+    "model": "PLC-XF47",
+    "checked": "2026-12-29",
+    "url": "https://docs.connect.panasonic.com/projector/products/optional_accessories/sanyo/"
+  },
+  {
+    "id": "sanyo-plc-xu116",
+    "brand": "Sanyo",
+    "model": "PLC-XU116",
+    "checked": "2026-12-29",
+    "url": "https://docs.connect.panasonic.com/projector/products/optional_accessories/sanyo/"
+  },
+  {
+    "id": "panasonic-pt-dz12000e",
+    "brand": "Panasonic",
+    "model": "PT-DZ12000E",
+    "checked": "2026-12-29",
+    "url": "https://www.panasonic.com/content/dam/Panasonic/support_manual/Projectors/English/pt-d12000e_usermanual_pt-d_dz12000instructions_1627651833_.pdf#page=120",
+    "resolution": [
+      1920,
+      1200
+    ]
+  },
+  {
+    "id": "panasonic-pt-d10000u",
+    "brand": "Panasonic",
+    "model": "PT-D10000U",
+    "checked": "2026-12-29",
+    "url": "https://www.panasonic.com/business/toughbook/doc/Projector_Contract_Pricing_MS_Aug_2010.pdf#page=1"
+  },
+  {
+    "id": "christie-lx650",
+    "brand": "Christie",
+    "model": "LX650",
+    "checked": "2026-12-29",
+    "url": "https://www.christiedigital.com/globalassets/resources/public/020-000146-03-christie-lx650-lx700-lens-throw-ratio-information.pdf#page=2"
+  },
+  {
+    "id": "epson-eb-l1100u",
+    "brand": "Epson",
+    "model": "EB-L1100U",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-l1100u/p/19134",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://www.epson.eu/en_EU/products/projector/professional/eb-l1100u/p/19134"
+  },
+  {
+    "id": "epson-eb-z11000w",
+    "brand": "Epson",
+    "model": "EB-Z11000W",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.eu/en_EU/products/projector/professional/eb-z11000w/p/13915",
+    "lifecycle": "discontinued",
+    "lifecycleSource": "https://www.epson.eu/en_EU/products/projector/professional/eb-z11000w/p/13915"
+  },
+  {
+    "id": "panasonic-pt-dz8700",
+    "brand": "Panasonic",
+    "model": "PT-DZ8700",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-dz110x",
+    "brand": "Panasonic",
+    "model": "PT-DZ110X",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-ds100x",
+    "brand": "Panasonic",
+    "model": "PT-DS100X",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-dw640",
+    "brand": "Panasonic",
+    "model": "PT-DW640",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-dz6700",
+    "brand": "Panasonic",
+    "model": "PT-DZ6700",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-dw6300",
+    "brand": "Panasonic",
+    "model": "PT-DW6300",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
+  },
+  {
+    "id": "panasonic-pt-d6000",
+    "brand": "Panasonic",
+    "model": "PT-D6000",
+    "checked": "2026-12-29",
+    "url": "https://pass.csbms.pnd.panasonic.com/projector/support/pass/int_en/model.html"
   }
 ]

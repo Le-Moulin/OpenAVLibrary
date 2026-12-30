@@ -1,0 +1,2316 @@
+[
+  {
+    "id": "epson-pro-l1100u",
+    "brand": "Epson",
+    "model": "Pro L1100U",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=264",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "power": "source",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "lenses": "https://epson.com/faq/SPT_V11H735020~faq-300005",
+      "throwRange": "https://epson.com/faq/SPT_V11H735020~faq-300005",
+      "throwRatio": "https://epson.com/faq/SPT_V11H735020~faq-300005",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1100U-Laser-WUXGA-3LCD-Projector-w-4K-Enhancement-%26-Standard-Lens/p/V11H735020",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 20.1,
+    "power": 479,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pro-l1100u"
+    ],
+    "throwRange": [
+      1.45,
+      2.32
+    ],
+    "throwRatio": 1.45,
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "notesEn": "Configured with ELPLM08. The native panel is WUXGA. Normal power per the US product specifications."
+  },
+  {
+    "id": "epson-pro-l1200u",
+    "brand": "Epson",
+    "model": "Pro L1200U",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=264",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=268",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "lenses": "https://epson.com/faq/SPT_V11H734020~faq-300006",
+      "throwRange": "https://epson.com/faq/SPT_V11H734020~faq-300006",
+      "throwRatio": "https://epson.com/faq/SPT_V11H734020~faq-300006",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1200U-Laser-WUXGA-3LCD-Projector-w-4K-Enhancement-%26-Standard-Lens/p/V11H734020",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 20.6,
+    "power": 566,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pro-l1100u"
+    ],
+    "throwRange": [
+      1.45,
+      2.32
+    ],
+    "throwRatio": 1.45,
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "notesEn": "Configured with ELPLM08. The native panel is WUXGA. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1300u",
+    "brand": "Epson",
+    "model": "Pro L1300U",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=264",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=268",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "lenses": "https://epson.com/faq/SPT_V11H733020~faq-300007",
+      "throwRange": "https://epson.com/faq/SPT_V11H733020~faq-300007",
+      "throwRatio": "https://epson.com/faq/SPT_V11H733020~faq-300007",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1300U-Laser-WUXGA-3LCD-Projector-w-4K-Enhancement-%26-Standard-Lens/p/V11H733020",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+    "lumens": 8000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 20.7,
+    "power": 625,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pro-l1100u"
+    ],
+    "throwRange": [
+      1.45,
+      2.32
+    ],
+    "throwRatio": 1.45,
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "notesEn": "Configured with ELPLM08. The native panel is WUXGA. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1405u",
+    "brand": "Epson",
+    "model": "Pro L1405U",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=264",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=268",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "lenses": "https://epson.com/faq/SPT_V11H739120~faq-300008",
+      "throwRange": "https://epson.com/faq/SPT_V11H739120~faq-300008",
+      "throwRatio": "https://epson.com/faq/SPT_V11H739120~faq-300008",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1405U-Laser-WUXGA-3LCD-Projector-w-4K-Enhancement-%26-Standard-Lens/p/V11H739120",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+    "lumens": 8000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 20.7,
+    "power": 625,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pro-l1100u"
+    ],
+    "throwRange": [
+      1.45,
+      2.32
+    ],
+    "throwRatio": 1.45,
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "notesEn": "Configured with ELPLM08. The native panel is WUXGA. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1500u",
+    "brand": "Epson",
+    "model": "Pro L1500U",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=264",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=268",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=97",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1500U-Laser-WUXGA-3LCD-Projector-with-4K-Enhancement-%26-Standard-Lens/p/V11H792020",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 23.5,
+    "power": 908,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm09"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "notesEn": "Configured with ELPLM09. The model-specific standard lens table and ELPLM09 WUXGA rating take precedence over the generic lens FAQ. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1505u",
+    "brand": "Epson",
+    "model": "Pro L1505U",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=264",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=268",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=266",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=97",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1505U-Laser-WUXGA-3LCD-Projector-with-4K-Enhancement-%26-Standard-Lens/p/V11H792120",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd51321.pdf#page=265",
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 23.5,
+    "power": 908,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm09"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "notesEn": "Configured with ELPLM09. The model-specific standard lens table and ELPLM09 WUXGA rating take precedence over the generic lens FAQ. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1490u",
+    "brand": "Epson",
+    "model": "Pro L1490U",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=277",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=18",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/faq/SPT_V11HA16020~faq-0000875-pl1500uh_1755unl",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+    "lumens": 9000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 21.9,
+    "power": 626,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "notesEn": "Configured with ELPLM15. The manual gives dimensions and mass for the model group. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1490unl",
+    "brand": "Epson",
+    "model": "Pro L1490UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=277",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=18",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1490UNL-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement/p/V11HA16920",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+    "lumens": 9000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 21.9,
+    "power": 626,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "notesEn": "ELPLM15 is an optional reference lens. The manual gives dimensions and mass for the model group. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1495u",
+    "brand": "Epson",
+    "model": "Pro L1495U",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=277",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=18",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/faq/SPT_V11HA16120~faq-0000875-pl1500uh_1755unl",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+    "lumens": 9000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 21.9,
+    "power": 626,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "notesEn": "Configured with ELPLM15. The manual gives dimensions and mass for the model group. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1495unl",
+    "brand": "Epson",
+    "model": "Pro L1495UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=277",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=18",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1495UNL-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement/p/V11HA16820",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+    "lumens": 9000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 21.9,
+    "power": 626,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "diagonalRange": [
+      50,
+      300
+    ],
+    "notesEn": "ELPLM15 is an optional reference lens. The manual gives dimensions and mass for the model group. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1500uh",
+    "brand": "Epson",
+    "model": "Pro L1500UH",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=277",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=18",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://files.support.epson.com/docid/cpd5/cpd54381.pdf#page=2",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 21.9,
+    "power": 908,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "notesEn": "Configured with ELPLM15. The manual gives dimensions and mass for the model group. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1500uhnl",
+    "brand": "Epson",
+    "model": "Pro L1500UHNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=277",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=18",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1500UHNL-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement-Without-Lens/p/V11H910920",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 21.9,
+    "power": 908,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "notesEn": "ELPLM15 is an optional reference lens. The manual gives dimensions and mass for the model group. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1505uh",
+    "brand": "Epson",
+    "model": "Pro L1505UH",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=277",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=18",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://files.support.epson.com/docid/cpd5/cpd54439.pdf#page=2",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 21.9,
+    "power": 908,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "notesEn": "Configured with ELPLM15. The manual gives dimensions and mass for the model group. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1505uhnl",
+    "brand": "Epson",
+    "model": "Pro L1505UHNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=277",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=18",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1505UHNL-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement-Without-Lens/p/V11H910820",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 21.9,
+    "power": 908,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "notesEn": "ELPLM15 is an optional reference lens. The manual gives dimensions and mass for the model group. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1715snl",
+    "brand": "Epson",
+    "model": "Pro L1715SNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1400,
+      1050
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=277",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=18",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1715SNL-SXGA%2B-3LCD-Laser-Projector-Without-Lens/p/V11H890820",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+    "lumens": 15000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1400,
+      1050
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 22.2,
+    "power": 1024,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15-pro-l1715snl"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "notesEn": "ELPLM15 is an optional reference lens. The manual gives dimensions and mass for the model group. The maximum white output depends on the lens. Shift limits are omitted because the manual and product page disagree. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1750unl",
+    "brand": "Epson",
+    "model": "Pro L1750UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=277",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=18",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1750UNL-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement-Without-Lens/p/V11H892920",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+    "lumens": 15000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 22.3,
+    "power": 1024,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "notesEn": "ELPLM15 is an optional reference lens. The manual gives dimensions and mass for the model group. The maximum white output depends on the lens. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1755unl",
+    "brand": "Epson",
+    "model": "Pro L1755UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=277",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+      "lenses": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=18",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1755UNL-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement-Without-Lens/p/V11H892820",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd54335.pdf#page=278",
+    "lumens": 15000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.586,
+      0.185,
+      0.492
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 22.3,
+    "power": 1024,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "diagonalRange": [
+      60,
+      500
+    ],
+    "notesEn": "ELPLM15 is an optional reference lens. The manual gives dimensions and mass for the model group. The maximum white output depends on the lens. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1060u",
+    "brand": "Epson",
+    "model": "Pro L1060U",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=294",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=296",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1060U-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement/p/V11H941020",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.545,
+      0.164,
+      0.436
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 16.9,
+    "power": 345,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pro-l10-wuxga"
+    ],
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "notesEn": "Configured with ELPLM08. Mass includes the standard lens. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1060unl",
+    "brand": "Epson",
+    "model": "Pro L1060UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=294",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=296",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1060UNL-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement/p/V11H941920",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.545,
+      0.164,
+      0.436
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 15.6,
+    "power": 345,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pro-l10-wuxga"
+    ],
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "notesEn": "ELPLM08 is an optional reference lens. Mass excludes the lens. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1060w",
+    "brand": "Epson",
+    "model": "Pro L1060W",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=294",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=296",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1060W-WXGA-3LCD-Laser-Projector/p/V11H958020",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.545,
+      0.164,
+      0.436
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 16.9,
+    "power": 345,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pu10"
+    ],
+    "throwRange": [
+      1.44,
+      2.32
+    ],
+    "throwRatio": 1.44,
+    "notesEn": "Configured with ELPLM08. Mass includes the standard lens. The product page and manual specifications on page 292 agree on 1280 × 800. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1060wnl",
+    "brand": "Epson",
+    "model": "Pro L1060WNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=294",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=296",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1060WNL-WXGA-3LCD-Laser-Projector/p/V11H958920",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.545,
+      0.164,
+      0.436
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 15.6,
+    "power": 345,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pu10"
+    ],
+    "throwRange": [
+      1.44,
+      2.32
+    ],
+    "throwRatio": 1.44,
+    "notesEn": "ELPLM08 is an optional reference lens. Mass excludes the lens. The product page and manual specifications on page 292 agree on 1280 × 800. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1070u",
+    "brand": "Epson",
+    "model": "Pro L1070U",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=294",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=296",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1070U-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement/p/V11H940020",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.545,
+      0.164,
+      0.436
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 16.9,
+    "power": 416,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pro-l10-wuxga"
+    ],
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "notesEn": "Configured with ELPLM08. Mass includes the standard lens. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1070unl",
+    "brand": "Epson",
+    "model": "Pro L1070UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=294",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=296",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1070UNL-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement/p/V11H940920",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.545,
+      0.164,
+      0.436
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 15.6,
+    "power": 416,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pro-l10-wuxga"
+    ],
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "notesEn": "ELPLM08 is an optional reference lens. Mass excludes the lens. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1070w",
+    "brand": "Epson",
+    "model": "Pro L1070W",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=294",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=296",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1070W-WXGA-3LCD-Laser-Projector/p/V11H957020",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.545,
+      0.164,
+      0.436
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 16.9,
+    "power": 416,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pu10"
+    ],
+    "throwRange": [
+      1.44,
+      2.32
+    ],
+    "throwRatio": 1.44,
+    "notesEn": "Configured with ELPLM08. Mass includes the standard lens. The product page and manual specifications on page 292 agree on 1280 × 800. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1070wnl",
+    "brand": "Epson",
+    "model": "Pro L1070WNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=294",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=296",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1070WNL-WXGA-3LCD-Laser-Projector/p/V11H957920",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "resolution": [
+      1280,
+      800
+    ],
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.545,
+      0.164,
+      0.436
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 15.6,
+    "power": 416,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pu10"
+    ],
+    "throwRange": [
+      1.44,
+      2.32
+    ],
+    "throwRatio": 1.44,
+    "notesEn": "ELPLM08 is an optional reference lens. Mass excludes the lens. The product page and manual specifications on page 292 agree on 1280 × 800. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1075u",
+    "brand": "Epson",
+    "model": "Pro L1075U",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=294",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=296",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1075U-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement/p/V11H940120",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.545,
+      0.164,
+      0.436
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 16.9,
+    "power": 416,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pro-l10-wuxga"
+    ],
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "notesEn": "Configured with ELPLM08. Mass includes the standard lens. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l1075unl",
+    "brand": "Epson",
+    "model": "Pro L1075UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "matrixResolution": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=292",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=294",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=296",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L1075UNL-WUXGA-3LCD-Laser-Projector-with-4K-Enhancement/p/V11H940820",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd57486.pdf#page=295",
+    "lumens": 7000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.545,
+      0.164,
+      0.436
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 15.6,
+    "power": 416,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm08-pro-l10-wuxga"
+    ],
+    "throwRange": [
+      1.44,
+      2.33
+    ],
+    "throwRatio": 1.44,
+    "notesEn": "ELPLM08 is an optional reference lens. Mass excludes the lens. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-pro-l20000unl",
+    "brand": "Epson",
+    "model": "Pro L20000UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=277",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=279",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L20000UNL-WUXGA-3LCD-Laser-Projector-Without-Lens/p/V11H833820",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=278",
+    "lumens": 20000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.62,
+      0.28,
+      0.72
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 49.6,
+    "power": 1860,
+    "inputVoltage": [
+      220,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "notesEn": "ELPLM15 is an optional reference lens. Power is for normal operation at 220–240 V. The 110–120 V supply is for servicing."
+  },
+  {
+    "id": "epson-pro-l20002unl",
+    "brand": "Epson",
+    "model": "Pro L20002UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=277",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=278",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=278",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=278",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=279",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=279",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L20002UNL-WUXGA-3LCD-Laser-Projector-Without-Lens/p/V11H833920",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd56230.pdf#page=278",
+    "lumens": 20000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.62,
+      0.28,
+      0.72
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 50.3,
+    "power": 1860,
+    "inputVoltage": [
+      220,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15"
+    ],
+    "throwRange": [
+      1.57,
+      2.56
+    ],
+    "throwRatio": 1.57,
+    "notesEn": "ELPLM15 is an optional reference lens. Power is for normal operation at 220–240 V. The 110–120 V supply is for servicing."
+  },
+  {
+    "id": "epson-pro-l12000qnl",
+    "brand": "Epson",
+    "model": "Pro L12000QNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=275",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=276",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=276",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=276",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=277",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=277",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L12000QNL-Native-4K-3LCD-Laser-Projector-Without-Lens/p/V11H832820",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=276",
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.62,
+      0.28,
+      0.72
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 51.3,
+    "power": 1741,
+    "inputVoltage": [
+      220,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15-pro-l12000qnl"
+    ],
+    "throwRange": [
+      1.57,
+      2.47
+    ],
+    "throwRatio": 1.57,
+    "notesEn": "ELPLM15 is an optional reference lens. Power is for normal operation at 220–240 V. The 110–120 V supply is for servicing."
+  },
+  {
+    "id": "epson-pro-l12002qnl",
+    "brand": "Epson",
+    "model": "Pro L12002QNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=275",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=276",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=276",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=276",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=277",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=277",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L12002QNL-Native-4K-3LCD-Laser-Projector-Without-Lens/p/V11H832920",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd56239.pdf#page=276",
+    "lumens": 12000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      3840,
+      2160
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.62,
+      0.28,
+      0.72
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 51.9,
+    "power": 1741,
+    "inputVoltage": [
+      220,
+      240
+    ],
+    "lenses": [
+      "epson-elplm15-pro-l12000qnl"
+    ],
+    "throwRange": [
+      1.57,
+      2.47
+    ],
+    "throwRatio": 1.57,
+    "notesEn": "ELPLM15 is an optional reference lens. Power is for normal operation at 220–240 V. The 110–120 V supply is for servicing."
+  },
+  {
+    "id": "epson-pro-l30000unl",
+    "brand": "Epson",
+    "model": "Pro L30000UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=319",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=320",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=320",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=320",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=321",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=321",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L30000UNL-Laser-WUXGA-3LCD-Projector-with-4K-Enhancement/p/V11H944820",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=320",
+    "lumens": 30000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.79,
+      0.299,
+      0.71
+    ],
+    "dimensionBasis": "Excluding feet, projection lens and carrying handles",
+    "weight": 64.2,
+    "power": 2325,
+    "inputVoltage": [
+      220,
+      240
+    ],
+    "lenses": [
+      "epson-elplm12-eb-l25000u"
+    ],
+    "throwRange": [
+      1.74,
+      2.35
+    ],
+    "throwRatio": 1.74,
+    "diagonalRange": [
+      100,
+      1000
+    ],
+    "notesEn": "ELPLM12 is an optional reference lens. Power is for normal operation at 220–240 V. The 110–120 V supply is for servicing."
+  },
+  {
+    "id": "epson-pro-l30002unl",
+    "brand": "Epson",
+    "model": "Pro L30002UNL",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=12",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=319",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=320",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=320",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=320",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=321",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=321",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Large-Venue/Pro-L30002UNL-Laser-WUXGA-3LCD-Projector-with-4K-Enhancement/p/V11H944920",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd59255.pdf#page=320",
+    "lumens": 30000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Laser",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.79,
+      0.299,
+      0.71
+    ],
+    "dimensionBasis": "Excluding feet, projection lens and carrying handles",
+    "weight": 63.8,
+    "power": 2325,
+    "inputVoltage": [
+      220,
+      240
+    ],
+    "lenses": [
+      "epson-elplm12-eb-l25000u"
+    ],
+    "throwRange": [
+      1.74,
+      2.35
+    ],
+    "throwRatio": 1.74,
+    "diagonalRange": [
+      100,
+      1000
+    ],
+    "notesEn": "ELPLM12 is an optional reference lens. Power is for normal operation at 220–240 V. The 110–120 V supply is for servicing."
+  },
+  {
+    "id": "epson-powerlite-1780w",
+    "brand": "Epson",
+    "model": "PowerLite 1780W",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=10",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=171",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=173",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=173",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "opticalZoom": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=171",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/en/For-Work/Projectors/Portable/PowerLite-1780W-Wireless-WXGA-3LCD-Projector/p/V11H795020",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+    "lumens": 3000,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.292,
+      0.044,
+      0.213
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 1.77,
+    "power": 277,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.04,
+      1.26
+    ],
+    "throwRatio": 1.04,
+    "opticalZoom": 1.2,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "notesEn": "Integrated manual zoom. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-powerlite-1781w",
+    "brand": "Epson",
+    "model": "PowerLite 1781W",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=10",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=171",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=173",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=173",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "opticalZoom": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=171",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Portable/PowerLite-1781W-Wireless-WXGA-3LCD-Projector/p/V11H794120",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+    "lumens": 3200,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.292,
+      0.044,
+      0.213
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 1.81,
+    "power": 295,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.04,
+      1.26
+    ],
+    "throwRatio": 1.04,
+    "opticalZoom": 1.2,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "notesEn": "Integrated manual zoom. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-powerlite-1785w",
+    "brand": "Epson",
+    "model": "PowerLite 1785W",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=10",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      800
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=171",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=173",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=173",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "opticalZoom": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=171",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Portable/PowerLite-1785W-Wireless-WXGA-3LCD-Projector/p/V11H793020",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+    "lumens": 3200,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1280,
+      800
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.292,
+      0.044,
+      0.213
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 1.81,
+    "power": 295,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.04,
+      1.26
+    ],
+    "throwRatio": 1.04,
+    "opticalZoom": 1.2,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "notesEn": "Integrated manual zoom. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-powerlite-1795f",
+    "brand": "Epson",
+    "model": "PowerLite 1795F",
+    "url": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=10",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "kind": "projector",
+    "factSources": {
+      "lumens": "url",
+      "lumensBasis": "url",
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=171",
+      "displayTechnology": "source",
+      "size": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "dimensionBasis": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "weight": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+      "power": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=173",
+      "inputVoltage": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=173",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "opticalZoom": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=171",
+      "diagonalRange": "source"
+    },
+    "source": "https://epson.com/For-Work/Projectors/Portable/PowerLite-1795F-Wireless-Full-HD-1080p-3LCD-Projector/p/V11H796020",
+    "geometrySource": "https://files.support.epson.com/docid/cpd5/cpd52793.pdf#page=172",
+    "lumens": 3200,
+    "lumensBasis": "ISO 21118",
+    "matrixResolution": [
+      1920,
+      1080
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "3LCD",
+    "size": [
+      0.292,
+      0.044,
+      0.213
+    ],
+    "dimensionBasis": "Height excludes feet",
+    "weight": 1.83,
+    "power": 295,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "throwRange": [
+      1.02,
+      1.23
+    ],
+    "throwRatio": 1.02,
+    "opticalZoom": 1.2,
+    "diagonalRange": [
+      30,
+      300
+    ],
+    "notesEn": "Integrated manual zoom. Power is for normal operation at 220–240 V."
+  },
+  {
+    "id": "epson-powerlite-pro-g6970wu",
+    "brand": "Epson",
+    "model": "PowerLite Pro G6970WU",
+    "url": "https://epson.com/For-Work/Projectors/Large-Venue/PowerLite-Pro-G6970WU-WUXGA-3LCD-Projector-with-Standard-Lens/p/V11H697020",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1200
+    ],
+    "kind": "projector",
+    "factSources": {
+      "resolution": "url",
+      "matrixResolution": "url",
+      "lightSource": "url",
+      "displayTechnology": "url",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "power": "url",
+      "inputVoltage": "url",
+      "lenses": "source",
+      "throwRange": "source",
+      "throwRatio": "source"
+    },
+    "source": "https://epson.com/Accessories/Projector-Accessories/Middle-Throw-Zoom-Lens-%232/p/V12H004M05",
+    "matrixResolution": [
+      1920,
+      1200
+    ],
+    "lightSource": "Lamp",
+    "displayTechnology": "3LCD",
+    "lumens": 6000,
+    "lumensBasis": "ISO 21118",
+    "power": 528,
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "lenses": [
+      "epson-elplm05-pro-g-wuxga"
+    ],
+    "throwRange": [
+      3.18,
+      5.03
+    ],
+    "throwRatio": 3.18,
+    "notesEn": "This calculation requires the optional ELPLM05 in WUXGA format. The supplied lens is excluded because its published telephoto limit conflicts with the installation table. Normal-mode power."
+  }
+]

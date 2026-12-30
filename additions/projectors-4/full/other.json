@@ -1,0 +1,116 @@
+[
+  {
+    "id": "ricoh-pj-wxl4760",
+    "brand": "Ricoh",
+    "model": "PJ WXL4760",
+    "url": "https://www.ricoh.co.jp/-/Media/Ricoh/Sites/co_jp/projector/support/technical/data/WXL4760_spec.pdf#page=1",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://www.ricoh.co.jp/-/Media/Ricoh/Sites/co_jp/projector/support/technical/data/WXL4760_spec.pdf#page=5",
+    "resolution": [
+      1280,
+      800
+    ],
+    "lumens": 4000,
+    "lumensBasis": "JIS X 6911:2015",
+    "weight": 4.3,
+    "size": [
+      0.337,
+      0.108,
+      0.265
+    ],
+    "dimensionBasis": "Excluding protrusions",
+    "power": 300,
+    "displayTechnology": "1-chip DLP",
+    "lightSource": "Laser",
+    "diagonalRange": [
+      36,
+      300
+    ],
+    "throwRange": [
+      0.5210085568,
+      0.5210085568
+    ],
+    "throwRatio": 0.5210085568,
+    "throwRangeBasis": "Converted from the published 16:10 diagonal equation",
+    "throwChart": {
+      "aspect": [
+        16,
+        10
+      ],
+      "wide": [
+        1.122208506340478,
+        0
+      ],
+      "tele": [
+        1.122208506340478,
+        0
+      ],
+      "source": "https://www.ricoh.co.jp/-/Media/Ricoh/Sites/co_jp/projector/support/technical/data/WXL4760_spec.pdf#page=5"
+    },
+    "geometrySource": "https://www.ricoh.co.jp/-/Media/Ricoh/Sites/co_jp/projector/support/technical/data/WXL4760_spec.pdf#page=2",
+    "notesEn": "Japanese 100 V configuration. Standard-mode power. At 16:10, optical distance in metres equals the diagonal in inches divided by 89.110. The fixed ratio is the equivalent per unit of image width. Use the optical datum, not the case edge.",
+    "factSources": {
+      "resolution": "url",
+      "lumens": "url",
+      "lumensBasis": "https://www.ricoh.co.jp/-/Media/Ricoh/Sites/co_jp/projector/support/technical/data/WXL4760_spec.pdf#page=2",
+      "weight": "https://www.ricoh.co.jp/-/Media/Ricoh/Sites/co_jp/projector/support/technical/data/WXL4760_spec.pdf#page=2",
+      "size": "https://www.ricoh.co.jp/-/Media/Ricoh/Sites/co_jp/projector/support/technical/data/WXL4760_spec.pdf#page=2",
+      "dimensionBasis": "https://www.ricoh.co.jp/-/Media/Ricoh/Sites/co_jp/projector/support/technical/data/WXL4760_spec.pdf#page=2",
+      "power": "https://www.ricoh.co.jp/-/Media/Ricoh/Sites/co_jp/projector/support/technical/data/WXL4760_spec.pdf#page=2",
+      "displayTechnology": "url",
+      "lightSource": "url",
+      "diagonalRange": "source",
+      "throwRange": "source",
+      "throwRatio": "source",
+      "throwRangeBasis": "source",
+      "throwChart": "source"
+    }
+  },
+  {
+    "id": "yaber-k2s",
+    "brand": "Yaber",
+    "model": "K2s",
+    "url": "https://www.yaber.com/products/k2s-smart-projector",
+    "checked": "2026-12-29",
+    "kind": "projector",
+    "source": "https://cdn.shopifycdn.net/s/files/1/0277/1160/2768/files/Yaber_K2s____20231220.pdf?v=1703232938#page=6",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "lumens": 700,
+    "lumensBasis": "ISO",
+    "weight": 3.2,
+    "lightSource": "LED",
+    "displayTechnology": "LCD",
+    "inputVoltage": [
+      100,
+      240
+    ],
+    "power": 140,
+    "diagonalRange": [
+      40,
+      200
+    ],
+    "throwRange": [
+      1.54,
+      1.54
+    ],
+    "throwRatio": 1.54,
+    "notesEn": "K2s with separate TV dongle only. The linked manual specifies 1.54:1 and 3.4 m at 100 inches, with 3% distance variation. Another configuration on the retail page lists 1.3:1. Verify the supplied manual before use.",
+    "factSources": {
+      "resolution": "source",
+      "lumens": "url",
+      "lumensBasis": "url",
+      "weight": "source",
+      "lightSource": "source",
+      "displayTechnology": "source",
+      "inputVoltage": "source",
+      "power": "source",
+      "diagonalRange": "https://cdn.shopifycdn.net/s/files/1/0277/1160/2768/files/Yaber_K2s____20231220.pdf?v=1703232938#page=10",
+      "throwRange": "source",
+      "throwRatio": "source"
+    }
+  }
+]

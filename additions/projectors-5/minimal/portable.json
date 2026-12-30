@@ -1,0 +1,230 @@
+[
+  {
+    "id": "aurzen-eazze-d1",
+    "brand": "Aurzen",
+    "model": "EAZZE D1",
+    "url": "https://aurzen.com/collections/portable-projector/products/eazze-d1-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "aurzen-eazze-d1g",
+    "brand": "Aurzen",
+    "model": "EAZZE D1G",
+    "url": "https://aurzen.com/collections/home-projectors/products/aurzen-eazze-d1g-smart-projector-google-tv",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "aurzen-eazze-d1r-air",
+    "brand": "Aurzen",
+    "model": "EAZZE D1R Air",
+    "url": "https://aurzen.com/products/eazze-d1r-air-portable-roku-tv-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "hp-cc360",
+    "brand": "HP",
+    "model": "CC360",
+    "url": "https://www.hp-projector.com/?lang=en",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "hp-mc425",
+    "brand": "HP",
+    "model": "MC425",
+    "url": "https://www.hp-projector.com/?lang=en",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "hp-mc450",
+    "brand": "HP",
+    "model": "MC450",
+    "url": "https://www.hp-projector.com/?lang=en",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "hp-mc475",
+    "brand": "HP",
+    "model": "MC475",
+    "url": "https://www.hp-projector.com/?lang=en",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "kodak-flik-hd10",
+    "brand": "Kodak",
+    "model": "FLIK HD10",
+    "url": "https://www.kodakphotoplus.com/pages/kodak-flik-hd10-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "kodak-flik-x10",
+    "brand": "Kodak",
+    "model": "FLIK X10",
+    "url": "https://www.kodakphotoplus.com/pages/kodak-flik-x10-full-hd-multimedia-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "kodak-luma-150",
+    "brand": "Kodak",
+    "model": "LUMA 150",
+    "url": "https://www.kodakphotoplus.com/products/kodak-luma-150-projector",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "kodak-luma-350",
+    "brand": "Kodak",
+    "model": "LUMA 350",
+    "url": "https://www.kodakphotoplus.com/products/kodak-luma-350-projector",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "kodak-luma-400",
+    "brand": "Kodak",
+    "model": "LUMA 400",
+    "url": "https://www.kodakphotoplus.com/pages/kodak-luma-400-portable-hd-smart-projector-support",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      720
+    ]
+  },
+  {
+    "id": "kodak-luma-450",
+    "brand": "Kodak",
+    "model": "LUMA 450",
+    "url": "https://www.kodakphotoplus.com/collections/all/products/kodak-luma-450-portable-full-hd-smart-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "kodak-luma-500",
+    "brand": "Kodak",
+    "model": "LUMA 500",
+    "url": "https://www.kodakphotoplus.com/pages/kodak-luma-500-fhd-ultra-smart-pico-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "magcubic-hy300-max",
+    "brand": "Magcubic",
+    "model": "HY300 Max",
+    "url": "https://www.magcubic.com/nl/products/magcubic-hy300max",
+    "checked": "2026-12-29",
+    "resolution": [
+      1280,
+      720
+    ]
+  },
+  {
+    "id": "magcubic-l018",
+    "brand": "Magcubic",
+    "model": "L018",
+    "url": "https://www.magcubic.com/products/home-projector-l018",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "wanbo-t2-ultra",
+    "brand": "Wanbo",
+    "model": "T2 Ultra",
+    "url": "https://wanbo.cn/products/wanbo-t2-ultra-google-tv-gimbal-smart-projector",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "wanbo-vali-1",
+    "brand": "Wanbo",
+    "model": "Vali 1",
+    "url": "https://wanbo.cn/pages/wanbo-vali-1-200-gimbal-projector-900-ansi-brightness-android-tv",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "yaber-k3",
+    "brand": "Yaber",
+    "model": "K3",
+    "url": "https://www.yaber.com/products/k3-home-theater-projector",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "yaber-l1-pro",
+    "brand": "Yaber",
+    "model": "L1 Pro",
+    "url": "https://eu.yaber.com/products/yaber-l1-pro",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "yaber-l2-plus",
+    "brand": "Yaber",
+    "model": "L2 Plus",
+    "url": "https://www.yaber.com/products/l2plus",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "yaber-l2s",
+    "brand": "Yaber",
+    "model": "L2S",
+    "url": "https://www.yaber.com/products/l2s-home-cinema-projector?variant=44931042115755",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "yaber-t2",
+    "brand": "Yaber",
+    "model": "T2",
+    "url": "https://www.yaber.com/en-jp/blogs/bandnews/introducing-the-yaber-projector-t2-t2-plus-battery-powered-portable-projector-with-native-1080p-resolution",
+    "checked": "2026-12-29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "id": "yaber-u11",
+    "brand": "Yaber",
+    "model": "U11",
+    "url": "https://www.yaber.com/pages/user-manual",
+    "checked": "2026-12-29"
+  }
+]

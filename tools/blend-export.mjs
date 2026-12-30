@@ -65,6 +65,8 @@ export function blendLibrary(rows, { charts = {}, rasterMode = 'output' } = {}) 
   const projectors = []
   const lensSeries = []
   for (const body of database.find('', 'projector')) {
+    // The target has a required numeric output field and no measurement basis.
+    if (['LED', 'center'].includes(body.lumensBasis) || body.id === 'barco-udx-4k22') continue
     const dimensions = rasterMode === 'matrix' ? body.matrixResolution ?? body.resolution : body.resolution
     if (!raster(body.resolution) || !raster(dimensions) || !Number.isFinite(body.lumens) || body.lumens <= 0) {
       throw new Error(`Missing or invalid raster or rated lumens for ${body.id}`)

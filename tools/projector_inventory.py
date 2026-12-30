@@ -1,9 +1,9 @@
 """Validate manufacturer-backed projector batches before building the catalogue."""
 from datetime import date
 import json
-from math import isclose
+from math import isclose, isfinite
 import re
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urldefrag
 
 if __package__:
     from .check_catalog import pixels, positive, source_url, text, vector
@@ -12,6 +12,7 @@ else:
 
 
 DOMAINS = {
+    "Sanyo": ("panasonic.com",),
     "Panasonic": ("panasonic.com",),
     "Christie": ("christiedigital.com",),
     "Epson": ("epson.com",),
@@ -35,6 +36,39 @@ DOMAINS.update({
 })
 DOMAINS["Appotronics"] += ("appotronicsglobal.com",)
 DOMAINS["Epson"] += ("epson.com.sg", "epson.com.au")
+DOMAINS.update({
+    "Digital Projection": DOMAINS["Digital Projection"] + ("digitalprojection.co.uk",),
+    "Optoma": DOMAINS["Optoma"] + ("optomausa.com",),
+    "Sony": DOMAINS["Sony"] + ("sony.com",),
+    "Aurzen": ("aurzen.com",),
+    "HP": ("hp-projector.com",),
+    "Kodak": ("kodakphotoplus.com",),
+    "Magcubic": ("magcubic.com",),
+    "Ultimea": ("ultimea.com",),
+    "Wanbo": ("wanbo.cn",),
+    "ASUS": ("asus.com",),
+    "AWOL Vision": ("awolvision.com",),
+    "Casio": ("casio.com", "casio.jp"),
+    "Dangbei": ("dangbei.com",),
+    "Emotn": ("dangbei.com",),
+    "Formovie": ("formovie.com",),
+    "Hisense": ("hisense.com", "hisense-usa.com"),
+    "InFocus": ("infocus.com",),
+    "JMGO": ("jmgo.com",),
+    "LG": ("lg.com",),
+    "Leica": ("leica-camera.com",),
+    "NexiGo": ("nexigo.com",),
+    "Philips": ("philips.com",),
+    "TCL": ("tcl.com",),
+    "Valerion": ("valerion.com",),
+    "WEMAX": ("wemax.com",),
+    "NEC": DOMAINS["NEC"] + ("sharpnecdisplays.us", "sharpnecdisplays.eu"),
+    "JVC": ("jvc.com", "jvckenwood.com"),
+    "XGIMI": ("xgimi.com",),
+})
+# Manufacturer-linked manual. Do not trust arbitrary files on a shared CDN.
+YABER_MANUAL = ("https://cdn.shopifycdn.net/s/files/1/0277/1160/2768/files/"
+                "Yaber_K2s____20231220.pdf?v=1703232938")
 IDENTITY = {"id", "brand", "model", "url", "checked"}
 OPTIONAL = {"resolution", "lifecycle", "lifecycleSource"}
 METADATA = IDENTITY | {"kind", "source", "notesEn", "geometrySource", "factSources"}
@@ -43,6 +77,8 @@ METADATA = IDENTITY | {"kind", "source", "notesEn", "geometrySource", "factSourc
 def official(brand, url):
     if not source_url(url):
         return False
+    if brand == "Yaber" and urldefrag(url).url == YABER_MANUAL:
+        return urldefrag(url).fragment in ("page=6", "page=10")
     host = urlparse(url).hostname
     return any(host == d or host.endswith("." + d) for d in DOMAINS.get(brand, ()))
 
@@ -75,6 +111,8 @@ def validate_batch(existing, minimal, full):
                 or ("lifecycleSource" in row and "lifecycle" not in row)):
             raise ValueError(f"{row['id']}: invalid inventory-only facts")
     for row in full:
+        if "includesLens" in row and (row["includesLens"] is not True or not row.get("lenses")):
+            raise ValueError(f"{row['id']}: supplied kit needs explicit optical profiles")
         refs = row.get("factSources")
         if (row.get("kind") != "projector" or not isinstance(refs, dict)
                 or set(refs) != set(row) - METADATA):
@@ -96,7 +134,7 @@ def promote(inventory, eligible, bodies):
         key = row["id"]
         original = by_id.get(key)
         if key in promoted or key not in eligible or not original:
-            raise ValueError(f"{key}: expected one second-batch identity")
+            raise ValueError(f"{key}: expected a unique inventory identity")
         for field in ("brand", "model", "lifecycle", "lifecycleSource"):
             if row.get(field) != original.get(field):
                 raise ValueError(f"{key}: changed {field}")
@@ -133,7 +171,41 @@ def check_lenses(hardware, inventory, bodies, lenses):
                 raise ValueError(f"{key}: invalid source for {field}")
 
 
-def load_batches(directory):
+def check_chart(row):
+    if "throwChart" not in row and "throwRangeBasis" not in row:
+        return
+    chart = row.get("throwChart", {})
+    if (not row.get("throwRangeBasis") or row.get("lenses")
+            or not isinstance(chart, dict) or set(chart) != {"source", "aspect", "wide", "tele"}
+            or chart["source"] != row.get("source") or not pixels(chart["aspect"])
+            or not pixels(row.get("resolution"))):
+        raise ValueError(f"{row['id']}: missing chart evidence or format")
+    w, h = row["resolution"]
+    x, y = chart["aspect"]
+    if w * y != h * x or not vector(row.get("diagonalRange"), 2):
+        raise ValueError(f"{row['id']}: incompatible chart aspect or diagonal")
+    for end in ("wide", "tele"):
+        if (not vector(chart[end], 2, lambda v: type(v) in (float, int) and isfinite(v))
+                or chart[end][0] <= 0):
+            raise ValueError(f"{row['id']}: invalid distance rule")
+    for diagonal in row["diagonalRange"]:
+        near, far = (chart[end][0] * diagonal + chart[end][1] for end in ("wide", "tele"))
+        if not 0 < near <= far:
+            raise ValueError(f"{row['id']}: invalid distance interval")
+
+
+def merge_identities(existing, bodies, additions):
+    old_ids = {row["id"] for row in existing}
+    upgrades = [row for row in bodies if row["id"] in old_ids]
+    remaining = promote(existing, old_ids, upgrades)
+    prior_names = {model_key(row) for row in existing}
+    for row in additions:
+        if row["id"] in old_ids or model_key(row) in prior_names:
+            raise ValueError(f"{row['id']}: existing inventory identity cannot be replaced")
+    return remaining + additions, len(upgrades)
+
+
+def batch_stages(directory):
     def collect(paths):
         rows = []
         for path in sorted(paths):
@@ -147,6 +219,39 @@ def load_batches(directory):
     eligible=collect((second / "minimal").glob("*.json"))
     promoted=collect((third / "full").glob("*.json"))
     remaining=promote(eligible, {r['id'] for r in eligible}, promoted)
-    return (collect((directory / "inventory").glob("*.json")) + remaining,
-            collect(directory.glob("*-inventory.json")) + collect((second / "full").glob("*.json")) + promoted,
-            collect((third / "lenses").glob("*.json")))
+    minimal = collect((directory / "inventory").glob("*.json")) + remaining
+    full = collect(directory.glob("*-inventory.json")) + collect((second / "full").glob("*.json")) + promoted
+    yield minimal, full, collect((third / "lenses").glob("*.json"))
+    for number in (4, 5):
+        folder = directory / f"projectors-{number}"
+        bodies = collect((folder / "full").glob("*.json"))
+        lenses = collect((folder / "lenses").glob("*.json"))
+        if not bodies or not lenses:
+            raise ValueError(f"Missing projector batch {number}")
+        for row in bodies:
+            check_chart(row)
+        if number == 4:
+            minimal = promote(minimal, {r["id"] for r in minimal}, bodies)
+        else:
+            minimal, _ = merge_identities(minimal, bodies, collect((folder / "minimal").glob("*.json")))
+        yield minimal, bodies, lenses
+
+
+def load_batches(directory):
+    full, lenses = [], []
+    for minimal, bodies, profiles in batch_stages(directory):
+        full.extend(bodies)
+        lenses.extend(profiles)
+    sixth = directory / "projectors-6"
+    def part(key):
+        return json.loads((sixth / (key + ".json")).read_text(encoding="utf-8"))
+    promotions = part("requires")["inventory"]
+    minimal = [row for row in minimal if row["id"] not in promotions] + part("inventory")
+    by_id = {row["id"]: row for row in full}
+    for edge in part("links"):
+        by_id[edge["projector"]]["lenses"].append(edge["lens"])
+    seventh = directory / "projectors-7"
+    def appended(key):
+        return json.loads((seventh / (key + ".json")).read_text(encoding="utf-8"))
+    return (minimal + appended("inventory"), full + part("projectors") + appended("projectors"),
+            lenses + part("lenses") + appended("lenses"))

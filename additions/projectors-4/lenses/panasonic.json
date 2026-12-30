@@ -1,0 +1,1158 @@
+[
+  {
+    "id": "panasonic-et-d3qs400-rq50k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3QS400 · RQ50K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq50k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.43,
+      2.09
+    ],
+    "throwRatio": 1.43,
+    "shiftRange": [
+      -0.16,
+      0.16,
+      -0.45,
+      0.45
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      100,
+      1500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq50k/spec/"
+  },
+  {
+    "id": "panasonic-et-d3qw200-rq50k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3QW200 · RQ50K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq50k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.55,
+      0.65
+    ],
+    "throwRatio": 0.55,
+    "shiftRange": [
+      -0.16,
+      0.16,
+      -0.45,
+      0.45
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      100,
+      1500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq50k/spec/"
+  },
+  {
+    "id": "panasonic-et-d3qw300-rq50k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3QW300 · RQ50K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq50k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.11,
+      1.7
+    ],
+    "throwRatio": 1.11,
+    "shiftRange": [
+      -0.14,
+      0.14,
+      -0.4,
+      0.4
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      100,
+      1500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq50k/spec/"
+  },
+  {
+    "id": "panasonic-et-d3qt500-rq50k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3QT500 · RQ50K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq50k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2,
+      3.41
+    ],
+    "throwRatio": 2,
+    "shiftRange": [
+      -0.16,
+      0.16,
+      -0.45,
+      0.45
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      100,
+      1500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq50k/spec/"
+  },
+  {
+    "id": "panasonic-et-d3qt600-rq50k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3QT600 · RQ50K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq50k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.69,
+      3.88
+    ],
+    "throwRatio": 2.69,
+    "shiftRange": [
+      -0.08,
+      0.08,
+      -0.25,
+      0.25
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      100,
+      1500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq50k/spec/"
+  },
+  {
+    "id": "panasonic-et-d3qt700-rq50k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3QT700 · RQ50K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq50k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.89,
+      5.47
+    ],
+    "throwRatio": 3.89,
+    "shiftRange": [
+      -0.1,
+      0.1,
+      -0.3,
+      0.3
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      100,
+      1500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq50k/spec/"
+  },
+  {
+    "id": "panasonic-et-d3qt800-rq50k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D3QT800 · RQ50K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq50k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.97,
+      7.76
+    ],
+    "throwRatio": 4.97,
+    "shiftRange": [
+      -0.1,
+      0.1,
+      -0.3,
+      0.3
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      100,
+      1500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq50k/spec/"
+  },
+  {
+    "id": "panasonic-et-ems600-mz16k-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMS600 · MZ16K series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.35,
+      2.1
+    ],
+    "throwRatio": 1.35,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/"
+  },
+  {
+    "id": "panasonic-et-emw200-mz16k-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW200 · MZ16K series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.48,
+      0.55
+    ],
+    "throwRatio": 0.48,
+    "shiftRange": [
+      -0.19,
+      0.19,
+      -0.4,
+      0.4
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/"
+  },
+  {
+    "id": "panasonic-et-emw300-mz16k-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW300 · MZ16K series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.55,
+      0.69
+    ],
+    "throwRatio": 0.55,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.5,
+      0.5
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/"
+  },
+  {
+    "id": "panasonic-et-emw400-mz16k-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW400 · MZ16K series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.69,
+      0.95
+    ],
+    "throwRatio": 0.69,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/"
+  },
+  {
+    "id": "panasonic-et-emw500-mz16k-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMW500 · MZ16K series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.95,
+      1.36
+    ],
+    "throwRatio": 0.95,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/"
+  },
+  {
+    "id": "panasonic-et-emt700-mz16k-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-EMT700 · MZ16K series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz16k/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.1,
+      4.14
+    ],
+    "throwRatio": 2.1,
+    "shiftRange": [
+      -0.2,
+      0.2,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      80,
+      500
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/mz16k/spec/"
+  },
+  {
+    "id": "panasonic-et-els20-mz882-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-ELS20 · MZ882 series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.61,
+      2.76
+    ],
+    "throwRatio": 1.61,
+    "shiftRange": [
+      -0.35,
+      0.35,
+      -0.67,
+      0.67
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      40,
+      400
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/mz882/spec/"
+  },
+  {
+    "id": "panasonic-et-elw22-mz882-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-ELW22 · MZ882 series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.786,
+      0.983
+    ],
+    "throwRatio": 0.786,
+    "shiftRange": [
+      -0.3,
+      0.3,
+      -0.6,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      60,
+      400
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/mz882/spec/"
+  },
+  {
+    "id": "panasonic-et-elu20-mz882-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-ELU20 · MZ882 series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.33,
+      0.353
+    ],
+    "throwRatio": 0.33,
+    "shiftRange": [
+      -0.24,
+      0.24,
+      -0.5,
+      0.5
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      100,
+      400
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/mz882/spec/"
+  },
+  {
+    "id": "panasonic-et-elw20-mz882-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-ELW20 · MZ882 series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.21,
+      1.66
+    ],
+    "throwRatio": 1.21,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-elt22-mz882-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-ELT22 · MZ882 series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.72,
+      4.48
+    ],
+    "throwRatio": 2.72,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-elt23-mz882-series",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-ELT23 · MZ882 series",
+    "url": "https://docs.connect.panasonic.com/projector/products/mz882/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      4.44,
+      7.12
+    ],
+    "throwRatio": 4.44,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-dle170-rq7-series-4k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE170 · RQ7 series 4K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.71,
+      2.4
+    ],
+    "throwRatio": 1.71,
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.18,
+      0.66
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle060-rq7-series-4k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE060 · RQ7 series 4K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.597,
+      0.797
+    ],
+    "throwRatio": 0.597,
+    "shiftRange": [
+      -0.1,
+      0.19,
+      -0.18,
+      0.5
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle085-rq7-series-4k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE085 · RQ7 series 4K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.779,
+      0.972
+    ],
+    "throwRatio": 0.779,
+    "shiftRange": [
+      -0.1,
+      0.28,
+      -0.18,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle105-rq7-series-4k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE105 · RQ7 series 4K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.973,
+      1.32
+    ],
+    "throwRatio": 0.973,
+    "shiftRange": [
+      -0.1,
+      0.28,
+      -0.18,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle150-rq7-series-4k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE150 · RQ7 series 4K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.29,
+      1.88
+    ],
+    "throwRatio": 1.29,
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.18,
+      0.66
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle250-rq7-series-4k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE250 · RQ7 series 4K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.26,
+      3.6
+    ],
+    "throwRatio": 2.26,
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.18,
+      0.66
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle350-rq7-series-4k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE350 · RQ7 series 4K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.56,
+      5.42
+    ],
+    "throwRatio": 3.56,
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.18,
+      0.66
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle450-rq7-series-4k",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE450 · RQ7 series 4K",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.33,
+      8.53
+    ],
+    "throwRatio": 5.33,
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.18,
+      0.66
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle170-rz7-series-wuxga",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE170 · RZ7 series WUXGA",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.71,
+      2.41
+    ],
+    "throwRatio": 1.71,
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle085-rz7-series-wuxga",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE085 · RZ7 series WUXGA",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.782,
+      0.977
+    ],
+    "throwRatio": 0.782,
+    "shiftRange": [
+      -0.1,
+      0.28,
+      -0.16,
+      0.55
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle105-rz7-series-wuxga",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE105 · RZ7 series WUXGA",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      0.978,
+      1.32
+    ],
+    "throwRatio": 0.978,
+    "shiftRange": [
+      -0.1,
+      0.28,
+      -0.16,
+      0.55
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle150-rz7-series-wuxga",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE150 · RZ7 series WUXGA",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.3,
+      1.89
+    ],
+    "throwRatio": 1.3,
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle250-rz7-series-wuxga",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE250 · RZ7 series WUXGA",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.27,
+      3.62
+    ],
+    "throwRatio": 2.27,
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle350-rz7-series-wuxga",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE350 · RZ7 series WUXGA",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      3.58,
+      5.45
+    ],
+    "throwRatio": 3.58,
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-dle450-rz7-series-wuxga",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-DLE450 · RZ7 series WUXGA",
+    "url": "https://docs.connect.panasonic.com/projector/products/rq7/options/",
+    "checked": "2026-12-29",
+    "throwRange": [
+      5.36,
+      8.58
+    ],
+    "throwRatio": 5.36,
+    "shiftRange": [
+      -0.1,
+      0.3,
+      -0.16,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "source",
+      "shiftMode": "source",
+      "shiftConvention": "source",
+      "diagonalRange": "source"
+    },
+    "source": "https://docs.connect.panasonic.com/projector/products/rq7/spec/"
+  },
+  {
+    "id": "panasonic-et-d75le20-dz21k-wuxga",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE20 · DZ21K WUXGA",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/et-d75le20_spec_en_1.pdf#page=1",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.67,
+      2.41
+    ],
+    "throwRatio": 1.67,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-d75le10-dz21k-wuxga",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE10 · DZ21K WUXGA",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/et-d75le10_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "throwRange": [
+      1.3,
+      1.67
+    ],
+    "throwRatio": 1.3,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-d75le30-dz21k-wuxga",
+    "kind": "lens",
+    "brand": "Panasonic",
+    "model": "ET-D75LE30 · DZ21K WUXGA",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/et-d75le30_spec_en.pdf#page=1",
+    "checked": "2026-12-29",
+    "throwRange": [
+      2.4,
+      4.66
+    ],
+    "throwRatio": 2.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  }
+]

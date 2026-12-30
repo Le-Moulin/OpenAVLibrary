@@ -1,0 +1,1841 @@
+[
+  {
+    "id": "barco-hdx-w20-flex-tld-1-5-2-1",
+    "brand": "Barco",
+    "model": "HDX-W20 FLEX · TLD+ 1.5–2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/2a7cc1ec7df0d6e7/original/HDX-W20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w20-flex-tld-0-73-1",
+    "brand": "Barco",
+    "model": "HDX-W20 FLEX · TLD+ 0.73:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/2a7cc1ec7df0d6e7/original/HDX-W20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      0.73,
+      0.73
+    ],
+    "throwRatio": 0.73,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w20-flex-tld-1-2-1",
+    "brand": "Barco",
+    "model": "HDX-W20 FLEX · TLD+ 1.2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/2a7cc1ec7df0d6e7/original/HDX-W20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.2,
+      1.2
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w20-flex-tld-1-25-1-6-1",
+    "brand": "Barco",
+    "model": "HDX-W20 FLEX · TLD+ 1.25–1.6:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/2a7cc1ec7df0d6e7/original/HDX-W20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.25,
+      1.6
+    ],
+    "throwRatio": 1.25,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w20-flex-tld-2-2-8-1",
+    "brand": "Barco",
+    "model": "HDX-W20 FLEX · TLD+ 2–2.8:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/2a7cc1ec7df0d6e7/original/HDX-W20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      2,
+      2.8
+    ],
+    "throwRatio": 2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w20-flex-tld-2-8-4-5-1",
+    "brand": "Barco",
+    "model": "HDX-W20 FLEX · TLD+ 2.8–4.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/2a7cc1ec7df0d6e7/original/HDX-W20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      2.8,
+      4.5
+    ],
+    "throwRatio": 2.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w20-flex-tld-4-5-7-5-1",
+    "brand": "Barco",
+    "model": "HDX-W20 FLEX · TLD+ 4.5–7.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/2a7cc1ec7df0d6e7/original/HDX-W20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      4.5,
+      7.5
+    ],
+    "throwRatio": 4.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-w20-flex-tld-7-5-11-5-1",
+    "brand": "Barco",
+    "model": "HDX-W20 FLEX · TLD+ 7.5–11.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/2a7cc1ec7df0d6e7/original/HDX-W20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      7.5,
+      11.5
+    ],
+    "throwRatio": 7.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-4k20-flex-tld-1-5-2-1",
+    "brand": "Barco",
+    "model": "HDX-4K20 FLEX · TLD+ 1.5–2:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/64c478b50e0913bf/original/HDX-4K20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-4k20-flex-tld-0-37-1",
+    "brand": "Barco",
+    "model": "HDX-4K20 FLEX · TLD+ 0.37:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/64c478b50e0913bf/original/HDX-4K20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      0.37,
+      0.37
+    ],
+    "throwRatio": 0.37,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-4k20-flex-tld-0-65-0-85-1",
+    "brand": "Barco",
+    "model": "HDX-4K20 FLEX · TLD+ 0.65–0.85:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/64c478b50e0913bf/original/HDX-4K20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      0.65,
+      0.85
+    ],
+    "throwRatio": 0.65,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-4k20-flex-tld-0-8-1-16-1",
+    "brand": "Barco",
+    "model": "HDX-4K20 FLEX · TLD+ 0.8–1.16:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/64c478b50e0913bf/original/HDX-4K20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      0.8,
+      1.16
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-4k20-flex-tld-1-16-1-5-1",
+    "brand": "Barco",
+    "model": "HDX-4K20 FLEX · TLD+ 1.16–1.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/64c478b50e0913bf/original/HDX-4K20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      1.16,
+      1.5
+    ],
+    "throwRatio": 1.16,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-4k20-flex-tld-2-2-8-1",
+    "brand": "Barco",
+    "model": "HDX-4K20 FLEX · TLD+ 2–2.8:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/64c478b50e0913bf/original/HDX-4K20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      2,
+      2.8
+    ],
+    "throwRatio": 2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-4k20-flex-tld-2-8-4-5-1",
+    "brand": "Barco",
+    "model": "HDX-4K20 FLEX · TLD+ 2.8–4.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/64c478b50e0913bf/original/HDX-4K20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      2.8,
+      4.5
+    ],
+    "throwRatio": 2.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-4k20-flex-tld-4-5-7-5-1",
+    "brand": "Barco",
+    "model": "HDX-4K20 FLEX · TLD+ 4.5–7.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/64c478b50e0913bf/original/HDX-4K20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      4.5,
+      7.5
+    ],
+    "throwRatio": 4.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "barco-hdx-4k20-flex-tld-7-5-11-5-1",
+    "brand": "Barco",
+    "model": "HDX-4K20 FLEX · TLD+ 7.5–11.5:1",
+    "checked": "2026-12-29",
+    "url": "https://assets.barco.com/m/64c478b50e0913bf/original/HDX-4K20-FLEX-en-Spec-sheet.pdf#page=2",
+    "kind": "lens",
+    "throwRange": [
+      7.5,
+      11.5
+    ],
+    "throwRatio": 7.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz13k-et-d75le20",
+    "brand": "Panasonic",
+    "model": "PT-DZ13K · ET-D75LE20",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      1.7,
+      2.4
+    ],
+    "throwRatio": 1.7,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz13k-et-d75le6",
+    "brand": "Panasonic",
+    "model": "PT-DZ13K · ET-D75LE6",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      0.9,
+      1.1
+    ],
+    "throwRatio": 0.9,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz13k-et-d75le10",
+    "brand": "Panasonic",
+    "model": "PT-DZ13K · ET-D75LE10",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      1.3,
+      1.7
+    ],
+    "throwRatio": 1.3,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz13k-et-d75le30",
+    "brand": "Panasonic",
+    "model": "PT-DZ13K · ET-D75LE30",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      2.4,
+      4.7
+    ],
+    "throwRatio": 2.4,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz13k-et-d75le40",
+    "brand": "Panasonic",
+    "model": "PT-DZ13K · ET-D75LE40",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      4.6,
+      7.4
+    ],
+    "throwRatio": 4.6,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz13k-et-d75le8",
+    "brand": "Panasonic",
+    "model": "PT-DZ13K · ET-D75LE8",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      7.3,
+      13.8
+    ],
+    "throwRatio": 7.3,
+    "diagonalRange": [
+      70,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz13k-et-d75le50",
+    "brand": "Panasonic",
+    "model": "PT-DZ13K · ET-D75LE50",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      0.7,
+      0.7
+    ],
+    "throwRatio": 0.7,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/dz13k_spec_en_1451017592.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz12k-et-d75le20",
+    "brand": "Panasonic",
+    "model": "PT-RZ12K · ET-D75LE20",
+    "checked": "2026-12-29",
+    "url": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      1.7,
+      2.4
+    ],
+    "throwRatio": 1.7,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz12k-et-d75le6",
+    "brand": "Panasonic",
+    "model": "PT-RZ12K · ET-D75LE6",
+    "checked": "2026-12-29",
+    "url": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      0.9,
+      1.1
+    ],
+    "throwRatio": 0.9,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz12k-et-d75le10",
+    "brand": "Panasonic",
+    "model": "PT-RZ12K · ET-D75LE10",
+    "checked": "2026-12-29",
+    "url": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      1.3,
+      1.7
+    ],
+    "throwRatio": 1.3,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz12k-et-d75le30",
+    "brand": "Panasonic",
+    "model": "PT-RZ12K · ET-D75LE30",
+    "checked": "2026-12-29",
+    "url": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      2.4,
+      4.7
+    ],
+    "throwRatio": 2.4,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz12k-et-d75le40",
+    "brand": "Panasonic",
+    "model": "PT-RZ12K · ET-D75LE40",
+    "checked": "2026-12-29",
+    "url": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      4.6,
+      7.4
+    ],
+    "throwRatio": 4.6,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz12k-et-d75le8",
+    "brand": "Panasonic",
+    "model": "PT-RZ12K · ET-D75LE8",
+    "checked": "2026-12-29",
+    "url": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      7.3,
+      13.8
+    ],
+    "throwRatio": 7.3,
+    "diagonalRange": [
+      70,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz12k-et-d75le50",
+    "brand": "Panasonic",
+    "model": "PT-RZ12K · ET-D75LE50",
+    "checked": "2026-12-29",
+    "url": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      0.7,
+      0.7
+    ],
+    "throwRatio": 0.7,
+    "diagonalRange": [
+      70,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz12k-et-d75le90",
+    "brand": "Panasonic",
+    "model": "PT-RZ12K · ET-D75LE90",
+    "checked": "2026-12-29",
+    "url": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      0.36,
+      0.36
+    ],
+    "throwRatio": 0.36,
+    "diagonalRange": [
+      120,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://oc.connect.panasonic.com/sites/default/files/media/document/2023-02/rz12k_spec_en.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz870-et-dle170",
+    "brand": "Panasonic",
+    "model": "PT-DZ870 · ET-DLE170",
+    "checked": "2026-12-29",
+    "url": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      1.7,
+      2.4
+    ],
+    "throwRatio": 1.7,
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=2"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz870-et-dle085",
+    "brand": "Panasonic",
+    "model": "PT-DZ870 · ET-DLE085",
+    "checked": "2026-12-29",
+    "url": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      0.8,
+      1
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz870-et-dle150",
+    "brand": "Panasonic",
+    "model": "PT-DZ870 · ET-DLE150",
+    "checked": "2026-12-29",
+    "url": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      1.3,
+      1.9
+    ],
+    "throwRatio": 1.3,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz870-et-dle250",
+    "brand": "Panasonic",
+    "model": "PT-DZ870 · ET-DLE250",
+    "checked": "2026-12-29",
+    "url": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      2.3,
+      3.6
+    ],
+    "throwRatio": 2.3,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz870-et-dle350",
+    "brand": "Panasonic",
+    "model": "PT-DZ870 · ET-DLE350",
+    "checked": "2026-12-29",
+    "url": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      3.6,
+      5.4
+    ],
+    "throwRatio": 3.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz870-et-dle450",
+    "brand": "Panasonic",
+    "model": "PT-DZ870 · ET-DLE450",
+    "checked": "2026-12-29",
+    "url": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      5.4,
+      8.6
+    ],
+    "throwRatio": 5.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz870-et-dle055",
+    "brand": "Panasonic",
+    "model": "PT-DZ870 · ET-DLE055",
+    "checked": "2026-12-29",
+    "url": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=2",
+      "shiftMode": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=2"
+    },
+    "diagonalRange": [
+      50,
+      200
+    ],
+    "shiftMode": "none"
+  },
+  {
+    "id": "panasonic-pt-dz870-et-dle060",
+    "brand": "Panasonic",
+    "model": "PT-DZ870 · ET-DLE060",
+    "checked": "2026-12-29",
+    "url": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      0.6,
+      0.8
+    ],
+    "throwRatio": 0.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz870-et-dle030",
+    "brand": "Panasonic",
+    "model": "PT-DZ870 · ET-DLE030",
+    "checked": "2026-12-29",
+    "url": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=4",
+    "kind": "lens",
+    "throwRange": [
+      0.4,
+      0.4
+    ],
+    "throwRatio": 0.4,
+    "diagonalRange": [
+      100,
+      350
+    ],
+    "shiftMode": "none",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=2",
+      "shiftMode": "https://na.panasonic.com/ns/245991_dz870_spec_en.pdf#page=2"
+    },
+    "notesEn": "Rounded body specification. For installation, use the mirror lens datum and distance table."
+  },
+  {
+    "id": "panasonic-pt-rz670-supplied-zoom",
+    "brand": "Panasonic",
+    "model": "PT-RZ670 · Supplied zoom",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      1.7,
+      2.4
+    ],
+    "throwRatio": 1.7,
+    "diagonalRange": [
+      50,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz670-et-dle085",
+    "brand": "Panasonic",
+    "model": "PT-RZ670 · ET-DLE085",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.8,
+      1
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz670-et-dle150",
+    "brand": "Panasonic",
+    "model": "PT-RZ670 · ET-DLE150",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      1.3,
+      1.9
+    ],
+    "throwRatio": 1.3,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz670-et-dle250",
+    "brand": "Panasonic",
+    "model": "PT-RZ670 · ET-DLE250",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      2.3,
+      3.6
+    ],
+    "throwRatio": 2.3,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz670-et-dle350",
+    "brand": "Panasonic",
+    "model": "PT-RZ670 · ET-DLE350",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      3.6,
+      5.4
+    ],
+    "throwRatio": 3.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz670-et-dle450",
+    "brand": "Panasonic",
+    "model": "PT-RZ670 · ET-DLE450",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      5.4,
+      8.6
+    ],
+    "throwRatio": 5.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz670-et-dle055",
+    "brand": "Panasonic",
+    "model": "PT-RZ670 · ET-DLE055",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=14",
+      "shiftMode": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=14"
+    },
+    "diagonalRange": [
+      50,
+      200
+    ],
+    "shiftMode": "none"
+  },
+  {
+    "id": "panasonic-pt-rz670-et-dle030",
+    "brand": "Panasonic",
+    "model": "PT-RZ670 · ET-DLE030",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "shiftMode": "none",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftMode": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-d75le6-dz21k-wuxga",
+    "brand": "Panasonic",
+    "model": "ET-D75LE6 · DZ21K WUXGA",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/et-d75le6_spec_en.pdf#page=1",
+    "kind": "lens",
+    "throwRange": [
+      0.924,
+      1.1
+    ],
+    "throwRatio": 0.924,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-d75le40-dz21k-wuxga",
+    "brand": "Panasonic",
+    "model": "ET-D75LE40 · DZ21K WUXGA",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/et-d75le40_spec_en.pdf#page=1",
+    "kind": "lens",
+    "throwRange": [
+      4.62,
+      7.38
+    ],
+    "throwRatio": 4.62,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-d75le8-dz21k-wuxga",
+    "brand": "Panasonic",
+    "model": "ET-D75LE8 · DZ21K WUXGA",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/et-d75le8_spec_en.pdf#page=1",
+    "kind": "lens",
+    "throwRange": [
+      7.34,
+      13.8
+    ],
+    "throwRatio": 7.34,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-et-d75le50-dz21k-wuxga",
+    "brand": "Panasonic",
+    "model": "ET-D75LE50 · DZ21K WUXGA",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/et-d75le50_spec_en.pdf#page=1",
+    "kind": "lens",
+    "throwRange": [
+      0.694,
+      0.694
+    ],
+    "throwRatio": 0.694,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l20000u-elplx02",
+    "brand": "Epson",
+    "model": "EB-L20000U · ELPLX02",
+    "checked": "2026-12-29",
+    "url": "https://www.epson.com.au/downloads/pdf/2020-projector_installation_brochure_HR.pdf#page=14",
+    "kind": "lens",
+    "throwRange": [
+      0.35,
+      0.35
+    ],
+    "throwRatio": 0.35,
+    "diagonalRange": [
+      100,
+      1000
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "url"
+    },
+    "notesEn": "Use the folded optical path drawing. The shift datum needs confirmation."
+  },
+  {
+    "id": "epson-eb-l30000u-elplm12",
+    "brand": "Epson",
+    "model": "EB-L30000U · ELPLM12",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l30000useries_v120_en.pdf#page=16",
+    "kind": "lens",
+    "throwRange": [
+      1.74,
+      2.35
+    ],
+    "throwRatio": 1.74,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l30000u-elplx03",
+    "brand": "Epson",
+    "model": "EB-L30000U · ELPLX03",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l30000useries_v120_en.pdf#page=16",
+    "kind": "lens",
+    "throwRange": [
+      0.35,
+      0.35
+    ],
+    "throwRatio": 0.35,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l30000u-elplr05",
+    "brand": "Epson",
+    "model": "EB-L30000U · ELPLR05",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l30000useries_v120_en.pdf#page=16",
+    "kind": "lens",
+    "throwRange": [
+      0.6,
+      0.6
+    ],
+    "throwRatio": 0.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l30000u-elplu05",
+    "brand": "Epson",
+    "model": "EB-L30000U · ELPLU05",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l30000useries_v120_en.pdf#page=16",
+    "kind": "lens",
+    "throwRange": [
+      0.9,
+      1.09
+    ],
+    "throwRatio": 0.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l30000u-elplw07",
+    "brand": "Epson",
+    "model": "EB-L30000U · ELPLW07",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l30000useries_v120_en.pdf#page=16",
+    "kind": "lens",
+    "throwRange": [
+      1.29,
+      1.76
+    ],
+    "throwRatio": 1.29,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l30000u-elplm13",
+    "brand": "Epson",
+    "model": "EB-L30000U · ELPLM13",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l30000useries_v120_en.pdf#page=16",
+    "kind": "lens",
+    "throwRange": [
+      2.28,
+      3.46
+    ],
+    "throwRatio": 2.28,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l30000u-elplm14",
+    "brand": "Epson",
+    "model": "EB-L30000U · ELPLM14",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l30000useries_v120_en.pdf#page=16",
+    "kind": "lens",
+    "throwRange": [
+      3.41,
+      5.12
+    ],
+    "throwRatio": 3.41,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l30000u-elpll09",
+    "brand": "Epson",
+    "model": "EB-L30000U · ELPLL09",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l30000useries_v120_en.pdf#page=16",
+    "kind": "lens",
+    "throwRange": [
+      4.79,
+      7.2
+    ],
+    "throwRatio": 4.79,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "epson-eb-l30000u-elpll10",
+    "brand": "Epson",
+    "model": "EB-L30000U · ELPLL10",
+    "checked": "2026-12-29",
+    "url": "https://files.support.epson.com/pdf/specs/specification_l30000useries_v120_en.pdf#page=16",
+    "kind": "lens",
+    "throwRange": [
+      6.96,
+      10.45
+    ],
+    "throwRatio": 6.96,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-fhz65-standard-zoom",
+    "brand": "Sony",
+    "model": "VPL-FHZ65 · Standard zoom",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/cms-static-content/file/76/1237494499776.pdf#page=10",
+    "kind": "lens",
+    "throwRange": [
+      1.39,
+      2.23
+    ],
+    "throwRatio": 1.39,
+    "shiftRange": [
+      -0.32,
+      0.32,
+      -0.05,
+      0.6
+    ],
+    "shiftMode": "motorized",
+    "shiftConvention": "full",
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftMode": "url",
+      "shiftConvention": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-fhz65-vpll-3003",
+    "brand": "Sony",
+    "model": "VPL-FHZ65 · VPLL-3003",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/cms-static-content/file/76/1237494499776.pdf#page=8",
+    "kind": "lens",
+    "throwRange": [
+      0.33,
+      0.33
+    ],
+    "throwRatio": 0.33,
+    "shiftRange": [
+      -0.05,
+      0.05,
+      -0.05,
+      0.05
+    ],
+    "shiftConvention": "full",
+    "diagonalRange": [
+      80,
+      300
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-fhz65-vpll-3007",
+    "brand": "Sony",
+    "model": "VPL-FHZ65 · VPLL-3007",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/cms-static-content/file/76/1237494499776.pdf#page=8",
+    "kind": "lens",
+    "throwRange": [
+      0.65,
+      0.65
+    ],
+    "throwRatio": 0.65,
+    "shiftRange": [
+      -0.04,
+      0.04,
+      -0.05,
+      0.1
+    ],
+    "shiftConvention": "full",
+    "diagonalRange": [
+      60,
+      300
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-fhz65-vpll-z3009",
+    "brand": "Sony",
+    "model": "VPL-FHZ65 · VPLL-Z3009",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/cms-static-content/file/76/1237494499776.pdf#page=8",
+    "kind": "lens",
+    "throwRange": [
+      0.85,
+      1
+    ],
+    "throwRatio": 0.85,
+    "shiftRange": [
+      -0.24,
+      0.24,
+      -0.05,
+      0.5
+    ],
+    "shiftConvention": "full",
+    "diagonalRange": [
+      60,
+      300
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-fhz65-vpll-z3024",
+    "brand": "Sony",
+    "model": "VPL-FHZ65 · VPLL-Z3024",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/cms-static-content/file/76/1237494499776.pdf#page=8",
+    "kind": "lens",
+    "throwRange": [
+      2.34,
+      3.19
+    ],
+    "throwRatio": 2.34,
+    "shiftRange": [
+      -0.32,
+      0.32,
+      -0.05,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "diagonalRange": [
+      40,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "sony-vpl-fhz65-vpll-z3032",
+    "brand": "Sony",
+    "model": "VPL-FHZ65 · VPLL-Z3032",
+    "checked": "2026-12-29",
+    "url": "https://pro.sony/s3/cms-static-content/file/76/1237494499776.pdf#page=8",
+    "kind": "lens",
+    "throwRange": [
+      3.18,
+      4.84
+    ],
+    "throwRatio": 3.18,
+    "shiftRange": [
+      -0.32,
+      0.32,
+      -0.05,
+      0.6
+    ],
+    "shiftConvention": "full",
+    "diagonalRange": [
+      40,
+      600
+    ],
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "shiftRange": "url",
+      "shiftConvention": "url",
+      "diagonalRange": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz10k-et-d75le20",
+    "brand": "Panasonic",
+    "model": "PT-DZ10K · ET-D75LE20",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      1.7,
+      2.4
+    ],
+    "throwRatio": 1.7,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz10k-et-d75le6",
+    "brand": "Panasonic",
+    "model": "PT-DZ10K · ET-D75LE6",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      0.9,
+      1.1
+    ],
+    "throwRatio": 0.9,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz10k-et-d75le10",
+    "brand": "Panasonic",
+    "model": "PT-DZ10K · ET-D75LE10",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      1.3,
+      1.7
+    ],
+    "throwRatio": 1.3,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz10k-et-d75le30",
+    "brand": "Panasonic",
+    "model": "PT-DZ10K · ET-D75LE30",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      2.4,
+      4.7
+    ],
+    "throwRatio": 2.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz10k-et-d75le40",
+    "brand": "Panasonic",
+    "model": "PT-DZ10K · ET-D75LE40",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      4.6,
+      7.4
+    ],
+    "throwRatio": 4.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz10k-et-d75le8",
+    "brand": "Panasonic",
+    "model": "PT-DZ10K · ET-D75LE8",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      7.3,
+      13.8
+    ],
+    "throwRatio": 7.3,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz10k-et-d75le50",
+    "brand": "Panasonic",
+    "model": "PT-DZ10K · ET-D75LE50",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      0.7,
+      0.7
+    ],
+    "throwRatio": 0.7,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-dz10k-et-d75le90",
+    "brand": "Panasonic",
+    "model": "PT-DZ10K · ET-D75LE90",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      0.36,
+      0.36
+    ],
+    "throwRatio": 0.36,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-ex12k-et-els02",
+    "brand": "Panasonic",
+    "model": "PT-EX12K · ET-ELS02",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      2,
+      2.6
+    ],
+    "throwRatio": 2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-ex12k-et-elw06",
+    "brand": "Panasonic",
+    "model": "PT-EX12K · ET-ELW06",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      1.2,
+      1.5
+    ],
+    "throwRatio": 1.2,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-ex12k-et-elw02",
+    "brand": "Panasonic",
+    "model": "PT-EX12K · ET-ELW02",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      1.4,
+      1.8
+    ],
+    "throwRatio": 1.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-ex12k-et-elw04",
+    "brand": "Panasonic",
+    "model": "PT-EX12K · ET-ELW04",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      1.5,
+      2
+    ],
+    "throwRatio": 1.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-ex12k-et-els03",
+    "brand": "Panasonic",
+    "model": "PT-EX12K · ET-ELS03",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      2.6,
+      3.5
+    ],
+    "throwRatio": 2.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-ex12k-et-elm01",
+    "brand": "Panasonic",
+    "model": "PT-EX12K · ET-ELM01",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      3.5,
+      4.5
+    ],
+    "throwRatio": 3.5,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-ex12k-et-elt02",
+    "brand": "Panasonic",
+    "model": "PT-EX12K · ET-ELT02",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      4.4,
+      6.2
+    ],
+    "throwRatio": 4.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-ex12k-et-elt03",
+    "brand": "Panasonic",
+    "model": "PT-EX12K · ET-ELT03",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      6.3,
+      9
+    ],
+    "throwRatio": 6.3,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-ex12k-et-elw03",
+    "brand": "Panasonic",
+    "model": "PT-EX12K · ET-ELW03",
+    "checked": "2026-12-29",
+    "url": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/Projector%20Line-Up%20Brochure_Summer%202016_EN.pdf#page=13",
+    "kind": "lens",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz770-et-dle170",
+    "brand": "Panasonic",
+    "model": "PT-RZ770 · ET-DLE170",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      1.7,
+      2.4
+    ],
+    "throwRatio": 1.7,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=2"
+    },
+    "diagonalRange": [
+      50,
+      600
+    ]
+  },
+  {
+    "id": "panasonic-pt-rz770-et-dle060",
+    "brand": "Panasonic",
+    "model": "PT-RZ770 · ET-DLE060",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      0.6,
+      0.8
+    ],
+    "throwRatio": 0.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz770-et-dle085",
+    "brand": "Panasonic",
+    "model": "PT-RZ770 · ET-DLE085",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      0.8,
+      1
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz770-et-dle105",
+    "brand": "Panasonic",
+    "model": "PT-RZ770 · ET-DLE105",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      1,
+      1.3
+    ],
+    "throwRatio": 1,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz770-et-dle150",
+    "brand": "Panasonic",
+    "model": "PT-RZ770 · ET-DLE150",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      1.3,
+      1.9
+    ],
+    "throwRatio": 1.3,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz770-et-dle250",
+    "brand": "Panasonic",
+    "model": "PT-RZ770 · ET-DLE250",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      2.3,
+      3.6
+    ],
+    "throwRatio": 2.3,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz770-et-dle350",
+    "brand": "Panasonic",
+    "model": "PT-RZ770 · ET-DLE350",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      3.6,
+      5.4
+    ],
+    "throwRatio": 3.6,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz770-et-dle450",
+    "brand": "Panasonic",
+    "model": "PT-RZ770 · ET-DLE450",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      5.4,
+      8.6
+    ],
+    "throwRatio": 5.4,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    }
+  },
+  {
+    "id": "panasonic-pt-rz770-et-dle030",
+    "brand": "Panasonic",
+    "model": "PT-RZ770 · ET-DLE030",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      0.38,
+      0.38
+    ],
+    "throwRatio": 0.38,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url"
+    },
+    "notesEn": "Use the folded-lens drawing. The metric and imperial upper diagonal limits conflict."
+  },
+  {
+    "id": "panasonic-pt-rz770-et-dle055",
+    "brand": "Panasonic",
+    "model": "PT-RZ770 · ET-DLE055",
+    "checked": "2026-12-29",
+    "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=5",
+    "kind": "lens",
+    "throwRange": [
+      0.8,
+      0.8
+    ],
+    "throwRatio": 0.8,
+    "factSources": {
+      "throwRange": "url",
+      "throwRatio": "url",
+      "diagonalRange": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/PT-RZ770G_STE_04%28sec%29.pdf#page=2"
+    },
+    "diagonalRange": [
+      50,
+      200
+    ]
+  }
+]

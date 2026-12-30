@@ -1,0 +1,26 @@
+[
+  {
+    "projector": "panasonic-pt-dz21k",
+    "lens": "panasonic-et-d75le6-dz21k-wuxga",
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/et-d75le6_spec_en.pdf#page=1",
+    "checked": "2026-12-29"
+  },
+  {
+    "projector": "panasonic-pt-dz21k",
+    "lens": "panasonic-et-d75le40-dz21k-wuxga",
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/et-d75le40_spec_en.pdf#page=1",
+    "checked": "2026-12-29"
+  },
+  {
+    "projector": "panasonic-pt-dz21k",
+    "lens": "panasonic-et-d75le8-dz21k-wuxga",
+    "source": "https://ap.connect.panasonic.com/sites/default/files/media/document/2025-02/et-d75le8_spec_en.pdf#page=1",
+    "checked": "2026-12-29"
+  },
+  {
+    "projector": "panasonic-pt-dz21k",
+    "lens": "panasonic-et-d75le50-dz21k-wuxga",
+    "source": "https://eu.connect.panasonic.com/sites/default/files/media/document/2025-01/et-d75le50_spec_en.pdf#page=1",
+    "checked": "2026-12-29"
+  }
+]

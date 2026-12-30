@@ -8,7 +8,12 @@ test('Epson optical pair and variant IDs',()=>{
   assert.equal(p.pairLumens,11300)
   assert.deepEqual(p.shiftAtLimit,[0,0])
   assert.deepEqual(p.shiftRange,[-.1,.1,-.24,.24])
-  assert.equal(db.find('elplu03s','lens').length,4)
+  const variants = new Set(db.find('elplu03s','lens').map(lens=>lens.id))
+  assert.deepEqual(variants,new Set([
+    'epson-elplu03s','epson-elplu03s-pu10','epson-elplu03s-pq','epson-elplu03s-xq',
+    'epson-eb-l1755u-elplu03s','epson-eb-l1505uh-elplu03s'
+  ]))
+  assert.throws(()=>db.pair('epson-eb-pu2213b','epson-eb-l1505uh-elplu03s'))
   assert.throws(()=>db.pair('epson-eb-l890e','epson-elplu03s'))
 })
 test('links and technical scope',()=>{
